@@ -6643,3 +6643,8 @@ December 1985 article 0042, concat2.mac, and August 1987 article
 module and the comment and statement rows in the Turbo BASIC include.
 The unusually far-indented Exit Sub is the body of a multiline IF
 closed by End If. Both volumes' reader projections regenerated exactly.
+
+August 1987 article 0035, sheets 1–4. Keep all 51 boundaries.
+The four column headers precede consecutive numbered worksheet rows
+ending at 13, 19, 7 and 12 respectively. Empty numbered rows also
+preserve cell addresses. All 20 August reader projections matched.

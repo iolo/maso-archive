@@ -975,25 +975,53 @@
         "items": [
           "sheet1"
         ],
-        "format": "tsv"
+        "format": "tsv",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "\tA\tB\tC\tD\tE\tF\tG\tH\n1\t1782412\t\t\\A\t{edit})/1000{home}(~\n2\t1983555\t\t\t{down}\n3\t1423111\t\t\t/xg\\A~\n4\n5\t\t\t\\B\t{edit})/1000{home}({calc}\n6\t\t\t\t{down}\n7\t\t\t\t/xg\\B~\n8\n9\t\t\t\\C\t{edit})/1000,0){home}@round(({calc}\n10\t\t\t\t{down}\n11\t\t\t\t/xg\\C~\n12\n13",
+            "reason": "The column headings A through H precede worksheet rows numbered consecutively from 1 to 13. Each number identifies a separate worksheet row, including rows with empty cells."
+          }
+        ]
       },
       "sheet2": {
         "items": [
           "sheet2"
         ],
-        "format": "tsv"
+        "format": "tsv",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "\tA\tB\tC\tD\tE\tF\tG\tH\n1\t\t1984\t1985\t1986\t1987\n2\t1\n3\t2\n4\t3\n5\t4\n6\t5\n7\t6\n8\t7\n9\n10\t\\D\t/xnHow many? ~TOTAL~\t\t\t\\E\t/xnHow many? ~TOTAL~\n11\tTEST1\t/xiTOTAL=0~/xq\t\t\tTEST2\t/xiTOTAL=0~/xq\n12\t\t{edit}cA{home}^~\t\t\t\t{edit}w_{home}\"~\n13\t\t{right}\t\t\t\t{down}\n14\t\t/dfTOTAL~TOTAL-1~1~~\t\t\t\t/dfTOTAL~TOTAL-1~1~~\n15\t\t/xgTEST1~\t\t\t\t/xgTEST2~\n16\n17\tTOTAL\t0\n18\n19",
+            "reason": "The column headings A through H precede worksheet rows numbered consecutively from 1 to 19. Each number identifies a separate worksheet row, including rows with empty cells."
+          }
+        ]
       },
       "sheet3": {
         "items": [
           "sheet3"
         ],
-        "format": "tsv"
+        "format": "tsv",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "\tAA\tAB\tAC\n1\t\\F\t/pp\n2\t\tr{?}~\n3\t\tagq\n4\t\t/xg\\F~\n5\n6\n7",
+            "reason": "The column headings AA through AC precede worksheet rows numbered consecutively from 1 to 7. Each number identifies a separate worksheet row, including rows with empty cells."
+          }
+        ]
       },
       "sheet4": {
         "items": [
           "sheet4"
         ],
-        "format": "tsv"
+        "format": "tsv",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "\tAA\tAB\tAC\tAD\tAE\n1\t\\G\t/reCOUNTER~\n2\t\t/xnHow many copies: ~T~\n3\t\t/ppr{?}~q\n4\tLOOP\t/xiCOUNTER>=T~/xq~\n5\t\t/ppagpq\n6\t\t{goto}COUNTER~{edit}+1~\n7\t\t/xgLOOP~\n8\n9\tCOUNTER\n10\tT\n11\n12",
+            "reason": "The column headings AA through AE precede worksheet rows numbered consecutively from 1 to 12. Each number identifies a separate worksheet row, including rows with empty cells."
+          }
+        ]
       }
     },
     "0036": {
