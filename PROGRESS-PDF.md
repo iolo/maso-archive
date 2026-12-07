@@ -9920,3 +9920,9 @@ secant and Newton examples the new estimate reappears at the start
 of the next iteration row. The Bairstow program prints each member
 of the conjugate pair on its own indexed row. The March reader export
 matched its preceding build.
+
+March 1985 articles 0005, 0007, 0019, 0031, 0032 and 0037–0039.
+Reviewed fifteen assembler, dump and command examples. The mark beside
+EB at 1AD0 lies within an eight-byte symbol-dump row. In article 0038
+the origin and all nine instructions correspond between the source and
+addressed report. The March reader export matched the preceding build.
