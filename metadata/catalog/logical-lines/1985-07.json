@@ -157,7 +157,14 @@
         "items": [
           "tab16a-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "406F CDB1FF  CALL FFB1H\n4072 AF      XOR A,A\n4073 327CF8  LD (F87CH),A\n4076 2A19F4  LD HL,(F419H)\n4079 7C      LD A,H\n407A B5      OR A,L\n407B 280A    JR Z,0AH, to 4087H\n407D 3A1BF4  LD A,(F41BH)\n4080 77      LD (HL),A\n4081 210000  LD HL,0000H\n4084 2219F4  LD (F419H),HL\n4087 FB      EI\n4088 2A1CF4  LD HL,(F41CH)\n408B 22B3F6  LD (F6B3H),HL\n408E 7C      LD A,H\n408F A5      AND A,L\n4090 3C      INC A\n4091 2803    JR Z,03H, to 4096H\n4093 22B5F6  LD (F6B5H),HL\n4096 01A440  LD BC,40A4H\n4099 1803    JR 03H, to 409EH\n409B 011E41  LD BC,411EH\n409E 2AB1F6  LD HL,(F6B1H)\n40A1 C3F062  JP 62F0H\n62F0 CDDAFE  CALL FEDAH,\n62F3 F9      LD SP,HL\n62F4 217AF6  LD HL,F67AH\n62F7 2278F6  LD (F678H),HL\n62FA CD0473  CALL 7304H\n62FD CDFF4A  CALL 4AFFH\n6300 AF      XOR A,A\n6301 67      LD H,A\n6302 6F      LD L,A\n6303 22E6F6  LD (F6E6H),HL\n6306 32B7F7  LD (F7B7H),A\n6309 224EF7  LD (F74EH),HL\n630C 22BAF7  LD (F7BAH),HL\n630F 22E4F6  LD (F6E4H),HL\n6312 32A5F6  LD (F6A5H),A\n6315 E5      PUSH HL\n6316 C5      PUSH BC\n6317 2AA7F6  LD HL,(F6A7H)\n631A C9      RET",
+            "reason": "Every row has an address, instruction bytes and mnemonic. The jump at 40A1 transfers to 62F0, which starts the next disassembly row."
+          }
+        ]
       },
       "for132-1": {
         "items": [
@@ -337,7 +344,14 @@
       "cassette-reload-session": {
         "block": "result133-labels",
         "excerpt": "BLOAD CAS:\nLIST\n10 FOR I=1 TO 10\n20 PRINT I;\n30 NEXT\nOK\nRUN\nSyntax error IN 10\nLIST\n16877\n20 PRINT I\n30 NEXT\nOK",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "BLOAD CAS:\nLIST\n10 FOR I=1 TO 10\n20 PRINT I;\n30 NEXT\nOK\nRUN\nSyntax error IN 10\nLIST\n16877\n20 PRINT I\n30 NEXT\nOK",
+            "reason": "BLOAD, LIST and RUN occupy command rows. The second LIST outputs 16877 before the separately numbered 20 and 30 rows."
+          }
+        ]
       },
       "tab4-dump": {
         "block": "tab4-labels",
@@ -825,7 +839,14 @@
         "items": [
           "compile-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>CC TEST -M0000과\nA>CC TEST -E0000",
+            "reason": "Each alternative invocation starts with its own A> prompt."
+          }
+        ]
       },
       "link-1": {
         "items": [
@@ -910,7 +931,14 @@
         "items": [
           "edit-screen-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "!M 4\n   4 START    LDA #$FF\n   4",
+            "reason": "The modify command selects line 4. The existing line text and the subsequent bare line-number prompt occupy separate rows."
+          }
+        ]
       },
       "br-1": {
         "items": [
@@ -948,13 +976,27 @@
         "items": [
           "move-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "POKE 103, 1\nPOKE 104, 4*16\nPOKE 4*16^2",
+            "reason": "Each row starts its own POKE command."
+          }
+        ]
       },
       "prompt-1": {
         "items": [
           "prompt-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "*67:01 40\n*4000:00",
+            "reason": "The asterisk monitor prompt introduces each addressed entry."
+          }
+        ]
       },
       "disk-1": {
         "items": [
@@ -973,7 +1015,14 @@
         "items": [
           "peek-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "POKE &H407E,C9\n\nPRINT HEX$(PEEK(&H407E))\n0",
+            "reason": "A blank separates the POKE from the PRINT query, which returns 0 on the following row."
+          }
+        ]
       },
       "walker-1": {
         "items": [
@@ -1085,7 +1134,14 @@
         "items": [
           "assembly-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>DEBUG------------TYPE DEBUG\n-A 100-------------TYPE A 100\nXXXX:0100 DB FD----TYPE DB FD\nXXXX:0101 DW F000--TYPE DW F000\nXXXX:0103 DW 0000--AND SO ON...\nXXXX:0105 DW 0030\nXXXX:0107 MOV BX,DX\nXXXX:0109 MOV CL,[BX]\nXXXX:010B MOV CH,00\nXXXX:010D INC BX\nXXXX:010E MOV AX,[BX]\nXXXX:0110 MOV BX,AX\nXXXX:0112 MOV AL,[BX]\nXXXX:0114 CMP AL,61\nXXXX:0116 JB 120\nXXXX:0118 CMP AL,7A\nXXXX:011A JA 120\nXXXX:011C AND AL,5F\nXXXX:011E MOV [BX],AL\nXXXX:0120 INC BX\nXXXX:0121 LOOP 112\nXXXX:0123 RETF-----UNTIL HERE\nXXXX:0124----------TYPE RETURN TO FINISH\n-D 100 123---------TYPE D 100 123 TO CHECK\nXXXX:0100  FD 00 F0 00 00 30 00 8B DA 8A 0F B5 00 43 8B\nXXXX:0110  8B D8 8A 07 3C 61 72 08 3C 7A 77 04 24 5F 88\nXXXX:0120  43 E2 EF CB",
+            "reason": "DEBUG commands precede separate segment-offset prompts. The offset 0124 is the empty entry used to end assembly before the dump command."
+          }
+        ]
       },
       "basic-1": {
         "items": [
@@ -1164,7 +1220,14 @@
       "pd-dump-example": {
         "block": "dump-sample-labels",
         "excerpt": "PD00000040\n0000 C3 4A 00 C3 A4 06 C3 43:80\n0008 08 C3 23 08 C3 62 08 C3:E6\n0010 02 08 C3 64 08 C3 F3 07:F6\n0018 C3 F3 07 C3 62 0C C3 5B:0C\n0020 0C C3 80 00 C3 B6 00 C3:8B\n0028 14 01 C3 34 01 C3 B9 01:8A\n0030 C3 CD 0E C3 61 00 AA 7B:E7\n0038 C3 74 00 C3 61 00 C3 CA:E8\n0040 06 C3 95 10 C3 99 10 C3:9D",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PD00000040\n0000 C3 4A 00 C3 A4 06 C3 43:80\n0008 08 C3 23 08 C3 62 08 C3:E6\n0010 02 08 C3 64 08 C3 F3 07:F6\n0018 C3 F3 07 C3 62 0C C3 5B:0C\n0020 0C C3 80 00 C3 B6 00 C3:8B\n0028 14 01 C3 34 01 C3 B9 01:8A\n0030 C3 CD 0E C3 61 00 AA 7B:E7\n0038 C3 74 00 C3 61 00 C3 CA:E8\n0040 06 C3 95 10 C3 99 10 C3:9D",
+            "reason": "The PD command precedes nine addressed rows. Each address advances by eight bytes and each row ends with a check field."
+          }
+        ]
       }
     },
     "0025": {
@@ -1347,13 +1410,27 @@
         "items": [
           "replacements-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1) CALL -3327 → PRINT CHR$(4) \"PR # 3\"\n2) HOME → PRINT CHR$(12)\n3) HTAB 10 → POKE 7,10",
+            "reason": "Each numbered row pairs one original command and its replacement."
+          }
+        ]
       },
       "boot-1": {
         "items": [
           "boot-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0100  LD  A,5BH      ; 한글 스타트 코드\n0102  LD  (F300H),A\n0105  LD  A,FFH      ; 한자 마스킹\n0107  LD  (F301H),A\n010A  LD  A,5BH      ; 프린터 링크\n010C  LD  (FE59H),A\n010F  LD  A,04H      ; 80 컬럼 모드\n0111  LD  (F3BBH),A\n0114  RET",
+            "reason": "Every LD and the final RET occupy separately addressed rows, with the annotations beside the relevant instructions."
+          }
+        ]
       }
     },
     "0032": {
@@ -1773,7 +1850,14 @@
         "items": [
           "hooks-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "POKE54,0 : LDA #0 STA $36    COUT루틴을 $300\nPOKE55,3 : LDA #3 STA $37    번지로 옮겨준다.\nCALL1002 : JMP $3EA          DOS 인터셉트 루틴",
+            "reason": "The Korean explanation continues between the first two rows, but each begins with a distinct POKE and gives its own assembly equivalent. CALL1002 begins the third operation."
+          }
+        ]
       },
       "excerpt1-1": {
         "items": [

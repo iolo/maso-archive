@@ -6795,3 +6795,9 @@ Keep the commands, responses and addressed instructions. In figures 7
 and 10 the ASCII text continues across dump rows, each of which starts
 eight addresses after its predecessor. All July reader article
 projections matched.
+
+July 1985 articles 0001, 0007, 0009, 0020, 0023, 0030 and 0041,
+twelve listings. Keep the command, instruction and output rows. In
+article 0041 one Korean explanation runs across two rows, but POKE54
+and POKE55 each have their own assembly equivalent. All 24 July
+reader article projections matched.
