@@ -5367,3 +5367,11 @@ a same-name catalog entry, 192 have at least one such link. For November
 and right machine-dump regions represented by one export. A shared region
 identifies where to compare the texts. It cannot establish coverage of
 every row when a region contains several examples.
+
+The PDF inventory now also reconciles direct block references and local
+region IDs from single-region and unsegmented listing records. Across
+the 449 differently named groups, 427 now link to export recipes through
+a block or region. In August 1991 article 0013, CODE.C uses eight blocks
+across pages 221–224. Both segments cite the same source filename, and
+the inventory retains the block references from both. The remaining 22
+groups require additional evidence to identify their exports.

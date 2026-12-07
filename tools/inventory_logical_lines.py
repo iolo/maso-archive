@@ -28,6 +28,7 @@ def inventory():
                 outside = []
                 panels = []
                 region_exports = {}
+                block_exports = {}
                 if medium == 'pdf':
                     a = read(mapping.with_name('article.json'))
                     d = read(mapping.with_name('corrections.json'))
@@ -40,10 +41,24 @@ def inventory():
                     owners = set()
                     for g in d.get('listing_groups', []):
                         name = g.get('listing_id') or g.get('id') or g['group_id']
-                        owners.update(g.get('block_ids', []))
+                        source_blocks = set(g.get('block_ids', []))
+                        if g.get('code', {}).get('block_id'):
+                            source_blocks.add(g['code']['block_id'])
+                        owners.update(source_blocks)
+                        for group, spec in selected.get(key, {}).items():
+                            anchors = set(spec.get('blocks', []))
+                            if 'block' in spec:
+                                anchors.add(spec['block'])
+                            shared_blocks = anchors & source_blocks
+                            if shared_blocks:
+                                matches = block_exports.setdefault(name, {}).setdefault(group, [])
+                                matches.extend(sorted(shared_blocks - set(matches)))
                         region_ids = set(g.get('region_ids', []))
-                        if g.get('source_segment'):
-                            region_ids.update(f"{g['source_segment']}-{r}" for r in g.get('source_regions', []))
+                        local_regions = list(g.get('source_regions', []))
+                        if g.get('source_region'):
+                            local_regions.append(g['source_region'])
+                        prefix = g.get('source_segment')
+                        region_ids.update(f'{prefix}-{r}' if prefix else r for r in local_regions)
                         if region_ids:
                             matches = {}
                             for group, spec in selected.get(key, {}).items():
@@ -53,13 +68,16 @@ def inventory():
                                 if shared:
                                     matches[group] = sorted(shared)
                             if matches:
-                                region_exports[name] = matches
+                                for group, shared in matches.items():
+                                    stored = region_exports.setdefault(name, {}).setdefault(group, [])
+                                    stored.extend(sorted(set(shared) - set(stored)))
                             owners.update(b['id'] for b in a['blocks'] if b.get('region_ids')
                                           and set(b['region_ids']).issubset(region_ids))
                         groups[name] = 'selected' if name in selected.get(key, {}) else 'pending'
                     outside = [b['id'] for b in a['blocks'] if b['kind'] == 'code' and b['id'] not in owners]
                 yield dict(medium=medium, volume=volume.name, article=key, map=str(mapping.relative_to(ROOT)),
-                           code_regions=code_regions, pdf_groups=groups, pdf_group_region_exports=region_exports, source_listing_panels=panels, code_blocks_without_direct_group_link=outside)
+                           code_regions=code_regions, pdf_groups=groups, pdf_group_region_exports=region_exports,
+                           pdf_group_block_exports=block_exports, source_listing_panels=panels, code_blocks_without_direct_group_link=outside)
 
 
 # A monitor row has an address and space-separated byte cells. Other text
