@@ -655,11 +655,14 @@ def export(plan, output, reader=None):
         files = {f['path']: f for f in descriptor['files']}
         article = checked(folder / 'article.json', files['article.json'])
         corrections = checked(folder / 'corrections.json', files['corrections.json'])
-        data = ''.join(b['text'] for b in article['blocks'] if b['kind'] == 'code').encode()
+        blocks = {b['id']: b['text'] for b in article['blocks'] if b['kind'] == 'code'}
+        order = plan.get('reference_block_order', {}).get(key, list(blocks))
+        if sorted(order) != sorted(blocks):
+            raise ValueError(f'Invalid reference block order: {key}')
+        data = ''.join(blocks[i] for i in order).encode()
         downloads = [d for d in article['downloads'] if d['path'] == 'listing.txt']
         if (data or downloads) and [hashlib.sha256(data).hexdigest()] != [d['sha256'] for d in downloads]:
             raise ValueError(f'Code blocks differ from the reference download: {key}')
-        blocks = {b['id']: b['text'] for b in article['blocks'] if b['kind'] == 'code'}
         source_groups = {(g.get('listing_id') or g.get('id') or g['group_id']): g
                          for g in corrections.get('listing_groups', [])}
         entries = []

@@ -1,0 +1,167 @@
+{
+  "volume": "1991-08",
+  "articles": {
+    "0003": {
+      "a-listing2": {
+        "blocks": [
+          "a-listing2"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p126-listing": {
+        "blocks": [
+          "a-p126-listing"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-read-group": {
+        "blocks": [
+          "b-read-group"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p135-read-one": {
+        "blocks": [
+          "b-p135-read-one"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p135-write-one": {
+        "blocks": [
+          "b-p135-write-one"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p135-write-group": {
+        "blocks": [
+          "b-p135-write-group"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p135-gray": {
+        "blocks": [
+          "b-p135-gray"
+        ],
+        "format": "c",
+        "joins": []
+      }
+    },
+    "0011": {
+      "a-p206-list1": {
+        "blocks": [
+          "a-p206-list1"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "a-p206-list2": {
+        "blocks": [
+          "a-p206-list2"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "a-p209-commands": {
+        "blocks": [
+          "a-p209-commands"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p210-dos-example": {
+        "blocks": [
+          "b-p210-dos-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p210-printf-syntax": {
+        "blocks": [
+          "b-p210-printf-syntax"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0012": {
+      "p213-list1": {
+        "blocks": [
+          "p213-list1"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "p213-macro-code": {
+        "blocks": [
+          "p213-macro-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "p213-hangup-code": {
+        "blocks": [
+          "p213-hangup-code"
+        ],
+        "format": "c",
+        "joins": []
+      }
+    },
+    "0029": {
+      "p351-date-command": {
+        "blocks": [
+          "p351-date-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p351-plan-command": {
+        "blocks": [
+          "p351-plan-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p352-export-commands": {
+        "blocks": [
+          "p352-export-commands"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0030": {
+      "p356-mode-example": {
+        "blocks": [
+          "p356-mode-example"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "p357-list1": {
+        "blocks": [
+          "p357-list1-code-left",
+          "p357-list1-code-right"
+        ],
+        "format": "c",
+        "joins": []
+      }
+    }
+  },
+  "reference_block_order": {
+    "0003": [
+      "a-p126-listing",
+      "a-listing2",
+      "b-p135-read-one",
+      "b-p135-write-one",
+      "b-read-group",
+      "b-p135-write-group",
+      "b-p135-gray"
+    ]
+  }
+}

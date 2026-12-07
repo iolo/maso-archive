@@ -1,5 +1,18 @@
 # PDF restoration progress
 
+## August 1991 logical listings · 2026-12-07
+
+The first pass covers 21 paper transcription blocks in articles 0003, 0011,
+0012, 0029 and 0030. It produces 20 exports. The two columns of the screen
+effect on page 357 form one C program. Each column begins or ends at a
+statement boundary. The graphics article's seven excerpts reproduce its
+archived listing download in a different order from the article blocks.
+The catalog records the order that reproduces the original SHA-256 digest.
+The grayscale excerpt ends at the interrupt call, with its closing brace
+unavailable in the transcription. All 20 reader displays, clipboard copies and
+downloads matched the exports at a 320-pixel viewport. Six articles with code
+remain for review.
+
 ## January 1988 logical listings · 2026-12-07
 
 The first pass covers every restored code block in articles 0007, 0009, 0012, 0016, 0017, 0018, 0030, 0033 and 0034. The graphics editor BGV2 occupies 155 numbered BASIC lines across sixteen panels. Seven continuations split keywords, variable names, expressions or quoted strings. The unresolved graphic bands in its menu remain marked. The MSX screen commands in the Q&A section each occupy one logical line. In article 0016 the dBASE commands preserve the printed field names and delimiters, with explanatory prose available in the original article. Article 0033 retains C indentation and source newlines throughout its three files. Its DEMO transcription has ordinal 06 between 015 and 017. The exporter verifies that reading and retains the declaration on its own line. All 49 reader displays, downloads and clipboard copies matched the exported files at a 320-pixel viewport. Eight additional articles with code blocks remain.
