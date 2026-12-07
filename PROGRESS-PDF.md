@@ -6813,3 +6813,9 @@ transcripts and result displays. Keep the command and response rows.
 RUN example 12 prints GAME OVER vertically, including the empty row
 between words. Example 11 alternates length values and messages.
 All August reader article projections matched.
+
+August 1985 articles 0003, 0020 and 0037, five memory dumps and
+five annotated assembly excerpts. Keep the addressed rows, including
+the separate JMP opcode and its two target bytes at BF7E–BF80.
+Every dump address advances by eight, including the final partial
+row at 4430 in article 0020. All 23 August reader projections matched.
