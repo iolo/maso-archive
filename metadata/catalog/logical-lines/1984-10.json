@@ -15919,7 +15919,7 @@
       }
     },
     "0034": {
-      "pyramid-through-3610": {
+      "pyramid-through-4530": {
         "anchor": "opening-variables",
         "format": "bas",
         "joins": [
@@ -17899,6 +17899,412 @@
             ],
             "heading": [
               ",22,0"
+            ]
+          },
+          {
+            "region": "py231-code-left",
+            "segment": "ending",
+            "sha256": "461812f7748b528c033ae1eb4b5bdcc04be727664c544b6fcde55b46e380c4a1",
+            "lines": [
+              {
+                "rows": [
+                  "3620 DATA 4,FA,A,A,2A,2B,FE,2,7C",
+                  ",82,82,7C"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3630 DATA 4,22,22,52,8A,8A,2,0,4",
+                  "0,40,40,7E"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3640 DATA 7C,10,28,44,44,0,FE,10",
+                  ",38,44,44,38"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3650 DATA 24,FA,2,32,4A,4B,32,0,",
+                  "7E,2,2,2"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3660 DATA FE,2,2,2,2,2,2A,2A,2A,",
+                  "28,FE,0"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "3670 ' #### START #############",
+              "3680 RESTORE 4600",
+              "3690 LINE(16,10)-(16,14),PSET,1",
+              "3700 LINE-(18,14),PSET,1",
+              "3710 LINE-(18,30),PSET,1",
+              "3720 LINE-(16,30),PSET,1",
+              "3730 LINE-(16,34),PSET,1",
+              "3740 LINE-(30,34),PSET,1",
+              "3750 LINE-(30,30),PSET,1",
+              "3760 LINE-(28,30),PSET,1",
+              "3770 LINE-(28,14),PSET,1",
+              "3780 LINE-(30,14),PSET,1",
+              "3790 LINE-(30,10),PSET,1",
+              "3800 LINE-(16,10),PSET,1",
+              {
+                "rows": [
+                  "3810 LINE(22,14)-(24,31),PSET,1,",
+                  "B"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "3820 PAINT(17,11),1",
+              {
+                "rows": [
+                  "3830 LINE(34,10)-(38,34),PSET,1,",
+                  "BF"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "3840 LINE(41,10)-(41,14),PSET,1",
+              "3850 LINE-(51,14),PSET,1",
+              "3860 LINE-(51,20),PSET,1",
+              "3870 LINE-(41,20),PSET,1",
+              "3880 LINE-(41,34),PSET,1",
+              "3890 LINE-(55,34),PSET,1",
+              "3900 LINE-(55,30),PSET,1",
+              "3910 LINE-(45,30),PSET,1",
+              "3920 LINE-(45,24),PSET,1",
+              "3930 LINE-(55,24),PSET,1",
+              "3940 LINE-(55,10),PSET,1",
+              "3950 LINE-(41,10),PSET,1",
+              "3960 PAINT(42,11),1",
+              "3970 LINE(59,10)-(59,34),PSET,1",
+              "3980 LINE-(63,34),PSET,1",
+              "3990 LINE-(63,24),PSET,1",
+              "4000 LINE-(65,24),PSET,1",
+              "4010 LINE-(65,20),PSET,1",
+              "4020 LINE-(63,20),PSET,1",
+              "4030 LINE-(63,10),PSET,1",
+              "4040 LINE-(59,10),PSET,1",
+              "4050 PAINT(60,11),1",
+              {
+                "rows": [
+                  "4060 LINE(68,10)-(80,34),PSET,1,",
+                  "BF"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "4070 LINE(72,14)-(76,30),PSET,0,",
+                  "BF"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "4080 LINE(84,10)-(88,34),PSET,1,",
+                  "BF"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "4090 LINE(91,10)-(91,24),PSET,1",
+              "4100 LINE-(113,24),PSET,1",
+              "4110 LINE-(113,20),PSET,1",
+              "4120 LINE-(95,20),PSET,1",
+              "4130 LINE-(95,14),PSET,1",
+              "4140 LINE-(113,14),PSET,1",
+              "4150 LINE-(113,10),PSET,1",
+              "4160 LINE-(91,10),PSET,1",
+              "4170 PAINT(92,11),1",
+              {
+                "rows": [
+                  "4180 LINE(91,30)-(113,34),PSET,1",
+                  ",BF"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "4190 LINE(126,10)-(126,14),PSET,",
+                  "1"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "4200 LINE-(128,14),PSET,1",
+              "4210 LINE-(128,30),PSET,1"
+            ]
+          },
+          {
+            "region": "py231-code-right",
+            "segment": "ending",
+            "sha256": "332a7a0ff955bfabc643e8b053ef22b03bf9b2d67152118842314e24a9298545",
+            "lines": [
+              "4220 LINE-(126,30),PSET,1",
+              "4230 LINE-(126,34),PSET,1",
+              "4240 LINE-(140,34),PSET,1",
+              "4250 LINE-(140,30),PSET,1",
+              "4260 LINE-(138,30),PSET,1",
+              "4270 LINE-(138,14),PSET,1",
+              "4280 LINE-(140,14),PSET,1",
+              "4290 LINE-(140,10),PSET,1",
+              "4300 LINE-(126,10),PSET,1",
+              {
+                "rows": [
+                  "4310 LINE(131,14)-(135,30),PSET,",
+                  "1,B:PAINT(127,11),1"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "4320 FOR I=11 TO 35 STEP 3:LINE(",
+                  "15,I)-(140,I),PSET,0:NEXT"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "4330 LOCATE 4,3:PRINT \"PYRAMID ]",
+                  "[\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "4340 PT$=\"\":FOR J=1 TO 108:READ",
+                  "RP$:PT$=PT$+CHR$(VAL(\"&H\"+RP$)):",
+                  "NEXT:PATTERN(73,168),-12,PT$"
+                ],
+                "separators": [
+                  " ",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "4350 LOCATE 19,14:PRINT \"(Y/N) ?",
+                  "\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "4360 A$=INKEY$(0):IF A$=\"Y\" THEN",
+                  "4520 ELSE IF A$=\"N\" THEN 4370 E",
+                  "LSE GOTO 4360"
+                ],
+                "separators": [
+                  " ",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "4370 CIRCLE(127,120),60,120,1,90",
+                  ",450"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "4380 PAINT(127,61),1",
+              {
+                "rows": [
+                  "4390 LINE(110,95)-(147,131),PSET",
+                  ",0,BF"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "4400 LOCATE 16,8:PRINT \"1\":LOCAT",
+                  "E 16,9:PRINT \"2\":LOCATE 16,10:PR",
+                  "INT \"3\""
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "4410 LINE(110,107)-(147,107),PSE",
+                  "T,1:LINE(110,119)-(147,119),PSET",
+                  ",1:RESTORE 5800"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "4420 FOR I=1 TO 7:PT$=\"\":FOR J=1",
+                  "TO 54:READ P1$:PT$=PT$+CHR$(VAL",
+                  "(\"&H\"+P1$)):NEXT:PATTERN (I*8+30",
+                  ",80),-54,PT$:PLAY \"A0\":NEXT"
+                ],
+                "separators": [
+                  " ",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "4430 PT$=\"\":FOR I=1 TO 10:READ P",
+                  "1$:PT$=PT$+CHR$(VAL(\"&H\"+P1$)):N",
+                  "EXT:PATTERN(94,100),-10,PT$"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "4440 PT$=\"\":FOR I=1 TO 216:READ",
+                  "P1$:PT$=PT$+CHR$(VAL(\"&H\"+P1$)):",
+                  "NEXT:PATTERN(170,50),-24,PT$"
+                ],
+                "separators": [
+                  " ",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "4450 PLAY \"E5G3GE5GFA3AF5AEG3GE5",
+                  "GDGAG:C5RCRCRCRCRCR-BRRR\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "4460 PLAY \"E5G3GE5GFA3AF5AEG3GE5",
+                  "GDG+CR:C5RCRCRCRCRCR-BRCR\":PLAY",
+                  "3000"
+                ],
+                "separators": [
+                  "",
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "4470 FOR I=245 TO 142 STEP -3:CI",
+                  "RCLE(113,125),3,90,1:PATTERN (I,",
+                  "96),-4,CHR$(&HC)+CHR$(&H34)+CHR$",
+                  "(&H56)+CHR$(&HFC):PLAY \"+C0GECEG",
+                  "+C\":CIRCLE(113,125),3,90,0:PLAY",
+                  "\"R5\":LINE(I,96)-(I+6,100),PSET,0",
+                  ",BF:NEXT"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  " ",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "4480 PATTERN (I,96),-4,CHR$(&HC)",
+                  "+CHR$(&H34)+CHR$(&H56)+CHR$(&HFC",
+                  "):CIRCLE(113,125),3,90,1"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "4490 LINE(73,168)-(210,180),PSET",
+                  ",0,BF"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "4500 FOR I=0 TO 6143:OUT I,ABS(I",
+                  "NP(I)-255):NEXT:FOR I=1 TO 5000:",
+                  "NEXT:RETURN"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "4510 ' #### EXPLANATION #######",
+              {
+                "rows": [
+                  "4520 LINE(73,168)-(210,180),PSET",
+                  ",0,BF:RESTORE 4690"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "4530 FOR J=0 TO 31:PT$=\"\":FOR J1",
+                  "=1 TO 12:READ RP$:PT$=PT$+CHR$(V",
+                  "AL(\"&H\"+RP$)):NEXT:PATTERN(J*8,6",
+                  "0),-12,PT$:PLAY \"R0\":NEXT"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  ""
+                ]
+              }
             ]
           }
         ]
