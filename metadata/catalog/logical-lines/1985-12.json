@@ -14,31 +14,66 @@
         "items": [
           "t11-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 PRINTCHR$(27);CHR$(&H78);\"4\"\n20 GOTO 20",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "table-12": {
         "items": [
           "t12-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 PRINTCHR$(27);CHR$(&H78);\"5\"\n20 GOTO 20",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "table-13": {
         "items": [
           "t13-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 PRINTCHR$(27);CHR$(&H79);\"4\"\n20 GOTO 20",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "table-14": {
         "items": [
           "t14-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 PRINTCHR$(27);CHR$(&H79);\"5\"\n20 GOTO 20",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "table-15": {
         "items": [
           "t15-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SCREEN0:CLS\n20 LOCATE 0,10\n30 PRINT\"MSX BASIC version 1.0\"\n40 PRINT\"Copyright 1983 by Microsoft\"\n50 PRINT\"24453 Bytes free\"\n60 PRINT\"Disk BASIC version 1.0\"\n70 DEFUSR0=&HA000:DEFUSR1=&HA002\n80 DEFUSR2=&HA004:DEFUSR3=&HA006\n90 A$=INKEY$\n100 IF A$=CHR$(30) THEN D=USR0(0)\n110 IF A$=CHR$(28) THEN D=USR1(0)\n120 IF A$=CHR$(31) THEN D=USR2(0)\n130 IF A$=CHR$(29) THEN D=USR3(0)\n140 GOTO 90",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "table-16": {
         "items": [
@@ -142,7 +177,14 @@
         "items": [
           "basic-a-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "5 ONERR GOTO 3200\n10 HIMEM: 8191\n20 BC = 9:DA$ = CHR$ (4)\n30 Z$ = \"       \"\n50 BF = 0:BS = 90: HGR\n60 X = 70:Y = 80\n65 DIM D$(11),C$(8)\n100 UH = 112:UL = 128: GOSUB 10000\n110 S1 = 28800:S2 = 28928\n130 D$(1) = \"PAINT\":D$(2) = \"DOT\":D$(3) = \"LINE\":D$(4) = \"COLOR\"\n140 D$(5) = \"GROUND\":D$(6) = \"NEW\"\n150 D$(7) = \"REMOVE\":C$(8) = \"        \"\n155 D$(8) = \"COVER\":D$(9) = \"HSAVE\":D$(10) = \"HLOAD\":D$(11) = \"VLINE\"\n160 FOR I = 0 TO 7: READ A$:C$(I) = A$: NEXT I\n170 DATA \"BLACK\",\"GREEN\",\"VIOLET\",\"WHITE\",\"BLACK\",\"ORANGE\",\"BLUE\",\"WHITE\"\n200 GOSUB 10100\n210 GOSUB 11100: GOSUB 10900\n300 KE = PEEK (-16384): POKE -16368,0: FOR I = 1 TO 100: NEXT I\n310 IF KE > 127 THEN 330\n320 CALL 28512: IF PEEK (28526) = 0 THEN 300\n325 KE = PEEK (28526)\n330 IF KE = 201 THEN Y = Y - 1: GOSUB 10200: GOTO 1000\n340 IF KE = 205 THEN Y = Y + 1: GOSUB 10200: GOTO 1000\n350 IF KE = 202 THEN X = X - 1: GOSUB 10300: GOTO 1000\n360 IF KE = 203 THEN X = X + 1: GOSUB 10300: GOTO 1000\n370 IF KE = 137 THEN Y = Y - 10: GOSUB 10200: GOTO 1000\n380 IF KE = 141 THEN Y = Y + 10: GOSUB 10200: GOTO 1000\n390 IF KE = 138 THEN X = X - 10: GOSUB 10300: GOTO 1000\n400 IF KE = 139 THEN X = X + 10: GOSUB 10300: GOTO 1000\n405 II = 0\n410 IF KE = 208 THEN DO = 1: GOTO 2000\n420 IF KE = 196 THEN DO = 2: GOTO 2200\n430 IF KE = 204 THEN DO = 3: GOTO 2400\n440 IF KE > 175 AND KE < 184 THEN DO = 4:CL = KE - 176: GOTO 2600\n450 IF KE = 135 THEN DO = 5:A = 229: GOTO 2800\n460 IF KE = 142 THEN DO = 6: GOTO 3000\n470 IF KE = 134 THEN 3200\n480 IF KE = 143 THEN 3400\n490 IF KE = 146 THEN 3600\n500 IF KE = 209 THEN 3800\n510 IF KE = 215 THEN 3900\n520 IF KE = 133 THEN END\n530 IF KE = 132 THEN GOSUB 11200: GOTO 300\n540 IF KE = 154 THEN DO = 8:A = 230: GOTO 2800\n550 IF KE = 147 THEN DO = 9:A = 231: GOTO 2800\n560 IF KE = 140 THEN DO = 10:A = 232: GOTO 2800\n570 IF KE = 214 THEN DO = 11: GOTO 2500\n600 GOSUB 10400: GOTO 300\n1000 GOSUB 10900: GOTO 300\n2000 REM PAINT\n2010 IF BF <> DO OR BS <> SH THEN I1 = 0:A = 228: GOSUB 10500:A = SH: GOSUB 10500: GOTO 4000\n2020 I1 = 2: GOTO 4100\n2200 I1 = 0:A = 227: GOSUB 10500: GOTO 4000\n2400 IF BF = 2 OR BF = 3 THEN I1 = 3: GOTO 4000\n2410 DO = BF: GOTO 600\n2500 POKE S1,225:I1 = 0:A = Y:II = 3: GOSUB 10500: GOSUB 10700: GOTO 5000\n2600 IF BF = DO THEN N = N - 1\n2610 IF BC = CL THEN 300\n2620 I1 = 0:A = CL + 240: GOSUB 10500:BC = CL: GOSUB 10800: GOSUB 10700: GOTO 5000\n2800 REM COMMON\n2810 IF BF = DO THEN 300\n2820 I1 = 0: GOSUB 10500: GOSUB 10700: GOTO 5000\n3000 N = 0: HGR: GOSUB 10700:BF = DO: GOTO 300\n3200 POKE -16303,0: HOME\n3210 INPUT \"!\";A$\n3220 IF A$ = \"\" THEN GOSUB 10100: GOSUB 10700: GOSUB 10800: GOSUB 10900: GOSUB 11100: POKE -16304,0: GOTO 300\n3230 A1$ = MID$ (A$,2,1):DB$ = \",A$7100\"\n3240 IF A1$ <> \"S\" THEN 3300\n3250 POKE S2 + N,255:J = N + 1\n3280 J$ = STR$ (J):DB$ = DB$ + \",L\" + J$\n3290 GOTO 3350\n3300 IF A1$ <> \"L\" THEN 3360\n3350 PRINT : PRINT DA$;A$;DB$\n3353 IF A1$ = \"L\" THEN PRINT \" WAIT \": GOSUB 11300\n3355 GOTO 3210\n3360 IF A$ <> \"PRINT\" THEN DB$ = \"\": GOTO 3350\n3365 HOME\n3367 VTAB 10: HTAB 9: PRINT \" 1) NORMAL\"\n3368 HTAB 9: PRINT \" 2) INVERSE\"\n3370 HTAB 9: PRINT \" 3) D-NORMAL\"\n3372 HTAB 9: PRINT \" 4) D-INVERSE\"\n3373 HTAB 9: PRINT \" 5) EXIT\";: GET A$: PRINT\n3374 A = VAL (A$): IF A = 0 OR A > 4 THEN GOSUB 10400: GOTO 3365\n3376 IF A = 1 THEN A = 1: GOTO 3385\n3377 IF A = 2 THEN A = 33: GOTO 3385\n3378 IF A = 3 THEN A = 65: GOTO 3385\n3379 A = 97\n3385 PRINT DA$;\"PR#1\": POKE 1913,A: PRINT CHR$ (17): PRINT DA$;\"PR#0\"\n3395 GOTO 3210\n3400 REM OUT\n3410 CALL 28515\n3420 POKE 28529,SH\n3430 CALL 28518\n3435 GOSUB 11100\n3440 GET A$\n3450 IF A$ <> \"Q\" THEN 3490\n3460 SH = SH - 1: IF SH < 0 THEN SH = 31\n3470 GOTO 3420\n3490 IF A$ <> \"W\" THEN 3520\n3500 SH = SH + 1: IF SH > 31 THEN SH = 0\n3510 GOTO 3420\n3520 IF A$ = CHR$ (13) THEN CALL 28521: GOTO 300\n3530 GOTO 3440\n3600 BF = 25:CL = 8:DO = 7:BC = 24: GOSUB 10700: GOSUB 10800\n3610 IF PEEK (S2 + N - 1) < 224 THEN 3650\n3620 N = N - 1: GOTO 3675\n3650 IF PEEK (S2 + N - 3) > 223 THEN N = N - 3: GOTO 3675\n3660 IF PEEK (S2 + N - 4) > 223 THEN N = N - 4: GOTO 3675\n3670 N = N - 2\n3675 IF N <= 0 THEN HGR:N = 0: GOTO 300\n3750 GOSUB 11200\n3760 GOTO 300\n3800 SH = SH - 1: IF SH < 0 THEN SH = 31\n3850 GOTO 3950\n3900 SH = SH + 1: IF SH > 31 THEN SH = 0\n3950 GOSUB 11100: GOTO 300\n4000 GOSUB 10700\n4100 REM\n4120 II = II + I1 + S1: POKE II,X: POKE II + 1,Y: POKE II + 2,255\n5000 POKE S2 + N, PEEK (S1 + I1)\n5010 I1 = I1 + 1:N = N + 1: IF PEEK (S1 + I1) = 255 THEN 5040\n5020 GOTO 5000\n5040 BF = DO:BS = SH: CALL 24576: POKE S2 + N,255\n5045 IF DO = 3 THEN POKE S1 + 1, PEEK (S1 + 3): POKE S1 + 2, PEEK (S1 + 4)\n5050 GOTO 300\n10000 IU = 24579: POKE IU,UL: POKE IU + 1,UH\n10010 RETURN\n10100 HOME\n10110 VTAB 22: HTAB 1: PRINT \"MENU :\"\n10120 VTAB 22: HTAB 25: PRINT \"COLOR :\"\n10130 VTAB 24: HTAB 1: PRINT \"SHAPE :\"\n10140 VTAB 24: HTAB 25: PRINT \"COMPO :\";\n10150 RETURN\n10200 IF Y < 0 THEN Y = 0: GOSUB 10400: GOTO 10220\n10210 IF Y > 159 THEN Y = 159: GOSUB 10400\n10220 RETURN\n10300 IF X < 0 THEN X = 0: GOSUB 10400: GOTO 10320\n10310 IF X > 139 THEN X = 139: GOSUB 10400\n10320 RETURN\n10400 FOR I = 1 TO 9:A = PEEK (49200): NEXT I\n10410 RETURN\n10500 POKE S1 + II + I1,A:II = II + 1: POKE S1 + II + I1,255\n10510 RETURN\n10700 VTAB 22: HTAB 9: PRINT Z$\n10705 VTAB 22: HTAB 9: PRINT D$(DO)\n10710 RETURN\n10800 VTAB 22: HTAB 34: PRINT Z$\n10805 VTAB 22: HTAB 34\n10807 PRINT C$(CL);\n10810 RETURN\n10900 VTAB 24: HTAB 33: PRINT Z$;\n10905 VTAB 24: HTAB 33: PRINT X;\",\";Y;\n10910 POKE 28524,X: POKE 28525,Y: RETURN\n11000 GET A$: IF A$ <> CHR$ (13) THEN 11000\n11010 RETURN\n11100 VTAB 24: HTAB 10: PRINT Z$;\n11105 VTAB 24: HTAB 10: PRINT SH;\n11110 RETURN\n11200 UL = 00:UH = 113: GOSUB 10000\n11210 POKE S2 + N,255: CALL 24576\n11220 UL = 128:UH = 112: GOSUB 10000: RETURN\n11300 I = S2 - 1:N = -1\n11310 I = I + 1:N = N + 1\n11320 IF PEEK (I) <> 255 THEN 11310\n11330 RETURN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "banimation": {
         "items": [
@@ -162,7 +204,14 @@
         "items": [
           "listing-main-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 X = 2050: DIM B(10)\n20 PP = 0:AD = 0:AE = 0:LN = 0:Y1 = 0:Y2 = 0\n30 Y1 = PEEK (X):Y2 = PEEK (X + 1): IF Y1 = 0 AND Y2 = 0 THEN 50\n40 X = X + 1: GOTO 30\n50 INPUT \"LINE NUMBER ?\";LN\n60 D = LN: GOTO 270\n70 AD = B(2) * 16 + B(1):AE = B(4) * 16 + B(3): POKE X + 3,AD: POKE X + 4,AE: POKE X + 5,131: POKE X + 6,32\n80 PP = 2\n90 INPUT \"START OF READ ADDRESS ?\";SA$:H$ = SA$\n100 LN = LEN (H$):D = 0: FOR ZZ = LN TO 1 STEP -1:M$ = MID$ (H$,LN + 1 - ZZ,1): IF M$ > \"@\" THEN M = ASC (M$) - 55: GOTO 120\n110 M = VAL (M$)\n120 D = D + M * 16 ^ (ZZ - 1): NEXT : IF K = 2 THEN S = ST: GOTO 150\n130 ST = D:K = 2:M = 0:XX = FRE (0)\n140 INPUT \"END OF READ ADDRESS ?\";EA$:H$ = EA$: GOTO 100\n150 LO = D - S + 1\n160 FOR I = 1 TO LO\n170 A = PEEK (ST):E$ = STR$ (A)\n180 FOR II = 1 TO LEN (E$)\n190 EE$ = MID$ (E$,II,1):T = VAL (EE$)\n200 POKE X + 6 + L,48 + T\n210 L = L + 1: NEXT II\n220 IF I = LO THEN 240\n230 L = L + 1: POKE X + 5 + L,44:ST = ST + 1\n240 NEXT I\n250 FOR I = 1 TO 10: POKE X + 5 + L + I,0: NEXT I\n260 D = X + 5 + L + 2\n270 IF D < 0 THEN 370\n280 FOR I = 1 TO 7\n290 B(I) = D - INT (D / 16) * 16: IF D = < 1 THEN 320\n300 D = INT (D / 16)\n310 NEXT I\n320 K = 1:L = I - K + 1\n350 IF PP = 0 THEN 70\n360 AD = B(2) * 16 + B(1):AE = B(3) + B(4): POKE X + 1,AD: POKE X + 2,AE\n370 GOTO 20",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "worked-session": {
         "block": "example-labels",
@@ -183,7 +232,14 @@
         "items": [
           "controller-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SCREEN 0:KEY OFF:POKE-851,0\n20 LOCATE 9,3:PRINT \"===MSX 음성 합성===\"\n30 LOCATE 7,8:PRINT \"1. 음성 기억(RAM)\"\n40 LOCATE 7,11:PRINT \"2. 음성 재생\"\n50 LOCATE 7,14:PRINT \"3. 음성 DATA SAVE\"\n60 LOCATE 7,17:PRINT \"4. 음성 DATA LOAD\"\n70 LOCATE 5,21:PRINT \"  SELECT THE NUMBER(1-4).\";\n80 A$=INKEY$\n90 ON VAL(A$) GOTO 110,130,140,180,220\n100 GOTO 80\n110 CLS:LOCATE 0,10:PRINT \"  DATA RECORDER에 음성이 녹음된 TAPE를 넣고 PLAY BUTTON을 누르십시오 \":PRINT \"준비가 됐으면 SPACE BAR를 누르시오\"\n120 IF INKEY$=\"\" THEN 120 ELSE MOTOR ON:DEF USR0=&H9000:A=USR(0):MOTOR OFF:GOTO 10\n130 CLS:LOCATE 10,10:PRINT \" 음성 재생\":DEF USR1=&H9002:PRINT USR1(0):GOTO 10\n140 CLS:LOCATE 0,10:PRINT \"  DATA RECORDER에 DATA TAPE를 넣고 SPACE BAR를 누르십시오.\"\n150 IF INKEY$=\"\" THEN 150\n160 CLS:LOCATE 3,10:INPUT \"  DATA FILE NAME:\";D$\n170 BSAVE\"CAS:\"+D$,&H9100,&HC0FF:GOTO 10\n180 CLS:LOCATE 0,10:PRINT \"  DATA RECORDER에 DATA TAPE를 넣고 SPACE BAR를 누르십시오.\"\n190 IF INKEY$=\"\" THEN 190\n200 CLS:LOCATE 3,10:INPUT \"  DATA FILE NAME:\";D$\n210 BLOAD \"CAS:\"+D$\n220 GOTO 10",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "voice-dump": {
         "items": [
@@ -225,19 +281,40 @@
         "items": [
           "test-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 POKE 0,0,1,2,3,4,5,6,7\n20 FOR I=0 TO 7\n30 PRINT PEEK(I);\" \";\n40 NEXT I",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "continuous-poke": {
         "items": [
           "npoke-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 FOR I=&HC912 TO &HC924\n20 READ D$\n30 POKE I,VAL(\"&H\"+D$)\n40 NEXT I\n44 POKE &H542C,&HC3\n47 END\n50 DATA D1:POP DE\n60 DATA 12:LD(DE),A\n70 DATA 7E:LD A,(HL)\n80 DATA FE,00:CP 00\n90 DATA C8:RET Z\n100 DATA FE,3A\n110 DATA C8:RET Z\n120 DATAFE,20:CP 20\n130 DATA 23:INC HL\n140 DATA 28,F4:JR Z,C914H\n150 DATA 2B:DEC HL\n160 DATA 13:INC BE\n170 DATA C3,26,54:JP 5426H",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "move-interpreter": {
         "items": [
           "move-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 I=&H9000\n20 READ D$\n30 IF D$=\"\"THEN160\n33 PRINTD$;\" \";\n40 POKE I,VAL(\"&H\"+D$)\n50 I=I+1\n60 GOTO 20\n70 DATA 21,00,00:'LD HL,0000H\n80 DATA 7E:'LD A,(HL)\n90 DATA 5F:'LD E,A\n100 DATA 3E,02:'LD A,2\n110 DATA CD,14,00:'CALL 0014H\n120 DATA 23:'INC HL\n130 DATA CB,7C:'BIT 7,H\n140 DATA 28,F4:'JR Z,F4\n150 DATA C9,:'RET\n160 DEFUSR=&H9000\n170 A=USR(0)\n180 OUT &HA8,&HAA",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "original-poke-routine": {
         "block": "original-labels",
@@ -436,7 +513,14 @@
         "items": [
           "hello-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 HOME\n20 PRINT \"MADE BY LEE KI-SUNG ON 9TH NOVEMBER 1985\"\n30 FR = FRE(0) : IF FR<0 THEN FR = FR + 65536\n40 PRINT FR;\" BYTES FREE\"\n50 NEW",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "do-fid": {
         "items": [
@@ -450,7 +534,14 @@
         "items": [
           "basic-a-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1 HIMEM: 36862:D$ = CHR$ (4)\n2 DIM A(13,9): FOR I = 1 TO 12: FOR J = 1 TO 8:A(I,J) = INT (10 * RND (1)) + 5: NEXT : NEXT : GOSUB 15000: CLEAR : CALL 54915: GOSUB 61000\n3 DIM A(13,9),S(6),AN(4)\n4 TEXT : HOME : VTAB 1\n5 X = 11:Y = 12\n6 D$ = CHR$ (4)\n8 PRINT D$\"BLOADALLCHAR\"\n10 PRINT D$\"BLOADANIMALS\"\n15 POKE 232,255: POKE 233,143\n18 HOME : HGR : POKE -16302,0: HCOLOR= 3: ROT= 64: SCALE= 1\n19 GOSUB 57200: DRAW 1 AT 11,12:A(1,1) = 1\n20 GOSUB 57000: GOSUB 57100: GOTO 90\n22 HA = PEEK (36) * 7:VA = PEEK (37) * 8\n24 POKE 233,8: POKE 232,0\n26 FOR L = 1 TO LEN (A$):A = ASC ( MID$ (A$,L,1))\n27 REM IF A=32 THEN HCOLOR=0:DRAW 96 AT HA,VA:HA=HA+7:GOTO 29\n28 XDRAW A - 31 AT HA,VA:HA = HA + 7\n29 NEXT\n30 POKE 232,255: POKE 233,143: RETURN\n90 HTAB 1: VTAB 24:A$ = \"SCORE:          STEPS:          BINGOS:  \": GOSUB 22: HTAB 8: VTAB 24:A$ = STR$ (SC): GOSUB 22: VTAB 24: HTAB 24:A$ = STR$ (ST): GOSUB 22: HTAB 36: VTAB 24:A$ = STR$ (BG): GOSUB 22\n100 PK = PEEK (-16384): IF PK > 127 THEN SC = SC - 1:ST = ST + 1: POKE -16368,0: GOSUB 1000: GOTO 110\n105 GOTO 100\n110 HCOLOR= 0: FOR K = 184 TO 190: HPLOT 49,K TO 83,K: NEXT : FOR K = 184 TO 190: HPLOT 161,K TO 181,K: NEXT : FOR K = 184 TO 190: HPLOT 245,K TO 251,K: NEXT\n120 HTAB 8: VTAB 24:A$ = STR$ (SC): GOSUB 22: VTAB 24: HTAB 24:A$ = STR$ (ST): GOSUB 22: HTAB 36: VTAB 24:A$ = STR$ (BG): GOSUB 22\n199 HCOLOR= 3: GOTO 100\n200 X = (I * 22) - 11:Y = (J * 22) - 10: DRAW A(I,J) AT X,Y: RETURN\n1000 IF PK = 197 THEN I = 1: IF X < 232 THEN GOSUB 57300:X = X + 22: GOSUB 57310: DRAW 1 AT X,Y: GOSUB 2000: RETURN\n1010 IF PK = 206 THEN I = 1: IF Y > 33 THEN GOSUB 57300:Y = Y - 22: GOSUB 57310: DRAW 1 AT X,Y: GOSUB 2000: RETURN\n1020 IF PK = 211 THEN I = 1: IF Y < 145 THEN GOSUB 57300:Y = Y + 22: GOSUB 57310: DRAW 1 AT X,Y: GOSUB 2000: RETURN\n1030 IF PK = 215 THEN I = 1: IF X > 32 THEN GOSUB 57300:X = X - 22: GOSUB 57310: DRAW 1 AT X,Y: GOSUB 2000: RETURN\n1040 IF PK = 208 THEN SC = SC - 50: GOSUB 62500: GOSUB 9000: RETURN\n1050 IF PK = 196 THEN FOR QW = 1 TO 6:PP = PEEK (-16336):D = 5:P = 21: GOSUB 60000: NEXT : GOSUB 10000: RETURN\n1999 GOSUB 62000: RETURN\n2000 D = 5:P = 24: GOSUB 60000:P = 16: GOSUB 60000:P = 8: GOSUB 60000: RETURN\n4000 IF SC < 900 THEN 4101\n4001 IF SC >= 900 AND SC < 1100 THEN 4102\n4002 IF SC >= 1100 AND SC < 1300 THEN 4103\n4003 IF SC >= 1300 AND SC < 1500 THEN 4104\n4004 IF SC >= 1500 AND SC < 1700 THEN 4105\n4005 IF SC >= 1700 AND SC < 1900 THEN 4106\n4006 IF SC >= 1900 AND SC < 2100 THEN 4107\n4007 IF SC >= 2100 AND SC < 2300 THEN 4108\n4008 IF SC >= 2300 AND SC < 2500 THEN 4109\n4009 IF SC >= 2500 AND SC < 2700 THEN 4110\n4010 IF SC >= 2700 AND SC < 2900 THEN 4111\n4011 IF SC >= 2900 THEN 4112\n4101 PRINT \"THIS SCORE MAKES YOU A NERD.\": RETURN\n4102 PRINT \"THIS SCORE MAKES YOU A DORK.\": RETURN\n4103 PRINT \"THIS SCORE MAKES YOU OUT-OF-IT.\": RETURN\n4104 PRINT \"THIS SCORE MAKES YOU OUT-OF-LUNCH.\": RETURN\n4105 PRINT \"THIS SCORE MAKES YOU A CRUM-BUM.\": RETURN\n4106 PRINT \"THIS SCORE MAKES YOUSO-SO.\": RETURN\n4107 PRINT \"THIS SCORE MAKES YOU FAILY GOOD.\": RETURN\n4108 PRINT \"THIS SCORE MAKES YOU OKAY.\": RETURN\n4109 PRINT \"THIS SCORE MAKES YOU GOOD.\": RETURN\n4110 PRINT \"THIS SCORE MAKES YOU GREAT.\": RETURN\n4111 PRINT \"THIS SCORE MAKES YOU SUPER.\": RETURN\n4112 PRINT \"THIS SCORE MAKES YOU AWIZARD.\": RETURN\n5000 IF N = 5 THEN POP : GOTO 13000\n5010 RETURN\n9000 PK = PEEK (-16384): IF PK > 127 THEN POKE -16368,0: GOTO 9010\n9005 GOTO 9000\n9010 IF PK = 197 THEN I = 1: IF X < 232 THEN XX = X + 22:YY = Y:QW = INT (XX / 22) + 1:WQ = INT (YY / 22) + 1:AN = A(QW,WQ):TX = X:TY = Y:X = XX:A(QW,WQ) = 0:Y = YY: GOSUB 57300:X = TX:Y = TY: RETURN\n9020 IF PK = 206 THEN I = 1: IF Y > 33 THEN YY = Y - 22:XX = X:QW = INT (XX / 22) + 1:WQ = INT (YY / 22) + 1:AN = A(QW,WQ):TX = X:TY = Y:X = XX:A(QW,WQ) = 0:Y = YY: GOSUB 57300:X = TX:Y = TY: RETURN\n9030 IF PK = 211 THEN I = 1: IF Y < 145 THEN YY = Y + 22:XX = X:QW = INT (XX / 22) + 1:WQ = INT (YY / 22) + 1:AN = A(QW,WQ):TX = X::TY = Y:X = XX:A(QW,WQ) = 0:Y = YY: GOSUB 57300:X = TX:Y = TY: RETURN\n9040 IF PK = 215 THEN I = 1: IF X > 32 THEN XX = X - 22:YY = Y:QW = INT (XX / 22) + 1:WQ = INT (YY / 22) + 1:AN = A(QW,WQ):TX = X:TY = Y:X = XX:A(QW,WQ) = 0:Y = YY: GOSUB 57300:X = TX:Y = TY: RETURN\n9999 RETURN\n10000 PK = PEEK (-16384): IF PK > 127 THEN POKE -16368,0: GOTO 10010\n10005 GOTO 10000\n10010 IF AN > 0 AND (PK = 197 AND X < 232) THEN XX = X + 22:YY = Y:QW = INT (XX / 22) + 1:WQ = INT (YY / 22) + 1:NA = A(QW,WQ): IF NA > 0 THEN RETURN\n10011 IF PK = 197 AND (X < 232 AND AN > 0) THEN A(QW,WQ) = AN: DRAW AN AT XX,YY: GOSUB 11000:AN = 0: RETURN\n10020 IF AN > 0 AND (PK = 206 AND Y > 33) THEN YY = Y - 22:XX = X:QW = INT (XX / 22) + 1:WQ = INT (YY / 22) + 1:NA = A(QW,WQ): IF NA > 0 THEN RETURN\n10021 IF PK = 206 AND (Y > 33 AND AN > 0) THEN A(QW,WQ) = AN: DRAW AN AT XX,YY: GOSUB 11000:AN = 0: RETURN\n10030 IF AN > 0 AND (PK = 221 AND Y < 145) THEN YY = Y + 22:XX = X:QW = INT (XX / 22) + 1:WQ = INT (YY / 22) + 1:NA = A(QW,WQ): IF NA > 0 THEN RETURN\n10031 IF PK = 211 AND (Y < 145 AND AN > 0) THEN A(QW,WQ) = AN: DRAW AN AT XX,YY: GOSUB 11000:AN = 0: RETURN\n10040 IF AN > 0 AND (PK = 215 AND X > 32) THEN XX = X - 22:YY = Y:QW = INT (XX / 22) + 1:WQ = INT (YY / 22) + 1:NA = A(QW,WQ): IF NA > 0 THEN RETURN\n10041 IF PK = 215 AND (X > 32 AND AN > 0) THEN A(QW,WQ) = AN: DRAW AN AT XX,YY: GOSUB 11000:AN = 0: RETURN\n10999 GOSUB 62000: GOSUB 62000: RETURN\n11000 N = 1: GOTO 11100\n11060 IF AN = A(QW - 4,WQ) THEN N = N + 1: GOTO 13000\n11061 GOTO 12000\n11070 IF AN = A(QW - 3,WQ) THEN N = N + 1: GOSUB 5000: GOTO 11060\n11071 GOTO 12000\n11080 IF AN = A(QW - 2,WQ) THEN N = N + 1: GOSUB 5000: GOTO 11070\n11081 GOTO 12000\n11090 IF AN = A(QW - 1,WQ) THEN N = N + 1: GOSUB 5000: GOTO 11080\n11091 GOTO 12000\n11100 IF AN = A(QW + 1,WQ) THEN N = N + 1: GOSUB 5000: GOTO 11110\n11101 GOTO 11090\n11110 IF AN = A(QW + 2,WQ) THEN N = N + 1: GOSUB 5000: GOTO 11120\n11111 GOTO 11090\n11120 IF AN = A(QW + 3,WQ) THEN N = N + 1: GOSUB 5000: GOTO 11130\n11121 GOTO 11090\n11130 IF AN = A(QW + 4,WQ) THEN N = N + 1: GOTO 13000\n11131 GOTO 11090\n12000 N = 1: GOTO 12100\n12060 IF AN = A(QW,WQ - 4) THEN N = N + 1: GOTO 13000\n12061 RETURN\n12070 IF AN = A(QW,WQ - 3) THEN N = N + 1: GOSUB 5000: GOTO 12060\n12071 RETURN\n12080 IF AN = A(QW,WQ - 2) THEN N = N + 1: GOSUB 5000: GOTO 12070\n12081 RETURN\n12090 IF AN = A(QW,WQ - 1) THEN N = N + 1: GOSUB 5000: GOTO 12080\n12091 RETURN\n12100 IF AN = A(QW,WQ + 1) THEN N = N + 1: GOSUB 5000: GOTO 12110\n12101 GOTO 12090\n12110 IF AN = A(QW,WQ + 2) THEN N = N + 1: GOSUB 5000: GOTO 12120\n12111 GOTO 12090\n12120 IF AN = A(QW,WQ + 3) THEN N = N + 1: GOSUB 5000: GOTO 12130\n12121 GOTO 12090\n12130 IF AN = A(QW,WQ + 4) THEN N = N + 1: GOTO 13000\n12131 GOTO 12090\n13000 IF AN(1) <> AN AND AN(2) <> AN THEN SC = SC + 1000:ST = 0: TEXT : HOME : GOTO 13002\n13001 RETURN\n13002 FOR VV = 1 TO 24: HTAB 1: VTAB VV: PRINT \"BINGO!BINGO!BINGO!BINGO!BINGO!BINGO!!!!!\":PP = PEEK (-16336):PP = PEEK (-16336):P = VV * 10:D = 5: GOSUB 60000\n13003 NEXT : GOSUB 62500: POKE -16304,0: POKE -16297,0\n13005 IF BG = 3 THEN GOSUB 62000: GOSUB 62500: FOR P = 250 TO 10 STEP -10:D = 5: GOSUB 60000: NEXT : GOTO 58000\n13010 BG = BG + 1: IF BG = 3 THEN 13002\n13015 AN(BG) = AN\n13020 RETURN\n15000 PRINT D$\"BLOADANIMALS\"\n15001 POKE 232,255: POKE 233,143\n15002 HOME : HGR : POKE -16302,0: HCOLOR= 3: ROT= 64: SCALE= 1\n15005 I = 2:J = 4: GOSUB 200:I = 3:J = 4: GOSUB 200:I = 4:J = 3: GOSUB 200:I = 4:J = 2: GOSUB 200:I = 3:J = 1: GOSUB 200:I = 2: GOSUB 200: FOR J = 1 TO 8:I = 1: GOSUB 200: NEXT :J = 8:I = 2: GOSUB 200:I = 3: GOSUB 200\n15010 I = 4:J = 7: GOSUB 200:J = 6: GOSUB 200:I = 3:J = 5: GOSUB 200:I = 2: GOSUB 200: FOR J = 1 TO 8:I = 6: GOSUB 200: NEXT : FOR J = 8 TO 1 STEP -1:I = 8: GOSUB 200: NEXT :I = 9:J = 2: GOSUB 200:J = 3: GOSUB 200\n15020 I = 10:J = 4: GOSUB 200:J = 5: GOSUB 200:I = 11:J = 6: GOSUB 200:J = 7: GOSUB 200: FOR J = 8 TO 1 STEP -1:I = 12: GOSUB 200: NEXT : FOR QW = 1 TO 1900: NEXT : CALL 62450:I = 3:J = 5: GOSUB 200:I = 4: GOSUB 200:I = 4:J = 6: GOSUB 200\n15030 J = 7: GOSUB 200:I = 3:J = 8: GOSUB 200:I = 2: GOSUB 200: FOR J = 7 TO 2 STEP -1:I = 1: GOSUB 200: NEXT :I = 2:J = 1: GOSUB 200:I = 3: GOSUB 200:I = 4:J = 2: GOSUB 200:I = 7:J = 1: GOSUB 200:I = 8: GOSUB 200\n15040 FOR J = 2 TO 7:I = 9: GOSUB 200: NEXT :I = 8:J = 8: GOSUB 200:I = 7: GOSUB 200: FOR J = 7 TO 2 STEP -1:I = 6: GOSUB 200: NEXT :I = 11:J = 8: GOSUB 200: FOR J = 6 TO 1 STEP -1:I = 11: GOSUB 200: NEXT : FOR QW = 1 TO 1900: NEXT : RETURN\n57000 FOR DR = 5 TO 14: FOR QW = 1 TO 5\n57010 RN = INT (12 * RND (1)) + 1:RD = INT (8 * RND (1)) + 1: IF A(RN,RD) = 0 THEN A(RN,RD) = DR: NEXT : NEXT : RETURN\n57020 GOTO 57010\n57100 FOR QW = 1 TO 12: FOR WQ = 1 TO 8\n57105 IF A(QW,WQ) = 0 THEN 57120\n57110 ROT= 64: SCALE= 1: DRAW A(QW,WQ) AT (QW * 22) - 11,(WQ * 22) - 10\n57120 NEXT : NEXT : RETURN\n57200 FOR VV = 1 TO 177 STEP 22: HPLOT 1,VV TO 265,VV: NEXT : FOR VV = 1 TO 265 STEP 22: HPLOT VV,1 TO VV,177: NEXT\n57210 RETURN\n57300 HCOLR = 0: FOR QW = Y - 10 TO Y + 10: HPLOT X - 9,QW TO X + 11,QW: NEXT : HCOLOR= 3:QW = INT (X / 22) + 1:WQ = INT (Y / 22) + 1:A(QW,WQ) = 0: RETURN\n57310 HCOLOR= 0: FOR QW = Y - 10 TO Y + 10: HPLOT X - 9,QW TO X + 11,QW: NEXT : HCOLOR= 3:QW = INT (X / 22) + 1:WQ = INT (Y / 22) + 1: IF A(QW,WQ) > 3 THEN SC = SC - 100: GOSUB 62500: FOR QQ = 9 TO 33 STEP 4:D = 5:P = QQ: GOSUB 60000: NEXT\n57320 A(QW,WQ) = 0: RETURN\n58000 PR# 0: TEXT : HOME : IN# 0: CALL 1002: VTAB 1: PRINT \"    THE GAME IS OVER\": PRINT : PRINT \"SCORE: \"SC: PRINT\n58002 PRINT \"BINGOS:  \"BG: PRINT\n58004 PRINT\n58005 GOSUB 4000\n58006 PRINT\n58010 PRINT \"WOULD YOU LIKE TO PLAY AGAIN,GOTO ANOTHER PROGRAM,OR  QUIT & GOTO BED?\": PRINT\n58020 PRINT \"(1)PLAY AGAIN         (2)GO TO ANOTHER PROGRAM          (3)QUIT & GO TO BED\": PRINT\n58030 INPUT \"(TYPE1,2,OR3):\";RR\n58040 IF RR = 3 THEN HOME : INVERSE : PRINT \"GOOD NIGHT!!!\": END\n58050 IF RR = 2 THEN END\n58055 IF RR = 1 THEN CLEAR : CALL 54915: GOTO 1\n58060 GOTO 58010\n60000 POKE 768,P: POKE 769,D: CALL 770: RETURN\n61000 FOR I = 770 TO 790: READ D: POKE I,D: NEXT : RESTORE : RETURN\n61010 DATA 173,48,192,136,208,5,206,1,3,240,9,202,208,245,174,0,3,76,2,3,96\n62000 FOR QW = 1 TO 80:V = PEEK (-16336): NEXT : RETURN\n62500 FOR QQ = 1 TO 13:PP = PEEK (-16336): NEXT :P = 29:D = 10: GOSUB 60000: RETURN\n63000 PRINT : PRINT \"(HIT ANY KEY TO CONTINUE):   \": PRINT\n63010 PP = PEEK (-16384): IF PP > 127 THEN POKE -16368,0: RETURN\n63020 GOTO 63010",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "all": {
         "items": [
@@ -749,13 +840,27 @@
         "items": [
           "list1a-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "20 REM ****LIST1*****\n30 REM **FILE COPY***\n35 REM **************\n40 D$ = CHR$ (13) + CHR$ (4)\n69 TEXT : HOME : INVERSE : PRINT \"         FILE COPY PROGRAM        \": NORMAL\n90 VTAB (5): PRINT \"INSERT  SOURCE DISKETTE AND RETURN\";: GET DY$\n100 POKE 44033,17: PRINT D$;\"CATALOG\"\n110 PRINT : PRINT : PRINT \"----------------------------\": PRINT : PRINT : PRINT \"MASHINE LANGUAGE PROGRAM ?(Y/N)\";: GET Y$: PRINT\n120 IF Y$ = \"N\" THEN 200\n130 PRINT : PRINT : PRINT \"KEY IN FILE NAME\": FLASH : PRINT : PRINT : PRINT \"WARNING\": NORMAL : PRINT \"THE PROGRAM MUST NOT START $800->$C00\"\n140 INPUT \"NAME:\";NAME$\n145 IF NAME$ = \"\" THEN 140\n150 PRINT D$\"BLOAD\";NAME$\n155 AD = ( PEEK (43634) + PEEK (43635) * 16 ^ 2):LD = ( PEEK (43616) + PEEK (43617) * 16 ^ 2)\n160 HOME : PRINT : PRINT \"INSERT DESTINATION DISKETTE\"\n170 PRINT : PRINT \"INPUT THE CATALOG TRACK OF YOUR DISKETTE\": PRINT : INPUT \"TRACK=\";TRACK\n175 POKE 44033,TRACK\n180 PRINT D$;B SAVE \";NAME$;\",A\";AD;\",L\";LD\n185 PRINT : PRINT \"DO YOU WANT TO ANOTHER COPY?\";: GET Y$\n190 IF Y$ = \"Y\" THEN 10\n195 END\n200 REM CALL BASIC COPY\n205 PRINT : PRINT CHR$ (7);\"BASIC FILE\"\n210 POKE 16384,0: POKE 104,64\n215 PRINT D$\"RUN BASIC COPY\"",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "listing-2": {
         "items": [
           "list2-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 REM ***************\n20 REM **BASIC COPY***\n30 REM ***************\n35 D$ = CHR$ (13) + CHR$ (4)\n40 TEXT : HOME : INVERSE : PRINT \"         BASIC COPY PROGRAM\": NORMAL : POKE 34,2\n50 PRINT : PRINT \"KEY IN FILE NAME\": PRINT : INPUT \"NAME:\";NAME$\n60 PRINT \"POKE 104,8\": PRINT \"LOAD\";NAME$\n65 PRINT D$\"CLOSE PASS\"\n70 PRINT D$\"EXEC PASS\"\n80 HOME : PRINT \" INSERT DESTINATION DISKETTE\";: GET DY$\n85 PRINT : PRINT : PRINT \"INPUT THE CATALOG TRACK OF YOUR DISKTTE\"\n90 PRINT : PRINT : INPUT \"TRACK=\";TRACK: POKE 44033,TRACK\n95 PRINT D$;\"SAVE \";NAME$\n100 POKE 104,8: PRINT D$\"RUN LIST1\"\n105 END",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "listing-3": {
         "items": [
@@ -767,7 +872,14 @@
         "items": [
           "list4-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "20 A$(0) = \"POKE 1012,0\"\n30 A$(1) = \"CALL-151\"\n40 A$(2) = \"D000<D000.FFFFM\"\n45 A$(3) = \"C083\"\n50 A$(4) = \"C083\"\n55 A$(5) = \"D1D4: 4C 4C 4C\"\n60 A$(6) = \"D823G\"\n68 A$(7) = \" CATALOG\"\n70 D$ = CHR$ (13) + CHR$ (4)\n80 PRINT D$;\"OPEN HELLO’\"\n90 PRINT D$;\" WRITE HELLO’\"\n100 FOR I = 0 TO 7\n110 PRINT A$(I)\n120 NEXT\n130 PRINT D$;\"CLOSE HELLO’\"",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "listing-5": {
         "items": [
@@ -857,7 +969,14 @@
         "items": [
           "config-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 HOME : VTAB 12: HTAB 10: PRINT \"ONE MOMMENT PLEASE...\"\n15 PRINT CHR$ (4)\"BLOAD MLEIII\"\n20 HOME : HTAB 10: PRINT \"CONFIGURATION OF MLE\n30 PRINT : PRINT\n50 AS = 176:A = 19171\n60 PRINT CHR$ (AS),\"=>\";: GET A$: PRINT A$:BS = ASC (A$) + 128: POKE A,BS:A = A + 1\n65 IF A$ = \" \" THEN 20\n70 IF AS = 185 THEN AS = 193: GOTO 60\n80 IF AS < > 198 THEN AS = AS + 1: GOTO 60\n90 VTAB 22: HTAB 5: PRINT \"OK ?(Y/N)\";: GET A$\n100 IF A$ = \"Y\" THEN 130\n120 GOTO 20\n130 POKE 18927,208: POKE 18928,74\n135 PRINT\n140 PRINT CHR$ (4)\"BSAVE MLEIII,A$4000,L$B03\"",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     }
   },

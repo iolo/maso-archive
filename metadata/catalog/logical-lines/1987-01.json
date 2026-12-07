@@ -115,7 +115,14 @@
         "items": [
           "calendar"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "20 INPUT Y:HOME:Z=Y-1:A%=Z/100:P=(1721427-A%+INT(A%/4)+INT(365.25*Z))/7:C%=7*(P-INT(P))+.5:FOR M=1 TO 12:V=5:PRINT M:PRINT\n30 PRINT \"SU MO TU WE TH FR SA\":FOR D=1 TO VAL(MID$(\"312831303130313130313031\",2*M-1,2))+(M=2 AND (Y=400*INT(Y/400) OR (Y=4*INT(Y/4) AND Y<>100*INT(Y/100)))):C%=C%+1-7*(C%=7):V=V+1*(C%=1):VTAB V:HTAB 3*C%-2:PRINT SPC(D<10);D:NEXT:PRINT:GET K$:HOME:NEXT",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "entry": {
         "items": [
@@ -1351,7 +1358,14 @@
         "items": [
           "taxes"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "31500 TD(18)= SJ:TD(18)=INT(TD(18)/10*10):TD(17)= TD(15)+ TD(16):REM >>> 소득세 <<<<<<<<<<<<<<<<<<\n31510 TD(19)= (TD(18)* BW): TD(19)= INT(TD(19)/10*10): TD(20)=(TD(18)* .075):TD(20)= INT(TD(20)/10*10): TD(18)= INT(TD(18)): TD(21)= TD(18)+ TD(19)+TD(20): REM ** 방위세 및 주민세 *********",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0032": {
@@ -1452,37 +1466,79 @@
         "items": [
           "setup-list"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 REM *******************\n110 REM       SET UP\n120 REM *******************\n140 REM\n150 D$ = CHR$ (4)\n1000 E = 0:CM$ = \"14,0,E,0,0\": CALL 10\n1005 REM ---------------------\n1006 REM 128K RAM CARD MUST\n1007 REM  BE IN SLOT #2\n1008 REM ---------------------\n1010 CM$ = \"9,3834,E,0,0\": CALL 10\n1020 CM$ = \"9,426,E,0,0\": CALL 10\n1500 PRINT D$\"RUN PRCD1\"",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "prcd1": {
         "items": [
           "prcd1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 REM ********************\n110 REM      PROCEDURE1\n120 REM ********************\n205 E = 0:D$ = CHR$ (4)\n210 CM$ = \"3,2,E,5000,5050\"\n212 CALL 10\n215 PRINT \"LOADING PROGRAM SEGMENT 1 INTO EXTENDED RAM\"\n220 PRINT D$\"RUN PRCD2\"\n5000 PRINT\n5001 PRINT\n5002 PRINT \"THIS IS PROGRAM SEGMENT 1\"\n5005 PRINT\n5010 FOR I = 1 TO 10\n5020 PRINT \"THE SQUARE ROOT OF \";I\" IS \"; SQR (I)\n5030 NEXT I\n5040 RETURN\n5050 REM RESERVAION",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "prcd2": {
         "items": [
           "prcd2"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 REM ******************\n110 REM     PROCEDURE2\n120 REM ******************\n205 E = 0:D$ = CHR$ (4)\n210 CM$ = \"3,3,E,5000,5050\"\n212 CALL 10\n215 PRINT \"LOADING PROGRAM SEGMENT 2 INTO EXTENDED RAM\"\n220 PRINT D$\"RUN PRCD3\"\n5000 PRINT\n5001 PRINT\n5002 PRINT \"THIS IS PROGRAM SEGMENT 2\"\n5005 PRINT\n5010 FOR I = 1 TO 10\n5020 PRINT I;\" SQUARED IS \";I * I\n5030 NEXT I\n5040 RETURN\n5050 REM RESERVATION",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "prcd3": {
         "items": [
           "prcd3"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 REM ******************\n110 REM     PROCEDURE3\n120 REM ******************\n130 REM\n205 E = 0:D$ = CHR$ (4)\n210 CM$ = \"3,4,3,5000,5050\"\n212 CALL 10\n215 PRINT \"LOADING PROGRAM SEGMENT 3 INTO EXTENDED RAM\"\n220 PRINT D$\"RUN MAIN\"\n5000 PRINT\n5001 PRINT\n5002 PRINT \"THIS IS PROGRAM SEGMENT 3\"\n5005 PRINT\n5010 FOR I = 1 TO 10\n5020 PRINT \"THE CUBED ROOT OF \";I;\" IS \";I ^ (1 / 3)\n5030 NEXT I\n5040 RETURN\n5050 REM RESERVAION",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "main": {
         "items": [
           "main"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 REM ********************\n20 REM        MAIN\n30 REM ********************\n100 ONERR GOTO 60000\n500 E = 0: REM MAKE SURE E EXIST\n1000 HOME : PRINT CHR$ (12)\n1005 PRINT \"  ------   RAMEXPAND  DEMO   ------\"\n1010 PRINT\n1015 PRINT \" 1 - LIST\"\n1030 PRINT \" 2 - LOAD SEGMENT 1 INTO OVERLAY AREA\"\n1040 PRINT \" 3 - LOAD SEGMENT 2 INTO OVERLAY AREA\"\n1050 PRINT \" 4 - LOAD SEGMENT 3 INTO OVERLAY AREA\"\n1060 PRINT \" 5 - EXECUTE PROGRAM SEGMENT IN MEMORY\"\n1065 PRINT \" 6 - QUIT\"\n1067 VTAB 10\n1070 PRINT : PRINT \"SELECTION:\";\n1080 GET A$: IF A$ < \"1\" OR A$ > \"6\" THEN PRINT : GOTO 1067\n1085 IF A$ = \"5\" THEN CLEAR :A$ = \"5\"\n1090 ON VAL (A$) GOTO 1300,1600,1700,1800,3000,2000\n1300 REM **** LIST ROUTINE ****\n1310 LIST : GET A$: RUN\n1600 CM$ = \"4,2,E,5000\": CALL 10\n1610 GOTO 1810\n1700 CM$ = \"4,3,E,5000\": CALL 10\n1710 GOTO 1810\n1800 CM$ = \"4,4,E,5000\": CALL 10\n1810 PRINT\n1820 PRINT \"PROGRAM LOADED\"\n1830 RUN\n2000 END\n3000 GOSUB 5000: GET A$: RUN\n5000 REM PROGRAM SPACE\n5500 REM PROGRAM SPACE\n5501 REM PROGRAM SPACE\n5502 REM PROGRAM SPACE\n5503 REM PROGRAM SPACE\n5504 REM PROGRAM SPACE\n5505 REM PROGRAM SPACE\n5506 REM PROGRAM SPACE\n5507 REM PROGRAM SPACE\n5508 REM PROGRAM SPACE\n5509 REM PROGRAM SPACE\n5510 REM PROGRAM SPACE\n5511 REM PROGRAM SPACE\n5512 REM PROGRAM SPACE\n5513 REM PROGRAM SPACE\n5514 REM PROGRAM SPACE\n5515 REM PROGRAM SPACE\n5516 REM PROGRAM SPACE\n5517 REM PROGRAM SPACE\n5518 REM PROGRAM SPACE\n5519 REM PROGRAM SPACE\n5520 REM PROGRAM SPACE\n60000 RUN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "array": {
         "items": [
           "array"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "110 REM ====================\n120 REM   INIT RAMEXPAND\n122 REM ====================\n128 DIM A%(10),B(6)\n130 E = 0:CM$ = \"14,0,E\": CALL 10\n140 CM$ = \"9,3834,E\": CALL 10\n150 CM$ = \"9,426,E\": CALL 10\n155 REM ====================\n156 REM    MAIN PROGRAM\n158 REM ====================\n160 GOSUB 1000\n165 PRINT \"***************\"\n167 PRINT \"  FIRST VALUE\"\n168 PRINT \"***************\"\n169 PRINT\n170 GOSUB 1200\n190 CM$ = \"5,1,E,A%\": CALL 10\n195 CM$ = \"5,2,E,B\": CALL 10\n200 GOSUB 1000\n204 PRINT \"****************\"\n206 PRINT \"  SECOND VALUE\"\n208 PRINT \"****************\"\n209 PRINT\n210 GOSUB 1200\n212 L = 0\n220 LA = 0:CM$ = \"6,1,E,A%,LA\": CALL 10\n222 LB = 0:CM$ = \"6,2,E,B,LB\": CALL 10\n224 PRINT \"***************\"\n226 PRINT \"  FIRST VALUE\"\n228 PRINT \"***************\"\n229 PRINT\n230 GOSUB 1200\n245 PRINT \"******************\"\n250 PRINT \" NUMBER OF A% :\";LA / 2\n260 PRINT \" NUMBER OF  B :\";LB / 5\n999 END\n1000 REM ======================\n1010 REM  MAKE RANDOM NUMBER\n1020 REM ======================\n1030 FOR I = 0 TO 10\n1040 A%(I) = INT (100 * RND (1))\n1050 NEXT I\n1060 FOR I = 0 TO 6\n1070 B(I) = 10000 * RND (1)\n1080 NEXT I\n1090 RETURN\n1200 REM =====================\n1205 REM    PRINT ARRAY\n1210 REM =====================\n1220 FOR I = 0 TO 10\n1240 PRINT \"A%(\";I;\")=\";A%(I)\n1245 NEXT I\n1247 PRINT \"---------------\"\n1250 FOR I = 0 TO 6\n1255 PRINT \"B(\";I;\")=\";B(I)\n1260 NEXT I\n1270 PRINT : PRINT\n1280 RETURN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "batch": {
         "items": [
@@ -1512,7 +1568,14 @@
         "items": [
           "basic"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 A$ = \"BCDF:8C F8 6 A0 FE B9 EE B6 20 DA FD A9 A0 20 F0 FD C8 D0 F2 AD F4 B7 20 E3 FD 4C 62 FC N BD06:20 DF BC N D823G\"\n20 TEXT : HOME : NORMAL\n30 VTAB 5: PRINT \"PATCHING DOS, PLEASE WAIT...\"\n40 FOR X = 1 TO LEN (A$)\n50 POKE 511 + X, ASC ( MID$ (A$,X)) + 128\n60 NEXT\n70 POKE 72,0\n80 CALL 65392\n90 VTAB 5: PRINT CHR$ (7);: HTAB 1: PRINT \"DOS TRACER IS INSTALLED.   \"",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "asm": {
         "items": [
@@ -1538,13 +1601,27 @@
         "items": [
           "basic1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 ONERR GOTO 630\n20 TEXT : HOME\n30 PRINT CHR$ (4);\"BLOAD PRTPT-80T\"\n90 POKE 4,0\n120 PL = 52:TL = 50:PW = 60:TW = 58:PT = 2:CN = 1\n130 TEXT : HOME\n133 HTAB 5\n135 PRINT \" ----- PRINT USING PT-80T -----\"\n137 PRINT : PRINT\n140 INVERSE : PRINT \"   PRINTER PARAMETERS\"; SPC(19): NORMAL\n150 VTAB 10: INVERSE : PRINT SPC(40): NORMAL\n160 VTAB 22: FOR I = 1 TO 40: PRINT \"=\";: NEXT\n170 VTAB 6: PRINT \"  NUMBER OF COPY  :  1\"\n190 PRINT \"  COLUMN PER LINE : 58\"\n200 PRINT \"  NUMBER OF LINE  : 50\"\n210 VTAB 23: HTAB 2: PRINT \"PRINT WITH THIS VALUE?   Y   ESC TO EXIT\"\n220 VTAB 23: HTAB 25: GET A$: IF A$ = CHR$ (27) THEN 630\n230 IF A$ < > \"N\" THEN 340\n240 VTAB 23: HTAB 25: INVERSE : PRINT \"N\": NORMAL\n250 VTAB 6: HTAB 21: PRINT \"  \" ;: HTAB 21: INPUT \"\";A$: IF VAL (A$) = 0 THEN A$ = \"1\"\n260 CN = VAL (A$): VTAB 6: HTAB 21: PRINT CN SPC(5)\n290 VTAB 7: HTAB 21: PRINT \"   (MAX:60)\";: HTAB 21: INPUT \"\";A$: IF VAL (A$) > 60 THEN 290\n295 IF VAL (A$) = 0 THEN A$ = \"58\"\n300 TW = VAL (A$): VTAB 7: HTAB 21: PRINT VAL (A$) SPC(11)\n310 VTAB 8: HTAB 21: PRINT \"   (MAX:52)\";: HTAB 21: INPUT \"\";A$: IF VAL (A$) > 52 THEN 310\n315 IF VAL (A$) = 0 THEN A$ = \"50\"\n320 TL = VAL (A$): VTAB 8: HTAB 21: PRINT VAL (A$) SPC(11)\n330 GOTO 210\n340 VTAB 23: HTAB 1: PRINT SPC(40)\n350 POKE 49296,10\n360 IF PEEK (49601) > = 128 THEN VTAB 23: HTAB 3: INVERSE : PRINT \"WAIT FOR PRINTER\": NORMAL : GOTO 360\n370 VTAB 23: HTAB 1: PRINT SPC(40)\n380 VTAB 23: HTAB 2: PRINT \"POSITION DOCUMENT THEN PRESS \";: INVERSE : PRINT \"RETURN\";: NORMAL : PRINT \";\"\n390 VTAB 23: HTAB 39: GET A$: IF A$ = CHR$ (27) THEN 630\n400 A$ = CHR$ (27) + \"2\" + CHR$ (27) + \"C\" + CHR$ (0) + CHR$ (11)\n410 FOR I = 1 TO LEN (A$)\n420 IF PEEK (49601) > = 128 THEN 420\n430 POKE 49296, ASC ( MID$ (A$,I,1))\n440 NEXT I\n450 VTAB 23: HTAB 1: PRINT SPC(40)\n460 FLASH : VTAB 23: HTAB 3: PRINT \"PRINTING\": NORMAL\n470 POKE 25,128\n480 POKE 26,97\n490 POKE 29, PEEK (24958)\n500 POKE 30, PEEK (24959)\n510 POKE 6,PW\n520 POKE 7,PL\n530 POKE 8,TW\n540 POKE 9,TL\n550 POKE 227,0\n560 POKE 252,PT\n570 FOR Z = 1 TO CN\n580 CALL 8192\n590 NEXT Z\n600 VTAB 23: HTAB 3: PRINT \"DO YOU WANT PRINT AGAIN ? : \";: INVERSE : PRINT \"N\": NORMAL\n610 VTAB 23: HTAB 32: GET A$\n620 IF A$ = \"Y\" THEN VTAB 23: HTAB 32: INVERSE : PRINT \"Y\": NORMAL : FOR I = 1 TO 500: NEXT I: GOTO 210\n630 PRINT : PRINT \"BLOAD EDSET.SYSTEM,S6\": PRINT \"LOAD EMU1\": PRINT \"RUN MAIN MENU,S5\"",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "menu1": {
         "items": [
           "menu1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 HIMEM: 7420\n20 IF PEEK (765) = 1 THEN DN$ = \"D1\": GOTO 50\n30 IF PEEK (765) = 2 THEN DN$ = \"D2\": GOTO 50\n40 POKE 765,1: GOTO 20\n50 FOR I = 1 TO 40:LL$ = LL$ + \"-\": NEXT :D$ = CHR$ (13) + CHR$ (4)\n60 IF PEEK (767) = 1 THEN PRINT D$\"BLOAD EDSET.SYSTEM,S6,D1\": POKE 767,0\n100 TEXT : HOME\n105 VTAB 4\n110 PRINT LL$;: INVERSE : PRINT SPC(6);\"CHUNG-ANG HANGUL PT-80T V1.0\"; SPC(6);: PRINT SPC(13);\"BY DEVICE KOREA\"; SPC(12);: NORMAL : PRINT LL$\n120 VTAB 10: HTAB 6: PRINT \"0. EDIT CURRENT FILE IN MEMORY\"\n130 HTAB 6: PRINT \"1. CATALOG DATA DISKETTE\"\n140 HTAB 6: PRINT \"2. LOAD FILE INTO MEMORY\"\n150 HTAB 6: PRINT \"3. SAVE FILE ON DISKETTE\"\n160 HTAB 6: PRINT \"4. CLEAR MEMORY\"\n170 HTAB 6: PRINT \"5. LAYOUT FILE IN MEMORY\"\n180 HTAB 6: PRINT \"6. SELECT DATA DISK (NOW:\";DN$;\")\"\n190 HTAB 6: PRINT \"7. LOCK,UNLOCK,DELETE,RENAME\"\n200 HTAB 6: PRINT \"8. PRINT USING PT-80T PRINTER\"\n205 HTAB 6: PRINT \"9. PRINT USING EPSON PRINTER\"\n210 POKE 34,20: HOME : HTAB 13: PRINT \"WHITCH ONE :\";\n212 GET G$\n215 IF G$ < \"0\" OR G$ > \"9\" THEN 212\n220 ON VAL (G$) + 1 GOTO 500,550,600,650,750,800,850,900,970,990\n230 GOTO 212\n300 FI$ = \"\": FOR I = 721 TO 752:Q$ = CHR$ ( PEEK (I)): IF Q$ = \",\" THEN 320\n310 FI$ = FI$ + Q$: NEXT\n320 IF FI$ = \"\" THEN HTAB 6: INPUT \"ENTER FILE NAME : \";FI$: GOTO 350\n330 HTAB 6: PRINT \"ENTER FILE NAME : \";FI$;:H = PEEK (36) + 1: HTAB H: PRINT \"?\";: HTAB H: GET A$: IF A$ = \"Y\" THEN 350\n335 HTAB H: PRINT \" \";\n340 HTAB 24: INPUT \"\";FI$\n350 IF FI$ = \"\" THEN 210\n360 S$ = \"\": FOR I = 1 TO 32 - LEN (FI$):S$ = S$ + \",\": NEXT\n370 Q$ = FI$ + S$: FOR I = 721 TO 752: POKE I, ASC ( MID$ (Q$,I - 720)): NEXT : RETURN\n400 HTAB 6: INPUT \"ENTER FILE NAME : \";FA$: RETURN\n450 PRINT : HTAB 3: PRINT \"INSERT DATA DISKETTE AND PRESS A KEY \";: GET G$: RETURN\n500 PRINT D$\"RUN EDITOR,S5\"\n550 TEXT : HOME : VTAB 3: PRINT D$\"CATALOG,S6,\"DN$: PRINT : PRINT \"-- PRESS ANY KEY TO CONTINUE -- \";: GET G$: GOTO 100\n600 HOME : HTAB 10: INVERSE : PRINT \"+ FILE LOADING MODE +\": NORMAL : PRINT : GOSUB 300\n610 HOME : IF PEEK (765) = 2 THEN 630\n620 GOSUB 450\n630 A$ = \"6180:0 N 6181<6180.9000M N D823G\": FOR I = 1 TO LEN (A$): POKE 511 + I, ASC ( MID$ (A$,I,1)) + 128: NEXT : POKE 72,0: CALL - 144\n640 PRINT D$\"BLOAD\";FI$;\",S6,\";DN$: GOTO 210\n650 IF PEEK (24956) = 0 THEN POKE 222,1: GOTO 1000\n660 INVERSE : HTAB 10: PRINT \"+ FILE SAVING MODE +\": NORMAL : PRINT : GOSUB 300\n670 HOME : IF PEEK (765) = 2 THEN 690\n680 GOSUB 450\n690 L% = PEEK (24954) + PEEK (24955) * 256\n700 PRINT D$\"BSAVE\"FI$\",A$617A,L\" STR$ (L%);\",S6,\"DN$: GOTO 210\n750 HTAB 10: PRINT \"ARE YOU SURE (Y/N)? \";: GET G$\n760 IF G$ = \"Y\" THEN POKE 24956,0\n770 GOTO 210\n800 IF PEEK (24956) = 0 THEN POKE 222,1: GOTO 1000\n810 PRINT D$\"RUN LAYOUT,S5\"\n850 IF DN$ = \"D1\" THEN POKE 765,2:DN$ = \"D2\": GOTO 870\n860 POKE 765,1:DN$ = \"D1\"\n870 VTAB 16: HTAB 31:S = PEEK ( - 16336) + PEEK ( - 16336): PRINT DN$;: GOTO 210\n900 HOME : HTAB 5: PRINT \"L)OCK U)NLOCK D)ELETE R)ENAME \";: GET G$\n910 IF G$ = \"L\" THEN HOME : HTAB 6: PRINT \"LOCK\": GOSUB 400: IF FA$ < > \"\" THEN PRINT D$\"LOCK\"FA$\",S6,\"DN$\n920 IF G$ = \"U\" THEN HOME : HTAB 6: PRINT \"UNLOCK\": GOSUB 400: IF FA$ < > \"\" THEN PRINT D$\"UNLOCK\"FA$\",S6,\"DN$\n930 IF G$ = \"D\" THEN HOME : HTAB 6: PRINT \"DELETE\": GOSUB 400: IF FA$ < > \"\" THEN PRINT D$\"DELETE\"FA$\",S6,\"DN$\n940 IF G$ = \"R\" THEN HOME : HTAB 6: PRINT \"RENAME\": HTAB 6: INPUT \"ENTER OLD FILE-NAME : \";FA$: IF FA$ < > \"\" THEN HTAB 6: INPUT \"ENTER NEW FILE-NAME : \";FZ$: IF FZ$ < > \"\" THEN PRINT D$\"RENAME\"FA$\",\"FZ$\",S6,\"DN$\n950 GOTO 210\n970 IF PEEK (24956) = 0 THEN POKE 222,1: GOTO 1000\n980 PRINT D$\"RUN PRINTER1,S6,D1\"\n990 IF PEEK (24956) = 0 THEN POKE 222,1: GOTO 1000\n995 PRINT D$\"RUN PRINTER,S6,D1\"\n1000 HOME : VTAB 23: HTAB 23: FLASH\n1010 IF PEEK (222) = 1 THEN PRINT \"MEMORY EMPTY\"\n1020 IF PEEK (222) = 4 THEN PRINT \"WRITE PROTECTED\"\n1030 IF PEEK (222) = 10 THEN PRINT \"FILE LOCKED\"\n1040 IF PEEK (222) = 6 THEN PRINT \"FILE NOT FOUND\"\n1050 IF PEEK (222) = 8 THEN PRINT \"BAD DISKETTE\"\n1060 IF PEEK (222) = 9 THEN PRINT \"DISK FULL\"\n1070 IF PEEK (222) = 13 THEN PRINT \"WRONG FILE TYPE\"\n1080 NORMAL : CALL - 198: POKE 222,0: FOR I = 1 TO 1000: NEXT : GOTO 210",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0045": {
@@ -1603,25 +1680,53 @@
         "items": [
           "s1readibm"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "150 OPEN FX$ FOR INPUT AS 1 LEN= 24\n162 FOR JJ= 1 TO 7\n170   INPUT #1,WR$(JJ)\n172 NEXT\n180 CLOSE #1",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "s1displayibm": {
         "items": [
           "s1displayibm"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "310 CLS\n400 LOCATE 2,2: PRINT \"- \";ER$(2);\" \";HD$(0);\" -\";SPC(10);\"V 1.0\"\n402 LOCATE 2,70: PRINT\"LEEKS\"\n405 LOCATE 4,1 : PRINT \"******************************************************************************\"",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "s1rowsibm": {
         "items": [
           "s1rowsibm"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "430 LOCATE VT,5: COLOR 0,7:PRINT STR$ (A);: COLOR 7,0:PRINT\" \";HD$(A):VT = VT + 2: NEXT\n440 LOCATE VT,1 : PRINT \"******************************************************************************\"\n600 LOCATE 22,1\n610 PRINT \"=> 어느 번호를 원하십니까 ?  1/7 :\"\n620 LOCATE 22,35,1 : A$=INPUT$(1) : PRINT A$;",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "s1chooseibm": {
         "items": [
           "s1chooseibm"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "705 IF A = 7 THEN PRINT:PRINT :FILES: PRINT\"아무 키나 누르면 시작 차림표로 갑니다.\";: LK$=INPUT$(1): GOTO 300\n720 RUN FL$(A)",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "s2-apple": {
         "items": [
@@ -1635,43 +1740,92 @@
         "items": [
           "s2ibm"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "230 OPEN FX$ FOR OUTPUT AS 1 LEN= 24\n250 FOR J= 1 TO 7\n270   PRINT #1,WR$(J)\n300 NEXT J\n310 CLOSE #1",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "s3-apple": {
         "items": [
           "s3"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 REM save\"SALE-W\"\n12 REM 10-22-86\n14 D$= CHR$(4): PRINT D$;\"OPEN SALE,L33\"\n30 PRINT D$;: INPUT \"2 자리 숫자 \";CODE%\n40 PRINT D$;: INPUT \"이 름     \";X$\n50 PRINT D$;: INPUT \"구입 금액  \";AMT\n60 PRINT D$;: INPUT \"전화 번호  \";TEL$:PRINT\n65 PRINT D$;\"WRITE SALE,R\";CODE%\n70 PRINT X$\n80 PRINT AMT\n90 PRINT TEL$\n110 PRINT D$;:INPUT \"더 하십니까 ? [y/n] \";LK$\n120 IF LK$ <> \"y\" THEN END\n140 GOTO 30",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "s3ibm": {
         "items": [
           "s3ibm"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "14 OPEN \"R\",#1,\"SALE\",32\n20 FIELD #1,20 AS N$, 4 AS A$, 8 AS P$\n30 INPUT \"2 자리 숫자 \",CODE%\n40 INPUT \"이 름     \",X$\n50 INPUT \"구입 금액  \",AMT\n60 INPUT \"전화 번호  \";TEL$:PRINT\n70 LSET N$ = X$\n80 LSET A$ = MKS$(AMT)\n90 LSET P$ = TEL$\n100 PUT #1,CODE%\n110 INPUT\"더 하십니까 ? [y/n] \",LK$",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "s4-apple": {
         "items": [
           "s4"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 REM save\"SALE-R\"\n12 REM 10-22-86\n14 D$= CHR$(4): PRINT D$;\"OPEN SALE,L33\"\n30 PRINT D$;: INPUT \"2 자리 숫자 \";CODE%\n40 PRINT D$;\"READ SALE,R\";CODE%\n42 INPUT N$,A$,P$\n50 PRINT N$\n60 PRINT A$\n70 PRINT P$:PRINT\n110 PRINT D$: INPUT \"더 하십니까 ? [y/n] \";LK$\n120 IF LK$ <> \"y\" THEN END\n140 GOTO 30",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "s4ibm": {
         "items": [
           "s4ibm"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "14 OPEN \"R\",#1,\"SALE\",32\n20 FIELD #1,20 AS N$, 4 AS A$, 8 AS P$\n30 INPUT \"2 자리 숫자 \",CODE%\n40 GET #1, CODE%\n50 PRINT N$\n60 PRINT CVS(A$)\n70 PRINT P$:PRINT\n110 INPUT\"더 하십니까 ? [y/n] \",LK$",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "s5-apple": {
         "items": [
           "s5"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 INPUT \"숫자를 넣으세요 \";A3$\n110 GOSUB 1600\n120 PRINT A4$\n200 GOTO 100\n1600 REM ,,,,,,,, comma-rtn ........\n1611 A4$ = \"\"\n1613 IF LEN (A3$) < 4 THEN 1630\n1620 A4$ = \",\" + RIGHT$ (A3$,3) + A4$:A3$ = LEFT$ (A3$, LEN (A3$) - 3): GOTO 1613\n1630 A4$ = A3$ + A4$\n1650 RETURN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "s5ibm": {
         "items": [
           "s5ibm"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "110 A3= VAL(A3$)\n120 PRINT USING \"###,###,###\";A3;\n200 GOTO 100",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0048": {

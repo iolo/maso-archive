@@ -38,7 +38,14 @@
         "items": [
           "demo3-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 CLS\n20 FOR I = 0 TO 6\n30 READ A$\n40 POKE &HF000+I, VAL( \"&H\" + A$ )\n50 NEXT I\n60 INPUT \"TOP ADDRESS (4 DIGIT) =\",ST$\n70 INPUT \"END ADDRESS (4 DIGIT) =\",EN$\n80 MEM$ ( &HF010, 8 ) = ST$ + EN$\n90 PRINT\n100 PRINT \"DUMP\"\n110 CALL &HF000\n120 END\n130 DATA 11,10,F0 :' LD DE,F010H\n140 DATA CD,A3,04 :' CALL 04A3H\n150 DATA C9       :' RET",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "output3": {
         "items": [
@@ -50,7 +57,14 @@
         "items": [
           "demo4-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 CLS\n20 INPUT\"PROMPT = \",A$\n30 POKE &H459, ASC( A$ )\n40 POKE &H469, ASC( A$ )\n50 END",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "output4": {
         "items": [
@@ -62,7 +76,14 @@
         "items": [
           "demo5-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 CLS\n20 INPUT\"'G' command => \",A$\n30 POKE &H46F, ASC( A$ )\n40 END",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "output5": {
         "items": [
@@ -75,7 +96,14 @@
         "items": [
           "demo6-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 FOR I = 0 TO 13\n20 READ A$\n30 POKE &HF000+I, VAL( \"&H\" + A$ )\n40 NEXT I\n50 PRINT\"INPUT HEXA-DECIMAL 4 DIGIT\"\n60 CALL&HF000\n70 END\n100 DATA 11,00,F1 :' LD DE,F100H\n110 DATA CD,03,00 :' CALL 0003H\n120 DATA CD,1F,05 :' CALL 051FH\n130 DATA 29       :' ADD HL,HL\n140 DATA CD,80,05 :' CALL 0580H\n150 DATA C9       :' RET",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "output6": {
         "items": [
@@ -87,7 +115,14 @@
         "items": [
           "demo7-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 SCREEN 0, 0, 0\n110 CLS\n120 SCREEN 1, 1, 1\n130 PRINT\"PAGE 1\"\n140 SCREEN 2, 2, 1\n150 LOCATE 0, 1\n160 PRINT\"PAGE 2\"\n170 SCREEN 3, 3, 1\n180 LOCATE 0, 2\n190 PRINT\"PAGE 3\"\n200 SCREEN 4, 4, 1\n210 LOCATE 0, 3\n220 PRINT\"PAGE 4\"\n230 A$ = INKEY$( 1 )\n240 A = VAL( A$ )\n250 SCREEN A, A, 1\n260 GOTO 230",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0004": {
@@ -124,19 +159,40 @@
         "items": [
           "spc-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 REM\n20 REM ***** CHECK SUM FOR SPC-1000 *****\n30 REM\n100 SCREEN 0 , 0 , 0 : CLS\n1000 INPUT \"START ADDRESS=&H\" , ST$ : ST = VAL ( \"&H\" + ST$ ) : INPUT \"E N D ADDRESS=&H\" , EN$ : EN = VAL ( \"&H\" + EN$ ) : PRINT\n1010 FOR I = ST TO EN STEP 8 : PRINT RIGHT$ ( \"000\" + HEX$ ( I ), 4 ) ; : CS = 0\n1020 FOR J = I TO I + 7 : P = PEEK ( J ) : CS = CS + P : PRINT \" \" ; RIGHT$ ( \"0\" + HEX$ ( P ), 2 ) ; : NEXT : PRINT \":\" ; RIGHT$ ( \"0\" + HEX$ ( CS ), 2 ) : NEXT : PRINT : GOTO 1000",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "msx": {
         "items": [
           "msx-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 REM\n20 REM ***** CHECK SUM FOR MSX *****\n30 REM\n100 SCREEN 0 : COLOR 15 , 1 : WIDTH 40\n1000 LINE INPUT \"START ADDRESS=&H\" ; ST$ : ST = VAL ( \"&H\" + ST$ ) : LINE INPUT \"E N D ADDRESS=&H\" ; EN$ : EN = VAL ( \"&H\" + EN$ ) : PRINT\n1010 FOR I = ST TO EN STEP 8 : PRINT RIGHT$ ( \"000\" + HEX$ ( I ), 4 ) ; : CS = 0\n1020 FOR J = I TO I + 7 : P = PEEK ( J ) : CS = CS + P : PRINT \" \" ; RIGHT$ ( \"0\" + HEX$ ( P ), 2 ) ; : NEXT : PRINT \":\" ; RIGHT$ ( \"0\" + HEX$ ( CS ), 2 ) : NEXT : PRINT : GOTO 1000",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "apple": {
         "items": [
           "apple-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 REM\n20 REM ***** CHECK SUM FOR APPLE II *****\n30 REM\n100 TEXT : HOME\n1000 DIM H$(15): FOR I = 0 TO 9:H$(I) = STR$ (I): NEXT : FOR I = 10 TO 15:H$(I) = CHR$ (I + 55): NEXT\n1010 INPUT \"START ADDRESS= $\";ST$:H$ = ST$: GOSUB 1120:ST = D: INPUT \"E N D ADDRESS= $\";EN$:H$ = EN$: GOSUB 1120:EN = D: PRINT\n1020 FOR I = ST TO EN STEP 8:D = I: GOSUB 1080: PRINT H$\"-\";:CS = 0\n1030 FOR J = I TO I + 7:P = PEEK (J):D = P: GOSUB 1080: PRINT \" \" RIGHT$ (H$,2);:CS = CS + P: NEXT\n1040 D = CS: GOSUB 1080: PRINT \" :\" RIGHT$ (H$,2): NEXT : PRINT : GOTO 1010\n1050 REM\n1060 REM ***** 10 --> 16 *****\n1070 REM\n1080 N(1) = D: FOR ZZ = 1 TO 3:N(ZZ + 1) = INT (N(ZZ) / 16):N(ZZ) = N(ZZ) - 16 * N(ZZ + 1): NEXT :N(4) = N(4):H$ = \"\": FOR ZZ = 4 TO 1 STEP - 1:H$ = H$ + H$(N(ZZ)): NEXT : RETURN\n1090 REM\n1100 REM ***** 16 --> 10 *****\n1110 REM\n1120 LN = LEN (H$):D = 0: FOR ZZ = LN TO 1 STEP - 1:M$ = MID$ (H$,LN + 1 - ZZ,1): IF M$ > \"@\" THEN M = ASC (M$) - 55: GOTO 1140\n1130 M = VAL (M$)\n1140 D = D + M * 16 ^ (ZZ - 1): NEXT : RETURN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0006": {
@@ -155,7 +211,14 @@
         "items": [
           "random-basic-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 GET A$\n20 X = RND ( - PEEK (78))\n30 FOR I = 1 TO 10\n40 PRINT INT ( RND (1) * 51 + 1 )\n50 NEXT",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "asm": {
         "items": [
@@ -180,13 +243,27 @@
         "items": [
           "before-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "60 PRINT D$; “CLOSE FILE”\n70 NEXT",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "after": {
         "items": [
           "after-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "60 NEXT\n70 PRINT D$; “CLOSE FILE”",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "corrected-dump": {
         "items": [
@@ -248,7 +325,14 @@
           "listing-left-1",
           "listing-right-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 REM #######################\n110 REM # SCROLL TEST PROGRAM #\n120 REM #    CAR RACE GAME    #\n130 REM #        for          #\n140 REM #       M S X         #\n150 REM # MADE BY JUNGBOSIDAE #\n160 REM #######################\n170 REM\n1000 R = RND ( - TIME )\n1010 SCREEN 0\n1020 COLOR 15 , 1 , 1\n1030 CLS\n1040 WIDTH 40\n1050 KEY OFF        : REM ENTRY POINT = &H3E\n1060 REM\n1070 REM ### FUNCTION KEY CLEAR ###\n1080 REM\n1090 FOR I = 1 TO 10\n1100 KEY I , \"\"\n1110 NEXT I\n1120 REM\n1130 REM ### FUNCTION KEY SET ###\n1140 REM\n1150 KEY 2 , \" SCORE:\"\n1160 KEY 3 , \"0000000\"\n1170 KEY ON         : REM ENTRY POINT = &HCF\n1180 GOSUB 1770     : REM TITLE\n1190 X = 19         : REM MY CAR\n1200 Y = 0\n1210 SC = 0\n1220 GOSUB 1480     : REM START\n1230 R = INT ( RND ( 1 ) * 34 )\n1240 LOCATE R , 23\n1250 PRINT \"##   ##\": REM ENEMY PRINT\n1260 GOSUB 1400     : REM STICK CHECK\n1270 LOCATE X, Y\n1280 PRINT \"●\"      : REM MY CAR PRINT\n1290 IF VPEEK (X+(Y+1)*40) = 35 THEN 1580\n1300 SC = SC + 100\n1310 IF SC > 99999! GOTO 1340\n1320 GOSUB 1710     : REM SCORE PRINT\n1330 GOTO 1230\n1340 PRINT\n1350 PRINT \"         ===CONGRATULATIONS!===\n1360 GOTO 1640\n1370 REM\n1380 REM ### STICK SUBROUTINE ###\n1390 REM\n1400 ST = STICK ( 0 )\n1410 IF ST = 3 THEN X = X + 1 : REM RIGHT MOVE\n1420 IF ST = 7 THEN X = X - 1 : REM LEFT MOVE\n1430 IF X < 0 THEN X = 0\n1440 IF X > 39 THEN X = 39\n1450 RETURN\n1460 REM\n1470 REM ### START READY ###\n1480 FOR I = 1 TO 10\n1490 GOSUB 1400     : REM STICK CHECK\n1500 Y = Y + 1\n1510 LOCATE X , Y\n1520 PRINT \" \"\n1530 NEXT I\n1540 RETURN\n1550 REM\n1560 REM ### GAME OVER ###\n1570 REM\n1580 CLS\n1590 PRINT\n1600 PRINT \"===GAME OVER===\"\n1610 PRINT\n1620 PRINT \"PUSH 'F5' KEY REPLAY...\"\n1630 PRINT\n1640 FOR T = 0 TO 799\n1650 NEXT T\n1660 KEY 5 , \"RUN\" + CHR$ ( 13 )\n1670 END\n1680 REM\n1690 REM ### SCORE FUNCTION KEY SET ###\n1700 REM\n1710 SC$ = STR$ ( SC )\n1720 SL  = LEN ( SC$ )\n1730 SL  = SL - 1\n1740 SC$ = RIGHT$ ( SC$ , SL )\n1750 KEY 3 , RIGHT$ ( \"000000\" + SC$ , 7 )\n1760 RETURN\n1770 REM\n1780 REM ### TITLE PRINT\n1790 REM\n1800 CLS\n1810 PRINT : PRINT : PRINT : PRINT : PRINT\n1820 PRINT \"  $$   $$  $$$    $$$   $$   $$  $$$$\"\n1830 PRINT \" $  $ $  $ $  $   $  $ $  $ $  $ $   \"\n1840 PRINT \" $    $$$$ $$$    $$$  $$$$ $    $$$$\"\n1850 PRINT \" $  $ $  $ $ $    $ $  $  $ $  $ $   \"\n1860 PRINT \"  $$  $  $ $  $   $  $ $  $  $$  $$$$\"\n1870 PRINT : PRINT : PRINT : PRINT : PRINT\n1880 PRINT \"      PUSH ANY KEY TO GAME START\"\n1890 IF INKEY$ = \"\" THEN 1890\n1900 CLS\n1910 RETURN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0020": {
@@ -266,7 +350,14 @@
           "list50b-1",
           "list51a-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 REM   ======================\n20 REM   ==   APPLE SPRINT   ==\n30 REM   ======================\n100 REM INITIALIZE SOUND ROUTINE\n150 POKE 770,173: POKE 771,48: POKE 772,192: POKE 773,136: POKE 774,208: POKE 775,5: POKE 776,206: POKE 777,1: POKE 778,3: POKE 779,240: POKE 780,9: POKE 781,202\n200 POKE 782,208: POKE 783,245: POKE 784,174: POKE 785,0: POKE 786,3: POKE 787,76: POKE 788,2: POKE 789,3: POKE 790,96: POKE 791,0: POKE 792,0\n250 GOTO 1100\n300 FOR B = 1 TO 6: POKE 768,76 + 4 * B: POKE 769,50: CALL 770: POKE 768,1: POKE 769,10: CALL 770: NEXT : POKE 768,76 + 4 * B: POKE 769,50: CALL 770: RETURN\n350 REM ASCENDING NOTES\n400 FOR B = 6 TO 1 STEP - 11: POKE 768,56 + 4 * B: POKE 769,50: CALL 770: POKE 768,1: POKE 769,10: CALL 770: NEXT : POKE 768,56 + 4 * B: POKE 769,50: CALL 770: RETURN\n450 REM SOUND FOR WRONG ANSWER\n500 FOR B = 1 TO 50: POKE 768,200: POKE 769,5: CALL 770: NEXT : RETURN\n550 REM SOUND FOR RIGHT ANSWER\n600 POKE 768,102: POKE 769,90: CALL 770\n650 POKE 768,1: POKE 769,20: CALL 770\n700 POKE 768,102: POKE 769,50: CALL 770\n750 POKE 768,1: POKE 769,20: CALL 770\n800 POKE 768,102: POKE 769,10: CALL 770\n850 POKE 768,1: POKE 769,10: CALL 770\n900 POKE 768,76: POKE 769,230: CALL 770\n950 RETURN\n1000 REM SOUND FOR EXCELLENT PERFORMANCE\n1050 FOR B = 1 TO 20: POKE 768,64: POKE 769,10: CALL 770: POKE 768,72: POKE 769,10: CALL 770: NEXT : RETURN\n1100 GOTO 1150\n1150 TEXT : NORMAL : NOTRACE : SPEED= 255\n1200 CALL - 936\n1250 VTAB 8: HTAB 12: PRINT \"APPLE SPRINT\"\n1325 BB = INT ( RND (1) * 10): FOR B = 1 TO BB:BC = RND (1): NEXT : REM INDUCE MORE RANDOMNESS\n1350 DEF FN A(Z) = 21 - LEN (A$) / 2\n1400 DEF FN H(Z) = INT ( RND (1) * 10) + 48\n1450 SPEED= 255\n1500 DIM KA$(6)\n1550 DIM A%(3),N%(3),AD%(3)\n1600 DIM AR$(2),PR$(43),NO$(50)\n1650 DIM AD$(50),VB$(55)\n1700 AD = 50:VB = 55\n1750 AR = 2:PR = 43:NO = 50\n1800 S$ = \" \"\n1850 G$ = CHR$ (7)\n1900 Q = 22: REM NUMBER OF DATA STATEMENTS OF INSTRUCTIONS\n1950 REM BUILD THE DATA ARRAYS\n2000 FOR B = 1 TO AR: READ AR$(B): NEXT B\n2050 FOR B = 1 TO PR: READ PR$(B): NEXT B\n2100 FOR B = 1 TO NO: READ NO$(B): NEXT B\n2150 FOR B = 1 TO AD: READ AD$(B): NEXT B\n2200 FOR B = 1 TO VB: READ VB$(B): NEXT B\n2250 REM GET CONTROL PARAMETERS\n2450 CALL - 936: VTAB 10: HTAB 11: PRINT \"PRESCHOOLER? (Y/N)\";: GET Z$\n2500 K = 0\n2550 IF Z$ = \"Y\" THEN K = 1\n2600 IF Z$ = CHR$ (17) THEN 12250\n2650 T = 0:S = 0\n2700 CALL - 936: VTAB 10: HTAB 13\n2750 H = 0\n2800 PRINT \"NUMBERS? (Y/N)\";: GET Z$\n2850 IF Z$ = CHR$ (17) THEN 12250\n2900 IF Z$ = CHR$ (27) THEN 2450\n2950 IF Z$ = \"Y\" THEN H = 1\n3000 CALL - 936\n3050 VTAB 10: HTAB 5: PRINT \"LEVEL? (0=EASIEST/4=HARDEST)\";: GET Z$\n3100 IF Z$ = CHR$ (17) THEN 12250\n3150 IF Z$ = CHR$ (27) THEN 2700\n3200 L = INT ( ASC (Z$) - 48)\n3250 IF L < 0 OR L > 4 THEN L = 2\n3300 CALL - 936\n3350 VTAB 10: HTAB 5: PRINT \"SPEED? (0=SLOWEST/9=FASTEST)\";: GET Z$\n3400 IF Z$ = CHR$ (17) THEN 12250\n3450 IF Z$ = CHR$ (27) THEN 3000\n3500 X = INT ( ASC (Z$) - 48):XX = 9 - X\n3550 IF X < 0 OR X > 9 THEN X = 4:XX = 5\n3600 CT = 0:WC = 0:W = 0\n3650 REM BUILD THE DISPLAY\n3700 CALL - 936\n3750 VTAB 1: HTAB 1: INVERSE : PRINT \"LEVEL=\";L\n3800 VTAB 1: HTAB 13: NORMAL : PRINT \"READING IMPROVER\"\n3850 INVERSE : VTAB 1: HTAB 34: PRINT \"SPEED=\";X: NORMAL : HTAB 1\n3860 INVERSE : VTAB 3: HTAB 1: PRINT \"SCORE=\";S: NORMAL\n3900 IF K = 1 THEN VTAB 3: HTAB 16: INVERSE : PRINT \"PRESCHOOL\": NORMAL\n3950 VTAB 24: HTAB 5: PRINT \"TO QUIT-HIT <CTRL>-Q THEN RETURN\";: HTAB 1\n4000 VTAB 8: PRINT \"----------------------------------------\"\n4050 VTAB 9: PRINT \"I\"; SPC( 38);\"I\"\n4100 VTAB 10: PRINT \"I\"; SPC( 38);\"I\"\n4150 VTAB 11: PRINT \"I\"; SPC( 38);\"I\"\n4200 VTAB 12: PRINT \"----------------------------------------\"\n4250 B = FRE (0)\n4300 S2 = 1:T1 = 1\n4350 REM PRESCHOOLER\n4400 IF K < > 1 THEN 5000\n4450 KI$ = \"\":A$ = \"\"\n4500 IF H < 1 THEN 4800\n4550 REM PRESCHOOLER NUMBERS\n4600 FOR B = 1 TO L + 2:KA$(B) = CHR$ (( RND (1) * 10) + 48):KI$ = KI$ + KA$(B):A$ = A$ + KA$(B) + \"  \": NEXT\n4650 B = LEN (A$) - 2:A$ = MID$ (A$,1,B)\n4700 GOTO 8350\n4750 REM PRESCHOOLER WORDS\n4800 FOR B = 1 TO L + 2:KA$(B) = MID$ (VB$( RND (1) * (VB - 1) + 1),( RND (1) * 2 + 1),1):KI$ = KI$ + KA$(B):A$ = A$ + KA$(B) + \"  \": NEXT\n4850 B = LEN (A$):A$ = MID$ (A$,1,B)\n4900 GOTO 8350\n4950 REM WORDS OR NUMBERS?\n5000 IF H < 1 THEN GOTO 5600\n5050 REM DOING NUMBERS\n5100 IF L = 4 THEN BB = 12\n5150 IF L = 3 THEN BB = 10\n5200 IF L = 2 THEN BB = 8\n5250 IF L = 1 THEN BB = 6\n5300 IF L = 0 THEN BB = 4\n5350 IF RND (1) > .65 THEN BB = BB + 1\n5400 A$ = \"\"\n5450 FOR B = 1 TO BB:A$ = A$ + CHR$ ( FN H(Z)): NEXT B\n5500 GOTO 8350\n5550 REM RANDOMIZE 3 ARTICLES\n5600 FOR B = 1 TO 3\n5650 A%(B) = RND (1) * 10\n5700 IF A%(B) < 5 THEN A%(B) = 1: NEXT B: GOTO 5900\n5750 A%(B) = 2: NEXT B\n5850 REM RANDOMIZE 3 NOUNS\n5900 FOR B = 1 TO 3\n5950 N%(B) = RND (1) * NO + 1\n6000 IF N%(B) < 1 THEN N%(B) = 1\n6050 IF (N%(B) > NO) THEN N%(B) = NO\n6100 NEXT B\n6150 REM RANDOMIZE A PREPOSITION\n6200 P% = RND (1) * PR + 1\n6250 IF P% < 1 THEN P% = 1\n6300 IF P% > PR THEN 6200\n6350 REM RANDOMIZE 3 ADJECTIVES\n6400 FOR B = 1 TO 3\n6450 AD%(B) = RND (1) * AD + 1\n6500 IF AD%(B) < 1 THEN AD%(B) = 1\n6550 IF AD%(B) > AD THEN AD%(B) = AD\n6600 NEXT B\n6650 REM RANDOMIZE VERB\n6700 V% = RND (1) * VB + 1\n6750 IF V% < 1 THEN V% = 1\n6800 IF V% > VB THEN V% = VB\n6850 IF L > 0 THEN 7000\n6900 A$ = PR$(P%) + S$ + AR$(A%(1)) + S$ + NO$(N%(1))\n6950 GOTO 8350\n7000 IF L > 1 THEN 7150\n7050 A$ = PR$(P%) + S$ + AR$(A%(1)) + S$ + AD$(AD%(1)) + S$ + NO$(N%(1))\n7100 GOTO 8350\n7150 IF L > 2 THEN 7350\n7200 A$ = AR$(A%(1)) + S$ + NO$(N%(1)) + S$ + VB$(V%) + S$ + AR$(A%(2)) + S$ + NO$(N%(2))\n7250 IF LEN (A$) < 38 THEN 8350\n7300 GOTO 6900\n7350 IF L > 3 THEN 7650\n7400 A$ = AR$(A%(1)) + S$ + AD$(AD%(1)) + S$ + NO$(N%(1)) + S$ + VB$(V%) + S$ + AR$(A%(2)) + S$ + AD$(AD%(2)) + S$ + NO$(N%(2))\n7450 IF LEN (A$) < 38 THEN 8350\n7500 A$ = AR$(A%(1)) + S$ + AD$(AD%(1)) + S$ + NO$(N%(1)) + S$ + VB$(V%) + S$ + AR$(A%(2)) + S$ + NO$(N%(2))\n7550 IF LEN (A$) < 38 THEN 8350\n7600 GOTO 7200\n7650 A$ = AR$(A%(1)) + S$ + AD$(AD%(1)) + S$ + NO$(N%(1)) + S$ + VB$(V%) + S$ + AR$(A%(2)) + S$ + AD$(AD%(2)) + S$ + NO$(N%(2)) + S$ + PR$(P%) + S$ + AR$(A%(3)) + S$ + AD$(AD%(3)) + S$ + NO$(N%(3))\n7700 IF LEN (A$) < 38 THEN 8350\n7750 A$ = AR$(A%(1)) + S$ + AD$(AD%(1)) + S$ + NO$(N%(1)) + S$ + VB$(V%) + S$ + AR$(A%(2)) + S$ + AD$(AD%(2)) + S$ + NO$(N%(2)) + S$ + PR$(P%) + S$ + AR$(A%(3)) + S$ + NO$(N%(3))\n7800 IF LEN (A$) < 38 THEN 8350\n7850 A$ = AR$(A%(1)) + S$ + AD$(AD%(1)) + S$ + NO$(N%(1)) + S$ + VB$(V%) + S$ + AR$(A%(2)) + S$ + NO$(N%(2)) + S$ + PR$(P%) + S$ + AR$(A%(3)) + S$ + NO$(N%(3))\n7900 IF LEN (A$) < 38 THEN 8350\n7950 A$ = AR$(A%(1)) + S$ + NO$(N%(1)) + S$ + VB$(V%) + S$ + AR$(A%(2)) + S$ + NO$(N%(2)) + S$ + PR$(P%) + S$ + AR$(A%(3)) + S$ + NO$(N%(3))\n8000 IF LEN (A$) < 38 THEN 8350\n8050 REM FLASH THE DATA ON ANY\n8150 REM KEY INPUT EXCEPT....\n8200 REM CTRL-Q (QUIT) OR\n8250 REM ESC (GET NEW CONTROL\n8300 REM PARAMETERS)\n8350 VTAB 21: HTAB 1\n8400 POKE - 16368,0\n8450 GET Z$\n8500 IF Z$ = CHR$ (27) THEN 2700\n8550 IF Z$ = CHR$ (17) THEN 12250\n8600 IF T1 = 1 THEN T1 = 0:T = T + 1\n8650 VTAB 10\n8700 HTAB FN A(Z)\n8750 REM HOLD FLASH FOR SPEED-XX\n8800 PRINT A$\n8850 FOR B = 1 TO XX * 180: NEXT B: VTAB 10: HTAB 2: PRINT SPC( 38)\n8950 REM GET AND CHECK THE INPUT\n9000 REM CTRL-Q IS TO QUIT\n9050 POKE - 16368,0\n9100 VTAB 21: HTAB 2: INPUT \"?\";I$\n9125 BB = INT ( RND (1) * 10): FOR B = 1 TO BB:BC = RND (1): NEXT : REM INDUCE MORE RANDOMNESS\n9150 IF I$ = CHR$ (17) THEN 12250\n9200 IF K < > 1 THEN 9400\n9250 REM CHECK FOR PRESCHOOLER INPUT\n9300 IF I$ < > KI$ THEN 10100\n9350 GOTO 9475\n9400 IF I$ < > A$ THEN 10100\n9450 REM CORRECT ANSWER\n9475 BB = 0\n9500 IF S2 = 1 THEN VTAB 20: HTAB 1: PRINT \"1 \";II$: VTAB 21: HTAB 1: PRINT \"2 \";:BB = 1\n9550 VTAB 23: HTAB 12: FLASH : PRINT \" *** CORRECT ***\"\n9600 GOSUB 600\n9650 FOR B = 1 TO 500 + (300 * (L + 1) * BB): NEXT B\n9700 NORMAL\n9750 W = 0:S = S + 1\n9800 S = S + S2\n9850 WC = 0:CT = CT + 1\n9900 IF CT = 5 THEN GOSUB 11150\n9950 GOTO 3700\n10000 REM WRONG ANSWER\n10100 VTAB 23: HTAB 10: FLASH : PRINT \"*** WRONG ANSWER ***\";: GOSUB 500\n10150 FOR B = 1 TO 500: NEXT B\n10200 NORMAL\n10250 W = W + 1\n10300 S2 = S2 - 1\n10350 HTAB 1\n10400 IF W = 1 THEN VTAB 21: PRINT SPC( 119):II$ = LEFT$ (I$,38): GOTO 8350\n10450 VTAB 10: HTAB FN A(Z): PRINT A$\n10500 PRINT G$: REM <CTRL>-G (BELL)\n10550 VTAB 20: HTAB 1: PRINT \"1 \";II$;: VTAB 21: HTAB 1: PRINT \"2 \";\n10600 POKE - 16368,0\n10650 VTAB 23: HTAB 8: INVERSE : PRINT \"HIT ANY KEY TO CONTINUE \";: NORMAL : PRINT \" \";: GET Z$\n10700 IF Z$ = CHR$ (17) THEN 12250\n10750 IF Z$ = CHR$ (27) THEN 2700\n10800 CT = 0:WC = WC + 1\n10850 IF WC = 3 THEN GOSUB 11450\n10900 W = 0: GOTO 3700\n10950 REM AUTO ADJUST BASED\n11000 REM UPON PERFORMANCE\n11050 REM\n11100 REM DOING WELL-MAKE HARDER\n11150 WC = 0:CT = 0\n11200 IF X = 9 THEN 11300\n11250 X = X + 1:XX = 9 - X: GOTO 400\n11300 IF L = 4 THEN RETURN\n11350 L = L + 1:X = 4:XX = 5: GOTO 400\n11400 REM NOT DOING SO WELL-MAKE EASIER\n11450 CT = 0:WC = 0\n11500 IF L + X = 0 THEN RETURN\n11550 IF X > 0 THEN X = X - 1:XX = 9 - X: GOTO 300\n11650 IF L > 0 THEN L = L - 1:X = 4:XX = 5: GOTO 300\n11750 L = 2:X = 4:XX = 5: GOSUB 300: GOTO 400: REM IMPOSSIBLE-BUT\n11800 REM ERROR HANDLING\n11850 REM ROUTINE\n11900 ER = PEEK (222)\n11950 IF ER = 53 THEN RESUME\n12000 IF ER = 163 THEN RESUME\n12050 IF ER = 254 THEN RESUME\n12100 IF ER = 255 THEN 12250\n12150 STOP\n12200 REM ENDING ROUTINE\n12250 CALL - 936: VTAB 1: HTAB 12: PRINT \"READING IMPROVER\": VTAB 10: HTAB 1\n12300 PRINT \"YOUR SCORE WAS \";S;\n12350 PRINT \" OUT OF A POSSIBLE \";T * 2\n12400 IF S = 0 OR T = 0 THEN 12900\n12450 S = INT ((S / (T * 2)) * 100)\n12500 PRINT \"POINTS FOR A RANKING OF \";S;\"%.\"\n12550 PRINT\n12600 IF S = 100 THEN PRINT \"EXCELLENT! KEEP UP THE GOOD WORK.\": GOSUB 1050: GOTO 12900\n12700 IF S > 74 THEN PRINT \"VERY GOOD!\": GOSUB 600: GOTO 12900\n12750 IF S > 49 THEN PRINT \"GOOD.  TRY A LITTLE HARDER NEXT TIME.\": GOSUB 600: GOTO 12900\n12800 PRINT \"POOR.  TRY HARDER NEXT TIME.\": PRINT \"YOU CAN DO IT.  I KNOW YOU CAN.\"\n12850 GOSUB 500\n12900 FOR B = 1 TO 750: NEXT B: VTAB 18\n12950 PRINT : PRINT \"WHEN YOU QUIT, YOUR \";\n13000 INVERSE : PRINT \"SPEED\";: NORMAL : PRINT \" WAS \";\n13010 INVERSE : PRINT X\n13050 NORMAL : PRINT \"AND YOUR \";: INVERSE : PRINT \"LEVEL\";: NORMAL : PRINT \" WAS \";: INVERSE : PRINT L: NORMAL\n13075 PRINT \"USING THE \";: INVERSE : IF K = 1 THEN PRINT \"PRESCHOOL\";\n13080 IF K = 0 THEN PRINT \"NORMAL\";\n13090 NORMAL : PRINT \" FORMAT.\"\n13100 END\n13850 POKE - 16368,0\n13900 IF PC = 23 THEN VTAB 24: HTAB 8: PRINT \"HIT ANY KEY TO CONTINUE \";:PC = 0: GET Z$: HTAB 1: CALL - 936: IF Z$ = CHR$ (17) THEN END\n13950 PRINT LP$:LP$ = \"\":PC = PC + 1: RETURN\n14000 REM DATA FOR THE ARRAYS\n14050 REM ARTICLES\n14100 DATA A,THE\n14150 REM PREPOSITIONS\n14200 DATA AT,BY,IN,ON,NEAR,TO,FROM\n14250 DATA DOWN,OFF,THROUGH,OUT,PAST,UP\n14300 DATA OF,FOR,WITH,LIKE,ABOUT,ABOVE\n14350 DATA ACROSS,AFTER,AGANIST,ALONG\n14400 DATA AMONG,AROUND,BEFORE,BEHIND\n14450 DATA BELOW,BENEATH,BESIDE,BETWEEN\n14500 DATA BEYOND,DURING,EXCEPT,INSIDE\n14550 DATA OUTSIDE,OVER,UNDER,INTO,ONTO\n14600 DATA UPON,WITHIN,WITHOUT\n14650 REM NOUNS\n14700 DATA HOUSE,TREE,BOAT,CAR,BICYCLE\n14750 DATA RAFT,LAKE,STREAM,RIVER,BUSH\n14800 DATA FLOWER,PLANT,SHACK,TENT,DESK\n14850 DATA PENCIL,PEN,DOOR,WALL,WINDOW\n14900 DATA CLOCK,BOOK,BIRD,DOG,CAT\n14950 DATA STREET,POLE,HILL,ROCK,PUDDLE\n15000 DATA KEY,VASE,PILLOW,MONEY,CAVE\n15050 DATA FORK,SPOON,DISH,CUP,GLASS\n15100 DATA SCHOOL,CLASS,SHIRT,PANTS,TIE\n15150 DATA CHAIR,SOFA,STEP,LADDER,STOVE\n15200 REM ADJECTIVES\n15250 DATA WET,RED,GREEN,BLUE,DRY\n15300 DATA SLIPPERY,LONG,FAT,SHORT,TALL\n15350 DATA SKINNY,BIG,SMALL,HUGE,LITTLE\n15400 DATA BLACK,BURNT,FAST,SLOW,ODD\n15450 DATA GROWING,SWEET,DULL,HARD,FRAMED\n15500 DATA SOFT,FAR,LOUD,QUIET,NEW\n15550 DATA OLD,ANCIENT,FRAGIL,BROKEN,WOODEN\n15600 DATA COLORFUL,WHITE,ROUGH,SMOOTH,STRIPED\n15650 DATA GLOWING,DEADLY,FUNNY,MESSY,SHARP\n15700 DATA DUMPY,HONEST,CROOKED,HOT,COLD\n15750 REM VERBS\n15800 DATA RUN,JUMPED,WALKED,SWAM,COVERED\n15850 DATA BROKE,FIXED,GOT,PUT,TOOK\n15900 DATA DROVE,PILOTED,PUSHED,SHOOK,STOPPED\n15950 DATA DRANK,ATE,CLIMBED,THREW,CAUGHT\n16000 DATA MADE,READ,CARRIED,DROPPED,REPLACED\n16050 DATA TICKLED,PULLED,LIFTED,TOSSED,FLEW\n16100 DATA EXPLODED,STACKED,PLACED,RODE,PLAYED\n16150 DATA WROTE,HUNG,PLANTED,BURIED,REMOVED\n16200 DATA WATCHED,TOLD,SWUNG,ATTACKED,KILLED\n16250 DATA KISSED,HELD,KICKED,HIT,TRIPPED\n16300 DATA BURNED,FIXED,REPAIRED,DESTROYED,ENTERED",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0021": {
@@ -372,25 +463,53 @@
         "items": [
           "normal-list-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 REM Bit Image Printing (Normal Density)\n15 PR# 1\n20 PRINT CHR$ (27);\"K\"; CHR$ (80); CHR$ (0);\n30 FOR N = 1 TO 80\n40 PRINT CHR$ (255);\n50 NEXT N\n60 PRINT CHR$ (10);\n70 GOTO 20",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "dual-list": {
         "items": [
           "dual-list-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 REM Bit Image Printing\n20 PR# 1\n30 PRINT CHR$ (27);\"L\"; CHR$ (80); CHR$ (0);\n40 FOR N = 1 TO 80\n50 PRINT CHR$ (255);\n60 NEXT N\n70 PRINT CHR$ (10);\n80 GOTO 30",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "third": {
         "items": [
           "third-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 REM Bit Image Printing (Dual Density)\n15 PR# 1\n20 PRINT CHR$ (27);\"L\"; CHR$ (10); CHR$ (128);\n30 FOR I = 1 TO 10\n40 READ R\n50 PRINT CHR$ (R);\n60 NEXT\n70 PRINT\n80 DATA 34,80,138,0,143,0,138,80,34,0\n90 END : PR# 0",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "fourth": {
         "items": [
           "fourth-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 REM Bit Image Printing (Normal Density)\n20 PR# 1\n30 PRINT CHR$ (27);\"K\"; CHR$ (12); CHR$ (128);\n40 FOR I = 1 TO 12\n50 READ R\n60 PRINT CHR$ (R);\n70 NEXT\n80 PRINT\n90 DATA 4,10,26,58,13,231\n100 DATA 231,103,58,26,10,4\n110 END : PR# 0",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0024": {
@@ -398,13 +517,27 @@
         "items": [
           "basic-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1 A$ = \"D000<D000.FFFFM ND13B<D13D.D25EM NC083 ND137:45 4C 53 C5 ND9D8:4C 78 F7 NF775:4C DC D9 A5 9D D0 1D 85 D7 A8 B1 B8 F0 F2 C8 C9 AD D0 04 E6 D7 D0 F3 C9 9A D0 EF 20 98 D9 A0 00 C6 D7 10 E6 4C E1 D9 N D823G\"\n2 FOR I = 1 TO LEN (A$): POKE 511 + I, ASC ( MID$ (A$,I,1)) + 128: NEXT : POKE 72,0: CALL - 144",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "demo": {
         "items": [
           "demo-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "3 DEL 1,3\n10 A = INT ( RND (1) * 5 + 1):B = INT ( RND (1) * 5 + 1)\n20 PRINT \"A = \"A\"  :\";\n30 PRINT \"B = \"B\"  :\";\n40 PRINT \"SO \";\n50 IF (A > B) THEN PRINT \"A > B\": ELSE IF (A = B) THEN PRINT \"A = B\": ELSE PRINT \"A < B\"\n60 GET A$: GOTO 10",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "run-first": {
         "items": [
@@ -470,7 +603,14 @@
         "items": [
           "example-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 REM ### POINT SEARCH PROGRAM ###\n110 SCREEN 0 , 0 , 4\n120 CLS\n130 DEF FN R ( R ) = INT ( RND ( 1 ) * R ) )\n140 PSET ( FN R ( 256 ) , FN R ( 192 ) , 1 )\n150 REM ### SEARCH ROUTINE ###\n160 FOR J = 0 TO 191\n170 FOR I = 0 TO 255\n180 POINT I , J\n190 IF PNTR ( 0 ) = 1 THEN 230\n200 NEXT I\n210 NEXT J\n220 REM ### PRINT ROUTINE ###\n230 SCREEN 0 , 0 , 0\n240 CLS\n250 PRINT \"POINT = \" ;\n260 PRINT USING \"###\" ; I ;\n270 PRINT \" ,\" ;\n280 PRINT USING \"###\" ; J\n290 END",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "asm": {
         "items": [
@@ -490,14 +630,28 @@
           "test-start-1",
           "test-end-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 REM **********************\n110 REM * POINT TEST PROGRAM *\n120 REM **********************\n1000 SCREEN 0 , 0 , 2\n1010 CLS\n1020 LINE ( 34 , 66 ) - ( 94 , 126 ) , PSET , 1 , B\n1030 LINE ( 24 , 56 ) - ( 104 , 136 ) , PSET , 2 , B\n1040 LINE ( 14 , 46 ) - ( 114 , 146 ) , PSET , 3 , B\n1050 A$ = INKEY$ ( 0 )\n1060 IF A$ = \"\" THEN 1050\n1070 IF A$ = \"I\" AND Y > 0 THEN Y = Y - 1\n1080 IF A$ = \"J\" AND X > 0 THEN X = X - 1\n1090 IF A$ = \"M\" AND Y < 191 THEN Y = Y + 1\n1100 IF A$ = \"K\" AND X < 191 THEN X = X + 1\n1110 POINT X , Y\n1120 IF PNTR ( 0 ) = 1 THEN S = &H4C : GOSUB 1200\n1130 IF PNTR ( 0 ) = 2 THEN S = &H4D : GOSUB 1200\n1140 IF PNTR ( 0 ) = 3 THEN S = &H4E : GOSUB 1200\n1150 PSET ( X , Y , 1 )\n1160 PSET ( X1 , Y1 , 0 )\n1170 X1 = X\n1180 Y1 = Y\n1190 GOTO 1050\n1200 BEEP S , 0\n1210 BEEP S , 1\n1220 BEEP S , 2\n1230 PLAY \"V10:V10:V10\"\n1240 RETURN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "maze": {
         "items": [
           "maze-start-1",
           "maze-end-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 REM **********************\n110 REM * POINT TEST PROGRAM *\n120 REM **********************\n1000 DIM A ( 4 )\n1010 SCREEN 0 , 0 , 0\n1020 COLOR 0\n1030 CLS\n1040 INPUT \"X(1-62),Y(1-94)\" ; M , N\n1050 Q1 = M * 2\n1060 R1 = N * 2\n1070 SCREEN 0 , 0 , 2\n1080 COLOR 0\n1090 CLS\n1100 LINE ( 1 , 1 ) - ( Q1 + 1 , R1 + 1 ) , PSET , 2 , BF\n1110 LINE ( 0 , 0 ) - ( Q1 + 2 , R1 + 2 ) , PSET , 1 , B\n1120 PSET ( 2 , 2 , 1 )\n1130 X = 2\n1140 Y = 2\n1150 Q = 2\n1160 R = 0\n1170 COLOR 1\n1180 FOR I = 1 TO 4\n1190 A ( I ) = I\n1200 NEXT I\n1210 A1 = INT ( RND ( 1 ) * 4 + 1 )\n1220 B1 = INT ( RND ( 1 ) * 4 + 1 )\n1230 SWAP A ( A1 ) , A ( B1 )\n1240 XH = X\n1250 YH = Y\n1260 I = 1\n1270 ON A ( I ) GOTO 1280 , 1340 , 1400 , 1460\n1280 POINT X , Y - 2\n1290 IF PNTR ( 0 ) = 1 THEN 1520\n1300 PSET ( X , Y - 2 , 1 )\n1310 PSET ( X , Y - 1 , 1 )\n1320 Y = Y - 2\n1330 GOTO 1210\n1340 POINT X + 2 , Y\n1350 IF PNTR ( 0 ) = 1 THEN 1520\n1360 PSET ( X + 2 , Y , 1 )\n1370 PSET ( X + 1 , Y , 1 )\n1380 X = X + 2\n1390 GOTO 1210\n1400 POINT X , Y + 2\n1410 IF PNTR ( 0 ) = 1 THEN 1520\n1420 PSET ( X , Y + 1 , 1 )\n1430 PSET ( X , Y + 2 , 1 )\n1440 Y = Y + 2\n1450 GOTO 1210\n1460 POINT X - 2 , Y\n1470 IF PNTR ( 0 ) = 1 THEN 1520\n1480 PSET ( X - 1 , Y , 1 )\n1490 PSET ( X - 2 , Y , 1 )\n1500 X = X - 2\n1510 GOTO 1210\n1520 I = I + 1\n1530 IF I < 5 THEN 1270\n1540 IF XH <> X OR YH <> Y THEN 1210\n1550 R = R + 2\n1560 IF R > R1 THEN R = 2 : Q = Q + 2 : IF Q > Q1 THEN 1600\n1570 POINT Q , R\n1580 IF PNTR ( 0 ) = 1 THEN X = Q : Y = R : GOTO 1210\n1590 GOTO 1550\n1600 BEEP\n1610 LINE ( 0 , 0 ) - ( Q1 + 2 , R1 + 2 ) , PSET , 0 , B\n1620 GOTO 1620",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0026": {
@@ -545,7 +699,14 @@
         "items": [
           "assign-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "3 X=25\n4 Y=123\n5 R=15",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "circle-line": {
         "items": [
@@ -587,7 +748,14 @@
         "items": [
           "inputs-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "3 INPUT X\n4 INPUT Y\n5 INPUT R",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "prompt": {
         "items": [
@@ -605,7 +773,14 @@
         "items": [
           "three-prompts-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "3 INPUT \"가로\"; X\n4 INPUT \"세로\"; Y\n5 INPUT \"반지름\"; R",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "renum2-1": {
         "items": [
@@ -719,7 +894,14 @@
         "items": [
           "concentric-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 INPUT \"가로\"; X\n20 INPUT \"세로\"; Y\n30 SCREEN 2\n40 CIRCLE (X,Y),10\n50 CIRCLE (X,Y),15\n60 CIRCLE (X,Y),20\n70 CIRCLE (X,Y),25\n80 CIRCLE (X,Y),30\n90 GOTO 90",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "step": {
         "items": [
@@ -869,7 +1051,14 @@
         "items": [
           "draw-fill-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "70 CIRCLE (X,Y),R,C\n80 PAINT (X,Y),C",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "random-x": {
         "items": [
@@ -1052,7 +1241,14 @@
           "basic-left-1",
           "basic-right-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "5 CALL 8172: HGR : GOTO 35\n7 H$ = S$: GOTO 20\n10 HOME : CALL 8134: VTAB 22: INPUT \" HAM SU Y =\";S$: IF S$ = \"105Y=\" THEN VTAB 22: HTAB 14: PRINT MID$ (H$,6,99): GOTO 20\n15 H$ = S$: CALL 7634\n20 VTAB 21: HTAB 1: PRINT \"   CROSS(Y/N)     COLOR=\";C;\"    SCALE=\";S;: HTAB 15: GET E$: PRINT E$\n25 VTAB 21: HTAB 26: GET C$:C = VAL (C$): IF C = 0 OR C = 4 THEN C = C1\n30 C1 = C: PRINT C: IF E$ < > \"Y\" THEN HTAB 36: VTAB 21: INPUT \"=\";S$:S = VAL (S$): HGR : IF S = 0 THEN S = S1: VTAB 21: HTAB 37: PRINT S\n35 S1 = S: HCOLOR= 3: HPLOT 0,0 TO 279,0 TO 279,159 TO 0,159 TO 0,0\n40 ONERR GOTO 135\n45 H = R * (S / E) + 95:V = 140 - T * (S / L)\n50 Y% = 0:O = 0: IF H < 160 AND H > 0 THEN HPLOT 0,H TO 279,H:O = 1:Y = H: GOTO 60\n55 Y% = (H - SGN (H) * 169) / S:Y = H - S * Y%\n60 X% = 0:U = 0: IF V > 0 AND V < 279 THEN HPLOT V,0 TO V,160:U = 1:X = V: GOTO 70\n65 X% = (V - SGN (V) * 279) / S:X = V - S * X%\n70 A1 = 1 - X%:A3 = L:A6 = 3:A% = 40 / S:A% = A% + (A% = 0):A7 = H + 2\n75 IF X > 0 AND O = 1 THEN FOR I = X TO 0 STEP - S:A1 = A1 - 1: HPLOT I,H - 1 TO I,H + 1:A5 = I: GOSUB 200: NEXT\n80 IF X < 279 AND O = 1 THEN O = 0:A1 = - X% - 1: FOR I = X TO 279 STEP S:A1 = A1 + 1: HPLOT I,H - 1 TO I,H + 1:A5 = I: GOSUB 200: NEXT\n85 A1 = Y% - 1:A3 = E:A6 = 6:A5 = V - 2\n90 IF Y > 0 AND U = 1 THEN FOR I = Y TO 3 STEP - S:A1 = A1 + 1: HPLOT V - 1,I TO V + 1,I:A7 = I - 3: GOSUB 200: NEXT\n95 IF Y < 160 AND U = 1 THEN A1 = Y% + 1:O = 1: FOR I = Y TO 159 STEP S:A1 = A1 - 1: HPLOT V - 1,I TO V + 1,I:A7 = I - 3: GOSUB 200: NEXT\n100 HCOLOR= C: FOR I = 1 TO 279:X = (I - V) / (S / L):O = Y\n105 Y = SIN (X)\n110 Y = - Y * (S / E) + H\n115 IF Y < 0 THEN Y = 0\n120 IF Y > 159 THEN Y = 159\n125 IF O < Y - 60 OR Y < O - 60 THEN 135\n130 HPLOT I - 1,O TO I,Y\n135 CALL 7908: NEXT\n140 VTAB 21: PRINT SPC( 40): VTAB 21: INVERSE : PRINT \" EXTRACT(Y/N) \";: GET E$: NORMAL : IF E$ < > \"Y\" THEN 165\n145 C(1) = E / S:C(5) = - C(1):D(3) = L / S:D(2) = - D(3):H = R:V = T: POKE 252,95: POKE 253,140: CALL 8101\n150 HTAB 1: PRINT \"  X:       Y:                \";: HTAB 6: PRINT V;: HTAB 24: PRINT H;: CALL 7809\n155 X = PEEK (255): IF X < 6 THEN H = H + C(X):V = V + D(X): GOTO 150\n160 CALL 7774: POKE 7769,17: POKE 7770,74\n165 VTAB 21: HTAB 1: PRINT SPC( 39): HTAB 1: INVERSE : PRINT \"   TRACE (Y/N) \";: GET A$: NORMAL\n170 IF A$ = \"Y\" THEN INPUT \"   X: \";T: VTAB 21: HTAB 26 + LEN ( STR$ (T)): INPUT \"  Y: \";R\n175 HTAB 1: VTAB 21: PRINT SPC( 40): VTAB 21: INVERSE : PRINT \"  REGULATE(Y/N) \";: GET E$: NORMAL\n180 IF E$ = \"Y\" THEN INPUT \"   X: \";L: VTAB 21: HTAB 26 + LEN ( STR$ (L)): INPUT \"  Y : \";E\n185 GOTO 7\n200 B2 = INT (A1 / A%) * A%:A$ = STR$ (A1 * A3):A4 = LEN (A$):A2 = A5 - 13 - A4 * A6: IF A4 - O > 4 OR B2 < > A1 OR A2 < 0 OR A2 > 251 - A4 * A6 OR A1 = 0 THEN RETURN\n205 B(0) = 10: POKE 77,A2: POKE 252,A7: FOR B1 = 1 TO A4:C$ = MID$ (A$,B1,1):A8 = VAL (C$): IF C$ = \".\" THEN B(B1) = 11\n210 POKE 251,A8 + B(B1):B(B1) = 0: CALL 7936: NEXT : RETURN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "function-graph-dump": {
         "items": [
@@ -1113,7 +1309,14 @@
         "items": [
           "demo-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 CLEAR &HE440\n110 SCREEN 0 , 0 , 5\n120 CLS\n130 FOR I = 0 TO 95 STEP 5\n140 CIRCLE ( 127 , 95 ) , I , 90 , 1\n150 NEXT I\n160 CALL &HE440 : REM DOWN\n170 CALL &HE500 : REM UP\n180 CALL &HE600 : REM LEFT\n190 CALL &HE700 : REM RIGHT\n200 GOTO 160",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0036": {
@@ -1134,7 +1337,14 @@
           "tool-b-1",
           "tool-c-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0 GOTO 3000\n2000 INPUT \"HEX \";A$:L=LEN(A$):N=0:FOR I=0 TO L-1:T=ASC(MID$(A$,L-I,1)):IF T=36 THEN 2003\n2001 T=T-48:IF T>9 THEN T=T-7\n2002 N=N+T*16^I:NEXT I\n2003 PRINT N:END\n2100 H$=\"0123456789ABCDEF\":BASE=16:I=1:N=INT(A)\n2101 Q=INT(N/BASE):A(I)=N-BASE*Q:I=I+1:IF Q>BASE THEN N=Q:GOTO 2101\n2102 B$=\"\":A(I)=Q:FOR J=I TO 1 STEP -1:B$=B$+MID$(H$,A(J)+1,1):NEXT:RETURN\n3000 HOME\n3001 A=0:HTAB 2:VTAB 2:PRINT \"0000000 \":HTAB 1:VTAB 2:INPUT A$:IF LEN(A$)>7 THEN 3000\n3002 IF MID$(A$,1,1)=\"1\" THEN A=A+1\n3003 IF MID$(A$,2,1)=\"1\" THEN A=A+2\n3004 IF MID$(A$,3,1)=\"1\" THEN A=A+4\n3005 IF MID$(A$,4,1)=\"1\" THEN A=A+8\n3006 IF MID$(A$,5,1)=\"1\" THEN A=A+16\n3007 IF MID$(A$,6,1)=\"1\" THEN A=A+32\n3008 IF MID$(A$,7,1)=\"1\" THEN A=A+64\n3009 HTAB 2:VTAB 3:PRINT A$:HTAB 2:VTAB 4:PRINT A\"  \";:GOSUB 2100:PRINT \" $\"B$:GOTO 3001",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "game": {
         "items": [
@@ -1161,7 +1371,14 @@
         "items": [
           "sample-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 SP$ = \"\"\n110 DIM S1$(50),AN$(50)\n120 READ P\n130 FOR I = 1 TO P\n140 READ S1$(I)\n150 NEXT I\n160 D = 1\n170 FOR I = 1 TO P\n180 N = 0\n190 FOR J = 1 TO 10\n200 Q$ = MID$ (S1$(I),J,1)\n210 IF Q$ = \"0\" THEN 240\n220 IF Q$ = \"1\" THEN N = N + 1:F = J - 1:AN$(I) = STR$ (F): GOTO 240\n230 PRINT \" DATA ERROR!!! --> DATA NO.\";I;\"-\";Q$\n240 NEXT J\n250 IF N < > 1 THEN PRINT I;\"-\";S1$(I):D = D + 1\n260 NEXT I\n270 IF D > 1 THEN END\n280 SP$ = \"\"\n290 FOR I = 1 TO 6\n300 SP$ = SP$ + AN$(I)\n310 NEXT\n320 PRINT SP$\n330 END\n1000 DATA 6\n1010 DATA 0000000001\n1020 DATA 0000000010\n1030 DATA 0000000100\n1040 DATA 0000001000\n1050 DATA 0000010000\n1060 DATA 0000100000",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "class-report": {
         "items": [
@@ -1204,7 +1421,14 @@
           "itester2-1",
           "itester3-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "50 REM   FILENAME: ITESTER, INTERPRETIVE        BASIC TEST PROGRAM FOR APPLE\n55 REM   FILE CREATED: 20-JUL-83\n60 REM     LAST REVISED: 29-JULY-            83 20:00\n65 REM   CONTEXT: APPLE BASIC TEST\n70 REM     PROGRAM FOR MICROSCANNER CMDS\n100 HIMEM: 31400\n110 DIM SK%(100),SH%(2250),MK%(48)\n120 DIM C(8)\n125 PRINT CHR$ (4) + \"BLOAD SCANCOM,A31900\"\n130 FOR I = 1 TO 8:C(I) = PEEK (31900 + I * 2) + 256 * PEEK (31901 + I * 2): NEXT I\n1000 REM **********************\n1010 REM   MENU FOR TEST PROGRAM\n1020 REM **********************\n1025 PRINT : PRINT : PRINT\n1030 PRINT \"1. CONTROL COMMAND  5. SCAN COMMAND\"\n1040 PRINT \"2. SETUP COMMAND    6. LEVEL COMMAND\"\n1050 PRINT \"3. GRID COMMAND     7. TRANSMIT COMMAND\"\n1060 PRINT \"4. SKUNK COMMAND    8. RECEIVE COMMAND\"\n1070 PRINT \"                    9. QUIT\n1080 PRINT\n1090 PRINT \"ENTER SELECTION (1..9) FROM ABOVE: \";\n1100 INPUT A%\n1110 IF A% > 9 THEN GOTO 1030\n1120 IF A% = 9 THEN END\n1130 ON A% GOSUB 10000,11000,12000,13000,14000,15000,16000,17000\n1140 GOTO 1000\n10000 REM **************************\n10010 REM   SUBR. TO TEST CONTROL CMD\n10020 REM **************************\n10030 PRINT \"TESTING CONTROL COMMAND\"\n10031 PRINT\n10040 PRINT \"1. RELEASE DOCUMENT  3. SELECT AUX PORT\"\n10050 PRINT \"2. STOP SCANNER      4. SELECT SCANNER\"\n10060 PRINT : PRINT \"ENTER SELECTION (1..4) FROM ABOVE: \";\n10070 INPUT NV%\n10080 ST$ = \" \"\n10090 CALL C(1)\n10100 PRINT \"ERROR CODE: \";ST$\n10110 PRINT \"DOAGAIN? (Y/N): \";\n10120 INPUT YN$\n10130 IF YN$ < > \"N\" THEN GOTO 10000\n10140 RETURN\n11000 REM ***************************\n11010 REM   SUBR. TO TEST SETUP COMMAND\n11020 REM ****************************\n11030 PRINT : PRINT \"TESTING SETUP COMMAND\": PRINT\n11040 PRINT \"ENTER BAUD RATE: \";: INPUT SP%\n11050 PRINT \"ENTER PARITY(O,E,N):\";: INPUT PY$\n11060 PRINT \"ENTER DATA BITS:\";: INPUT DA%\n11070 PRINT \"ENTER STOP BITS: \";: INPUT SB%\n11080 ST$ = \" \"\n11090 PY% = ASC (PY$)\n11100 CALL C(2)\n11110 PRINT \"ERROR STRING: \";ST$\n11120 PRINT : PRINT \"DO AGAIN? (Y/N): \";\n11130 INPUT YN$\n11140 IF YN$ < > \"N\" THEN GOTO 11000\n11150 RETURN\n12000 REM **************************\n12010 REM   SUBR TO TEST GRID COMMAND\n12120 REM **************************\n12130 PRINT : PRINT \"TESTING GRID COMMAND\": PRINT\n12140 PRINT \"ENTER  TYPE: \";: INPUT TP%\n12150 PRINT \"ENTER CLASS: \";: INPUT CL%\n12160 PRINT \"ENTER    SX: \";: INPUT SX%\n12170 PRINT \"ENTER    EX: \";: INPUT EX%\n12180 PRINT \"ENTER    IX: \";: INPUT IX%\n12190 PRINT \"ENTER    SY: \";: INPUT SY%\n12200 PRINT \"ENTER    EY: \";: INPUT EY%\n12210 PRINT \"ENTER    IY: \";: INPUT IY%\n12220 ST$ = \" \"\n12230 ER% = 0\n12240 CALL C(3)\n12250 PRINT \"EDIT STATUS: \";ER%\n12260 PRINT \"GRID/ERROR STRING:\";ST$\n12270 PRINT : PRINT \"DO AGAIN? (Y/N): \";\n12280 INPUT YN$\n12290 IF YN$ < > \"N\" THEN GOTO 12000\n12300 RETURN\n13000 REM ****************************\n13010 REM   SUBR TO TEST SKUNK COMMAND\n13020 REM ****************************\n13030 PRINT : PRINT \"TESTING SKUNK COMMAND\": PRINT\n13040 PRINT \"ENTER    DOC#: \";: INPUT DN%\n13050 PRINT \"ENTER   CELLS: \";: INPUT CE%\n13060 PRINT \"ENTER  TRACKS: \";: INPUT TK%\n13070 PRINT \"ENTER  NMARKS: \";: INPUT NM%\n13080 FOR K = 0 TO 50\n13090 PRINT \"INPUT MARK LOCATION, 99 TO EXIT: \";\n13100 INPUT MK%(K)\n13110 IF MK%(K) = 99 THEN GOTO 13130\n13120 NEXT K\n13130 ST$ = \" \"\n13140 CALL C(4)\n13150 PRINT \"ERROR STRING: \";ST$\n13155 PRINT \"DO AGAIN? (Y/N): \";: INPUT YN$\n13160 IF YN$ < > \"N\" THEN GOTO 13000\n13170 RETURN\n14000 REM ***************************\n14010 REM   SUBR TO TEST SCAN COMMAND\n14020 REM ***************************\n14030 PRINT : PRINT \"TESTING SCAN COMMAND\": PRINT\n14040 PRINT \"ENTER 2 FOR SCAN, 3 FOR RE-TRANSMIT: \";\n14050 INPUT RT%\n14060 ST$ = \" \"\n14070 DN% = 0\n14080 CALL C(5)\n14090 PRINT \"I.D. NUMBER OF DOCUMENT SCANNED: \";\n14100 PRINT DN%\n14110 PRINT \"ERROR STRING: \";ST$\n14120 PRINT : PRINT \"DO AGAIN? (Y/N): \";\n14130 INPUT YN$\n14140 IF YN$ < > \"N\" THEN GOTO 14000\n14150 RETURN\n15000 REM ***************************\n15010 REM   SUBR TO TEST LEVEL COMMAND\n15020 REM ***************************\n15030 PRINT : PRINT \"TESTING LEVEL COMMAND\": PRINT\n15040 PRINT \"ENTER OFFSET TO READ LEVEL(-2..+2): \";\n15050 INPUT LV%\n15060 ST$ = \" \"\n15070 CALL C(6)\n15080 PRINT \"ERROR STRING: \";ST$\n15090 PRINT \"DO AGAIN? (Y/N): \"\n15100 INPUT YN$\n15110 IF YN$ < > \"N\" THEN GOTO 15000\n15120 RETURN\n16000 REM ******************************\n16010 REM   SUBR TO TEST TRANSMIT COMMAND\n16020 REM ******************************\n16030 PRINT : PRINT \"TESTING TRANSMIT COMMAND\": PRINT\n16040 PRINT \"ENTER DESTINATION\"\n16050 PRINT \"(0=PRINTER, 1=AUX PORT, 2=LED): \";\n16060 INPUT DS%\n16070 IF DS% = 0 THEN : PRINT \"ENTER PRINTER POSITION: \";: INPUT PP%\n16080 IF DS% = 1 OR DS% > 2 THEN PP% = 0\n16090 IF DS% = 2 THEN : PRINT \"ENTER VALUE (0..15) TO BE DISPLAYED: \";: INPUT PP%\n16100 OS$ = \"ABC\"\n16110 IF DS% = 0 OR DS% = 1 THEN PRINT \"ENTER STRING TO TRANSMIT: \";: INPUT OS$\n16120 ST$ = \" \"\n16130 CALL C(7)\n16140 PRINT \"ERROR STRING: \";ST$\n16150 PRINT : PRINT \"DO AGAIN? (Y/N): \";\n16160 INPUT YN$\n16170 IF YN$ < > \"N\" THEN GOTO 16000\n16180 RETURN\n17000 REM *************************\n17010 REM   SUBR TO TEST RECV COMMAND\n17020 REM ***************************\n17030 PRINT : PRINT \"TESTING RECV COMMAND\": PRINT\n17040 PRINT \"ENTER STRING AT AUX PORT TERMINAL OR\"\n17050 PRINT \"'ESC' KEY ON APPLE TO TERMINATE\"\n17060 ST$ = \" \"\n17070 IS$ = \" \"\n17080 CALL C(8)\n17090 PRINT \"INPUT STRING: \";IS$\n17100 PRINT \"ERROR STRING: \";ST$\n17110 PRINT \"DO AGAIN? (Y/N): \";\n17120 INPUT YN$\n17130 IF YN$ < > \"N\" THEN GOTO 17000\n17140 RETURN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0038": {
@@ -1275,13 +1499,27 @@
         "items": [
           "menu-code-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 CALL 3327: RESTORE : READ A$: HTAB 10: PRINT \"[ \"A$\" ]\"\n110 FOR I = 1 TO 8: READ A$: VTAB I * 2 + 2: HTAB 7: PRINT I\". \" CHR$ (11)A$ CHR$ (1): NEXT\n120 DATA 메 뉴,텍스트 파일,이름 입력 수정,성적 입력,성적 수정,과목별 일람표,반별 일람표,성적 통계,성적 합산,원하는 번호\n130 VTAB 21: HTAB 8: READ A$: PRINT CHR$ (11)A$ CHR$ (1)\": \" ;: INPUT \"\";A$: IF A$ = \"\" THEN 100\n140 FOR I = 1 TO 8: READ A$(I): NEXT : DATA TEXT FILE,NAME 4.0,MARK INPUT 4.1,MARK EDIT 4.0,MARK PRINT,IL,TONG,HAP: PRINT CHR$ (4)\"RUN\"A$( VAL (A$))",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "init": {
         "items": [
           "init-code-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 CALL 3327:D$ = CHR$ (4): INPUT \"학년:\";G: INPUT \"학급수:\";A: INPUT \"과목수:\";B\n110 FOR I = 1 TO A:A$ = \"A\" + STR$ (G) + \"-\" + STR$ (I): PRINT \"A\"G\"-\"I\" CLASS.....\"\n120 PRINT D$\"OPEN\"A$\",L255,S6,D1\": FOR J = 1 TO B: PRINT D$\"WRITE\"A$\",R\"J: PRINT 0: FOR N = 1 TO 74: PRINT - 1: NEXT : PRINT - 2: PRINT 0: NEXT : PRINT D$\"CLOSE\"A$: NEXT\n130 PRINT D$\"RUN MENU\"",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "name": {
         "items": [
@@ -1357,7 +1595,14 @@
           "program200-1",
           "program201-1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 FOR I=51741!TO51890!:POKEI,0:NEXTI\n110 CLS:SCREEN0:WIDTH40:POKE&HFCAD,0:KEY OFF:DIMSU$(22)\n120 PRINTTAB(5)\"♣ 본 PROGRAM 사용시 유의사항 ♣\":PRINT:PRINT\" 1) 본 PROGRAM의 모든 질문에 대한 대답은 영\":PRINT\"    대문자로 하게 되어 있으므로 PROGRAM의\":PRINT\"    사용전에 CAPS-KEY를 눌러 대문자 상태\":PRINT\"    로 하시기 바랍니다 .\"\n130 PRINT\" 2) 한글 입력시는 한글 KEY를 누른후 입력  \":PRINT\"    하시고 입력후에는 다시 한글 KEY를 눌러\":PRINT\"    영문자 상태로 돌아  오십시요 .\"\n140 PRINT\" ♣ PROGRAM 사용중에 부주의 하여 CAPS-KEY\":PRINT\" 나 한글 KEY가 눌려 질수 있으니 주의하시오 ♣\":PRINT \" >>>>>>>   ♣ HIT ANY KEY ♣  <<<<<<<\":BEEP\n150 A$=INKEY$:IFA$=\"\"THEN150\n160 CLS:BEEP:PRINT\"♣ 성적 처리를 원하십니까 OR 처리된 \":PRINT\"   결과를 TAPE로 부터 LOAD해 보시겠읍니\":PRINT\"   까(성적처리--S, TAPE--T)\";:INPUTA$:IFA$<>\"S\"ANDA$<>\"T\"THENBEEP:GOTO160\n170 IFA$=\"S\"THEN 260ELSE180\n180 LOCATE0,9:INPUT\"♣ 전체 석차가 있는 TAPE 입니까(Y/N)\";A$:IF A$<>\"Y\"ANDA$<>\"N\"THENBEEP:GOTO180\n190 IFA$=\"N\"THEN230\n200 PRINT\"  ♣ 점수가 저장되 있는 TAPE를 CASSETTE에 \":PRINT:PRINT\"    넣은후 RETURN-KEY를 치십시요 .\":A$=INKEY$:IFA$<>CHR$(13)THENFORI=1TO200:NEXTI:PRINT:GOTO200\n210 BLOAD\"CAS:JS1\":BLOAD\"CAS:AS\" :CLS:LOCATE3,8:INPUT\"♣ LOAD가 바르게 되었읍니까(Y/N)\";A$:IFA$<>\"Y\"THEN200\n220 GOSUB1460:GOTO2370\n230 PRINT\"  ♣ 점수가 저장되 있는 TAPE를 CASSETTE에 \":PRINT:PRINT\"    넣은후 RETURN-KEY를 치십시요 .\":A$=INKEY$:IFA$<>CHR$(13)THENFORI=1TO300:NEXT:PRINT:GOTO230\n240 BLOAD\"CAS:JS1\":CLS: LOCATE3,8:INPUT\"♣ LOAD가 바르게 되었읍니까(Y/N)\";A$:IFA$<>\"Y\"THEN230\n250 GOSUB1460:GOTO2370\n260 GOTO1180\n270 CLS:LOCATE0,10:PRINT\"♣ 반별 석차를 계산하고 있읍니다:\"\n280 A1%=0:FORI=1TOPEEK(50005!):A5%=1:LOCATE31,10:PRINTI\n290 A3%=PEEK(51479!+I*2)*100+PEEK(51480!+I*2)\n300 FORJ=1TOPEEK(50005!)\n310 IF I=JTHEN340\n320 IF A3%<PEEK(51479!+J*2)*100+PEEK(51480!+J*2)THEN A5%=A5%+1\n330 IF A3%=PEEK(51479!+J*2)*100+PEEK(51480!+J*2)THEN GOSUB360\n340 NEXTJ:POKE51675!+I,A5%\n350 NEXTI:RETURN\n360 FORK=0TOPEEK(50006!)*PEEK(50005!)-1STEPPEEK(50005!)\n370 IF PEEK(I+50050!+K)<PEEK(50050!+K+J)THENA5%=A5%+1:RETURN\n380 IF PEEK(I+50050!+K)>PEEK(50050!+K+J)THENRETURN\n390 NEXTK:RETURN\n400 C$=STR$(C%):LOCATEA%,B%:PRINT\"  \":LOCATEA%-1,B%:PRINTC$:LOCATEA%-4,B%:PRINT\"│\":LOCATE31,B%:PRINT\"│\":IFC%=100THENLOCATEA%,B%:PRINT\"0\":RETURN\n410 RETURN\n420 AA%=0:FORI=1TOPEEK(50006!):CLS     :PRINT\"♣ 지금 입력되는 과목은 \";SU$(I);\" 입니다:\";I:GOSUB1090\n430 FORJ=1TOPEEK(50005!):C%=0:A%=0:B%=0\n440 LOCATE 2,20:PRINT\"♣ 지금 입력될 번호는\";J:LOCATE22,20:PRINT\"번:\":AA%=AA%+1:IF J=<0THEN 430\n450 A$=INKEY$:IFA$=\"\"THEN450\n460 IFA$=\"1\"ORA$=\"2\"THEN640\n470 IFA$=\"3\"ORA$=\"4\"THEN640\n480 IFA$=\"5\"ORA$=\"6\"THEN640\n490 IFA$=\"7\"ORA$=\"8\"THEN640\n500 IFA$=\"9\"ORA$=\"0\"THEN640\n510 IFA$=\"I\"ORA$=\"i\"THENA$=\"1\":GOTO640\n520 IFA$=\"O\"ORA$=\"o\"THENA$=\"2\":GOTO640\n530 IFA$=\"P\"ORA$=\"p\"THENA$=\"3\":GOTO640\n540 IFA$=\"K\"ORA$=\"k\"THENA$=\"4\":GOTO640\n550 IFA$=\"L\"ORA$=\"l\"THENA$=\"5\":GOTO640\n560 IFA$=\";\"ORA$=\"+\"THENA$=\"6\":GOTO640\n570 IFA$=\",\"ORA$=\"<\"THENA$=\"7\":GOTO640\n580 IFA$=\".\"ORA$=\">\"THENA$=\"8\":GOTO640\n590 IFA$=\"/\"ORA$=\"?\"THENA$=\"9\":GOTO640\n600 IFA$=CHR$(8)THEN800\n610 IFA$=CHR$(28)THENC%=100:GOTO870\n620 BEEP\n630 GOTO 450\n640 LOCATE 26,20:PRINTA$;\"   \"\n650 B$=INKEY$:IFB$=\"\"THEN650\n660 IFB$=\"1\"ORB$=\"2\"THEN840\n670 IFB$=\"3\"ORB$=\"4\"THEN840\n680 IFB$=\"5\"ORB$=\"6\"THEN840\n690 IFB$=\"7\"ORB$=\"8\"THEN840\n700 IFB$=\"9\"ORB$=\"0\"THEN840\n710 IFB$=\"I\"ORB$=\"i\"THENB$=\"1\":GOTO840\n720 IFB$=\"O\"ORA$=\"o\"THENB$=\"2\":GOTO840\n730 IFB$=\"P\"ORB$=\"p\"THENB$=\"3\":GOTO840\n740 IFB$=\"K\"ORB$=\"k\"THENB$=\"4\":GOTO840\n750 IFB$=\"L\"ORB$=\"l\"THENB$=\"5\":GOTO840\n760 IFB$=\";\"ORB$=\"+\"THENB$=\"6\":GOTO840\n770 IFB$=\",\"ORB$=\"<\"THENB$=\"7\":GOTO840\n780 IFB$=\".\"ORB$=\">\"THENB$=\"8\":GOTO840\n790 IFB$=\"/\"ORB$=\"?\"THENB$=\"9\":GOTO840\n800 IFB$=CHR$(8)ORA$=CHR$(8)THENAA%=AA%-2:J=J-1:LOCATE26,20:PRINT\"   \":BEEP:GOSUB900:LOCATEA%,B%:PRINT\"  \":GOTO440\n810 IFB$=CHR$(13)THENGOTO850\n820 BEEP\n830 GOTO 650\n840 LOCATE 27,20:PRINTB$\n850 IFB$=CHR$(13)THENC%=VAL(A$):GOTO860\n860 C$=A$+B$:C%=VAL(C$)\n870 POKE50050!+AA%,C%:GOSUB900:GOSUB400:IFJ=PEEK(50005!)THENGOSUB1010\n880 LOCATE26,20:PRINT\"   \"\n890 NEXTJ,I:AA%=0:XX=0:XX%=0:RETURN\n900 J$=STR$(J):A%=VAL(RIGHT$(J$,1))\n910 IFA%=0THENA%=10\n920 A%=A%*3+2\n930 IFJ>0ANDJ<11THENB%=5\n940 IFJ>10ANDJ<21THENB%=7\n950 IFJ>20ANDJ<31THENB%=9\n960 IFJ>30ANDJ<41THENB%=11\n970 IFJ>40ANDJ<51THENB%=13\n980 IFJ>50ANDJ<61THENB%=15\n990 IFJ>60THENB%=17\n1000 RETURN\n1010 BEEP:LOCATE0,20:PRINT\"                                      \":LOCATE0,21:PRINT\"                                      \"\n1020 LOCATE0,20:PRINT\" ♣ 수정할 점수가 있읍 니까(Y/N)\";:INPUTA$:IFA$<>\"Y\"ANDA$<>\"N\"THEN BEEP:GOTO1010\n1030 IF A$=\"N\"THEN RETURN\n1040 LOCATE0,20:PRINT\"                                      \":LOCATE0,21:PRINT\"                                      \"\n1050 LOCATE0,20:PRINT\"♣ 수정할 번호와 점수를 입력하시오:\";:INPUT N1%,N2%:IFN2%>100OR N2%<0THENBEEP:GOTO1010\n1060 XX=50050!-PEEK(50005!)+I*PEEK(50005!)+N1%\n1070 XX%=(PEEK(XX)-N2%)+XX%:POKE(50050!-PEEK(50005!)+I*PEEK(50005!)+N1%),N2%:E%=J:J=N1%:GOSUB900:C%=N2%:GOSUB400:J=E%\n1080 GOTO 1010\n1090 PRINT\" ┌──┬──┬──┬──┬──┬──┬──┬──┬──┬──┬──┐\":PRINT\" │  │ 1│ 2│ 3│ 4│ 5│ 6│ 7│ 8│ 9│ 0│\":PRINT\" ├──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┤\"\n1100 PRINT\" │ 0│  │  │  │  │  │  │  │  │  │  │\":PRINT\" ├──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┤\":PRINT\" │10│  │  │  │  │  │  │  │  │  │  │\"\n1110 PRINT\" ├──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┤\"\n1120 PRINT\" │20│  │  │  │  │  │  │  │  │  │  │\":PRINT\" ├──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┤\":PRINT\" │30│  │  │  │  │  │  │  │  │  │  │\"\n1130 PRINT\" ├──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┤\"\n1140 PRINT\" │40│  │  │  │  │  │  │  │  │  │  │\":PRINT\" ├──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┤\":PRINT\" │50│  │  │  │  │  │  │  │  │  │  │\"\n1150 PRINT\" ├──┼──┼──┼──┼──┼──┼──┼──┼──┼──┼──┤\"\n1160 PRINT\" │60│  │  │  │  │  │  │  │  │  │  │\":PRINT\" └──┴──┴──┴──┴──┴──┴──┴──┴──┴──┴──┘\"\n1170 RETURN\n1180 CLS:LOCATE7,3:PRINT\"♣ 백분율 성적처리 PROGRAM ♣\":LOCATE8,9:PRINT\"♣ EVERGREEN SOFT HOUSE ♣\":LOCATE8,11:PRINT\" (TEL:경기 여주 가남 41)\":LOCATE20,14:PRINT\"BY 이정각\":LOCATE13,17:PRINT\"1984. 2. 28.\":LOCATE12,20:PRINT\"♣ HIT ANY KEY ♣\":BEEP\n1190 A$=INKEY$:IF A$=\"\" THEN 1190\n1200 CLS:LOCATE5,0:PRINT\"♣ 고사 자료를 입력 하십시요 ♣\":PRINT:PRINT:PRINT:INPUT\" 1) 학년,반(예:1,1)\";A%,B%:POKE50001!,A%:POKE50002!,B%:INPUT\" 2) 재적생수 :\";A%:POKE50003!,A%:PRINT\" 3) 응시생수(0점 처리할 무단 결시생및\"\n1210 PRINT\"   일부과목 결시생은 포함):\";:INPUTA%:POKE50004!,A%\n1220 INPUT\" 4) 출석부상의 마지막 번호 (최대65번):\";A%:POKE50005!,A%:INPUT\" 5) 고사 과목수(최대22과목)\";A%:POKE50006!,A%:BEEP\n1230 LOCATE2,21:INPUT\"♣ 바르게 입력 되었읍니까(Y/N)\";A$:IFA$<>\"Y\"ANDA$<>\"N\"THENBEEP:GOTO1230\n1240 IF A$<>\"Y\"THEN1180\n1250 CLS:LOCATE0,8 :PRINT\"♣ 결시생의 번호와 일부과목 결시생의 번호를\":PRINT:PRINT\"  입력 할때는 0점 처리할 무단 결시생은 제\":PRINT:PRINT\"  외하고 인정 결시생만을 입력하시오 .\":LOCATE12,20:PRINT\"♣ HIT ANY KEY ♣\":BEEP\n1260 A$=INKEY$:IFA$=\"\"THEN1260\n1270 POKE50007!,PEEK(50003!)-PEEK(50004!):IFPEEK(50007!)=0THEN1300\n1280 CLS:FORI=1TO PEEK(50007!):LOCATE 2,10:INPUT \"♣ 결시생의 번호는  \";A%:POKE50007!+I,A%:LOCATE19,10:PRINT\"    \":LOCATE 2,5:PRINT\"♣ 입력 번호는 :\";:LOCATE 18+I*3,5:PRINTA%:NEXT\n1290 LOCATE2,20:INPUT\"♣ 바르게 입력 되었읍니까?(Y/N)\";A$:IFA$<>\"Y\"THEN1280\n1300 POKE 50013!,PEEK(50005!)-PEEK(50003!):IFPEEK(50013!)=0THEN1320\n1310 CLS:FORI=1TOPEEK(50013!):LOCATE2,10:INPUT\"♣ 공석 번호는 :\";A%:POKE50013!+I,A%:LOCATE15,10:PRINT\"     \":LOCATE2,5:PRINT\"♣ 입력 번호는 :\";:LOCATE18+I*3,5:PRINTA%:NEXT:LOCATE2,20:INPUT\"♣ 바르게 입력 되었읍니까(Y/N)\";A$:IFA$<>\"Y\"THEN1310\n1320 CLS:LOCATE 0,10:INPUT\"♣ 일부과목 결시생은 몇명입니까(없으면0)\";A%:POKE50019!,A%:IFPEEK(50019!)=0THEN1420\n1330 CLS:FOR I=1 TO PEEK(50019!):LOCATE 2,10:INPUT\"♣ 일부과목 결시생의 번호는 :\";A%:POKE50019!+I,A%:LOCATE26,10:PRINT\"     \":LOCATE 2,5:PRINT\"♣ 입력 번호는 \";:LOCATE 18+I*3,5:PRINTA%:NEXT\n1340 LOCATE2,20:INPUT\"♣ 바르게 입력 되었읍니까(Y/N)\";A$:IFA$<>\"Y\"THEN1330\n1350 CLS:FORI=1TOPEEK(50019!):LOCATE 1,10:PRINT\"♣ 일부과목 결시생의 과목수는:\";:INPUTA%:POKE 50024!+I,A%:LOCATE26,10:PRINT\"     \":LOCATE2,5:PRINT\"♣ 입력 번호는?\";:LOCATE18+I*3,5:PRINTA%:NEXT\n1360 LOCATE2,20:INPUT \"♣ 바르게 입력 되었읍니까?(Y/N)\";A$:IFA$<>\"Y\"THEN1350\n1370 B=0:  FORI=1TO PEEK(50019!):   C=1:CLS:LOCATE 0,1:PRINTPEEK(50019!+I); \"번\";\"(\";PEEK(50024!+I);\")\":D=0\n1380 FORJ=1TOPEEK(I+50024!):B=B+1:D=J:IFD>7THEND=J-7\n1390 LOCATE1,10:PRINT\"♣ 일부과목 결시생의 과목 번호는 \";:INPUTA%:         LOCATE28,10:PRINT\"      \": LOCATE13+D*3,1:PRINTA%:POKEB+50029!,A%:NEXTJ,I\n1400 LOCATE2,20:INPUT\"♣ 바르게 입력 되었읍니까?(Y/N)\";A$:IF A$<>\"Y\" THEN 1370\n1410 BEEP\n1420 CLS:LOCATE0,10:PRINT\"♣지금까지의 입력이 잘 되었읍니까(Y/N)\";:BEEP:INPUT A$\n1430 IF A$<>\"Y\"ANDA$<>\"N\"THEN 1420\n1440 IF A$<>\"Y\"THEN 1180\n1450 GOSUB1460:GOTO1520\n1460 CLS:A%=0:B%=4:PRINT\"♣ 과목명을 입력하십시요 : 한글로 2글자:\":FORI=1 TO PEEK(50006!):LOCATEA%,B%:PRINTI;:INPUTA$:SU$(I)=A$:A%=A%+13:IFA%>30THENA%=0:B%=B%+2\n1470 NEXT I\n1480 BEEP\n1490 LOCATE2,21:INPUT\"♣ 바르게 입력 되었읍니까(Y/N)\";A$:IFA$<>\"Y\"ANDA$<>\"N\"THENBEEP:GOTO1490\n1500 IF A$=\"N\"THEN1460\n1510 RETURN\n1520 CLS:PRINT:PRINT\"  >>>>>>>   ♣ 점수 입력 방법 ♣  <<<<<<<\"\n1530 PRINT:PRINT:PRINT\"1) 점수는 과목별로 기입 하십시요.\"\n1540 PRINT\"2) 결시생및 공석번호는 0 을 입력하십시요.\"\n1550 PRINT\"3) 과목은 순서별로 입력 하십시요.\"\n1560 PRINT\"4) 9이하의 점수는 점수를 입력한후 RETURN \"\n1570 PRINT\"   KEY를 치십시요.\n1580 PRINT\"5) 100점은 ->KEY 나 CTRL-\\를 치십시요.\"\n1590 PRINT\"6) 바로 전번호가 잘못 입력 되었을때는 BS\"\n1600 PRINT\"   KEY를 누른후 다시 입력 하십시요.\"\n1610 PRINT: PRINT \" >>>>>>>   ♣ HIT ANY KEY ♣  <<<<<<<\"\n1620 A$=INKEY$:IF A$=\"\"THEN 1620\n1630 CLS:PRINT\"7) 점수가 과목별로 마지막 번호 까지 입력\"\n1640 PRINT\"   되면 점수를 수정할수가 있읍니다.\"\n1650 PRINT\"8) 점수 입력 KEY는 1,2,3,4,5,6,7,8,9,0\"\n1660 PRINT\"   으로 하거나 I-1,O-2,P-3,K-4,L-5,;-6,\"\n1670 PRINT\"   ,-7,.-8,/-9로 숫자 KEY 대신 사용\"\n1680 PRINT\"   하면 편리 합니다.\"\n1690 PRINT\" ♣ 단 100점은 반듯이 -> KEY나 CTRL-\\\"\n1700 PRINT\"   KEY로 입력 해야합니다.\"\n1710 BEEP\n1720 PRINT:PRINT:PRINT\"♣ 아무 KEY나 치면 입력이 시작됩니다.\"\n1730 A$=INKEY$:IFA$=\"\"THEN1730\n1740 GOSUB420:A3%=0\n1750 TA=0:KK%=0:FORI=1TOPEEK(50006!):CLS:LOCATE5,0:PRINT\"♣ 점수를 확인 하십시요 :\";I;SU$(I):A3%=A3%+1:XX%=0:XX=0\n1760 GOSUB1090:A1%=0:A2%=0:U%=0:V%=0:Z1%=0:Z2%=0\n1770 FOR J=1TOPEEK(50005!):KK%=KK%+1:C%=PEEK(50050!+KK%):A1%=A1%+C%:GOSUB900:GOSUB400:NEXTJ:GOSUB1010\n1780 A1%=A1%-XX%:TA=TA+A1%:XX%=0:XX=0\n1790 A1$=STR$(A1%):Z1%=INT(A1%/100):Z2%=A1%-Z1%*100:POKE51889!+I*2,Z1%:POKE51890!+I*2,Z2%:IF PEEK(50019!)<>0THEN GOSUB1880\n1800 A2%=INT(A1%/((PEEK(50004!)-V%))*10+.5):A1$=STR$(A2%):Z1%=INT(A2%/100):Z2%=A2%-Z1%*100:POKE51933!+I*2,Z1%:POKE51934!+I*2,Z2%\n1810 LOCATE35,4:PRINT\"총 점\":LOCATE35,7:PRINTSTR$(A1%):LOCATE35,10:PRINT\"평 균\":LOCATE35,13:PRINTSTR$(A2%/10):LOCATE35,16:PRINT\"응 시\":LOCATE36,18:PRINTPEEK(50004!)-V%:XX%=0\n1820 LOCATE0,20:INPUT\"♣ 수정할 점수가더있읍 니까 (Y/N):\";A$:IFA$<>\"Y\"ANDA$<>\"N\"THEN1820\n1830 IFA$=\"Y\"THENGOSUB1040:GOTO1780\n1840 NEXTI\n1850 POKE52091!,INT(TA/1000):POKE52092!,INT((TA-PEEK(52091!)*1000)/100):POKE52093!,INT(TA-PEEK(52091!)*1000-PEEK(52092!)*100)\n1860 CLS:LOCATE0,10:INPUT\"♣ 점수 확인을 더 하시겠읍니까(Y/N)\";A$:IF A$<>\"N\"THENKK%=0:GOTO 1750\n1870 GOTO 1920\n1880 U%=0:V%=0:FORK=1TOPEEK(50019!):FORL=1TOPEEK(50024!+K):U%=U%+1:IFI=PEEK(50029!+U%)THENV%=V%+1\n1890 NEXTL:NEXTK:RETURN\n1900 U%=0:FORK=1TOPEEK(50019!):IFI=PEEK(50019!+K)THENU%=PEEK(50024!+K)\n1910 NEXTK :RETURN\n1920 CLS:LOCATE3,10:PRINT\"♣ 점수 입력이 완전히 끝났읍니다.♣\":LOCATE0,17:PRINT\"♣ 아무 KEY 나 누르면 계산이 시작됩니다.♣\":BEEP\n1930 A$=INKEY$:IFA$=\"\"THEN1930\n1940 CLS:LOCATE0,10:PRINT\"♣ 개인별 총점,평균을 계산하고 있읍니다:\":A3%=0\n1950 FORI=1TOPEEK(50005!):U%=0:A%=0:B%=0:LOCATE36,10:PRINTI:FORJ=ITOPEEK(50005!)*PEEK(50006!)STEPPEEK(50005!):A%=A%+PEEK(50050!+J):NEXTJ\n1960 IF PEEK(50019!)<>0THENGOSUB1900\n1970 B%=INT(A%/(PEEK(50006!)-U%)+.5):A1$=STR$(A%):Z1%=INT(A%/100):Z2%=A%-Z1%*100:POKE51479!+I*2,Z1%:POKE51480!+I*2,Z2%:POKE51610!+I,B%\n1980 NEXTI\n1990 BEEP\n2000 CLS:LOCATE0,10:PRINT\"♣ 과목별로 극간 계산을 하고 있읍니다:\"\n2010 G%=0: FORI=1TOPEEK(50006!):LOCATE34,10:PRINTI:A%=0:B%=0:C%=0:D%=0:E%=0:V%=0:U%=0\n2020 FORJ=50051!+G% TO 50050!+G%+PEEK(50005!)\n2030 IFPEEK(J)>89THENA%=A%+1\n2040 IFPEEK(J)>79ANDPEEK(J)<90THENB%=B%+1\n2050 IFPEEK(J)>69ANDPEEK(J)<80THENC%=C%+1\n2060 IFPEEK(J)>59ANDPEEK(J)<70THEND%=D%+1\n2070 IFPEEK(J)<60THENE%=E%+1\n2080 NEXTJ:G%=G%+PEEK(50005!)\n2090 POKE51976!+I*5,A%:POKE51977!+I*5,B%:POKE51978!+I*5,C%:POKE51979!+I*5,D%:IFPEEK(50019!)<>0THENGOSUB1880\n2100 POKE51980!+I*5,E%-V%-PEEK(50007!)-PEEK(50013!)\n2110 NEXTI\n2120 BEEP\n2130 CLS:LOCATE0,9:INPUT \"♣특별히 극간계산할 과목이 있읍니까(Y/N)\";A$:IFA$<>\"Y\"ANDA$<>\"N\"THEN2130\n2140 N%=0:N1%=0:N2%=0:N3%=0:N4%=0:N5%=0\n2150 IF A$=\"N\"THEN2290\n2160 CLS:INPUT\"♣ 과목 번호를 입력 하십시요:\";N%:A%=0:B%=0:C%=0:D%=0:E%=0:PRINT:PRINT:PRINT:INPUT\" 1) 수는 몇점 이상 입니까\";N1%:INPUT\" 2) 우는 몇점부터, 몇점까지\";N2%,N3%\n2170 INPUT\" 3) 미는 몇점부터   몇점까지\";N4%,N5%:INPUT\" 4) 양은 몇점부터, 몇점까지\";N6%,N7%:INPUT\" 5) 가는 몇점이하 입니까\";N8%\n2180 LOCATE0,18:INPUT\"♣ 바르게 입력 되었읍니까(Y/N)\";A$:IF A$=\"N\" THEN 2160\n2190 FORI=50051!-PEEK(50005!)+N%*PEEK(50005!)TO50050!+N%*PEEK(50005!):IFPEEK(I)>=N1%THENA%=A%+1\n2200 IFPEEK(I)>=N2%ANDPEEK(I)<=N3%THENB%=B%+1\n2210 IFPEEK(I)>=N4%ANDPEEK(I)<=N5%THENC%=C%+1\n2220 IFPEEK(I)>=N6%ANDPEEK(I)<=N7%THEND%=D%+1\n2230 IFPEEK(I)<=N8%THENE%=E%+1\n2240 NEXTI:POKEN%*5+51976!,A%:POKEN%*5+51977!,B%:POKEN%*5+51978!,C%:POKEN%*5+51979!,D%\n2250 IFPEEK(50019!)<>0THENV%=0:GOSUB1900\n2260 POKE51980!+N%*5,E%-V%-PEEK(50007!)-PEEK(50013!)\n2270 BEEP\n2280 CLS:LOCATE0,5:INPUT\"♣극간 계산을 다시할 과목이 있읍니까(Y/N)\";A$:IF A$=\"Y\"THEN2160\n2290 GOSUB 270\n2300 A%=INT(TA/1000):B%=INT((TA-(A%*1000))/10):C%=TA-A%*1000-B%*10:POKE52091!,A%:POKE52092!,B%:POKE52093!,C%\n2310 CLS\n2320 PRINT\"     ♣ 모든 계산이 끝났읍니다. CASSETTE\"\n2330 PRINT\"     RECODER를 녹음상태로 하고 RETURN KEY\":   PRINT \"     를 치면 점수가 TAPE에 저장됩니다.\":PRINT:PRINT:PRINT:FORLL=1TO250:NEXTLL\n2340 A$=INKEY$:IF A$<>CHR$(13) THEN 2320\n2350 BSAVE\"CAS:JS1\",&HC351,&HCB83\n2360 CLS:LOCATE10,6:PRINT \"♣ 수고 하셨읍니다 ♣\":FORI=1TO500:NEXT:LOCATE1,14:INPUT\"♣ 점수 저장을 더 하시겠읍니까(Y/N)\";A$:IFA$=\"Y\"THENCLS:GOTO 2330\n2370 CLS:LOCATE0,8 :PRINT\"♣ 계산된 성적 결과를 개인별로 보시겠\"\n2380 LOCATE0,11:PRINT\"읍니까? 전체를 보시겠읍니까(L/A)E-END:\";:INPUT A$\n2390 IF A$=\"L\"THEN 2430\n2400 IF A$=\"A\"THEN 2540\n2410 IF A$=\"E\"THEN 2890\n2420 GOTO 2360\n2430 CLS:LOCATE0,8:INPUT\"♣ 몇번 학생을 보시겠읍니까(0-END)\";NO%\n2440 IF NO%=0 THEN2370\n2450 CLS:LOCATE0,0:PRINT\"♣ 지금 표시되는 학생은\";NO%;\"번 입니다.\":PRINT\n2460 L=0: FORI=1TOPEEK(50006!)*PEEK(50005!)STEP PEEK(50005!):L=L+1\n2470 PRINTSU$(L);\" :\";PEEK(50049!+I+NO%);:IFL=4ORL=8THENPRINT\n2480 IFL=12ORL=16THENPRINT\n2490 IFL=20THENPRINT\n2500 NEXT\n2510 PRINT:PRINT:PRINT\"♣ 총 점 :\";PEEK(51479!+NO%*2)*100+PEEK(51480!+NO%*2);\" :\";\"평균:\";PEEK(51610!+NO%);\":\";\"석차:\";PEEK(51675!+NO%):PRINT \"♣ 전체석차 :\";PEEK(51739!+NO%*2)*100+PEEK(51740!+NO%*2)\n2520 A$=INKEY$:IF A$=\"\"THEN 2520\n2530 GOTO 2430\n2540 CLS:PRINT\"♣ RETURN KEY를 누르면 다음이 출력됩니다.\":PRINT \"번 호 : 총 점 : 평 균 : 석차 : 전체석차\":L=0\n2550 LOCATE5,5:PRINT\" \":FORI=1TOPEEK(50005!):L=I\n2560 I$=STR$(I):CH$=STR$(PEEK(51479!+I*2)*100+PEEK(51480!+I*2)):P$=STR$(PEEK(51610!+I)):S$=STR$(PEEK(I+51675!)):JS$=STR$(PEEK(51739!+I*2)*100+PEEK(51740!+I*2))\n2570 IF VAL(I$)<10THENI$=\" \"+I$\n2580 IF VAL(CH$)<1000THENCH$=\" \"+CH$\n2590 IF VAL(S$)<10THENS$=\" \"+S$\n2600 IF VAL(JS$)<10THENJS$=\"  \"+JS$\n2610 IF VAL(JS$)<100ANDVAL(JS$)>9THENJS$=\" \"+JS$\n2620 PRINTI$;\" : \";CH$;\" : \";P$;\"  : \";S$;\" : \";JS$\n2630 IFL=15ORL=30THENLOCATE5,5:PRINT:A$=INKEY$:IFA$<>CHR$(13)THEN2630\n2640 IF L=45 OR L=60 THENLOCATE5,5:PRINT:A$=INKEY$:IFA$<>CHR$(13)THEN2630\n2650 IF L=PEEK(50005!)THENLOCATE5,5:PRINT:A$=INKEY$:IFA$<>CHR$(13)THEN 2650\n2660 IFL=15ORL=30THEN FORZ=1TO16:LOCATE0,4+Z:PRINT\"                                      \";:NEXT:LOCATE5,5:PRINT\n2670 IFL=PEEK(50005!)THEN FORZ=1TO16:LOCATE0,4+Z:PRINT\"                                      \";:NEXT:LOCATE5,5:PRINT\n2680 IFL=45ORL=60 THENFORZ=1TO16:LOCATE0,4+Z:PRINT\"                                      \";:NEXT:LOCATE5,5:PRINT\n2690 NEXT I\n2700 CLS:PRINT\"과 목:총 점:평 균 :수: 우:미:양:가:응시생\":PRINT\n2710 FORI=1TOPEEK(50006!):CH$=STR$(PEEK(51889!+I*2)*100+PEEK(51890!+I*2)):P$=STR$((PEEK(51933!+I*2)*100+PEEK(51934!+I*2))/10):S$=STR$(PEEK(51976!+I*5)):W$=STR$(PEEK(51977!+I*5))\n2720 M$=STR$(PEEK(51978!+I*5)):Y$=STR$(PEEK(51979!+I*5)):G$=STR$(PEEK(51980!+I*5))\n2730 V%=0:U%=0\n2740 IF PEEK(50019!)<>0THENGOSUB1880\n2750 IF VAL(P$)-INT(VAL(P$))=0THENP$=P$+\".0\"\n2760 IFVAL(S$)<10THENS$=\" \"+S$\n2770 IF VAL(W$)<10THENW$=\" \"+W$\n2780 IF VAL(M$)<10THENM$=\" \"+M$\n2790 IF VAL(Y$)<10THENY$=\" \"+Y$\n2800 IF VAL(G$)<10THENG$=\" \"+G$\n2810 PRINTSU$(I);TAB(4)CH$;P$;S$;W$;M$;Y$;G$;\": \";PEEK(50004!)-V%\n2820 IF I=8ORPEEK(50006!)=I THENA$=INKEY$:IFA$=\"\"THEN2820\n2830 IF I=8ORPEEK(50006!)=I THENFORQ=3TO21:LOCATE0,Q:PRINT\"                                      \";:NEXTQ:LOCATE0,2:PRINT\n2840 IF I=16 THENA$=INKEY$:IFA$=\"\"THEN2840\n2850 IF I=16 THENFORQ=3TO21:LOCATE0,Q:PRINT\"                                      \";:NEXTQ:LOCATE0,2:PRINT\n2860 S$=\"\":W$=\"\":M$=\"\":Y$=\"\":G$=\"\"\n2870 NEXTI\n2880 GOTO 2370\n2890 CLS:LOCATE12,6:PRINT\"♣ 감사 합니다 ♣\":LOCATE5,9:PRINT\"♣ EVERGREEN SOFT BY 이정각 ♣\"\n2900 LOCATE9,12:PRINT \"전체도합:\";PEEK(52091!)*1000+PEEK(52092!)*10+PEEK(52093!):LOCATE9,15:PRINT \"전체평균:\";(PEEK(52091!)*1000+PEEK(52092!)*10+PEEK(52093!))/ PEEK(50004!)/PEEK(50006!)\n2910 PRINT:PRINT:PRINT\"♣ 점수를 다시 보겠읍 니까 OR END ♣(A/E)\";:INPUTA$\n2920 IFA$=\"E\"THENEND\n2930 GOTO 2370",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0044": {

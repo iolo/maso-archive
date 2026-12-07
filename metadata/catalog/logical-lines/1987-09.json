@@ -313,7 +313,14 @@
         "items": [
           "basic"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 REM    Hash collision is avoided by list operation.\n110 REM    Variables NA$ and AD$ stand for item name and item address.\n120 REM    All items have only one bucket.\n130 REM    If HF$ is \"f\", it states that the bucket is already occupied.\n140 DIM NA$(20), AD(20), HH$(20), HA(20), HF$(20), HI(20)\n150 REM\n160 PRINT \"Enter item number\"\n170 INPUT M\n180 PRINT \"Enter item name and address\"\n190 REM\n200 FOR I=1 TO M\n210    INPUT NA$(I), AD(I)\n220 NEXT I\n230 REM\n240 FOR I=1 TO M\n250    HF$(I)=\" \"\n260    HI(I)=-1\n270    HA(I)=AD(I)\n280 NEXT I\n290 REM\n300 FOR I=1 TO M\n310 IF HF$(HA(I))<>\" \" THEN 360\n320    HH$(I)=NA$(HA(I))\n330    HF$(HA(I))=\"f\"\n340    HA(I)=AD(I)\n350    GOTO 450\n360 Z=HA(I)\n370 Z=(Z+1) MOD M\n380 IF Z=0 THEN Z=M\n390    IF HF$(Z)<>\" \" THEN 370\n400       IF HI(Z)>0 THEN 370\n410       HH$(I)=NA$(HA(I))\n420       HF$(Z)=\"f\"\n430       HI(Z)=Z\n440       HA(I)=Z\n450 NEXT I\n460 REM\n470 FOR I=1 TO M\n480    PRINT HH$(I), HA(I)\n490 NEXT I\n500 END",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0011": {
@@ -321,19 +328,40 @@
         "items": [
           "insert"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "15 FOR A=768 TO 775 : READ B: POKE A,B : NEXT : POKE 232,0 : POKE 233,3 : SCALE=1 : ROT=0 : HCOLOR=3 : DATA 1,0,4,0,53,55,37,0\n1100 FOR X=0 TO 278 STEP 2\n1110 XDRAW 1 AT X,J : CG=6-PEEK(234)\n1500 NEXT X",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "change": {
         "items": [
           "change"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1050 POKE -16304,0 : POKE -16302,0 : POKE -16300,0 : POKE -16297,0 : POKE 230,32\n1410 IF K=155 THEN K=177 : TEXT : VTAB 22 : HTAB 1 : CALL -868 : GOTO 400\n1560 K=180 : TEXT : GOTO 400",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "extra": {
         "items": [
           "extra"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1095 p=0\n1420 p=p+1 : IF p=132 THEN 1520",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0012": {
@@ -373,19 +401,40 @@
         "items": [
           "bas5"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 BLOAD\"BIOSDOS.BIN\":BLOAD\"BIOS.DTA\"\n20 OPEN\"BIOSDOS.COM\"FOR OUTPUT AS#1\n30 FOR I=&HB000 TO &HC678\n40 PRINT#1,CHR$(PEEK(I));\n50 NEXT:CLOSE",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "bas6": {
         "items": [
           "bas6"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 OPEN\"EDIT.COM\"AS#1 LEN=1\n20 FIELD#1,1 AS B$\n30 I=&HD0:GOSUB 60\n40 I=&H823:GOSUB 60\n50 CLOSE:END\n60 READ A$:IF A$=\"*\" THEN RETURN\n70 A$=CHR$(VAL(\"&h\"+A$))\n80 LSET B$=A$:PUT#1,I+1:I=I+1\n90 GOTO 60\n100 DATA 4F,52,20,42,59,20,53,4F,4E,59,20,31,39,38,35,20,2C,20,44,45,42,55,47,47,49,4E,47,20,42,59,20,43,48,41,2E,4A,2E,43,20,D,A,24,36,24,31,E0,F6,CD,*\n110 DATA 1,67,3C,32,DD,F3,3A,97,1,6F,3C,32,DC,F3,0,CD,7E,9,22,9B,1,E5,DD,21,4A,0,CD,7,15,32,99,1,E1\n120 DATA C9,2A,9B,1,3A,99,1,DD,21,4D,0,CD,7,15,C9,3A,98,1,67,3C,32,DD,F3,3A,97,1,6F,3C,32,DC,F3,0,E5,3E,0,CD,1E,9,E1,CD,7E,9,22,9B,1,E5,DD,21,4A,0,CD,7,15,32,99,1,E1,C9,4C,45,*",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "bas7": {
         "items": [
           "bas7"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 CLS\n20 PRINT \"*** BIOS-Dictionary installation ***\"\n30 PRINT:PRINT \"   DOS or BASIC mode (D/B)? \";\n40 I$=INPUT$(1):PRINT I$\n50 IF I$=\"D\" THEN F$=\"BIOSDOS.COM\":AD=&H36C-&H100:GOTO 100\n60 IF I$=\"B\" THEN F$=\"BIOSBAS.BIN\":AD=&HB25C-&HB000+7:GOTO 100\n70 RUN\n100 PRINT\n110 PRINT \"CR automatically ? (Default-Yes) (Y/N)\";:CF$=INPUT$(1):PRINT CF$:PRINT\n120 PRINT \"Enter user's string\":PRINT \"  (Default-[TAB]EQU[TAB])\"\n130 I$=INPUT$(1)\n135 IF I$=CHR$(13) THEN 160\n136 ST$=ST$+I$\n140 IF I$<\" \" THEN I$=\"^\"+CHR$(ASC(I$)+64)\n150 PRINT I$;:GOTO 130\n160 IF ST$=\"\" THEN ST$=CHR$(9)+\"EQU\"+CHR$(9)\n170 ST$=LEFT$(ST$+STRING$(10,CHR$(0)),10)+CHR$(0)\n180 OPEN F$ AS#1 LEN=1\n190 FIELD#1,1 AS D$\n200 IF CF$=\"N\" THEN LSET D$=CHR$(0) ELSE LSET D$=CHR$(&HFF)\n210 PUT#1,AD+1\n220 FOR I=1 TO 11:LSET D$=MID$(ST$,I,1):PUT#1:NEXT\n230 CLOSE",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "src8a": {
         "items": [
@@ -413,13 +462,27 @@
         "items": [
           "bas10"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 ST$=\"B000\":EN$=\"B267\":RN$=\"B000\" 'Start End Run\n20 OPEN\"BIOSBAS.HED\"AS#1 LEN=1\n30 FIELD#1,1 AS D$\n40 LSET D$=CHR$(&HFE):PUT#1\n50 P$=ST$:GOSUB 100\n60 P$=EN$:GOSUB 100\n70 P$=RN$:GOSUB 100\n80 CLOSE\n90 END\n100 LSET D$=CHR$(VAL(\"&h\"+RIGHT$(P$,2))):PUT#1\n110 LSET D$=CHR$(VAL(\"&h\"+LEFT$(P$,2))):PUT#1\n120 RETURN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "bas11": {
         "items": [
           "bas11"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 OPEN\"BIOSDOS.COM\"AS#1 LEN=1\n20 FIELD#1,1 AS D$\n30 FOR I=&HB000 TO &HB000+LOF(1)-1\n40 GET#1:POKE I,ASC(D$)\n50 NEXT\n60 CLOSE",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0014": {
@@ -463,7 +526,14 @@
         "items": [
           "dostest"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 PRINT \"TEST\";\n20 POKE 43602,1: POKE 43613,0\n30 PRINT \"OPEN TEST\"\n40 PRINT \"OK !\"",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "listing1": {
         "items": [
@@ -505,7 +575,14 @@
         "items": [
           "listing"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 DIM P(7,8),CRD1(16),CRD2(16)\n2151 PRINT \"<3> SET UP VD.COM AND VD2.COM\"\n2731 FOR I=0 TO 252:I%(I)=PEEK(&HFA18+I):NEXT\n2741 OPEN \"R\",#1,\"VDISK.COM\",1\n2851 GOTO 3371\n2901 CLOSE:RESET:OPEN \"R\",#1,\"VD.COM\",1\n2932 LSET A$=CHR$(&HFA)\n2961 LSET A$=CHR$(PEEK(&HFA18+FB-256))\n3021 LSET A$=CHR$(PEEK(&HF000+FB))\n3071 OPEN \"R\",#1,\"VD2.COM\",1\n3082 LSET A$=CHR$(&HFA)\n3111 LSET A$=CHR$(PEEK(&HFA18+FB-256))\n3281 POKE &HFA1C,&HF : POKE &HFA1D,&HF2\n3291 POKE &HFA1F,&H9 : POKE &HFA20,&HF2\n3301 POKE &HFA22,&H6 : POKE &HFA23,&HF2\n3311 POKE &HFA19,&HC : POKE &HFA1A,&HF2\n3321 POKE &HFA28,&H0 : POKE &HFA29,&HF2\n3331 POKE &HFA2B,&H3 : POKE &HFA2C,&HF2\n3341 POKE &HFA6D,&H33 : POKE &HFA6E,&HF2\n3346 POKE &HFA71,&H60:POKE &HFA72,&HF0\n3491 FOR I=0 TO 252:POKE &HFA18+I,I%(I):NEXT",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0018": {
@@ -543,7 +620,14 @@
         "items": [
           "l6"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 DEFINTC-Z:DEFFNA=PEEK(&HE809)+PEEK(&HE80A)*256:IFPEEK(&HE100)=33THEN30\n20 POKE&HFCAD,1:POKE&HFDA4,&HC9:POKE&HFDDB,&HC9:POKE&HFDE0,&HC9:POKE&HFDE5,&HC9:CLEAR50,&H86FF:BLOAD\"MX80.BIN\",R:BLOAD\"USERTAB.BIN\",R:POKE&HE173,1\n30 PRINT:A$=\"\":INPUT\"Save/Load/Files(S/L/F)\";A$:PRINT:IFA$=\"\"THENENDELSEIFA$=\"F\"THENFILES\"*.MX\":PRINT:PRINT:PRINTDSKF(0)*1024;\"Bytes Free\":GOTO30ELSELINEINPUT\"File Name:\";F$:F$=F$+\".MX\"\n40 IFA$=\"S\"THENPOKE&H87FE,PEEK(&HE809):POKE&H87FF,PEEK(&HE80A):BSAVEF$,&H87FE,PEEK(&HE809)+PEEK(&HE80A)*256:POKE&HE809,PEEK(&H87FE):POKE&HE80A,PEEK(&H87FF):POKE&HE807,0:POKE&HE808,&H88\n50 IFA$=\"L\"THENBLOADF$:POKE&HE809,PEEK(&H87FE):POKE&HE80A,PEEK(&H87FF)",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0022": {
@@ -812,7 +896,14 @@
         "items": [
           "list1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1 REM    CONVERSION TO APPLESOFT BASIC\n2 REM        X/Y    ->   INT(X/Y)\n3 REM        X MOD Y -> X - INT(X/Y)*Y\n4 LIST\n10 START=1787:DEVICE=-16208:SCREEN=-13312\n20 READVIDEX=100:WRITEVIDEX=200\n30 FOR Y=0 TO 11\n40 FOR X=0 TO 79\n50 GOSUB READVIDEX\n60 GOSUB WRITEVIDEX\n70 NEXT X,Y\n80 END\n90 REM\n100 ADDRESS=(X+Y*80+ PEEK (START)*16) MOD 2048\n110 PAGE=ADDRESS/512\n120 SELECT= PEEK (DEVICE+PAGE*4)\n130 BYTE= PEEK (SCREEN+ADDRESS MOD 512)\n140 RETURN\n200 ADDRESS=(X+(23-Y)*80+ PEEK (START)*16) MOD 2048\n210 PAGE=ADDRESS/512\n220 SELECT= PEEK (DEVICE+PAGE*4)\n230 POKE SCREEN+ADDRESS MOD 512,BYTE\n240 RETURN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "list2a": {
         "items": [
@@ -824,7 +915,14 @@
         "items": [
           "list2b"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 PRINT CHR$ (4)\"BLOAD VIDEX AND PRINTER,A$300\"\n20 PR# 1: CALL 768: END",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "list3": {
         "items": [
@@ -881,7 +979,14 @@
         "items": [
           "list1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 REM ************************\n11 REM *                      *\n12 REM *    BIT IMAGE MODE    *\n13 REM *     DENSITY TEST     *\n14 REM *                      *\n15 REM ************************\n20 GOSUB 1000\n30 FOR M = 1 TO 4\n40 IF M = 1 THEN M$ = \"K\":A$ = \"STANDARD DENSITY\": GOSUB 300\n50 IF M = 2 THEN M$ = \"L\":A$ = \"DOUBLE DENSITY\": GOSUB 300\n60 IF M = 3 THEN M$ = \"Y\":A$ = \"DOUBLE DENSITY & SPEED\": GOSUB 300\n70 IF M = 4 THEN M$ = \"Z\":A$ = \"QUADRUPLE DENSITY\": GOSUB 300\n80 FOR I = 1 TO 20\n90 A$ = CHR$ (1) + CHR$ (1) + CHR$ (3) + CHR$ (3) + CHR$ (7) + CHR$ (7) + CHR$ (15) + CHR$ (15) + CHR$ (31) + CHR$ (31) + CHR$ (63) + CHR$ (63) + CHR$ (127) + CHR$ (127) + CHR$ (255) + CHR$ (255)\n100 GOSUB 200\n110 NEXT I\n120 A$ = CHR$ (10): GOSUB 200\n130 NEXT M\n140 END\n200 REM PRINT DATA USING PRINTER\n210 L = LEN (A$)\n220 FOR J = 1 TO L:DA = ASC (MID$ (A$,J,1)): POKE 0,DA: CALL 768: NEXT J\n230 RETURN\n300 REM SET PRINTER\n310 A$ = A$ + CHR$ (10): GOSUB 200\n320 A$ = CHR$ (27) + M$ + CHR$ (64) + CHR$ (1)\n330 GOSUB 200\n340 RETURN\n1000 REM DATA TRANSFER SUBROUTINE\n1010 RESTORE\n1020 FOR I = 0 TO 10: READ A: POKE 768 + I,A: NEXT\n1030 DATA 165,0,44,193,193,48,251,141,144,192,96\n1040 RETURN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "list2": {
         "items": [
@@ -927,7 +1032,14 @@
         "items": [
           "list5"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 REM ************************\n11 REM *                      *\n12 REM *    BIT IMAGE MODE    *\n13 REM *     ASSIGN TEST      *\n14 REM *                      *\n15 REM ************************\n20 GOSUB 1000\n30 FOR M = 0 TO 6\n40 A$ = \"BIT IMAGE MODE = \" + STR$ (M):L = LEN (A$): FOR I = 1 TO L:Z = USR (ASC (MID$ (A$,I,1))): NEXT :Z = USR (M) + USR (10)\n50 Z = USR (27) + USR (ASC (\"?\")) + USR (ASC (\"K\")) + USR (M)\n60 Z = USR (27) + USR (ASC (\"K\")) + USR (200) + USR (0)\n80 FOR I = 1 TO 25\n90 Z = USR (15) + USR (15) + USR (15) + USR (15) + USR (240) + USR (240) + USR (240) + USR (240)\n100 NEXT I\n110 Z = USR (10)\n120 NEXT M\n130 END\n1000 REM DATA TRANSFER SUBROUTINE\n1010 RESTORE\n1020 FOR I = 0 TO 13: READ A: POKE 768 + I,A: NEXT\n1030 DATA 32,12,225,165,161,44,193,193,48,251,141,144,192,96\n1040 REM JMP VECTOR\n1050 POKE 10,76: POKE 11,0: POKE 12,3: REM JMP $300\n1060 RETURN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "list6": {
         "items": [
@@ -939,7 +1051,14 @@
         "items": [
           "list7"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 REM ************************\n11 REM *                      *\n12 REM *    BIT IMAGE MODE    *\n13 REM *     GR HARD COPY     *\n14 REM *                      *\n15 REM *         S.N.U.       *\n16 REM *         Electrical   *\n17 REM *         by H.B.LEE   *\n18 REM *         JUL 26,'87   *\n19 REM *                      *\n20 REM ************************\n30 GR : HOME\n40 D$ = CHR$ (4): GOSUB 1000\n50 INPUT \"WHAT FILE : \";FILE$\n60 PRINT D$;\"BLOAD\";FILE$;\",A$400\"\n70 HOME : PRINT \"SCALE OF X-AXIS? (1-6) \";: GET X$: PRINT X$:HO = VAL (X$): IF HO < 1 OR HO > 6 THEN 70\n80 INPUT \"SCALE OF Y-AXIS? (1=>?) \";VERT: IF VERT < 1 THEN 80\n90 PRINT \"INVERSE OR NORMAL ? <I/N> <N>\"; CHR$ (8); CHR$ (8);: GET X$:INV = X$ = \"I\"\n100 REM GR HARD COPY\n110 Z = USR (27) + USR (65) + USR (8) + USR (10): REM ESC+\"A\"+CHR$(N);LF\n120 FOR Y = 0 TO 19: REM VTAB\n130 VBUF = VERT - 2\n140 IF VBUF > = 0 THEN M = - 1: GOSUB 400: IF VBUF > 1 THEN VBUF = VBUF - 1: GOTO 140\n150 IF VBUF = 0 THEN 170\n160 M = 0: GOSUB 400\n170 VBUF = VERT - 2\n180 IF VBUF > = 0 THEN M = 1: GOSUB 400:VBUF = VBUF - 2: GOTO 180\n190 NEXT Y\n200 Z = USR (27) + USR (65) + USR (12) + USR (10)\n210 END\n300 REM GET DATA\n310 AD = 1024 + INT (Y / 8) * 40 + (Y - INT (Y / 8) * 8) * 128 + X\n320 DA% = PEEK (AD)\n330 IF INV = 1 THEN DA% = 255 - DA%\n340 D1% = DA% / 16:D2% = DA% - D1% * 16\n350 H4% = D1% / 8:H3% = (D1% - H4% * 8) / 4:H2% = (D1% - H4% * 8 - H3% * 4) / 2:H1% = D1% - H4% * 8 - H3% * 4 - H2% * 2\n360 L4% = D2% / 8:L3% = (D2% - L4% * 8) / 4:L2% = (D2% - L4% * 8 - L3% * 4) / 2:L1% = D2% - L4% * 8 - L3% * 4 - L2% * 2\n370 RETURN\n400 REM PRINT ONE LINE\n410 Z = USR (27) + USR (42) + USR (1 * (HO = 2) + 2 * (HO = 3) + 3 * (HO = 1) + 4 * (HO = 5) + 5 * (HO = 6) + 6 * (HO = 4)) + USR (48) + USR (2)\n420 FOR X = 0 TO 39\n430 GOSUB 300\n440 FOR I = 1 TO 3\n450 Z = USR (L1% * 240 * (M < > 1) + L1% * 15 * (M = - 1) + H1% * 240 * (M = 1) + H1% * 15 * (M < > - 1)) + USR (L2% * 240 * (M < > 1) + L2% * 15 * (M = - 1) + H2% * 240 * (M = 1) + H2% * 15 * (M < > - 1))\n460 Z = USR (L3% * 240 * (M < > 1) + L3% * 15 * (M = - 1) + H3% * 240 * (M = 1) + H3% * 15 * (M < > - 1)) + USR (L4% * 240 * (M < > 1) + L4% * 15 * (M = - 1) + H4% * 240 * (M = 1) + H4% * 15 * (M < > - 1))\n470 NEXT I\n480 Z = USR (L1% * 240 * (M < > 1) + L1% * 15 * (M = - 1) + H1% * 240 * (M = 1) + H1% * 15 * (M < > - 1)) + USR (L2% * 240 * (M < > 1) + L2% * 15 * (M = - 1) + H2% * 240 * (M = 1) + H2% * 15 * (M < > - 1))\n490 NEXT X\n500 Z = USR (10)\n510 RETURN\n1000 REM DATA TRANSFER SUBROUTINE\n1010 RESTORE :AD = 768\n1020 FOR I = 0 TO 13: READ A: POKE AD + I,A: NEXT I\n1030 DATA 32,12,225,165,161,44,193\n1040 DATA 193,48,251,141,144,192,96\n1050 REM JMP VECTOR\n1060 POKE 10,76: POKE 11,0: POKE 12,3: REM JMP $300\n1070 RETURN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "list8": {
         "items": [
@@ -1068,7 +1187,14 @@
         "items": [
           "lfcode"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 PRINT \"LF CODE TEST\"; CHR$ (10);\"LF CODE TEST\"\n20 PRINT CHR$ (12);\"FF CODE TEST\"",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "cprog": {
         "items": [

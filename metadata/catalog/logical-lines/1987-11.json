@@ -81,7 +81,14 @@
         "items": [
           "src"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 DIM CE(100),EX(100),LK(100)\n20 REM\n30 REM  INITIALIZE\n40 REM\n50 FOR I = 1 TO 99\n60 LK(I) = I + 1\n70 NEXT I\n80 LK(100) = 0\n90 FR = 1\n110 REM\n120 REM INPUT POLINORMIAL\n130 REM\n150 INPUT \"# OF ITEMS OF POLY1 \";N1\n160 LP = 0\n170 PRINT \"ENTER COEF, EXPO PAIR\"\n180 FOR I = 1 TO N1\n190 GOSUB 1000\n193 INPUT \"COEF \";CF\n194 INPUT \"EXPO \";EF\n195 CE(ND) = CF\n197 EX(ND) = EF\n200 GOSUB 1400\n210 NEXT I\n220 P1 = LP\n250 INPUT \"# OF ITEMS OF POLY2 \";N2\n260 LP = 0\n270 PRINT \"ENTER COEF, EXPO PAIR\"\n280 FOR I = 1 TO N2\n290 GOSUB 1000\n293 INPUT \"COEF \";CF\n294 INPUT \"EXPO \";EF\n295 CE(ND) = CF\n297 EX(ND) = EF\n300 GOSUB 1400\n310 NEXT I\n320 P2 = LP\n321 PRINT : PRINT \"THE FIRST POLY\"\n322 P3 = P1: GOSUB 1930\n323 PRINT : PRINT \"THE SECOND POLY\"\n324 P3 = P2: GOSUB 1930\n350 REM\n360 REM POLY ADDITION\n370 REM\n375 P3 = 0\n380 IF P1 <> 0 THEN GOTO 430\n390 IF P2 = 0 THEN GOSUB 1900: END\n400 LP = P2\n410 GOSUB 1700\n420 GOSUB 1900: END\n430 IF P2 <> 0 THEN GOTO 470\n440 LP = P1\n450 GOSUB 1700\n460 GOSUB 1900: END\n470 IF EX(P1) <= EX(P2) THEN GOTO 540\n480 LP = P1\n490 GOSUB 1600\n495 P1 = LP\n500 LP = P3\n510 GOSUB 1400\n520 P3 = LP\n530 GOTO 380\n540 IF EX(P1) >= EX(P2) THEN GOTO 610\n550 LP = P2\n560 GOSUB 1600\n565 P2 = LP\n570 LP = P3\n580 GOSUB 1400\n590 P3 = LP\n600 GOTO 380\n610 CE(P1) = CE(P1) + CE(P2)\n620 LP = P1\n630 GOSUB 1600\n635 P1 = LP\n640 LP = P3\n650 GOSUB 1400\n660 P3 = LP\n670 LP = P2\n680 GOSUB 1600\n690 P2 = LP\n700 GOSUB 1100\n710 GOTO 380\n999 END\n1000 REM\n1010 REM GET A NODE FROM POOL\n1020 REM\n1030 ND = FR\n1040 FR = LK(ND)\n1050 LK(ND) = 0\n1060 RETURN\n1100 REM\n1110 REM RETURN A NODE TO POOL\n1120 REM\n1130 LK(ND) = FR\n1140 FR = ND\n1150 RETURN\n1400 REM\n1410 REM INSERT A NODE TO LP\n1420 REM\n1430 IF LP = 0 THEN LP = ND: RETURN\n1440 IF EX(LP) = EX(ND) THEN GOTO 1510\n1450 IF EX(LP) > EX(ND) THEN GOTO 1475\n1460 LK(ND) = LP:LP = ND\n1470 RETURN\n1475 L2 = LP\n1480 PT = L2:L2 = LK(L2)\n1490 IF EX(L2) < EX(ND) THEN GOTO 1550\n1500 IF EX(L2) > EX(ND) THEN GOTO 1530\n1510 PRINT \"ERROR IN INPUT\"\n1520 STOP\n1530 IF LK(L2) = 0 THEN LK(L2) = ND: RETURN\n1540 GOTO 1480\n1550 LK(ND) = LK(PT)\n1560 LK(PT) = ND\n1570 RETURN\n1600 REM\n1610 REM DELETE A NODE FROM LP\n1620 REM\n1630 IF LP <> 0 THEN GOTO 1660\n1640 PRINT \"DELETE FROM EMPTY LIST\"\n1650 STOP\n1660 ND = LP\n1670 LP = LK(ND)\n1675 LK(ND) = 0\n1680 RETURN\n1700 REM\n1710 REM CONCATENATE REMAINING NODES\n1720 REM\n1730 IF P3 <> 0 THEN GOTO 1760\n1740 PRINT \"EMPTY RESULT LIST \"\n1750 STOP\n1760 PT = P3\n1770 IF LK(PT) = 0 THEN GOTO 1800\n1780 PT = LK(PT)\n1790 GOTO 1770\n1800 LK(PT) = LP\n1810 RETURN\n1900 REM\n1910 REM PRINT RESULT\n1920 REM\n1923 PRINT : PRINT \"THE RESULT POLY\"\n1925 PRINT\n1930 IF P3 = 0 THEN RETURN\n1940 PRINT \"COEF: \";CE(P3);\" EXP: \";EX(P3)\n1950 P3 = LK(P3)\n1960 GOTO 1930",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0004": {
@@ -89,25 +96,53 @@
         "items": [
           "speed"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1 HOME\n2 PRINT CHR$(7)\n3 FOR I = 0 TO 9\n4 FOR J = 0 TO 9\n5 FOR K = 0 TO 9\n6 VTAB 10: PRINT I;J;K\n7 NEXT K,J,I\n8 PRINT CHR$(7)",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "demo": {
         "items": [
           "demo"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 X = 3\n20 W = 2000:WW = 1000\n50 FOR I = 771 TO 789: READ A: POKE I,A: NEXT\n100 TEXT : HOME : NORMAL : SPEED= 255\n110 PRINT CHR$(4)\"PR#3\"\n115 FOR I = 1 TO 20: PRINT \"TESTPROGRAM\": NEXT\n120 FOR I = 11 TO 80: POKE 33,I: PRINT \"TESTPROGRAM \";: NEXT : GOSUB 5000\n122 PRINT CHR$(21): GOSUB 8000: GOSUB 5000\n125 POKE 49238,0: POKE 49232,0: GOSUB 5000\n126 LE = 5:PI = 5\n127 COLOR= 0: FOR I = 47 TO 0 STEP - 1: GOSUB 9000: HLIN 0,39 AT I: NEXT\n130 POKE 230,64: CALL - 3086: HGR2 : HCOLOR= 3: HPLOT 0,191\n140 FOR Y = 191 TO X STEP - X:S = PEEK (49200): HPLOT TO 279,Y TO 0,Y - 2 TO 0,0: NEXT : GOSUB 5000\n145 FOR I = 1 TO 24: PRINT : NEXT\n150 POKE 49238,0: POKE 49232,0: POKE 49234,0: POKE 49236,0\n160 GOSUB 5000\n180 FOR LE = 2 TO 4: FOR I = 0 TO 39:PI = RND (1) * 99 + 1: COLOR= I: HLIN 0,39 AT I: GOSUB 9000: VLIN 0,47 AT I: NEXT : NEXT\n190 GOSUB 8500\n200 GOSUB 5000: TEXT : HOME : NORMAL : END\n5000 FOR I = 1 TO W: NEXT : RETURN\n5010 FOR I = 1 TO WW: NEXT : RETURN\n7999 REM  CHARGE\n8000 PI = 63:LE = 40: GOSUB 9000\n8010 PI = 111: GOSUB 9000\n8020 PI = 141: GOSUB 9000\n8030 PI = 159:LE = 50: GOSUB 9000\n8040 GOSUB 5010\n8050 PI = 141:LE = 60: GOSUB 9000\n8060 PI = 159:LE = 255: GOSUB 9000\n8070 RETURN\n8499 REM  SHAVE/HAIRCUT\n8500 PI = 103:LE = 100: GOSUB 9000\n8510 PI = 63:LE = 50: GOSUB 9000\n8520 GOSUB 9000\n8530 PI = 84:LE = 90: GOSUB 9000\n8540 PI = 63:LE = 60: GOSUB 9000\n8550 GOSUB 5010\n8560 PI = 103:LE = 80: GOSUB 9000\n8570 GOSUB 5010\n8580 PI = 111: GOSUB 9000\n8590 RETURN\n9000 POKE 0,255 - PI: POKE 1,LE: CALL 771: RETURN\n60000 DATA 173,48,192,136,208,4,198,1,240,8,202,208,246,166,0,76,3,3,96",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "main": {
         "items": [
           "main"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 HOME\n20 I = I + 1\n30 PRINT I\n40 IF I = 5 THEN PRINT CHR$(4)\"CHAIN SUB.COMP\"\n50 GOTO 20",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "sub": {
         "items": [
           "sub"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 I = I + 3\n20 PRINT I\n30 IF I > 20 THEN PRINT CHR$(4)\"RUN MAIN.COM\"\n40 GOTO 10",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "assembly": {
         "items": [
@@ -401,13 +436,27 @@
         "items": [
           "merge"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 TEXT : HOME :T$ = \":           :       FILE MERGE       :                   :\":PR$ = \"COPYRIGHT (C) 1987, COMPHILIA SOFTWARE    \"\n20 INVERSE : FOR I = 1 TO 25 STEP 3: POKE 32,I - 1: VTAB 1: PRINT T$: NEXT : FOR I = 25 TO 1 STEP - 3: POKE 32,I - 1: VTAB 1: PRINT T$: NEXT\n30 NORMAL : FOR J = 1 TO 3: VTAB J: HTAB 17: CALL - 868: NEXT : VTAB 3: HTAB 22: PRINT \"VERSION 1.0A\": VTAB 1: HTAB 23: PRINT \"FILE MERGE\": VTAB 2: HTAB 22: PRINT \"------------\"\n40 FOR I = 1 TO 40: VTAB 5: HTAB I: PRINT \"-\": VTAB 20: HTAB 41 - I: PRINT \"-\": NEXT : POKE 34,5: POKE 35,19\n50 INVERSE : VTAB 24: HTAB 1: PRINT SPC(39);: POKE 2039,32: NORMAL\n60 INVERSE : FOR I = 1 TO LEN (PR$) / 2: VTAB 24: HTAB I + 1: PRINT MID$ (PR$,I,1);: HTAB 40 - I: PRINT MID$ (PR$, LEN (PR$) - I + 1,1):X = PDL (204) + PDL (204) + PDL (204): NEXT : NORMAL\n70 FOR I = 20 TO 1 STEP - 1: VTAB 23: HTAB 21 - I: PRINT \"-\";: HTAB 20 + I: PRINT \"-\": VTAB 23: HTAB I: PRINT \"_\";: HTAB 41 - I: PRINT \"_\":X = PDL (204) + PDL (204) + PDL (204): NEXT\n80 FOR I = 1 TO 2: VTAB 22: HTAB 21 - I: PRINT \" \";: HTAB 20 + I: PRINT \" \": VTAB 23: HTAB 21 - I: PRINT \" \";: HTAB 20 + I: PRINT \" \": NEXT\n100 VTAB 18: HTAB 3: INPUT \"FIRST FILE NAME : \";F1$: IF F1$ < > \"\" THEN F1$ = \"T.\" + F1$: PRINT : PRINT\n110 VTAB 18: HTAB 3: INPUT \"SECEND FILE NAME : \";F2$: ON F2$ = \"\" GOTO 110:F2$ = \"T.\" + F2$\n120 PO = 24954: IF F1$ < > \"\" THEN PRINT : PRINT \"LOADING : \"F1$: PRINT CHR$ (4)\"BLOAD F1$\",A\"PO\",D\" PEEK (765)\n130 LC = PEEK (PO + 2):LN = LC * 60 + 6:EN = LN + PO - 6: FOR I = 1 TO 6:DA(I) = PEEK (EN + I - 1): NEXT\n140 PRINT : PRINT \"LOADING : \"F2$: PRINT CHR$ (4)\"BLOAD \"F2$\",A\"EN\",D\" PEEK (765)\n150 RC = PEEK (EN + 2): FOR I = 1 TO 6: POKE EN + I - 1,DA(I): NEXT :LC = LC + RC:LN = LC * 60 + 6:EN = LN + PO\n155 P2 = INT (LN / 256):P1 = LN - ( INT (LN / 256) * 256):P3 = LC:P4 = 1:P6 = INT (EN / 256):P5 = EN - ( INT (EN / 256) * 256): POKE PO,P1: POKE PO + 1,P2: POKE PO + 2,P3: POKE PO + 3,P4: POKE PO + 4,P5: POKE PO + 5,P6\n160 PRINT : PRINT : VTAB 18: HTAB 3: INPUT \"SAVING FILE NAME : \";SF$: IF SF$ < > \"\" THEN SF$ = \"T.\" + SF$: PRINT CHR$ (4)\"BSAVE \"SF$\",A$617A,L\" PEEK (PO) + PEEK (PO + 1) * 256\n170 TEXT : VTAB 1: PRINT CHR$ (4)\"RUN MAIN MENU,S5\"",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "printer": {
         "items": [
           "printer"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 ONERR GOTO 630\n20 TEXT : HOME :D$ = CHR$ (4)\n30 A = PEEK ( - 16255)\n40 A = PEEK ( - 16255)\n50 PRINT D$\"BLOAD PRSWAP.SYSTEM,S6\"\n60 PRINT D$\"BLOAD PRTOBJ.SYSTEM\"\n70 PRINT D$\"BLOAD PRSET1.SYSTEM,A$3100\"\n80 PRINT D$\"BLOAD PRSET2.SYSTEM,A$D000\"\n90 POKE 4,0\n100 A = PEEK ( - 16255)\n110 A = PEEK ( - 16255)\n120 PL = 52:TL = 50:PW = 65:TW = 63:PT = 2:CN = 1:TW(1) = 71:TW(2) = 67:TW(3) = 63\n130 TEXT : HOME\n140 INVERSE : PRINT \"  PRINTER PARAMETERS\" SPC(19): NORMAL\n150 VTAB 8: INVERSE : PRINT SPC(40): NORMAL\n160 VTAB 22: FOR I = 1 TO 40: PRINT \"=\";: NEXT\n170 VTAB 3: PRINT \"  NUMBER OF COPY  :  1\"\n180 PRINT \"  WIDTH OF TEXT   :  3\"\n190 PRINT \"  COLUME PER LINE : 63\"\n200 PRINT \"  NUMBER OF LINE  : 50\"\n210 VTAB 23: HTAB 2: PRINT \"PRINT WITH THIS VALUE? Y   ESC TO EXIT\"\n220 VTAB 23: HTAB 25: GET A$: IF A$ = CHR$ (27) THEN 630\n230 IF A$ < > \"N\" THEN 340\n240 VTAB 23: HTAB 25: INVERSE : PRINT \"N\": NORMAL\n250 VTAB 3: HTAB 21: PRINT \"  \";: HTAB 21: INPUT \"\";A$: IF A$ = \"\" THEN A$ = \"1\"\n260 CN = VAL (A$): VTAB 3: HTAB 21: PRINT CN SPC(5)\n270 VTAB 4: HTAB 21: PRINT \"   (MIN:1 MAX:3)\";: HTAB 21: INPUT \"\";A$: IF A$ = \"\" THEN A$ = \"3\"\n275 IF VAL (A$) < 1 OR VAL (A$) > 3 THEN 270\n280 PT = VAL (A$) - 1: VTAB 4: HTAB 21: PRINT VAL (A$) SPC(15)\n290 VTAB 5: HTAB 21: PRINT \"   (MAX:\"TW(PT + 1)\")\";: HTAB 21: INPUT \"\";A$: IF A$ = \"\" THEN A$ = STR$ (TW(PT + 1))\n295 IF VAL (A$) < 1 OR VAL (A$) > TW(PT + 1) THEN 290\n300 TW = VAL (A$):PW = TW(PT + 1) + 2: VTAB 5: HTAB 21: PRINT VAL (A$) SPC(11)\n310 VTAB 6: HTAB 21: PRINT \"   (MAX:52)\";: HTAB 21: INPUT \"\";A$: IF A$ = \"\" THEN A$ = \"50\"\n315 IF VAL (A$) < 1 OR VAL (A$) > 52 THEN 310\n320 TL = VAL (A$): VTAB 6: HTAB 21: PRINT VAL (A$) SPC(11)\n330 GOTO 210\n340 VTAB 23: HTAB 1: PRINT SPC(40)\n341 POKE 34,9: POKE 35,20: FOR I = 1 TO 10: VTAB 9 + I: HTAB 1: PRINT I\" FILE NAME : \";: INPUT \"\";PF$(I): IF PF$(I) < > \"\" THEN NEXT\n342 POKE 34,0: POKE 35,24:FT = I - 1: FOR I = 1 TO 10: VTAB 9 + I: HTAB 1: CALL - 868: NEXT\n350 POKE 49296,10\n360 IF PEEK (49601) > = 128 THEN VTAB 23: HTAB 3: INVERSE : PRINT \"WAIT FOR PRINTER\": NORMAL : GOTO 360\n370 VTAB 23: HTAB 1: PRINT SPC(40)\n380 VTAB 23: HTAB 2: PRINT \"POSITION DOCUMENT THEN PRESS \";: INVERSE : PRINT \"RETURN\";: NORMAL : PRINT \":\"\n390 VTAB 23: HTAB 39: GET A$: IF A$ = CHR$ (27) THEN 630\n400 A$ = CHR$ (27) + \"2\" + CHR$ (27) + \"C\" + CHR$ (0) + CHR$ (11)\n410 FOR I = 1 TO LEN (A$)\n420 IF PEEK (49601) > = 128 THEN 420\n430 POKE 49296, ASC ( MID$ (A$,I,1))\n440 NEXT\n450 VTAB 23: HTAB 1: PRINT SPC(40)\n460 FLASH : VTAB 23: HTAB 3: PRINT \"PRINTER\";: NORMAL : HTAB 20: PRINT \"COUNT :\"\n470 POKE 25,128\n480 POKE 26,97\n490 POKE 29, PEEK (24958)\n500 POKE 30, PEEK (24959)\n510 POKE 6,PW\n520 POKE 7,PL\n530 POKE 8,TW\n540 POKE 9,TL\n550 POKE 227,0\n560 POKE 252,PT\n570 FOR Z = 1 TO CN: VTAB 23: HTAB 28: PRINT RIGHT$ (\"0\" + STR$ (Z),2)\n580 CALL 9002\n590 NEXT : ON FT = 0 GOTO 600: VTAB 19: HTAB 3: PRINT \"FILE NAME :\": FOR ZZ = 1 TO FT: VTAB 19: HTAB 15: CALL - 868: HTAB 15: PRINT PF$(ZZ)\n593 CALL 1002: PRINT D$\"BLOAD T.\"PF$(ZZ)\",A$617A,D\" PEEK (765)\n595 CALL 9002: NEXT\n600 VTAB 23: HTAB 3: PRINT \"DO YOU WANT PRINT AGAIN  ? : \";: INVERSE : PRINT \"N\": NORMAL\n610 VTAB 23: HTAB 32: GET A$\n620 IF A$ = \"Y\" THEN VTAB 23: HTAB 32: INVERSE : PRINT \"Y\": NORMAL : FOR I = 1 TO 500: NEXT : GOTO 210\n630 PRINT : PRINT D$\"BLOAD EDSET.SYSTEM,S6\": PRINT \"LOAD EMU1\": PRINT D$\"RUN MAIN MENU,S5\"",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0029": {
@@ -446,7 +495,14 @@
         "items": [
           "convert"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0 REM *************************\n1 REM *                       *\n2 REM *       VIDEX-GR        *\n3 REM * CHARACTER CONVERTING  *\n4 REM *                       *\n5 REM *         S.N.U. ELECT. *\n6 REM *         by LEE H.B.   *\n7 REM *         on SEP,20,'87 *\n8 REM *                       *\n9 REM *************************\n10 LAD = 18432:SAD = 20480\n20 D$ = CHR$ (13) + CHR$ (4): FOR I = 1 TO 26:DSH$ = DSH$ + \"-\": NEXT\n30 HOME\n40 VTAB 3: HTAB 8: PRINT \"CHARACTER SET CONVERTING\": VTAB 4: HTAB 7: PRINT DSH$\n50 VTAB 7: PRINT \"INPUT FILENAME FOR CONVERTING.\": VTAB 8: INPUT \"=> \";LFILE$\n60 VTAB 10: PRINT \"INPUT FILENAME FOR SAVING.\": VTAB 11: INPUT \"=> VGC.\";SFILE$:SFILE$ = \"VGC.\" + SFILE$\n70 PRINT D$;\"BLOAD\";LFILE$;\",A\";LAD\n80 FOR I = 9 TO 0 STEP - 1: VTAB 20: HTAB 1: PRINT I + 1;\" \": FOR J = 0 TO 127:X = PEEK (LAD + J * 16 + I): POKE SAD + J * 9 + I,X: NEXT J,I\n90 VTAB 20: HTAB 1: PRINT \"FINISHED.\": PRINT \"SAVING CHARACTER SET NAMED \";SFILE$: PRINT D$;\"BSAVE \";SFILE$;\",A\";SAD;\",L1152\"",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "hex4800": {
         "items": [
@@ -498,25 +554,53 @@
         "items": [
           "listing1-a"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 REM \"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\"\">\n110 REM MASH\n120 REM PROGRAMMED BY H.I.C\n130 REM 1987.9\n140 HIMEM: 37631: HOME : PRINT \"MASH \": FOR A = 768 TO 790: READ B: POKE A,B: NEXT\n150 DATA 169,0,133,24,169,208,133,25,160,0,177,24,145,24,230,24,208,248,230,25,208,244,96\n160 POKE 49281,0: POKE 49281,0:: CALL 768: POKE 49283,0: POKE 65221,76: POKE 65222,0: POKE 65223,147: POKE 65490,237\n170 FOR A = 37632 TO 37676: READ B: POKE A,B: NEXT\n180 DATA 104,104,164,118,200,208,3,76,60,212,76,220,217,208,3,76,144,243,160,0,177,184,240,8,9,128,153,0,2,200,208,244,169,160,153,0,2,200,169,212,153,0,2,76,112,255\n190 POKE 53264,221: POKE 53265,149: POKE 53485,77: POKE 53486,212\n200 POKE 54754,32: POKE 54755,46: POKE 54756,147\n210 POKE 38366,201: POKE 38367,0: POKE 38368,76: POKE 38369,13: POKE 38370,147\n220 FOR A = 37677 TO 37690: READ B: POKE A,B: NEXT\n230 DATA 201,78,240,4,201,120,208,2,169,0,96,234,234\n240 REM PROMPT---------------->\n250 MT D440:AE\n260 REM CURSOR---------------->\n270 MT FD15:EA EA\n280 MT CF:DF\n290 MT FD21:20 3B 93\n300 MT 933B:48 A9 0F 25 4F D0 0C 68 48 D1 28 D0 02 A5 CF 91 28 E6 4F 68 2C 00 C0 60\n310 REM CTRL-KEY-------------->\n320 MT FBD9:4C 53 93\n330 MT 9353:C9 87 D0 03 4C DD FB 29 1F D0 01 60 4C F0 FB\n340 REM ERROR TREATEMENT------>\n350 MT D439:20 62 93\n360 MT 9362:20 19 ED 20 8E FD A5 75 85 50 A5 76 85 51 20 1A D6 A9 60 8D 29 D7 20 CE D6 A9 4C 8D 29 D7 60\n370 REM REENTER--------------->\n380 MT DCEF:52 45 45 4E 54 45 52 A0 00\n390 REM ? -> > --------------->\n400 MT DB5B:3E\n410 REM HOME.E.F-------------->\n420 MT D02E:80 93\n430 MT 9381:C9 45 D0 06 20 B1 00 4C 9C FC C9 46 D0 06 20 B1 00 4C 42 FC 4C 58 FC\n440 REM TEXT------------------>\n450 MT D012:97 93\n460 MT 9398:D0 03 4C 99 F3 20 F8 E6 86 20 20 B1 00 20 F8 E6\n470 MT :86 22 86 25 20 22 FC 20 B1 00 20 F8 E6 86 21 20 B1 00 20 F8 E6 8A 18 65 22 85 23 A9 00 85 24 60\n480 REM RNUM------------------>\n490 MT D066:C7 93\n500 MT D1B2:52 4E 55 CD\n510 MT 93C8:D0 03 4C 6E D8 20 67 DD 20 52 E7 20 B7 00 C9\n520 MT :2C F0 04 A2 0A D0 06 20 B1 00 20 F8 E6 86 06 A5 67 85 07 A5 68 85 08 A0 00\n530 MT :B1 07 48 C8 B1 07 D0 02 68 60 48 A5 50 C8 91 07\n540 MT :A5 51 C8 91 07 A5 50 18 65 06 85 50 90 02 E6 51 68 85 08 68 85 07 4C EE 93\n550 REM ELSE------------------>\n560 MT D076:18 94\n570 MT D1D0:45 4C 53 C5\n580 MT 9419:D0 03 4C 96 D8 4C DC D9\n590 REM IF-------------------->\n600 MT D9D8:4C 21 94\n610 MT 9421:A5 9D F0 03 4C E1 D9 C9 BB D0 06 20 B1 00 4C E1 D9 20 B1 00 C9 00 D0 EF 60\n620 REM LABEL----------------->\n630 MT D03E:39 94\n640 MT D156:4C 41 42 45 CC\n650 MT 943A:D0 03 4C 80 F2 4C 95 D9\n660 REM GOTO.GOSUB------------>\n670 MT D93E:4C 42 94\n680 MT 9442:B0 06 20 0C DA 4C 41 D9 A5 67 85 9B A5 68 85 9C\n690 MT :A0 00 B1 9B 48 C8 B1 9B D0 04 68 4C 7C D9 48 A0 04 B1 9B C9 9F F0 09 68 85 9C 68 85 9B 4C\n700 MT :52 94 A5 9B 18 69 05 85 06 A5 9C 69 00 85 07 A0\n710 MT :00 B1 06 F0 0B C9 3A F0 07 D1 B8 D0 DC C8 D0 F1 B1 B8 F0 04 C9 3A D0 D1 68 68 38 4C 5E D9\n720 REM EDITOR---------------->\n730 MT FD75:20 9E 94\n740 MT 949E:E0 00 D0 06 E8 A9 A0 8D 00 02 20 35 FD C9 93 D0\n750 MT :06 20 3C 95 4C A8 94 C9 81 D0 06 20 F0 94 4C A8\n760 MT :94 C9 86 D0 03 4C 7C 95 C9 83\n770 MT :F0 03 4C DA 94 09 40 91 28 20 0C FD C9 B0 B0 03\n780 MT :A9 83 60 C9 BA B0 F9 29 0F A8 B9 E6 94 60 81 DB\n790 MT :DC DF E0 FB FC FD FE FF A5 24 85 06 A5 25 85 07 A5 21 38 E9 01 85 08 A5\n800 MT :23 38 E9 01 85 09 A5 24 C5 08 D0 18 A5 25 C5 09\n810 MT :D0 12 A4 24 A9 A0 91 28 A5 07 85 25 20 24 FC A5\n820 MT :06 85 24 60 20 F4 FB A4 24 B1 28 85 45 20 10 FC A4 24 A5 45 91 28 20 F4 FB 4C 06 95 A5 24 85 06\n830 MT :A5 25 85 07 A5 23 38 E9 01 85 25 20 24 FC A5 21\n840 MT :38 E9 01 85 24 20 10 FC A4 24 B1 28 48 20 F4 FB\n850 MT :A4 24 68 91 28 A5 24 C5 06 D0 0B A5 25 C5 07 D0 05 A9 A0 91 28 60 20 10 FC 4C 55 95 86 45 09 40\n860 MT :91 28 20 0C FD C9 C1 B0 03 A9 86 60 C9 DB B0 F9\n870 MT :E9 C0 AA BD B6 95 A2 60 8E 50 D7 20 39 D7 A2 A9\n880 MT :8E 50 D7 A6 45 E6 45 20 2C D7 30 DF 09 80 9D 00 02 20 ED FD D0 ED 34 32 0D 31 01 02 2C 18 2E 3A\n890 MT :17 3D 81 03 37 3B 38 2D 7F 45 0A 23 7B 7C 3C 7D\n900 MT FD8B:4C D0 95\n910 MT 95D0:E0 01 F0 06 20 42 FC 4C 8E FD CA 4C 84 FD\n920 MT D31F:46 C3 4C 4F 43 CB 43 41 54 41 4C 4F C7 44 45 4C 45 54 C5\n930 MT D340:55 4E 44 27 44 20 46 4E C3 4D 54 39 35 45 33 C7\n940 MT 95E3:A5 AF 38 E9 03 85 67 A5 B0 E9 00 85 68 60\n950 MT D332:43 4E 27 54 20 43 D4 4D 54 39 35 46 31 C7\n960 MT 95F1:A9 01 85 67 A9 08 85 68 60\n970 NEW",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "main": {
         "items": [
           "main"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 REM MAIN PROGRAM\n110 HOME : HGR : VTAB 23: PRINT \"TEST GRAPHIC\"\n120 HCOLOR= 1:L = 6:H = 8\n130 GOSUB REPBOX\n140 MT 2001<2000.3FFEM\n150 HCOLOR= 3: GOSUB ICBOX\n160 HCOLOR= 0: GOSUB ICBOX\n170 HCOLOR= 3:R = 39\n180 GOSUB REPCIRCLE\n190 TEXT : END\n200 LABEL REPCIRCLE\n210 FOR X = 40 TO 240 STEP 39\n220 FOR Y = 40 TO 120 STEP 39\n230 GOSUB CIRCLE\n240 NEXT : NEXT : RETURN\n250 LABEL REPBOX\n260 FOR X = 10 TO 260 STEP 10\n270 FOR Y = 10 TO 140 STEP 10\n280 GOSUB BOX\n290 NEXT : NEXT : RETURN\n300 LABEL ICBOX\n310 X = 140:Y = 80\n320 FOR L = 10 TO 270 STEP 20:H = L * 160 / 280\n330 GOSUB BOX: NEXT : RETURN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "modules": {
         "items": [
           "modules"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 LABEL CIRCLE\n110 FOR II = 0 TO 2 * R\n120 XX = X + R * SIN (3.14 * II / R)\n130 YY = Y + R * COS (3.14 * II / R)\n140 HPLOT XX,YY\n150 NEXT : RETURN\n160 LABEL BOX\n170 LL = L / 2:HH = H / 2\n180 HPLOT X - LL,Y - HH TO X + LL,Y - HH\n190 HPLOT TO X + LL,Y + HH\n200 HPLOT TO X - LL,Y + HH\n210 HPLOT TO X - LL,Y - HH: RETURN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "combined": {
         "items": [
           "combined"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 REM MAIN PROGRAM\n110 HOME : HGR : VTAB 23: PRINT \"TEST GRAPHIC\"\n120 HCOLOR= 1:L = 6:H = 8\n130 GOSUB REPBOX\n140 MT 2001<2000.3FFEM\n150 HCOLOR= 3: GOSUB ICBOX\n160 HCOLOR= 0: GOSUB ICBOX\n170 HCOLOR= 3:R = 39\n180 GOSUB REPCIRCLE\n190 TEXT : END\n200 LABEL REPCIRCLE\n210 FOR X = 40 TO 240 STEP 39\n220 FOR Y = 40 TO 120 STEP 39\n230 GOSUB CIRCLE\n240 NEXT : NEXT : RETURN\n250 LABEL REPBOX\n260 FOR X = 10 TO 260 STEP 10\n270 FOR Y = 10 TO 140 STEP 10\n280 GOSUB BOX\n290 NEXT : NEXT : RETURN\n300 LABEL ICBOX\n310 X = 140:Y = 80\n320 FOR L = 10 TO 270 STEP 20:H = L * 160 / 280\n330 GOSUB BOX: NEXT : RETURN\n340 LABEL CIRCLE\n350 FOR II = 0 TO 2 * R\n360 XX = X + R * SIN (3.14 * II / R)\n370 YY = Y + R * COS (3.14 * II / R)\n380 HPLOT XX,YY\n390 NEXT : RETURN\n400 LABEL BOX\n410 LL = L / 2:HH = H / 2\n420 HPLOT X - LL,Y - HH TO X + LL,Y - HH\n430 HPLOT TO X + LL,Y + HH\n440 HPLOT TO X - LL,Y + HH\n450 HPLOT TO X - LL,Y - HH: RETURN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0032": {

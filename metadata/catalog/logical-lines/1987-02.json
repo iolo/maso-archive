@@ -182,7 +182,14 @@
         "items": [
           "apple"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 TEXT : HOME\n110 I = RND ( - PEEK (36))\n120 SCO = 0:HSCO = 0:DE = 10\n130 REM\n140 REM START\n150 REM\n160 C = INT ( RND (1) * 26) + 65:C$ = CHR$ (C)\n170 HTAB 1: VTAB 11: PRINT C$\n180 HTAB 1: VTAB 24: PRINT \"SCORE : \";SCO;\"      HI-SCORE\";HSCO;\n190 COUNT = 0:OK = 0\n200 X = 1:Y = 1:XX = X:YY = Y\n210 AX = 1:AY = 11:BX = AX:BY = AY\n220 REM\n230 REM KEY READ\n240 REM\n245 POKE - 16368,0\n250 A = PEEK ( - 16384)\n255 A$ = \"\": IF A > 128 THEN POKE - 16368,0:A$ = CHR$ (A - 128)\n260 IF C$ = A$ THEN OK = 1\n270 COUNT = COUNT + 1\n280 IF COUNT > = DE THEN GOSUB 570: REM cmove\n290 IF OK = 0 THEN 250: REM key read\n300 IF A$ = \"J\" THEN X = X - 1\n310 IF A$ = \"K\" THEN X = X + 1\n320 IF A$ = \"I\" THEN Y = Y - 1\n330 IF A$ = \"M\" THEN Y = Y + 1\n340 IF X < 1 THEN X = 1\n350 IF Y < 1 THEN Y = 1\n360 IF X > 39 THEN X = 39\n370 IF Y > 23 THEN Y = 23\n380 HTAB XX: VTAB YY: PRINT \" \"\n390 HTAB X: VTAB Y: PRINT \"@\"\n400 IF X = AX AND Y = AY THEN 460: REM ok\n410 XX = X:YY = Y\n420 GOTO 250: REM key read\n430 REM\n440 REM ok\n450 REM\n460 HTAB 15: VTAB 13: PRINT \"OK! NICE PLAY\"\n470 SCO = SCO + 10:DE = DE - (1 - (1.5 ^ - (SCO / DE)))\n480 FOR I = 0 TO 5\n490 PRINT CHR$ (7)\n500 FOR J = 0 TO I STEP 2: NEXT\n510 NEXT\n520 HOME\n530 GOTO 160: REM start\n540 REM\n550 REM cmove\n560 REM\n570 IF RND (1) > .5 THEN AY = AY + 1\n575 IF RND (1) < = .5 THEN AY = AY - 1\n580 IF AY < 1 THEN AY = 1\n590 IF AY > 23 THEN AY = 23\n600 AX = AX + 1:COUNT = 0\n610 IF AX > 39 THEN 690\n620 HTAB BX: VTAB BY: PRINT \" \"\n630 HTAB AX: VTAB AY: PRINT C$\n640 BX = AX:BY = AY\n650 RETURN\n660 REM\n670 REM gameover\n680 REM\n690 HTAB 15: VTAB 13: PRINT \"TIME UP!\"\n700 PRINT CHR$ (7)\n710 FOR I = 0 TO 500: NEXT\n720 HOME\n730 IF SCO > HSCO THEN HSCO = SCO\n740 HTAB 6: VTAB 13: PRINT \"SCORE      : \";SCO\n750 HTAB 6: VTAB 15: PRINT \"HI-SCORE   : \";HSCO\n760 HTAB 6: VTAB 17: PRINT \"GAME CONTINUE? (Y/N)\";\n770 GET A$\n780 IF A$ = \"N\" THEN END\n790 IF A$ = \"Y\" THEN HOME : GOTO 120: REM start\n800 GOTO 770",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0004": {
@@ -675,7 +682,14 @@
         "items": [
           "basic"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 PRINT' \": ?\" \"\n110 DIM A(100)\n120 PRINT \"HOW MANY DATA DO YOU WANT TO SORT ?\"\n130 PRINT \"INPUT DATA NUMBER.\"\n140 INPUT N\n150 IF N<100 THEN GOTO 180\n160 PRINT \"NUMBER OF DATA IS TOO LARGE.\"\n170 PRINT \"ENTER LESS THAN 100 DATA.\"\n180 PRINT\"             \"\n190 PRINT\"INPUT DATUM TO BE SORTED.\"\n200 FOR I=1 TO N\n210 INPUT D\n220 A(I)=D\n230 NEXT I\n240 M=N\n250 FOR P=1 TO INT(M/2)\n260 K=INT(M/2)+1-P\n270 GOSUB 420\n280 NEXT P\n290 D=A(1)\n300 A(1)=A(N)\n310 A(N)=D\n320 N=N-1\n330 K=1\n340 GOSUB 420\n350 IF N>1 THEN GOTO 290\n360 PRINT\" \": PRINT\" \"\n370 PRINT \" SORTED ARRAY IS AS FOLLOWING;\"\n380 FOR I=1 TO M\n390 PRINT A(I);\n400 NEXT I\n410 END\n420 R=K\n430 D=A(R)\n440 IF R>INT(N/2) THEN 510\n450 J=R+R\n460 IF J<N THEN IF A(J)<A(J+1) THEN J=J+1\n470 IF D>=A(J) THEN GOTO 500\n480 A(R)=A(J): A(J)=D: R=J\n490 GOTO 430\n500 A(R)=D\n510 RETURN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "fortranA": {
         "items": [
@@ -942,7 +956,14 @@
         "items": [
           "test"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1 N=300:DIMA%(N):D=&HC000:A$=\"DD212C013E01B7C8DD2BAF010100FD211981FD6E00FD6601FD5E02FD5603E5ED52E1300EFD7502FD7403FD7300FD72013E01DDE5E1ED4238CD03FD23FD2318D2\":FORI=1TO64:POKED,VAL(\"&H\"+MID$(A$,I*2-1,2)):D=D+1:NEXT:FORI=1TON:A%(I)=INT(RND(-TIME)*100):NEXT\n2 FOR I=1 TO 100:A%(I)=RND(1)*100:NEXT\n3 FOR I=1 TO 100:PRINT A%(I);\" \";:NEXT\n4 DEFUSR=&HC000:I=USR(0)\n5 FOR I=1 TO 100:PRINT A%(I);\" \";:NEXT",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "dump": {
         "items": [
@@ -954,7 +975,14 @@
         "items": [
           "fixed"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1 N=300:DIMA%(N):D=&HD000:A$=\"DD212C013E01B7C8DD2BAF010100FD211981FD6E00FD6601FD5E02FD5603E5ED52E1300EFD7502FD7403FD7300FD72013E01DDE5E1ED4238CD03FD23FD2318D2\":FORI=1TO64:POKED,VAL(\"&H\"+MID$(A$,I*2-1,2)):D=D+1:NEXT:FORI=1TON:A%(I)=INT(RND(-TIME)*100):NEXT\n10 D=&HD000:I$=\"\":A1=0:A2=0:D1=0:D2=0\n20 FOR I=1 TO N : PRINT A%(I);\" \";:NEXT\n30 I$=RIGHT$(\"0000\"+HEX$(VARPTR(A%(1))),4)\n40 A2=VAL(\"&h\"+RIGHT$(I$,2))\n50 A1=VAL(\"&h\"+LEFT$(I$,2))\n60 POKE D+16,A2:POKE D+17,A1\n70 I$=RIGHT$(\"0000\"+HEX$(N),4)\n80 D2=VAL(\"&h\"+RIGHT$(I$,2))\n90 D1=VAL(\"&h\"+LEFT$(I$,2))\n100 POKE D+2,D2:POKE D+3,D1\n110 DEFUSR=D:I=USR(0)\n115 PRINT:PRINT \"SORT DATA \"\n120 FOR I=1 TO N :PRINT A%(I);\" \";:NEXT",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0025": {
@@ -968,7 +996,14 @@
         "items": [
           "l1b"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 PAR = 900\n20 DEF FN SYS(F) = 34560 + F * 3\n100 POKE PAR,2: POKE PAR + 1,1: POKE PAR + 2,0: CALL FN SYS(15)\n110 FOR I = 0 TO 40\n120 POKE PAR,5: POKE PAR + 1,I: POKE PAR + 2,50: POKE PAR + 3,1: CALL FN SYS(2)\n130 CALL FN SYS(1)\n140 NEXT",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "monitor": {
         "items": [
@@ -1046,19 +1081,40 @@
         "items": [
           "apple"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 TEXT : HOME\n20 PRINT \"EPICYCLOID CURVE\"\n30 PRINT\n40 INPUT \"SMALL RADIUS: \";A\n50 INPUT \"LARGE RADIUS: \";B\n60 C1 = A + B\n70 C2 = C1 / A\n80 DEF FN X(T) = C1 * COS (T) - A * COS (C2 * T)\n90 DEF FN Y(T) = C1 * SIN (T) - A * SIN (C2 * T)\n100 AA = 0:BB = 6.28 * B\n110 N1 = - C1 - B:N2 = - N1\n120 M1 = N1:M2 = N2\n130 D = (N2 - N1) / 255:E = (M2 - M1) / 191\n140 NR = (A + B) * 70\n150 IF NR > 400 THEN NR = 400\n160 HGR2 : HCOLOR= 7\n170 H = INT (( FN X(AA) - N1) / D + .5)\n180 V = 191 - INT (( FN Y(AA) - M1) / E + .5)\n190 HPLOT H,V\n200 ST = (BB - AA) / NR\n210 FOR T = AA + ST TO BB STEP ST\n220 X = FN X(T)\n230 H = INT ((X - N1) / D + .5)\n240 Y = FN Y(T)\n250 V = 191 - INT ((Y - M1) / E + .5)\n260 HPLOT TO H,V\n270 NEXT T",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "msx": {
         "items": [
           "msx"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SCREEN 0 : CLS\n20 PRINT \"EPICYCLOID CURVE\"\n30 PRINT\n40 INPUT \"small radius: \";A\n50 INPUT \"large radius: \";B\n60 C1 = A + B\n70 C2 = C1 / A\n80 DEF FN X(T) = C1 * COS(T) - A * COS(C2 * T)\n90 DEF FN Y(T) = C1 * SIN(T) - A * SIN(C2 * T)\n100 AA = 0 : BB = 6.28 * B\n110 N1 = -C1 - B : N2 = -N1\n120 M1 = N1 : M2 = N2\n130 D = (N2 - N1) / 255 : E = (M2 - M1) / 191\n140 NR = (A + B) * 70\n150 IF NR > 400 THEN NR = 400\n160 SCREEN 2\n170 H = INT((FN X(AA) - N1) / D + .5)\n180 V = 191 - INT((FN Y(AA) - M1) / E + .5)\n190 PSET (H,V)\n200 ST = (BB - AA) / NR\n210 FOR T = AA + ST TO BB STEP ST\n220     X = FN X(T)\n230     H = INT((X - N1) / D + .5)\n240     Y = FN Y(T)\n250     V = 191 - INT((Y - M1) / E + .5)\n260     LINE -(H,V)\n270 NEXT T",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "ibm": {
         "items": [
           "ibm"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SCREEN 0 : CLS\n20 PRINT \"EPICYCLOID CURVE\"\n30 PRINT\n40 INPUT \"small radius: \";A\n50 INPUT \"large radius: \";B\n60 C1 = A + B\n70 C2 = C1 / A\n80 DEF FN X(T) = C1 * COS(T) - A * COS(C2 * T)\n90 DEF FN Y(T) = C1 * SIN(T) - A * SIN(C2 * T)\n100 AA = 0 : BB = 6.28 * B\n110 N1 = -C1 - B : N2 = -N1\n120 M1 = N1 : M2 = N2\n130 D = (N2 - N1) / 640 : E = (M2 - M1) / 200\n140 NR = (A + B) * 70\n150 IF NR > 400 THEN NR = 400\n160 SCREEN 2\n170 H = INT((FN X(AA) - N1) / D + .5)\n180 V = 200 - INT((FN Y(AA) - M1) / E + .5)\n190 PSET (H,V)\n200 ST = (BB - AA) / NR\n210 FOR T = AA + ST TO BB STEP ST\n220     X = FN X(T)\n230     H = INT((X - N1) / D + .5)\n240     Y = FN Y(T)\n250     V = 200 - INT((Y - M1) / E + .5)\n260     LINE -(H,V)\n270 NEXT T",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0027": {
@@ -1072,7 +1128,14 @@
         "items": [
           "basic1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SCREEN 2,2:CLS:B$=\"\"\n20 FOR I= 0 TO 31\n30 READ A$\n40 B$=B$+CHR$(VAL(\"&H\"+A$))\n50 NEXT I\n60 SPRITE$(0)=B$\n70 TIME= 0\n80 FOR I= 0 TO 255\n90 PUT SPRITE 0,(I,50),15,0\n100 NEXT I\n110 B#=TIME\n120 SCREEN 0:PRINT B#/60\n130 END\n140 DATA FF,FF,FF,FF,FF,FF,FF,FF\n150 DATA FF,FF,FF,FF,FF,FF,FF,FF\n160 DATA FF,FF,FF,FF,FF,FF,FF,FF\n170 DATA FF,FF,FF,FF,FF,FF,FF,FF",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "basic2": {
         "items": [

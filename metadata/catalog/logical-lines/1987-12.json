@@ -8,7 +8,14 @@
         "items": [
           "p024-03"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 sum = 0 : i = 1\n20 input data\n30 sum = sum + data\n40 i = i + 1\n50 if i > 10 then goto 20\n60 print sum",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "SIM": {
         "items": [

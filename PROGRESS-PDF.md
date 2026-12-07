@@ -6251,3 +6251,12 @@ May 1984 article 0002, Lisp factorial example. Keep the breaks after
 the definition header and the base case. The recursive call still
 joins the paper-split function name FACTORIAL. All 30 May reader
 article projections regenerated exactly.
+
+Numbered BASIC pass covering December 1983, January, April–September
+and December 1985, and January–April and June–December 1987. In 484
+restored listings every row begins with a strictly increasing BASIC
+line number followed by source text. Their 15,810 internal breaks
+are Keep. The catalog checks each passage against its source on
+export. All 442 reader article projections for the 20 volumes
+regenerated exactly. Listings containing unnumbered continuation
+rows or irregular numbering require separate review.

@@ -819,13 +819,27 @@
         "items": [
           "demo"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 FOR I = 1 TO 3\n20    READ J\n30    PRINT J\n40    SUM = SUM + J\n50 NEXT I\n60 END\n70 DATA 38, 22, 33, 99",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "l1": {
         "items": [
           "l1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 CLS\n110 RESTORE\n120 READ COUNT\n130 DATA 12\n140 FOR I = 1 TO COUNT\n150    READ DAT\n160    IF DAT >= INT(DAT) + .5 THEN DAT = DAT + 1\n170    N$ = STR$(I)\n180    N$ = RIGHT$(N$, LEN(N$) - 1)\n190    PRINT \"DATA \";\n200    PRINT RIGHT$(\"000\" + N$, 3) + \"  \";\n210    FOR J = 1 TO DAT\n220        PRINT \"*\";\n230    NEXT J\n240    PRINT DAT\n250 NEXT I\n260 DATA 5.4, 8, 10.5, 25, 19.1, 30\n270 DATA 22.8, 17, 7, 23, 18, 9",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "input": {
         "items": [
@@ -843,7 +857,14 @@
         "items": [
           "l2"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0 DATA 169,40,32,192,222,32,103,221,32,82,231,32,26,214,56,165,155,233,1,133,125,165,156,233,0,133,126,169,41,76,192,222\n1 FOR I = 768 TO 799: READ A: POKE I,A: NEXT\n10 ONERR GOTO 100\n20 HOME : PRINT\n30 INPUT \"INPUT DATA NUMBER: \";A$\n40 CALL 768( VAL (A$) * 100 + 100)\n50 PRINT : PRINT \"DATA OF \"A$\" IS \";\n60 FOR I = 1 TO 3\n70 READ X$\n80 PRINT X$\", \";\n90 NEXT : PRINT : PRINT : GOTO 20\n100 IF PEEK (222) <> 42 THEN END\n110 PRINT \"NOT FOUND.\": PRINT\n120 GOTO 20\n200 DATA KIM, SEOUL, 588-7355\n300 DATA LEE, PUSAN, 45-2233\n400 DATA JANG, JAEJU, 35-3277\n500 DATA TAK, KWANGJOO, 72-1488",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0010": {
@@ -1739,13 +1760,27 @@
         "items": [
           "cycle"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 C=0\n20 C=C MOD 3+1\n30 PRINT C\n40 GOTO 20",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "pc1": {
         "items": [
           "pc1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 MX = 320 : MY = 200\n20 Z1 = INT (39 / 320 * MX)\n30 Z2 = INT (48 / 200 * MY)\n40 Z3 = INT (78 / 320 * MX)\n50 Z5 = INT (175 / 200 * MY)\n100 KEY OFF : SCREEN 1 : COLOR 0,1\n110 SU = .1 : RU = 1 - SU\n120 II = 1 : C = 1\n130 FOR J = 0 TO 3\n140   II = -II : JJ = 1\n150   FOR I = 0 TO 6\n160     JJ = -JJ\n170     IF I < J OR I > 6-J THEN 400\n180     IF J < 2 OR I > 2 THEN C = C MOD 3 + 1\n190     IF J = 3 THEN C = C MOD 3 + 1\n200     X(1) = 0 : X(2) = Z1 : X(3) = Z3\n210     Y(1) = 0 : Y(2) = 0 : Y(3) = 0\n220     IF II = JJ THEN Y(2) = Z2 ELSE Y(2) = -Z2\n230     FOR N = 1 TO 11\n240       X1 = 3 + X(3) + I*Z1\n250       Y1 = Z5 - Y(3) - J*Z2 + II*JJ*Z2/2\n260       FOR M = 1 TO 3\n270         X2 = 3 + X(M) + I*Z1\n280         Y2 = Z5 - Y(M) - J*Z2 + II*JJ*Z2/2\n290         C = C MOD 3 + 1\n300         LINE(X1,Y1)-(X2,Y2),C\n310         X1 = X2 : Y1 = Y2\n320         NJ = M MOD 3 + 1\n330         XD(M) = RU*X(M) + SU*X(NJ)\n340         YD(M) = RU*Y(M) + SU*Y(NJ)\n350       NEXT M\n360       FOR P = 1 TO 3\n370         X(P) = XD(P) : Y(P) = YD(P)\n380       NEXT P\n390     NEXT N\n400   NEXT I\n410 NEXT J\n420 IF INKEY$ = \"\" THEN 420\n430 END",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "apple1": {
         "items": [
@@ -1758,7 +1793,14 @@
         "items": [
           "pc2"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 MX = 320 : MY = 200\n20 Z1 = INT (69 / 320 * MX)\n30 Z2 = INT (49 / 200 * MY)\n40 Z3 = INT (89 / 320 * MX)\n50 Z4 = INT (20 / 320 * MX)\n100 KEY OFF : SCREEN 1 : COLOR 0,1\n110 SU = .12 : RU = 1 - SU\n120 FOR I = 0 TO 3\n130   FOR J = 0 TO 3\n140     IF I MOD 2 = J MOD 2 THEN 160\n150     Y(1) = Z2 : Y(2) = 0 : Y(3) = 0 : Y(4) = Z2 : GOTO 170\n160     Y(1) = 0 : Y(2) = Z2 : Y(3) = Z2 : Y(4) = 0\n170     X(1) = Z4 : X(2) = Z4 : X(3) = Z3 : X(4) = Z3\n180     FOR N = 1 TO 18\n190       X1 = X(4) + I*Z1\n200       Y1 = Y(4) + J*Z2\n210       FOR M = 1 TO 4\n220         X2 = X(M) + I*Z1\n230         Y2 = Y(M) + J*Z2\n240         LINE(X1,Y1)-(X2,Y2),M MOD 2 + 1\n250         X1 = X2 : Y1 = Y2\n260         NJ = M MOD 4 + 1\n270         XD(M) = RU*X(M) + SU*X(NJ)\n280         YD(M) = RU*Y(M) + SU*Y(NJ)\n290       NEXT M\n300       FOR P = 1 TO 4\n310         X(P) = XD(P) : Y(P) = YD(P)\n320       NEXT P\n330     NEXT N\n340   NEXT J\n350 NEXT I\n360 IF INKEY$ = \"\" THEN 360\n370 END",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "apple2": {
         "items": [
@@ -1771,7 +1813,14 @@
         "items": [
           "pc3"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 MX = 320 : MY = 200\n20 Z1 = INT (75 / 320 * MX)\n30 Z2 = INT (62 / 200 * MY)\n40 Z3 = INT (25 / 320 * MX)\n50 Z4 = INT (31 / 200 * MY)\n60 Z5 = INT (223 / 200 * MY)\n70 Z6 = INT (35 / 320 * MX)\n100 KEY OFF : SCREEN 1 : COLOR 0,1\n110 SU = .2 : RU = 1 - SU\n120 FOR J = 0 TO 2\n130   FOR I = 0 TO 2\n140     IF J = 0 AND I <> 1 THEN 360\n150     IF I = 1 THEN E = Z4 ELSE E = 0\n160     X(1) = 0 : X(2) = Z3 : X(3) = Z1\n170     X(4) = Z3*4 : X(5) = Z1 : X(6) = Z3\n180     Y(1) = Z4 : Y(2) = 0 : Y(3) = 0\n190     Y(4) = Z4 : Y(5) = Z2 : Y(6) = Z2\n200     FOR N = 1 TO 20\n210       X1 = Z6 + X(6) + I*Z1\n220       Y1 = Z5 - Y(6) - J*Z2 -E\n230       FOR M = 1 TO 6\n240         X2 = Z6 + X(M) + I*Z1\n250         Y2 = Z5 - Y(M) - J*Z2 -E\n260         LINE(X1,Y1)-(X2,Y2),M MOD 3 + 1\n270         X1 = X2 : Y1 = Y2\n280         NJ = M MOD 6 + 1\n290         XD(M) = RU*X(M) + SU*X(NJ)\n300         YD(M) = RU*Y(M) + SU*Y(NJ)\n310       NEXT M\n320       FOR P = 1 TO 6\n330         X(P) = XD(P) : Y(P) = YD(P)\n340       NEXT P\n350     NEXT N\n360   NEXT I\n370 NEXT J\n380 IF INKEY$ = \"\" THEN 380\n390 END",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "apple3": {
         "items": [
@@ -1792,31 +1841,66 @@
         "items": [
           "list1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1 CALL 36864: CALL 36908: REM INITIAL FIRST AND SECOND 6522\n10 DATA 145,0,0,0,0,0,0,62,15,0,0,0,0,0,0,0\n20 A = 33024\n30 FOR X = 0 TO 15: READ D\n40 POKE A + X,D\n50 NEXT\n80 POKE 8,0: POKE 9,129: CALL 32768\n90 FOR T = 1 TO 342: NEXT T\n150 CALL 36897\n160 END",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "list2": {
         "items": [
           "list2"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "15 DATA 86,1,0,0,0,0,0,62,15,0,0,0,0,0,0,0\n30 FOR X = 0 TO 31: READ D\n100 POKE 8,16: POKE 9,129: CALL 32768\n120 FOR T = 1 TO 342: NEXT T",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "loop": {
         "items": [
           "loop"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "70 FOR Z = 1 TO 5\n140 NEXT",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "list3": {
         "items": [
           "list3"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "62 POKE 10,0: POKE 11,129\n100 POKE 33024,87: POKE 33025,1\n110 CALL 36897: CALL 32796\n130 CALL 36941",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "list4": {
         "items": [
           "list4"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 PRINT CHR$ (4);\"BLOAD PRIMARY\": PRINT CHR$ (4);\"BLOAD TABLE\"\n15 PRINT CHR$ (4);\"BLOAD MGALAGA\"\n17 CALL 36864\n20 H1 = 0:H2 = 32\n30 POKE 8,H1: POKE 9,H2\n40 CALL 32768\n50 H1 = H1 + 16: IF H1 > 255 THEN H1 = H1 - 256:H2 = H2 + 1\n53 IF H2 * 256 + H1 = 8752 THEN END\n55 READ A\n57 FOR J = 1 TO A: NEXT J\n60 GOTO 30\n100 DATA 150,60,150,60,150,60,150,60,150,60,150,60,150,60,150,60,150,60,150,60,150,60,150,60,150,60,150,60,70,70,70,70,70,70",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "primary": {
         "items": [
@@ -1859,7 +1943,14 @@
         "items": [
           "p187x2"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1000 REM\n1010 REM Convert 2.5 DXF File to 2.1 Format\n1020 REM Removes all incompatabilities\n1023 REM    ie, MINSERT row and column counts lost,\n1026 REM        COLOR and LINETYPE by Entity lost, and\n1029 REM        New System Variables removed.\n1030 REM\n1040 LINE INPUT \"Acad 2.5 DXF file name:  \"; A$\n1050 A$=A$+\".dxf\"\n1060 OPEN \"i\",1,A$\n1070 LINE INPUT \"Acad 2.18 DXF file name: \"; B$\n1080 B$=B$+\".dxf\"\n1090 OPEN \"o\",2,B$\n1100 REM\n1110 REM Start the input and output\n1120 REM\n1130 GOSUB 3000\n1160 IF S$=\"HEADER\" THEN GOSUB 2000\n1170 IF S$=\"ENTITIES\" THEN GOSUB 2500\n1180 IF S$=\"BLOCKS\" THEN GOSUB 2500\n1185 IF S$=\"STYLE\" THEN GOSUB 2800\n1190 IF S$ = \"EOF\" THEN GOTO 5000\n1320 GOSUB 4000\n1380 GOSUB 3000\n1390 IF G% = 0 OR G% = 2 THEN GOTO 1160 ELSE GOTO 1320\n2000 REM\n2002 REM Subroutine to process the Header section\n2003 REM\n2005 IF S$ = \"ENDSEC\" THEN RETURN\n2010 IF S$ = \"$ANGBASE\" THEN GOTO 2400\n2020 IF S$ = \"$ANGDIR\" THEN GOTO 2400\n2030 IF S$ = \"$CECOLOR\" THEN GOTO 2400\n2040 IF S$ = \"$CELTYPE\" THEN GOTO 2400\n2050 IF S$ = \"$COORDS\" THEN GOTO 2400\n2060 IF S$ = \"$DIMALT\" THEN GOTO 2400\n2070 IF S$ = \"$DIMALTD\" THEN GOTO 2400\n2080 IF S$ = \"$DIMALTF\" THEN GOTO 2400\n2090 IF S$ = \"$DIMBLK\" THEN GOTO 2400\n2100 IF S$ = \"$DIMDLE\" THEN GOTO 2400\n2110 IF S$ = \"$DIMLFAC\" THEN GOTO 2400\n2120 IF S$ = \"$DIMRND\" THEN GOTO 2400\n2130 IF S$ = \"$DIMZIN\" THEN GOTO 2400\n2140 IF S$ = \"$DRAGP1\" THEN GOTO 2400\n2150 IF S$ = \"$DRAGP2\" THEN GOTO 2400\n2160 IF S$ = \"$FASTZOOM\" THEN GOTO 2400\n2170 IF S$ = \"$HIGHLIGHT\" THEN GOTO 2400\n2180 IF S$ = \"$HIGHLIGHT\" THEN GOTO 2400\n2190 IF S$ = \"$MIRRTEXT\" THEN GOTO 2400\n2200 IF S$ = \"$PDMODE\" THEN GOTO 2400\n2210 IF S$ = \"$PDSIZE\" THEN GOTO 2400\n2220 IF S$ = \"$PLINEWID\" THEN GOTO 2400\n2230 IF S$ = \"$SKPOLY\" THEN GOTO 2400\n2240 IF S$ = \"$TDCREATE\" THEN GOTO 2400\n2250 IF S$ = \"$TDINDWG\" THEN GOTO 2400\n2255 IF S$ = \"$TDUPDATE\" THEN GOTO 2400\n2258 IF S$ = \"$USRTIMER\" THEN GOTO 2400\n2260 IF S$ = \"$TDUSRTIMER\" THEN GOTO 2400\n2262 IF S$ = \"$USERR1\" THEN GOTO 2400\n2264 IF S$ = \"$USERR2\" THEN GOTO 2400\n2266 IF S$ = \"$USERR3\" THEN GOTO 2400\n2268 IF S$ = \"$USERR4\" THEN GOTO 2400\n2270 IF S$ = \"$USERR5\" THEN GOTO 2400\n2272 IF S$ = \"$USERI1\" THEN GOTO 2400\n2274 IF S$ = \"$USERI2\" THEN GOTO 2400\n2276 IF S$ = \"$USERI3\" THEN GOTO 2400\n2278 IF S$ = \"$USERI4\" THEN GOTO 2400\n2280 IF S$ = \"$USERI5\" THEN GOTO 2400\n2320 GOSUB 4000\n2321 REM The following two statements correct an error in the\n2322 REM        DXF format of Version 2.18\n2323 IF S$ = \"$TEXTSTYLE\" THEN GOSUB 3000 : G% = 8 : GOTO 2340\n2324 IF S$ = \"$CLAYER\" THEN GOSUB 3000 : G% = 7 : GOTO 2340\n2330 GOSUB 3000\n2340 IF G% = 9 OR G% = 0 THEN GOTO 2005 ELSE GOTO 2320\n2400 GOSUB 3000\n2410 IF G% = 9 OR G% = 0 THEN GOTO 2005 ELSE GOTO 2400\n2500 REM\n2502 REM Subroutine to process the Entity AND Block sections\n2503 REM\n2505 IF S$ = \"INSERT\" THEN GOSUB 2600\n2510 IF G% = 6 OR G% = 62 THEN GOTO 2580\n2520 GOSUB 4000\n2580 GOSUB 3000\n2590 IF S$ = \"EOF\" OR S$ = \"ENDSEC\" THEN RETURN\n2595 GOTO 2505\n2600 REM\n2602 REM Subroutine to process the INSERT Entities\n2603 REM\n2610 IF G% = 44 OR G% = 45 OR G% = 6 OR G% = 62 THEN GOTO 2680\n2615 IF G% = 70 OR G% = 71 THEN GOTO 2680\n2620 GOSUB 4000\n2680 GOSUB 3000\n2690 IF G% <> 0 THEN GOTO 2610\n2700 IF G% = 0 AND S$ = \"INSERT\" THEN GOTO 2610 ELSE RETURN\n2800 REM\n2810 REM Subroutine to process STYLE Entries and remove bigfont\n2820 REM        field (type 4)\n2825 REM\n2830 IF G% = 4 THEN GOTO 2850\n2840 GOSUB 4000\n2850 GOSUB 3000\n2860 IF G% <> 0 THEN GOTO 2830\n2870 IF G% = 0 AND S$ = \"STYLE\" THEN GOTO 2830 ELSE RETURN\n3000 REM\n3010 REM Read group code and following value\n3020 REM\n3030 INPUT #1, G%\n3040 IF G% < 10 THEN LINE INPUT #1, S$ : RETURN\n3050 IF G% >= 10 AND G% <= 49 THEN INPUT #1, V : RETURN\n3060 IF G% >= 50 AND G% <= 59 THEN INPUT #1, A : RETURN\n3070 IF G% >= 60 AND G% <= 69 THEN INPUT #1, P% : RETURN\n3080 IF G% >= 70 AND G% <= 79 THEN INPUT #1, F% : RETURN\n3090 RETURN\n4000 REM Subroutine to write acceptable group codes and values\n4005 REM\n4007 PRINT #2, G%\n4008 IF G% < 10 THEN PRINT #2,S$ : RETURN\n4010 IF G% >= 10 AND G% <= 49 THEN PRINT #2, V :RETURN\n4020 IF G% >= 50 AND G% <= 59 THEN PRINT #2,A : RETURN\n4030 IF G% >= 60 AND G% <= 69 THEN PRINT #2,P% : RETURN\n4040 IF G% >= 70 AND G% <= 79 THEN PRINT #2,F% : RETURN\n4050 RETURN\n5000 PRINT #2, G% : PRINT #2, S$\n5010 PRINT \"Conversion complete\"\n5020 END",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0027": {
@@ -1873,7 +1964,14 @@
         "items": [
           "p193x9"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 GOSUB 200\n110 PRINT I\n120 END\n200 REM subroutine\n210 J = 2\n220 RETURN\n230 END",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "p194x2": {
         "items": [
@@ -1885,7 +1983,14 @@
         "items": [
           "p194x5"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 GOSUB 200\n110 PRINT I\n120 END\n200 REM subroutine\n210 I = 2\n220 RETURN\n230 END",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "p194x15": {
         "items": [
@@ -1909,7 +2014,14 @@
         "items": [
           "p196x3"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 DIM M(20)\n110 PRINT \"Type N and D. D should be greater than N.  \"\n120 INPUT N,D\n130 FOR K = 0 TO 19\n140 M(K) = 0\n150 NEXT K\n160 IF D <= N THEN 110\n170 K = 0\n180 P = INT (D / N) + 1\n190 M(K) = P\n200 K = K + 1\n210 IF K < 20 THEN 240\n220 PRINT \"Too many factors: Try again.\"\n230 GOTO 110\n240 R = N * P - D\n250 IF R = 0 THEN 330\n270 D = P * D\n280 N = R\n290 W = D / N\n300 Y = INT (W)\n310 IF Y <> W THEN 180\n320 M(K) = W\n330 PRINT \"Answer is :\"\n340 K = 0\n350 IF M(K) = 0 THEN 390\n360 PRINT M(K)\n370 K = K + 1\n380 GOTO 350\n390 PRINT \"----------- END\"\n400 GOTO 110",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "p196x6": {
         "items": [
@@ -2007,7 +2119,14 @@
         "items": [
           "correction"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 PRINT \"1 * BANK DOS BY HANDSOME FACE\n20 PRINT \"14 * ($AED0:00→FF)",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0039": {

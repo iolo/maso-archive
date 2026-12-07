@@ -48,7 +48,14 @@
         "items": [
           "hang-demo"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 LPRINT \"APPLE 용 한글 모듈이 내장된\n20 LPRINT \" PRINTER를 MSX에서 한글 모듈이\n30 LPRINT \"  없이 자연스럽고 편하게 한글을\n40 LPRINT \"   사용할수 있다.\"\n50 LPRINT\n60 LPRINT \"한글은 아름답다.\"\n70 LPRINT\n80 LPRINT \" - 정 보 시 대 - \"",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "hang-dump1": {
         "items": [
@@ -105,7 +112,14 @@
         "items": [
           "var-ex1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "5 A = 0:L = 1:D$ = CHR$ (4)\n10 DIM A%(100)\n20 FOR I = 0 TO 100\n30 A%(I) = I\n40 NEXT\n50 A = USR (A%(0)):L = 101 * 2\n60 PRINT D$\"BSAVE DATA,A\"A\",L\"L\n70 DIM B%(1000)\n80 A = USR (B%(0))\n90 PRINT D$\"BLOAD DATA,A\"A\n100 FOR I = 0 TO 100\n110 PRINT B%(I)\n120 NEXT",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "var-rose": {
         "items": [
@@ -117,7 +131,14 @@
         "items": [
           "var-ex2"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 DIM A%(2,3)\n100 A = 1\n110 A$ = \"AAAA\":B$ = A$\n120 A%(2,3) = 258: REM $0102\n200 PRINT USR (A)\n210 PRINT USR (A$)\n220 PRINT USR (B$)\n230 PRINT USR (A%(2,3))",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "var-monitor": {
         "items": [
@@ -252,7 +273,14 @@
         "items": [
           "fn-demo"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0 REM HOME\n1 REM HOME:CALL-151^\n2 REM POKE\n3 REM PEEK(\n4 REM CALL\n5 REM PRINT\"MICROSOFT\"\n6 REM LIST^\n7 REM RUN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "fn-source": {
         "items": [
@@ -335,7 +363,14 @@
         "items": [
           "bi-demo"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10   DEMO PROGRAAM\n20 CLS\n30 POKE&H66E6,&H80\n40 FOR I=1 TO 12\n50 READ A$,B$\n60 A=VAL(\"&B\"+A$):B=VAL(\"&B\"+B$)\n70 A1$=A1$+CHR$(A):B1$=B1$+CHR$(B)\n80 LOCATE0,I:PRINT RIGHT$(BIN$(A),8)+\"    \"+RIGHT$(BIN$(B),8)\n90 NEXT I\n100 DEFCHR$(131)=A1$:DEFCHR$(132)=B1$\n110 LOCATE2,0:PRINTCHR$(131)+\"            \"+CHR$(132)\n120 POKE&H66E6,&H30\n130 GOTO 130\n140 DATA 00000000,00000000\n150 DATA 11111010,10000010\n160 DATA 00100010,10000010\n170 DATA 00101110,11111110\n180 DATA 01010010,10000010\n190 DATA 10001010,11111110\n200 DATA 00000000,00000000\n210 DATA 01111100,00010000\n220 DATA 10000010,00010000\n230 DATA 01111100,11111110\n240 DATA 00000000,00000000\n250 DATA 00000000,00000000",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "var-result": {
         "block": "var-output",
@@ -566,7 +601,14 @@
         "items": [
           "e12-th-example"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 D$=CHR$(4)\n20 PRINTD$;\"BLOAD RUN TIME\"\n30 PRINTD$;\"BRUN\"",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "e12-th-init": {
         "items": [
@@ -809,7 +851,14 @@
         "items": [
           "sum-code"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SUM = 0\n20 FOR I = 1 TO 10\n30   SUM = SUM + I\n40 NEXT I\n50 PRINT SUM\n60 END",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "step-code": {
         "items": [
@@ -821,31 +870,66 @@
         "items": [
           "ex3"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 FOR I = 1 TO 2\n20   PRINT \"MS\"\n30   I = I - 1\n40 NEXT I",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "ex4": {
         "items": [
           "ex4"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 FOR I = 1 TO 1000\n20   READ A\n30   IF A < 0 THEN I = 1000\n40   PRINT A\n50 NEXT I\n60 DATA …",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "pc1": {
         "items": [
           "pc1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 CLS\n110 INPUT \"생년을 입력하십시오:\",YEAR\n120 INPUT \"생월을 입력하십시오:\",MONTH\n130 INPUT \"생일을 입력하십시오:\",DAY\n140 Y = YEAR - 1\n150 YUN = (YEAR MOD 4 = 0) - (YEAR MOD 100 = 0) + (YEAR MOD 400 = 0)\n160 ZUN = Y + Y\\4 - Y\\100 + Y\\400 + VAL(MID$(\"033614625035\",MONTH,1))\n170 ZUN = ZUN + YUN*(MONTH>2) + DAY\n180 YOIL = ZUN MOD 7\n190 FOR I = 0 TO YOIL\n200    READ YOIL$\n210 NEXT I\n220 PRINT\n230 PRINT \"당신의 생일은 \" YOIL$ \"요일입니다 \"\n240 DATA 월, 화, 수, 목, 금, 토, 일\n250 END",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "ms1": {
         "items": [
           "ms1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 CLS\n110 INPUT \"생년을 입력하시오:\";YEAR\n120 PRINT\n130 INPUT \"생월을 입력하시오:\";MO\n140 PRINT\n150 INPUT \"생일을 입력하시오:\";DAY\n160 Y = YEAR - 1\n170 YUN = (YEAR MOD 4 = 0) - (YEAR MOD 100 = 0) + (YEAR MOD 400 = 0)\n180 ZUN = Y + Y\\4 - Y\\100 + Y\\400 + VAL(MID$(\"033614625035\",MO,1))\n190 ZUN = ZUN + YUN*(MO>2) + DAY\n200 YOIL = ZUN MOD 7\n210 FOR I = 0 TO YOIL\n220    READ YOIL$\n230 NEXT I\n240 PRINT\n250 PRINT \"당신의 생일은 \" YOIL$ \"요일입니다.\"\n260 DATA 월, 화, 수, 목, 금, 토, 일\n270 END",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "ap1": {
         "items": [
           "ap1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 CALL 3327\n110 DEF FN MOD(X) = YEAR - INT (YEAR / X) * X\n120 DEF FN W(X) = INT (Y / X)\n130 INPUT \"생년을 입력하시오:\";YEAR\n140 INPUT \"생월을 입력하시오:\";MO\n150 INPUT \"생일을 입력하시오:\";DAY\n160 Y = YEAR - 1\n170 YUN = - (FN MOD(4) = 0) + (FN MOD(100) = 0) - (FN MOD(400) = 0)\n180 ZUN = Y + FN W(4) - FN W(100) + FN W(400) + VAL (MID$ (\"033614625035\",MO,1))\n190 ZUN = ZUN - YUN * (MO > 2) + DAY\n200 YEAR = ZUN:YOIL = FN MOD(7)\n210 FOR I = 0 TO YOIL\n220 READ YOIL$\n230 NEXT I\n240 PRINT\n250 PRINT \"당신의 생일은 \"YOIL$\"요일입니다.\"\n260 DATA 월,화,수,목,금,토,일\n270 END",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0009": {
@@ -2425,13 +2509,27 @@
         "items": [
           "hypolist"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SCREEN 0 : CLS\n20 PRINT \"HYPOCYCLOID CURVE\"\n30 PRINT\n40 INPUT \"small radius: \";A\n50 INPUT \"large radius: \";B\n60 C1 = B - A\n70 C2 = C1 / A\n80 DEF FN X(T) = C1 * COS(T) + A * COS(C2 * T)\n90 DEF FN Y(T) = C1 * SIN(T) - A * SIN(C2 * T)\n100 AA = 0 : BB = 6.28 * A\n110 IF A <= B THEN N1 = -B : N2 = B\n115 IF A > B THEN N1 = -B -2*A : N2 = -N1\n120 M1 = N1 : M2 = N2\n130 D = (N2 - N1) / 640 : E = (M2 - M1) / 200\n140 NR = (A + B) * 70\n150 IF NR > 400 THEN NR = 400\n160 SCREEN 2\n170 H = INT((FN X(AA) - N1) / D + .5)\n180 V = 200 - INT((FN Y(AA) - M1) / E + .5)\n190 PSET (H,V)\n200 ST = (BB - AA) / NR\n210 FOR T = AA + ST TO BB STEP ST\n220     X = FN X(T)\n230     H = INT((X - N1) / D + .5)\n240     Y = FN Y(T)\n250     V = 200 - INT((Y - M1) / E + .5)\n260     LINE -(H,V)\n270 NEXT T",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "epilist": {
         "items": [
           "epilist"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SCREEN 0 : CLS\n20 PRINT \"EPICYCLOID CURVE\"\n30 PRINT\n40 INPUT \"small radius: \";A\n50 INPUT \"large radius: \";B\n60 C1 = A + B\n70 C2 = C1 / A\n80 DEF FN X(T) = C1 * COS(T) - A * COS(C2 * T)\n90 DEF FN Y(T) = C1 * SIN(T) - A * SIN(C2 * T)\n100 AA = 0 : BB = 6.28 * A\n110 N1 = -2*A - B : N2 = -N1\n120 M1 = N1 : M2 = N2\n130 D = (N2 - N1) / 640 : E = (M2 - M1) / 200\n140 NR = (A + B) * 70\n150 IF NR > 400 THEN NR = 400\n160 SCREEN 2\n170 H = INT((FN X(AA) - N1) / D + .5)\n180 V = 200 - INT((FN Y(AA) - M1) / E + .5)\n190 PSET (H,V)\n200 ST = (BB - AA) / NR\n210 FOR T = AA + ST TO BB STEP ST\n220     X = FN X(T)\n230     H = INT((X - N1) / D + .5)\n240     Y = FN Y(T)\n250     V = 200 - INT((Y - M1) / E + .5)\n260     LINE -(H,V)\n270 NEXT T",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0022": {

@@ -460,7 +460,14 @@
         "items": [
           "sample"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SCREEN 2\n20 BLOAD \"APPLE\"\n30 BLOAD \"DRAW.BIN\",R\n40 GOTO 40",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "to1": {
         "items": [
@@ -576,7 +583,14 @@
         "items": [
           "listing"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "60 OPEN\"CC.COM\"AS#1 LEN=1\n65 FIELD#1,1 AS D$\n70 AD=&H144A-&H100+1\n80 LSET D$=CHR$(&H60):PUT#1,AD\n90 LSET D$=CHR$(&HF6):PUT#1,AD+1\n100 CLOSE",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0009": {
@@ -646,7 +660,14 @@
         "items": [
           "basic"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 REM electronic lock simulator program\n110 PRINT \"    ELECTRONIC LOCK\"\n120 PRINT\n130 PRINT \"Enter password by a number sequentially !\"\n140 FOR I=1 TO 12345\n150 NEXT I\n160 FOR I=1 TO 20\n170 CLS\n180 INPUT M\n190 ON L+1 GOTO 280,300,320,340,360,380\n200 NEXT I\n210 CLS\n220 PRINT \"Who are you ? Get away right now !\"\n230 END\n240 IF M=7 THEN L=1: GOTO 200\n250 L=0: GOTO 200\n260 L=0\n270 NEXT I\n280 IF M=7 THEN L=1: GOTO 200\n290 L=0: GOTO 200\n300 IF M=6 THEN L=2: GOTO 200\n310 L=0: GOTO 200\n320 IF M=7 THEN L=3: GOTO 200\n330 L=0: GOTO 200\n340 IF M+7 THEN L=4: GOTO 200\n350 L=0: GOTO 200\n360 IF M=9 THEN L=5: GOTO 200\n370 L=0: GOTO 200\n380 IF M=5 THEN CLS: PRINT \"UNLOCKED\": END\n390 L=0: GOTO 200",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "for1": {
         "items": [
@@ -811,109 +832,235 @@
         "items": [
           "ex3"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SU = 5\n20 SU = SU + 3: PRINT SU\n30 SU = SU - 2: PRINT SU\n40 SU = SU * 5: PRINT SU\n50 SU = SU / 2: PRINT SU",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "ex5": {
         "items": [
           "ex5"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 S$ = \"ABCDEF\"\n20 S$ = S$ + \"WWW\": PRINT S$\n22 S$ = \"QQQ\" + S$: PRINT S$\n30 S$ = RIGHT$ (S$,7): PRINT S$\n32 S$ = LEFT$ (S$,5): PRINT S$\n34 S$ = MID$ (S$,3,2): PRINT S$\n40 S$ = S$ + S$ + S$: PRINT S$\n50 REM ......",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "plus1": {
         "items": [
           "plus1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SU = 5\n20 SU = SU + 2\n30 PRINT SU",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "plus2": {
         "items": [
           "plus2"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SU = 5\n20 SU = SU + 2\n30 PRINT SU\n40 GOTO 20",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "plus3": {
         "items": [
           "plus3"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SU = 5\n20 SU = SU + 2\n30 PRINT SU\n35 H = H + SU\n40 GOTO 20",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "plus4": {
         "items": [
           "plus4"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SU = 5\n20 SU = SU + 2\n30 PRINT SU\n35 H = H + SU\n40 IF S < = 76 THEN 20\n50 PRINT H",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "minus1": {
         "items": [
           "minus1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SU = 500\n20 SU = SU - 2\n30 PRINT SU",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "minus2": {
         "items": [
           "minus2"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SU = 500\n20 SU = SU - 2\n30 PRINT SU\n40 GOTO 20",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "minus3": {
         "items": [
           "minus3"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SU = 500\n20 SU = SU - 2\n30 PRINT SU\n35 H = H + SU\n40 GOTO 20",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "minus4": {
         "items": [
           "minus4"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SU = 500\n20 SU = SU - 2\n30 PRINT SU\n35 H = H + SU\n40 IF S < = 76 THEN 20\n50 PRINT H",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "times1": {
         "items": [
           "times1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SU = 5\n20 SU = SU * 2\n30 PRINT SU",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "times2": {
         "items": [
           "times2"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SU = 5\n20 SU = SU * 2\n30 PRINT SU\n40 GOTO 20",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "times3": {
         "items": [
           "times3"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SU = 5\n20 SU = SU * 2\n30 PRINT SU\n35 H = H + SU\n40 GOTO 20",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "times4": {
         "items": [
           "times4"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SU = 5\n20 SU = SU * 2\n30 PRINT SU\n35 H = H + SU\n40 IF S > 4000 THEN 20\n50 PRINT H",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "divide1": {
         "items": [
           "divide1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SU = 600\n20 SU = SU / 2\n30 PRINT SU",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "divide2": {
         "items": [
           "divide2"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SU = 600\n20 SU = SU / 2\n30 PRINT SU\n40 GOTO 20",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "divide3": {
         "items": [
           "divide3"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SU = 600\n20 SU = SU / 2\n30 PRINT SU\n35 H = H + SU\n40 GOTO 20",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "divide4": {
         "items": [
           "divide4"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SU = 600\n20 SU = SU / 2\n30 PRINT SU\n35 H = H + SU\n40 IF S < = 76 THEN 20\n50 PRINT H",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0016": {
@@ -1175,7 +1322,14 @@
         "items": [
           "loader"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 COLOR 15,1,1:SCREEN 0:KEYOFF:POKE&HFCAD,0\n20 BLOAD\"128DKCO.BIN\"\n30 FILES:PRINT DSKF(1):PRINT DSKF(2):PRINT CHR$(12)\n40 PRINT:PRINT\"디스켙을 준비한 후 리턴 키를 누르시오\":INPUT$(1)\n50 DEFUSR=&HD100\n60 PRINTUSR(0)",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "sect": {
         "items": [
@@ -1368,7 +1522,14 @@
         "items": [
           "lines"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "60 IF LAST<FIRST THEN 120\n70 MID=INT((FIRST+LAST)/2)",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       }
     },
     "0036": {
@@ -1568,7 +1729,14 @@
         "items": [
           "ls6"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1 FOR I = 0 TO 20\n2 FOR J = 0 TO 33\n3 FOR K = 0 TO 33\n4 SUM = I * 50 + J * 30 + K * 10\n5 M = I + J + K * 3\n6 IF SUM = 1000 AND M = 100 THEN PRINT I\" \"J\" \"K * 3\n7 NEXT K,J: PRINT \".\": NEXT I",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "ls7": {
         "items": [
@@ -1580,7 +1748,14 @@
         "items": [
           "ls8"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1 FOR I = 1 TO 100\n2 FOR J = 1 TO 100\n3 FOR K = 1 TO 100\n4 NEXT K,J: PRINT \".\";: NEXT I",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "ls9": {
         "items": [
@@ -1592,7 +1767,14 @@
         "items": [
           "ls10"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1 HGR2\n2 FOR I = 16384 TO 24575\n3 POKE I,255 - PEEK(I)\n4 NEXT I",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "ls11": {
         "items": [
@@ -1610,7 +1792,14 @@
         "items": [
           "ls13"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1 DIM B(191)\n2 FOR I = 0 TO 6: READ A$(I): NEXT\n3 DATA B,*,?,+,-,.,\" \"\n4 FOR I = 0 TO 6: READ X: POKE 768 + I,X: NEXT\n5 DATA 32,63,255,32,17,244,96\n6 FOR I = 0 TO 191: POKE 69,I: CALL 768:B(I) = PEEK(38) + PEEK(39) * 256: NEXT\n10 POKE 230,64\n11 PRINT \".\"\n20 FOR I = 0 TO 63\n40 FOR J = 0 TO 139\n41 SUM = 0\n42 FOR K = 0 TO 2\n43 Y = I * 3 + K\n45 FOR L = 0 TO 1\n46 X = J * 2 + L\n50 BYTE = INT(X / 7)\n51 BIT = X - BYTE * 7\n52 DOT = PEEK(B(Y) + BYTE)\n53 DOT = DOT / 2 ^ (BIT + 1)\n54 DOT = DOT - INT(DOT)\n55 Z = (DOT >= .5)\n90 SUM = SUM + Z\n100 NEXT L,K\n110 PRINT A$(SUM);\n160 NEXT J: PRINT : NEXT I\n190 END",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "ls14": {
         "items": [
@@ -1628,7 +1817,14 @@
         "items": [
           "ls16"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 HOME : VTAB 10: HTAB 9: PRINT \"TINY LANGUAGE / 6502\"\n20 PRINT \"BLOAD TL2,A$9000\"\n25 VTAB 15: HTAB 6: PRINT \"PLEASE SETUP BEGIN ADDRESS.\"\n30 PRINT \"BLOAD TL1.3,A$8FD\"\n35 CALL 36864: CALL 2301",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "ls17": {
         "items": [
@@ -1743,13 +1939,27 @@
         "items": [
           "ls1"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1 REM ************************\n2 REM *                      *\n3 REM *      EXAMPLE 1       *\n4 REM *      HGR-PLOT        *\n5 REM *                      *\n6 REM ************************\n10 HGR2 : HCOLOR= 3\n20 X = 140:Y = 96\n30 POKE -16368,0:Z = PEEK(-16384)\n40 IF Z = 73 OR Z = 79 OR Z = 85 THEN Y = Y - 1: IF Y < 0 THEN Y = 191: REM 73=\"I\",79=\"O\"\n50 IF Z = 74 OR Z = 85 OR Z = 78 THEN X = X - 1: IF X < 0 THEN X = 279: REM 74=\"J\",85=\"U\"\n60 IF Z = 75 OR Z = 79 OR Z = 44 THEN X = X + 1: IF X > 279 THEN X = 0: REM 75=\"K\",44=\",\"\n70 IF Z = 77 OR Z = 44 OR Z = 78 THEN Y = Y + 1: IF Y > 191 THEN Y = 0: REM 77=\"M\",78=\"N\"\n80 IF Z = 27 THEN TEXT : HOME : END : REM 27=[ESC]\n90 HPLOT X,Y: GOTO 30",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "ls2": {
         "items": [
           "ls2"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1 REM ************************\n2 REM *                      *\n3 REM *      EXAMPLE 2       *\n4 REM *        FRAME         *\n5 REM *                      *\n6 REM ************************\n20 HOME :C$ = \" \":C = 32\n30 FOR I = 1 TO 23: VTAB I: HTAB 1: PRINT C$;: HTAB 40: PRINT C$;: NEXT I\n50 FOR I = 1 TO 24 STEP 23: VTAB I: HTAB 1: FOR J = 1 TO 39: PRINT C$;: NEXT J,I\n60 POKE 2039,C + 128: REM (PUTS C$ AT VTAB24,HTAB40)\n70 NORMAL : VTAB 10:A$ = \"FRAME\": GOSUB 120: PRINT : PRINT :A$ = \"BY HYANG-BEOM\": GOSUB 120\n80 VTAB 20:A$ = \"(PRESS ANY KEY)\": GOSUB 120\n85 FOR I = 1 TO 100:Z = PEEK(-16384): IF Z < 128 THEN NEXT I:C = C + 1: GOTO 100\n95 C = Z - 128\n100 IF C >= 128 THEN C = C - 128\n101 C$ = CHR$(C): POKE -16368,0: IF C >= 32 THEN 30\n110 FOR I = 1 TO 26: PRINT : NEXT : END\n120 HTAB 20 - LEN(A$) / 2: PRINT A$;: RETURN : REM (CENTERS TITLE)",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "ls3": {
         "items": [
@@ -1800,7 +2010,14 @@
         "items": [
           "ls8"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "20 PI = 63:LE = 255: GOSUB 50000:PI = 111:LE = 180: GOSUB 50000\n30 FOR I = 1 TO 20: NEXT\n40 LE = 80: GOSUB 50000:LE = 255: GOSUB 50000\n50 FOR I = 1 TO 350: NEXT\n60 PI = 63: GOSUB 50000:PI = 127:LE = 180: GOSUB 50000\n70 FOR I = 1 TO 3: NEXT\n80 PI = 103:LE = 80: GOSUB 50000:PI = 111:LE = 255: GOSUB 50000\n90 END",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "ls9": {
         "items": [
@@ -2119,7 +2336,14 @@
         "items": [
           "appleleft"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 DIM FTARRAY$(255)\n20 GOSUB 2000 REM subroutine LOADFONTS\n30 HOME : VTAB 21\n40 INPUT \"Enter x coordinate: \";X\n50 INPUT \"Enter y coordinate: \";Y\n60 INPUT \"Enter horizontal scale: \";XSCALE\n70 INPUT \"Enter vertical  scale: \";YSCALE\n80 ESCII = 65\n90 HGR : HCOLOR= 7\n100 GOSUB 1000 REM subroutine DRAWSTRINGS\n110 I = 1\n120 INPUT \"Draw again? (y/n): \";D$\n130 IF D$ = \"n\" OR D$ = \"N\" THEN END\n140 GOTO 30\n1000 REM subroutine DRAWSTRINGS\n1010 I = 1\n1020 CH$ = FTARRAY$(ESCII)\n1030 IF I > LEN(CH$) THEN RETURN\n1040 P = ASC ( MID$ (CH$,I,1))\n1050 Q = ASC ( MID$ (CH$,I + 1,1))\n1060 PX = INT (P / 16) * XSCALE + X\n1070 PY = (P - INT (P / 16) * 16) * YSCALE + Y\n1080 QX = INT (Q / 16) * XSCALE + X\n1090 QY = (Q - INT (Q / 16) * 16) * YSCALE + Y\n1100 HPLOT PX,PY TO QX,QY\n1110 I = I + 2\n1120 GOTO 1030\n2000 REM subroutine LOADFONTS\n2010 FTARRAY$(65) = CHR$ (10) + CHR$ (64) + CHR$ (64) + CHR$ (138) + CHR$ (37) + CHR$ (101)\n2020 RETURN",
+            "reason": "Each row begins with a distinct BASIC line number in increasing order, followed by source text."
+          }
+        ]
       },
       "part1": {
         "items": [
