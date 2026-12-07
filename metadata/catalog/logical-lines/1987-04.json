@@ -1223,7 +1223,14 @@
           "format3",
           "colwidth"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "/wgrm\n/wgf, 0~\n\\=~\n/c~. {Right 4}~\n\n{down}\n상품 명세~\n{home}\n/c {end} {right}~ {down 3}~\n{goto} A5~\n구분~ {Right}\n제   품~ {Right}\n모델명~ {Right}\n사   양~ {Right}\n단   가~\n{end} {left} {down}\nALT{right}\nPRODUCT{right}\nMODEL{right}\nSPECIFICATION{right}\nCOST~\n/rlc A5..E6~\n\n{goto} A54~\nEND~\n/rnc END~~\n{right}\nzzzzzzzzz~\n{right}\n\\-~\n/c~. {Right2}~\n{goto} B56~\n평가범위~ {down}\n^ALT~ {down}\n+A7=1~\n/rft~\n{home}\n\n/wcs4~{right}\n/wcs9~{right}\n/wcs12~{right}\n/wcs35~{right}\n/wcs12~{right}",
+            "reason": "Goto targets, cell entries and cursor movements identify separate worksheet steps. The five final width commands each advance to the next column."
+          }
+        ]
       },
       "quotation-sheet": {
         "items": [
@@ -1235,7 +1242,14 @@
           "quote6",
           "quote7"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "{goto} G1~\n/wcs4~{right}\n/wcs9~{right}\n/wcs12~{right}\n/wcs25~{right}\n/wcs12~{right}\n\n/wcs 9~{right}\n/wcs 12~{right}\n{goto} G1~\n\\=~\n/c~. {right6}~\n{goto} J3~\n^견   적   서~\n{right}\n’(No. GS-001)~\n{goto} L7~\n’1987년 3월 3일~\n{down}\n\\-~\n/c~{right}~\n{goto} G10~\n␣␣아래와 같이…~\n{goto} G12~\n\\-~\n/c~. {right6}~\n\n{down}\n^번호~{down}\n^No.~\n{goto} H13~\n/cB5..E6~~\n{goto} L13~\n^수량~{right}\n^가   격~\n{down} {left}\n^EA~{right}\n^PRICE~\n{goto} G32~\n\\-~\n/c~. {right 6}~\n{down 2}\n/c{esc}{up2}. {end}{right}~\n{down 2}\n\n/c{esc}{up2}. {end}{right}~~\n{goto} H33~\n합   계~\n{down 2}\n부가가치세~\n{down 2}\n총   액~\n{goto} G38~\n\\=~\n/c~. {right6}~\n{goto} H40~\n␣1. 대금지불……~{down}\n␣2. 견적유효……~{down}\n␣3. 제품공급……~{down}\n␣4. 제품유지……~{down}\n␣5. 비 고 : ~\n{goto} K49~\n영탄전자……~{down}\n\n대표이사……~{down}\n’(TEL 0342-56-0719)~\n{goto} G53~\n\\=~\n/c~. {right 6}~\n\n{goto} G15~\n/dfG15..G31~1~1~~\n{goto} M15~\n+{left2}*{left}~\n/c~. {down 16}~\n\n{goto} M33~\n @SUM(M15..M31)~\n{down 2}\n+{up 2}/10~\n{down 2}\n+{up4}+{up2}~\n{goto} A7~\n/dfA7..A53~0~0~~\n/dqiA6..E54~\ncB57..B58~\noH14..K31~\nq",
+            "reason": "Cell destinations separate headings, prices and formulas. The final database query uses separate input, criteria, output and quit selections."
+          }
+        ]
       },
       "insert-row": {
         "items": [
@@ -1247,7 +1261,14 @@
         "items": [
           "sort-commands"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "/dsdA7..E54~\npB7~A~\nsC7~A~\ng",
+            "reason": "The database range, primary key, secondary key and go selection are separate sort steps."
+          }
+        ]
       },
       "save-command": {
         "items": [
@@ -1265,7 +1286,14 @@
         "items": [
           "add"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "{goto} END~\n/wir~\n{새로운 제품 data의 입력}\n/dsg",
+            "reason": "Navigation to END, row insertion, the data entry instruction and sorting are distinct steps."
+          }
+        ]
       },
       "delete": {
         "items": [
@@ -2330,7 +2358,14 @@
         "items": [
           "p195x5"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "begin\n   procedure a(I)\n      begin\n         I=I+1\n         B[k]=3\n         I=I+1\n      end\n   B[2]=6\n   k=2\n   call a(B[k])\nend",
+            "reason": "Indentation and begin/end delimit the procedure and its caller. Each repeated increment is a distinct statement."
+          }
+        ]
       },
       "p196x3": {
         "items": [
@@ -2365,6 +2400,13 @@
         "format": "pas",
         "omit_rows": [
           "A"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "program heap1(input,output);\n   const Maxdata = 100;\n   var m,n:integer;\n         a:array [1..Maxdata] of integer;\n\nprocedure Print;\n    var i:integer;\n    begin\n        for i:= 1 to m do\n           begin\n              writeln('Data',i:2,': ',a[i],', ')\n           end;\n        writeln;\n     end;\n\nprocedure Downheap(k: integer);\n   label 0;\n   var i,j,v: integer;\n   begin\n   v:=a[k];\n   while k<=n div 2 do\n      begin\n      j:=k+k;\n         if j<n then if a[j]<a[j+1] then j:=j+1;\n         if v>=a[j] then goto 0;\n      a[k]:=a[j]; a[j]:=v; k:=j;\n      end;\n 0:a[k]:=v\n   end;\n\nprocedure Heapsort;\n   var k,t,m :integer;\n   begin\n   m:=n;\n   for k:=m div 2 downto 1 do\n       Downheap(k);\n   repeat\n      t:=a[1]; a[1]:=a[n]; a[n]:=t;\n      n:=n-1; Downheap(1)\n   until n<=1;\n   end;\n\nfunction Inputdata:integer;\n   var n,t:integer;\n   begin\n      n:=1;\n      repeat\n         Write('Input Data',n,': ');\n         readln(a[n]);\n         n:=n+1;\n      until (n>Maxdata) or (a[n-1]=-9999);\n      n:=n-1;\n      if a[n]=-9999 then n:=n-1;\n   Inputdata:=n\n   end;\n\n{ begin of program }\nbegin\n   m:=Inputdata;\n   n:=m;\n   Writeln('INPUT STRING IS AS FOLLOWING:');\n   Print;\n   Heapsort;\n   Writeln('OUTPUT STRING IS AS FOLLOWING:');\n   Print;\nend.",
+            "reason": "Declarations and routine headings introduce separate sections. Loop bodies, the numbered jump target and calls in the main program each occupy distinct statement rows."
+          }
         ]
       },
       "add-register": {
@@ -2375,7 +2417,14 @@
       "sum-steps": {
         "block": "p190x9",
         "excerpt": "A = A + B\nA = A + C\nA = A + D",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A = A + B\nA = A + C\nA = A + D",
+            "reason": "Each assignment adds a different value to the accumulator."
+          }
+        ]
       },
       "count-loop": {
         "block": "p192x3",
@@ -2392,7 +2441,14 @@
       "iterate": {
         "block": "p192x4",
         "excerpt": "step1  I = 1\nstep2  While I< N do steps 3-6\nstep3  b = g(bo)\nstep4  If b = bo then output(b) : stop\nstep5  I = I + 1\nstep6  bo = b\nstep7  stop",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "step1  I = 1\nstep2  While I< N do steps 3-6\nstep3  b = g(bo)\nstep4  If b = bo then output(b) : stop\nstep5  I = I + 1\nstep6  bo = b\nstep7  stop",
+            "reason": "The explicit step numbers run from 1 to 7 and the loop refers back to steps 3 through 6."
+          }
+        ]
       },
       "test-convergence": {
         "block": "p192x4",

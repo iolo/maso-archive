@@ -7041,3 +7041,10 @@ In the grammar excerpt the left margin starts a production and
 indentation aligns its alternatives. Both loop examples place the
 body between separate opening and closing rows. All 25 April reader
 outputs matched after regeneration.
+
+April 1987 articles 0013 and 0027, four worksheet examples and four
+algorithm listings. Keep 218 boundaries. The worksheet width commands
+advance to successive columns and the sort example sets its two keys
+on separate rows. The algorithm examples use procedure blocks,
+repeated assignments and explicitly numbered iteration steps. All
+25 April reader outputs matched after regeneration.
