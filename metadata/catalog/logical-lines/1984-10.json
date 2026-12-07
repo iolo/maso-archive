@@ -9108,7 +9108,7 @@
       }
     },
     "0020": {
-      "unit-conversion-lines-10-3610": {
+      "unit-conversion-lines-10-3890": {
         "anchor": "opening-program-instructions",
         "format": "bas",
         "panels": [
@@ -11181,10 +11181,445 @@
             "segment": "ending",
             "region": "cv127-list-left",
             "sha256": "210ebf4ebc824c158cb7c239743827f295ade98fa88cbec4a6268cb66bc59b9a",
-            "transcript": [
+            "heading": [
               "HR$(&H3C)+CHR$(&H0)+CHR$(&HFF)+C",
               "HR$(&H40)+CHR$(&H40)+CHR$(&H40)+",
               "CHR$(&H7E)+CHR$(&H0)"
+            ],
+            "lines": [
+              {
+                "rows": [
+                  "3620 DEF CHR$(&HB1)=CHR$(&H0)+CH",
+                  "R$(&H8A)+CHR$(&H8A)+CHR$(&HFE)+C",
+                  "HR$(&H8A)+CHR$(&HFA)+CHR$(&H0)+C",
+                  "HR$(&H80)+CHR$(&H80)+CHR$(&H80)+",
+                  "CHR$(&HFE)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3630 DEF CHR$(&HB2)=CHR$(&H0)+CH",
+                  "R$(&H10)+CHR$(&HFE)+CHR$(&H7C)+C",
+                  "HR$(&H82)+CHR$(&H82)+CHR$(&H82)+",
+                  "CHR$(&H7C)+CHR$(&H10)+CHR$(&H10)",
+                  "+CHR$(&HFF)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3640 DEF CHR$(&HB3)=CHR$(&H0)+CH",
+                  "R$(&HFE)+CHR$(&H1E)+CHR$(&HE0)+C",
+                  "HR$(&HFE)+CHR$(&H0)+CHR$(&HFE)+C",
+                  "HR$(&HFE)+CHR$(&H1E)+CHR$(&HE0)+",
+                  "CHR$(&HFE)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3650 DEF CHR$(&HB4)=CHR$(&H0)+CH",
+                  "R$(&H22)+CHR$(&H52)+CHR$(&H56)+C",
+                  "HR$(&H8A)+CHR$(&H8A)+CHR$(&H0)+C",
+                  "HR$(&H80)+CHR$(&H80)+CHR$(&H80)+",
+                  "CHR$(&HFE)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3660 DEF CHR$(&HB5)=CHR$(&H0)+CH",
+                  "R$(&HF5)+CHR$(&H85)+CHR$(&HE7)+C",
+                  "HR$(&H85)+CHR$(&HF5)+CHR$(&H0)+C",
+                  "HR$(&HFE)+CHR$(&H2)+CHR$(&H2)+CH",
+                  "R$(&H2)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3670 DEF CHR$(&HB6)=CHR$(&H0)+CH",
+                  "R$(&H3C)+CHR$(&H42)+CHR$(&H42)+C",
+                  "HR$(&H42)+CHR$(&H3C)+CHR$(&H0)+C",
+                  "HR$(&H24)+CHR$(&H24)+CHR$(&H24)+",
+                  "CHR$(&HFF)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3680 DEF CHR$(&HB7)=CHR$(&H0)+CH",
+                  "R$(&H40)+CHR$(&H40)+CHR$(&H40)+C",
+                  "HR$(&H7E)+CHR$(&H0)+CHR$(&HFF)+C",
+                  "HR$(&H10)+CHR$(&H10)+CHR$(&H10)+",
+                  "CHR$(&H10)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3690 DEF CHR$(&HB8)=CHR$(&H0)+CH",
+                  "R$(&H7E)+CHR$(&H2)+CHR$(&H2)+CHR",
+                  "$(&H7E)+CHR$(&H40)+CHR$(&H7E)+CH",
+                  "R$(&H0)+CHR$(&H0)+CHR$(&HFF)+CHR",
+                  "$(&H0)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3700 DEF CHR$(&HB9)=CHR$(&H0)+CH",
+                  "R$(&HFA)+CHR$(&H82)+CHR$(&H82)+C",
+                  "HR$(&H82)+CHR$(&HFA)+CHR$(&H2)+C",
+                  "HR$(&H22)+CHR$(&H22)+CHR$(&H22)+",
+                  "CHR$(&HFE)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3710 DEF CHR$(&HBA)=CHR$(&H0)+CH",
+                  "R$(&H7E)+CHR$(&H40)+CHR$(&H40)+C",
+                  "HR$(&H7E)+CHR$(&H10)+CHR$(&HFF)+",
+                  "CHR$(&HFE)+CHR$(&H1E)+CHR$(&HE0)",
+                  "+CHR$(&HFF)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3720 DEF CHR$(&HBB)=CHR$(&H0)+CH",
+                  "R$(&H2)+CHR$(&H72)+CHR$(&H8A)+CH",
+                  "R$(&H8A)+CHR$(&H8B)+CHR$(&H8A)+C",
+                  "HR$(&H8A)+CHR$(&H8A)+CHR$(&H72)+",
+                  "CHR$(&H2)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3730 DEF CHR$(&HBC)=CHR$(&H0)+CH",
+                  "R$(&HFA)+CHR$(&HA)+CHR$(&HA)+CHR",
+                  "$(&H13)+CHR$(&H22)+CHR$(&H42)+CH",
+                  "R$(&HFE)+CHR$(&H82)+CHR$(&H82)+C",
+                  "HR$(&HFE)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3740 DEF CHR$(&HBD)=CHR$(&H0)+CH",
+                  "R$(&H2)+CHR$(&HFA)+CHR$(&H22)+CH",
+                  "R$(&H22)+CHR$(&H53)+CHR$(&H52)+C",
+                  "HR$(&H8A)+CHR$(&H8A)+CHR$(&H8A)+",
+                  "CHR$(&H2)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3750 DEF CHR$(&HBE)=CHR$(&H0)+CH",
+                  "R$(&H0)+CHR$(&HFA)+CHR$(&HA)+CHR",
+                  "$(&HB)+CHR$(&H12)+CHR$(&H22)+CHR"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              }
+            ]
+          },
+          {
+            "segment": "ending",
+            "region": "cv127-list-right",
+            "sha256": "f8484067920f73237815bc220efb0db1744bb144c02bc1a23636d1ca035452c0",
+            "heading": [
+              "$(&H80)+CHR$(&H80)+CHR$(&H80)+CH",
+              "R$(&HFE)+CHR$(&H0)"
+            ],
+            "lines": [
+              {
+                "rows": [
+                  "3760 DEF CHR$(&HBF)=CHR$(&H0)+CH",
+                  "R$(&H0)+CHR$(&HF9)+CHR$(&H21)+CH",
+                  "R$(&H57)+CHR$(&H51)+CHR$(&H89)+C",
+                  "HR$(&H7E)+CHR$(&H81)+CHR$(&H81)+",
+                  "CHR$(&H7E)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3770 DEF CHR$(&HC0)=CHR$(&H0)+CH",
+                  "R$(&H2)+CHR$(&HFA)+CHR$(&HA)+CHR",
+                  "$(&HA)+CHR$(&HFA)+CHR$(&H82)+CHR",
+                  "$(&H82)+CHR$(&H82)+CHR$(&HFA)+CH",
+                  "R$(&H2)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3780 DEF CHR$(&HC1)=CHR$(&H0)+CH",
+                  "R$(&H7E)+CHR$(&H40)+CHR$(&H40)+C",
+                  "HR$(&H7E)+CHR$(&H10)+CHR$(&HFF)+",
+                  "CHR$(&H40)+CHR$(&H40)+CHR$(&H40)",
+                  "+CHR$(&H7E)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3790 DEF CHR$(&HC2)=CHR$(&H0)+CH",
+                  "R$(&H7E)+CHR$(&H2)+CHR$(&H2)+CHR",
+                  "$(&H2)+CHR$(&HFF)+CHR$(&H0)+CHR$",
+                  "(&H40)+CHR$(&H40)+CHR$(&H40)+CHR",
+                  "$(&H7E)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3800 DEF CHR$(&HC3)=CHR$(&H0)+CH",
+                  "R$(&HFA)+CHR$(&HA)+CHR$(&H4B)+CH",
+                  "R$(&H4A)+CHR$(&H42)+CHR$(&HFE)+C",
+                  "HR$(&H40)+CHR$(&H40)+CHR$(&H40)+",
+                  "CHR$(&H7E)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3810 DEF CHR$(&HC4)=CHR$(&H10)+C",
+                  "HR$(&H7E)+CHR$(&H3C)+CHR$(&H42)+",
+                  "CHR$(&H3C)+CHR$(&H10)+CHR$(&HFF)",
+                  "+CHR$(&H42)+CHR$(&H7E)+CHR$(&H42",
+                  ")+CHR$(&H7E)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3820 DEF CHR$(&HC5)=CHR$(&H0)+CH",
+                  "R$(&HFA)+CHR$(&H8A)+CHR$(&H8B)+C",
+                  "HR$(&HFA)+CHR$(&H2)+CHR$(&H7E)+C",
+                  "HR$(&H2)+CHR$(&H7E)+CHR$(&H40)+C",
+                  "HR$(&H7E)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3830 DEF CHR$(&HC6)=CHR$(&H0)+CH",
+                  "R$(&HF9)+CHR$(&H57)+CHR$(&H51)+C",
+                  "HR$(&H57)+CHR$(&HF9)+CHR$(&H1)+C",
+                  "HR$(&H7C)+CHR$(&H82)+CHR$(&H82)+",
+                  "CHR$(&H7C)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3840 DEF CHR$(&HC7)=CHR$(&H0)+CH",
+                  "R$(&H8A)+CHR$(&HFA)+CHR$(&H8B)+C",
+                  "HR$(&H8A)+CHR$(&HFA)+CHR$(&H2)+C",
+                  "HR$(&H7C)+CHR$(&H82)+CHR$(&H82)+",
+                  "CHR$(&H7C)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3850 DEF CHR$(&HC8)=CHR$(&H0)+CH",
+                  "R$(&HFA)+CHR$(&H82)+CHR$(&H83)+C",
+                  "HR$(&H82)+CHR$(&HFA)+CHR$(&H0)+C",
+                  "HR$(&H80)+CHR$(&H80)+CHR$(&H80)+",
+                  "CHR$(&HFE)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3860 DEF CHR$(&HC9)=CHR$(&H0)+CH",
+                  "R$(&H42)+CHR$(&H7E)+CHR$(&H42)+C",
+                  "HR$(&H42)+CHR$(&H7E)+CHR$(&H0)+C",
+                  "HR$(&H10)+CHR$(&H10)+CHR$(&H10)+",
+                  "CHR$(&HFF)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3870 DEF CHR$(&HCA)=CHR$(&HFA)+C",
+                  "HR$(&H82)+CHR$(&H83)+CHR$(&H82)+",
+                  "CHR$(&H82)+CHR$(&HFA)+CHR$(&H0)+",
+                  "CHR$(&H82)+CHR$(&HFE)+CHR$(&H82)",
+                  "+CHR$(&H82)+CHR$(&HFE)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3880 DEF CHR$(&HD0)=CHR$(&H0)+CH",
+                  "R$(&H22)+CHR$(&HFA)+CHR$(&H22)+C",
+                  "HR$(&H56)+CHR$(&H8A)+CHR$(&H0)+C",
+                  "HR$(&HFE)+CHR$(&H2)+CHR$(&H2)+CH",
+                  "R$(&H2)+CHR$(&H0)"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "3890 DEF CHR$(&HD1)=CHR$(&H0)+CH",
+                  "R$(&H0)+CHR$(&H2)+CHR$(&HFA)+CHR",
+                  "$(&H8A)+CHR$(&H8A)+CHR$(&H8A)+CH",
+                  "R$(&H8A)+CHR$(&HFA)+CHR$(&H2)+CH"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  ""
+                ]
+              }
+            ]
+          },
+          {
+            "segment": "ending",
+            "region": "cv128-list-left",
+            "sha256": "63f4f1709452b15fc06fc8f12afc11d7aed292d14899671105941782a26b833b",
+            "transcript": [
+              "R$(&H2)+CHR$(&H0)"
             ]
           }
         ],
@@ -11240,6 +11675,18 @@
           {
             "match": "3610 DEF CHR$(&HB0)=CHR$(&H0)+CHR$(&H3C)+CHR$(&H42)+CHR$(&H42)+CHR$(&H3C)+CHR$(&H0)+CHR$(&HFF)+CHR$(&H40)+CHR$(&H40)+CHR$(&H40)+\nCHR$(&H7E)+CHR$(&H0)",
             "replacement": "3610 DEF CHR$(&HB0)=CHR$(&H0)+CHR$(&H3C)+CHR$(&H42)+CHR$(&H42)+CHR$(&H3C)+CHR$(&H0)+CHR$(&HFF)+CHR$(&H40)+CHR$(&H40)+CHR$(&H40)+CHR$(&H7E)+CHR$(&H0)"
+          },
+          {
+            "match": "3750 DEF CHR$(&HBE)=CHR$(&H0)+CHR$(&H0)+CHR$(&HFA)+CHR$(&HA)+CHR$(&HB)+CHR$(&H12)+CHR$(&H22)+CHR\n$(&H80)+CHR$(&H80)+CHR$(&H80)+CH",
+            "replacement": "3750 DEF CHR$(&HBE)=CHR$(&H0)+CHR$(&H0)+CHR$(&HFA)+CHR$(&HA)+CHR$(&HB)+CHR$(&H12)+CHR$(&H22)+CHR$(&H80)+CHR$(&H80)+CHR$(&H80)+CH"
+          },
+          {
+            "match": "3750 DEF CHR$(&HBE)=CHR$(&H0)+CHR$(&H0)+CHR$(&HFA)+CHR$(&HA)+CHR$(&HB)+CHR$(&H12)+CHR$(&H22)+CHR$(&H80)+CHR$(&H80)+CHR$(&H80)+CH\nR$(&HFE)+CHR$(&H0)",
+            "replacement": "3750 DEF CHR$(&HBE)=CHR$(&H0)+CHR$(&H0)+CHR$(&HFA)+CHR$(&HA)+CHR$(&HB)+CHR$(&H12)+CHR$(&H22)+CHR$(&H80)+CHR$(&H80)+CHR$(&H80)+CHR$(&HFE)+CHR$(&H0)"
+          },
+          {
+            "match": "3890 DEF CHR$(&HD1)=CHR$(&H0)+CHR$(&H0)+CHR$(&H2)+CHR$(&HFA)+CHR$(&H8A)+CHR$(&H8A)+CHR$(&H8A)+CHR$(&H8A)+CHR$(&HFA)+CHR$(&H2)+CH\nR$(&H2)+CHR$(&H0)",
+            "replacement": "3890 DEF CHR$(&HD1)=CHR$(&H0)+CHR$(&H0)+CHR$(&H2)+CHR$(&HFA)+CHR$(&H8A)+CHR$(&H8A)+CHR$(&H8A)+CHR$(&H8A)+CHR$(&HFA)+CHR$(&H2)+CHR$(&H2)+CHR$(&H0)"
           }
         ]
       }
