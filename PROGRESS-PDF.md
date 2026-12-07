@@ -8223,3 +8223,11 @@ The drawing commands 선, 점 and 원 are followed by coordinate parentheses;
 the relative line form starts 선-(. Checked that an ordinary Korean
 word starting with 선 and the November 1983 mailing prompt fragment
 remain outside the rule. Reran the collection reader audit.
+
+March 1984 article 0001, Korean computer demonstration. The scan and
+PDF reader exports agree on all 19 numbered statements. Recognized
+the printed 프린트, 반환점 and 참고 commands, 점프 with a numeric target,
+and 식 followed by an assignment. The reader audit now records all
+18 boundaries in each witness, including the print commands with
+quoted text immediately after the keyword. Verified the collection
+reader audit after the change.
