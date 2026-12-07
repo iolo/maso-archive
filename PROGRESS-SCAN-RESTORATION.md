@@ -7778,3 +7778,12 @@ eight addressed rows. Keep all seven boundaries in each. The character
 field follows the hex cells on the same row, even when it starts with
 spaces or ends early. The reader audit now recognizes this field. See
 the [original displays](archive/scans/1987-03/restoration/whole-issue/articles/0015/reading.json).
+
+March 1987 article 0014, listings 12 and 13, pages 161–163. The
+restored text has a blank separator between panels. At each of the
+four transitions the segment stays 2DD8 and the offset increases by
+10 hexadecimal. Remove the extra blank line while keeping the two
+addressed rows distinct. Listing 12 now has 240 consecutive dump rows
+across four panels and listing 13 has 98 across two. The second listing
+starts again at offset 0100. See the
+[archived panels](archive/scans/1987-03/restoration/whole-issue/articles/0014/reading.json).

@@ -1856,14 +1856,42 @@
           "l12p162a",
           "l12p162b"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "2DD8:04A0  00 00 00 00 00 00 30 30-00 00 00 30 30 00 00 00\n\n2DD8:04B0  00 00 00 00 00 00 30 30-00 00 00 30 30 10 10 20",
+            "replacement": "2DD8:04A0  00 00 00 00 00 00 30 30-00 00 00 30 30 00 00 00\n2DD8:04B0  00 00 00 00 00 00 30 30-00 00 00 30 30 10 10 20",
+            "reason": "Remove the blank panel separator. The next addressed row advances by sixteen bytes."
+          },
+          {
+            "decision": "Join",
+            "match": "2DD8:0850  00 00 00 00 00 00 CC CC-CC CC CC CC 76 00 00 00\n\n2DD8:0860  00 00 00 00 00 00 CC CC-CC CC 78 30 30 00 00 00",
+            "replacement": "2DD8:0850  00 00 00 00 00 00 CC CC-CC CC CC CC 76 00 00 00\n2DD8:0860  00 00 00 00 00 00 CC CC-CC CC 78 30 30 00 00 00",
+            "reason": "Remove the blank panel separator. The next addressed row advances by sixteen bytes."
+          },
+          {
+            "decision": "Join",
+            "match": "2DD8:0CB0  00 00 00 00 FE FE 06 06-F6 F6 36 36 36 36 36 36\n\n2DD8:0CC0  36 36 36 36 F6 F6 06 06-FE FE 00 00 00 00 00 00",
+            "replacement": "2DD8:0CB0  00 00 00 00 FE FE 06 06-F6 F6 36 36 36 36 36 36\n2DD8:0CC0  36 36 36 36 F6 F6 06 06-FE FE 00 00 00 00 00 00",
+            "reason": "Remove the blank panel separator. The next addressed row advances by sixteen bytes."
+          }
+        ]
       },
       "listing-13": {
         "items": [
           "l13p163a",
           "l13p163b"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "2DD8:0400  00 00 08 0C 2E 3B 1B 0E-C4 6C 7C 60 60 60 00 00\n\n2DD8:0410  00 00 00 00 30 1B 1F 18-D8 6C 7C 60 60 60 00 00",
+            "replacement": "2DD8:0400  00 00 08 0C 2E 3B 1B 0E-C4 6C 7C 60 60 60 00 00\n2DD8:0410  00 00 00 00 30 1B 1F 18-D8 6C 7C 60 60 60 00 00",
+            "reason": "Remove the blank panel separator. The next addressed row advances by sixteen bytes."
+          }
+        ]
       },
       "listing-14": {
         "items": [
