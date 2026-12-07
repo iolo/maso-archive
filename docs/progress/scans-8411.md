@@ -519,3 +519,13 @@ examples retain the printed prompt, return and omission marks where present.
 The SPC-1000 question and answer keep CALL 0 and CALL 0000 as separate
 readings. All eleven files matched the reader projection. Their clipboard
 checks and screening of further embedded examples are pending.
+
+### November Q&A · GraFORTH, Lode Runner, Apple Pascal and MSX
+
+Eighteen additional exports distinguish displayed commands from their screen
+responses. The GraFORTH catalog keeps 41 rows and the menu keeps all 18,
+including its aligned columns. The two demonstration prompts retain their
+different printed spellings. The Pascal example preserves the displayed
+input SYSTEM WRK TEXT even though the following prose spells it with dots.
+All 20 Q&A exports matched their reader projection. Browser checks for the
+new embedded examples are pending.

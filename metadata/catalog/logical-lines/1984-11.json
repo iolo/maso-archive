@@ -1430,6 +1430,168 @@
         ],
         "format": "txt",
         "joins": []
+      },
+      "graforth-demo-prompt": {
+        "block": "q1-answer",
+        "rows": [
+          8,
+          8
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "graforth-dos-prompt": {
+        "block": "q1-answer",
+        "rows": [
+          12,
+          12
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "graforth-second-demo-prompt": {
+        "block": "q1-answer",
+        "rows": [
+          16,
+          16
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "graforth-read-play": {
+        "block": "q1-answer",
+        "rows": [
+          18,
+          18
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "graforth-image-address": {
+        "block": "q1-answer",
+        "rows": [
+          20,
+          20
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "graforth-image-filename": {
+        "block": "q1-answer",
+        "rows": [
+          22,
+          22
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "lode-runner-game-over": {
+        "block": "q1-answer",
+        "rows": [
+          28,
+          28
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "lode-runner-editor": {
+        "block": "q1-answer",
+        "rows": [
+          30,
+          32
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "lode-runner-play-level": {
+        "block": "q1-answer",
+        "rows": [
+          34,
+          34
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "graforth-catalog-output": {
+        "block": "catalog",
+        "rows": [
+          1,
+          41
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "graforth-menu-output": {
+        "block": "menu",
+        "rows": [
+          1,
+          18
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "pascal-command-prompt": {
+        "block": "q4-answer",
+        "rows": [
+          3,
+          3
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "pascal-filer-prompt": {
+        "block": "q4-answer",
+        "rows": [
+          5,
+          5
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "pascal-transfer-prompt": {
+        "block": "q4-answer",
+        "rows": [
+          7,
+          7
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "pascal-source-name": {
+        "block": "q4-answer",
+        "rows": [
+          9,
+          9
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "pascal-destination-prompt": {
+        "block": "q4-answer",
+        "rows": [
+          11,
+          11
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "pascal-printer-input": {
+        "block": "q4-answer",
+        "rows": [
+          13,
+          13
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "msx-width": {
+        "block": "q5-answer",
+        "rows": [
+          5,
+          5
+        ],
+        "format": "txt",
+        "joins": []
       }
     }
   }
