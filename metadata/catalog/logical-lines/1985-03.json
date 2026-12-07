@@ -1883,6 +1883,511 @@
         ],
         "format": "txt",
         "joins": []
+      },
+      "types-explanation-3": {
+        "block": "types-explanation",
+        "rows": [
+          3,
+          3
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "numeric-and-array-8": {
+        "block": "numeric-and-array",
+        "rows": [
+          8,
+          8
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "pointers-4": {
+        "block": "pointers",
+        "rows": [
+          4,
+          5
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "pointers-7": {
+        "block": "pointers",
+        "rows": [
+          7,
+          7
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "pointers-10": {
+        "block": "pointers",
+        "rows": [
+          10,
+          10
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "pointers-16": {
+        "block": "pointers",
+        "rows": [
+          16,
+          17
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "pointers-19": {
+        "block": "pointers",
+        "rows": [
+          19,
+          19
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "pointers-21": {
+        "block": "pointers",
+        "rows": [
+          21,
+          21
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "pointers-27": {
+        "block": "pointers",
+        "rows": [
+          27,
+          27
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "pointers-29": {
+        "block": "pointers",
+        "rows": [
+          29,
+          29
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "structure-end-1": {
+        "block": "structure-end",
+        "rows": [
+          1,
+          1
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "structure-end-3": {
+        "block": "structure-end",
+        "rows": [
+          3,
+          3
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "statements-3": {
+        "block": "statements",
+        "rows": [
+          3,
+          3
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "statements-5": {
+        "block": "statements",
+        "rows": [
+          5,
+          8
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "operators-12": {
+        "block": "operators",
+        "rows": [
+          12,
+          12
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "operators-19": {
+        "block": "operators",
+        "rows": [
+          19,
+          19
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "operators-22": {
+        "block": "operators",
+        "rows": [
+          22,
+          22
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "if-and-while-3": {
+        "block": "if-and-while",
+        "rows": [
+          3,
+          3
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "if-and-while-5": {
+        "block": "if-and-while",
+        "rows": [
+          5,
+          5
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "if-and-while-10": {
+        "block": "if-and-while",
+        "rows": [
+          10,
+          10
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "for-start-2": {
+        "block": "for-start",
+        "rows": [
+          2,
+          3
+        ],
+        "format": "c",
+        "joins": [
+          {
+            "match": "for(expression-1; expression-2; expression\n-3) statement",
+            "replacement": "for(expression-1; expression-2; expression-3) statement"
+          }
+        ]
+      },
+      "for-explanation-6": {
+        "block": "for-explanation",
+        "rows": [
+          6,
+          7
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "do-explanation-2": {
+        "block": "do-explanation",
+        "rows": [
+          2,
+          2
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "function-template-1": {
+        "block": "function-template",
+        "rows": [
+          1,
+          6
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "function-examples-2": {
+        "block": "function-examples",
+        "rows": [
+          2,
+          5
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "function-examples-7": {
+        "block": "function-examples",
+        "rows": [
+          7,
+          11
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "function-io-18": {
+        "block": "function-io",
+        "rows": [
+          18,
+          18
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "preprocessor-14": {
+        "block": "preprocessor",
+        "rows": [
+          14,
+          18
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "preprocessor-21": {
+        "block": "preprocessor",
+        "rows": [
+          21,
+          23
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "restrictions-end-4": {
+        "block": "restrictions-end",
+        "rows": [
+          4,
+          4
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "restrictions-end-6": {
+        "block": "restrictions-end",
+        "rows": [
+          6,
+          6
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "restrictions-end-8": {
+        "block": "restrictions-end",
+        "rows": [
+          8,
+          8
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "restrictions-end-13": {
+        "block": "restrictions-end",
+        "rows": [
+          13,
+          13
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "restrictions-end-21": {
+        "block": "restrictions-end",
+        "rows": [
+          21,
+          21
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "compile-usage-3": {
+        "block": "compile-usage",
+        "rows": [
+          3,
+          3
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "compile-usage-9": {
+        "block": "compile-usage",
+        "rows": [
+          9,
+          9
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "link-usage-3": {
+        "block": "link-usage",
+        "rows": [
+          3,
+          3
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "link-usage-8": {
+        "block": "link-usage",
+        "rows": [
+          8,
+          8
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "assembly-structure-8": {
+        "block": "assembly-structure",
+        "rows": [
+          8,
+          17
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "asm-file-processing-3": {
+        "block": "asm-file-processing",
+        "rows": [
+          3,
+          3
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "asm-file-processing-6": {
+        "block": "asm-file-processing",
+        "rows": [
+          6,
+          6
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "asm-file-processing-8": {
+        "block": "asm-file-processing",
+        "rows": [
+          8,
+          9
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "Snnnn=SECTOR S$ EQU\n($−TPALOC)/256+1; USE FOR “SAVE” !.",
+            "replacement": "Snnnn=SECTOR S$ EQU ($−TPALOC)/256+1; USE FOR “SAVE” !."
+          }
+        ]
+      },
+      "asm-file-processing-13": {
+        "block": "asm-file-processing",
+        "rows": [
+          13,
+          13
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "float-intro-4": {
+        "block": "float-intro",
+        "rows": [
+          4,
+          5
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "float-usage-11": {
+        "block": "float-usage",
+        "rows": [
+          11,
+          11
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "long-intro-5": {
+        "block": "long-intro",
+        "rows": [
+          5,
+          7
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "long-conversions-7": {
+        "block": "long-conversions",
+        "rows": [
+          7,
+          7
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "command-line-args-4": {
+        "block": "command-line-args",
+        "rows": [
+          4,
+          4
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "command-line-args-7": {
+        "block": "command-line-args",
+        "rows": [
+          7,
+          7
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "command-line-args-9": {
+        "block": "command-line-args",
+        "rows": [
+          9,
+          11
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "command-line-args-20": {
+        "block": "command-line-args",
+        "rows": [
+          20,
+          20
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "dio-description-6": {
+        "block": "dio-description",
+        "rows": [
+          6,
+          6
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "dio-description-9": {
+        "block": "dio-description",
+        "rows": [
+          9,
+          9
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "dio-description-12": {
+        "block": "dio-description",
+        "rows": [
+          12,
+          12
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "dio-description-16": {
+        "block": "dio-description",
+        "rows": [
+          16,
+          16
+        ],
+        "format": "txt",
+        "joins": []
       }
     },
     "0029": {
