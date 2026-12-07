@@ -570,19 +570,40 @@
         "items": [
           "facts"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "특징(동물, 움직인다)\n포함관계(조류, 동물)\n포함관계(뻐꾸기, 조류)\n특징(조류, 날개가 있다)\n포함관계(포유류, 동물)\n포함관계(코끼리, 포유류)",
+            "reason": "Each row is a complete parenthesized fact."
+          }
+        ]
       },
       "parents": {
         "items": [
           "parents"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "포함관계(뻐꾸기, 조류)\n포함관계(조류, 동물)",
+            "reason": "Each row names a separate parent relationship."
+          }
+        ]
       },
       "tree": {
         "items": [
           "tree"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "[0, 동물, [1, 특징, [0, 움직_인다]],\n  [2, 포함관계, [0, 조류, [1, 특징, [0, 날개가_있다]]\n    [2, 포함관계, [0, 뻐꾸기]]],\n  [1, 포유류, [2, 포함관계, [0, 코끼리]]]]]",
+            "reason": "Each indented row after the root begins a bracketed subtree. The changes in indentation follow the nested bird and mammal branches."
+          }
+        ]
       },
       "program6": {
         "items": [
@@ -1220,7 +1241,14 @@
         "items": [
           "vpokes"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "VPOKE &H1B00+4*0, 75……①\nVPOKE &H1B01, 95     ……②\nVPOKE &H1B02, 5      ……③\nVPOKE &H1B03, 10     ……④",
+            "reason": "Each row starts a separate VPOKE and ends with its own circled reference."
+          }
+        ]
       },
       "basic1": {
         "items": [
@@ -1400,7 +1428,25 @@
         "items": [
           "commands"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "작성\n.INDEX ON 〈필드를 토대로 한 식〉",
+            "reason": "The creation heading precedes the prompted command."
+          },
+          {
+            "decision": "Keep",
+            "match": " TO 〈화일명〉\n설정과 교체\n.SET INDEX TO 〈화일명〉",
+            "reason": "The filename ends the creation command before the next heading and its SET INDEX command."
+          },
+          {
+            "decision": "Join",
+            "match": ".INDEX ON 〈필드를 토대로 한 식〉\n TO 〈화일명〉",
+            "replacement": ".INDEX ON 〈필드를 토대로 한 식〉 TO 〈화일명〉",
+            "reason": "TO introduces the destination filename of the same INDEX ON command. The continuation has no dot prompt, while the following SET INDEX command has its own prompt and heading."
+          }
+        ]
       },
       "order": {
         "items": [
@@ -1412,7 +1458,14 @@
         "items": [
           "dbref"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1. dBASE Ⅲ\n(1) 작성\n데이터베이스 화일(테이블에 해당함)을 USE한 상태에서 다음과 같이 인덱스 작성명령을 사용한다.\nINDEX\n이때 선언여하에 관계없이 레코드 번호가 할당된다.\n(2) 갱신\n인덱스 작성방법과 같다.\n(3) 보수\n인덱스 재구성 명령을 사용한다.\n(4) 사용\n데이터베이스 화일을 USE할 때 동시에 사용선언을 하든지, 아니면 나중에 추가 사용선언을 한다.\nUSE … INDEX\nSET    INDEX\nSET    ORDER",
+            "reason": "Numbered headings separate index operations. The usage section gives separate USE, SET INDEX and SET ORDER forms."
+          }
+        ]
       },
       "rbref": {
         "items": [
@@ -1424,7 +1477,14 @@
         "items": [
           "ifxref"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "3. informix 3.3\n(1) 작성\n테이블 정의시에 선언한다. 키가 될 수 있는 레코드가 선언되지 않았다면 자동적으로 기본키(Primary Key)가 할당된다. 키의 선언은 다음과 같이 2종류이다.\nfield 〈필드〉 type 〈타입〉 index primary\nfield 〈필드〉 type serial\n또한 키가 아닌 인덱스로서, 값으로 한가지만을 요구하는 것과 중복치를 허용하는 다음과 같은 2종류가 있다.\nfield 〈필드〉 type 〈타입〉 index\nfield 〈필드〉 type 〈타입〉 index dups\n(2) 갱신\n테이블을 재편성하든지 데이터베이스 보수모듈(dbstatus)의 인덱스 추가/삭제명령을 사용한다.\nadd index for 〈필드〉 [allowing dups]\ndelete index for 〈필드〉\n(3) 보수\n데이터베이스 보수모듈로부터 복구하는 명령을 사용하든지 다음과 같이 직접 유틸리티를 사용한다.\ncheck file 〈테이블〉\nrepair file 〈테이블〉\nbcheck [−옵션] 〈테이블〉\n(4) 사용\n인덱스를 의식하지 않아도 테이블을 정의할 때 선언한 것이 자동적으로 사용된다. 이때 시스템은 사용되는 명령에 따라 가장 적당한 것을 선택해 준다.",
+            "reason": "Numbered headings introduce distinct index operations. Field declarations, add/delete commands and repair utilities each occupy separate example rows."
+          }
+        ]
       }
     },
     "0038": {
@@ -2069,7 +2129,14 @@
         "items": [
           "zeros"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "$209B∼$209C\n$209F∼$20BE\n$20C0∼$20C7\n$20CA∼$20CB",
+            "reason": "Each row specifies a distinct address range, with gaps between the ranges."
+          }
+        ]
       },
       "savecmd": {
         "items": [

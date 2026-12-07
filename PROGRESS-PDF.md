@@ -6917,3 +6917,10 @@ February 1987 article 0038, diskette prompt on page 213. Preserve
 the break after “strike” as Uncertain. The scan shows one prompt on
 two rows, with no independent display evidence in the restored examples
 to identify the source of the break. All 21 February reader projections matched.
+
+February 1987 articles 0007, 0027, 0032 and 0039, eight listings.
+Join the destination clause to the INDEX ON command in article 0032.
+TO supplies the filename for the same prompted command. Keep the
+separate SET INDEX heading and command, relation facts, tree branches,
+VPOKE operations and address ranges. Across all 21 February reader
+articles only the expected newline in commands.txt changed.
