@@ -44,12 +44,26 @@
       "mle-input-screen": {
         "block": "example-labels",
         "excerpt": "8000 - 00 00 00 00 00 00 00 00 :00\n8008 - 11 11 11 11 11 11 11 11 :88\n8010 - 22 22 22 22 22 22 22 22 :10\n8018 - 33 33 33 33 33 33 33 33 :98\n8020 - 44 44 44 44 44 44 44 44 :20\n8028 - 55 55 55 55 55 55 55 55 :A8\n8030 - 66 66 66 66 66 66 66 66 :30\n8038 - 77 77 77 77 77 77 77 77 :B8\n8040 - 88 88 88 88 88 88 88 88 :40\n8048 - 99 99 99 99 99 99 99 99 :C8\n8050 - 1010 1010 1010 1010 1010 1010 1010 1010 :80\n8058 - 1111 1111 1111 1111 1111 1111 1111 1111 :88\n8060 - 1212 1212 1212 1212 1212 1212 1212 1212 :90\n8068 - 1313 1313 1313 1313 1313 1313 1313 1313 :98\n8070 - 1414 1414 1414 1414 1414 1414 1414 1414 :A0\n8078 - 1515 1515 1515 1515 1515 1515 1515 1515 :A8\n8080 -\n\nEXIT - CONTROL E    FILE LEN 0080",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "8000 - 00 00 00 00 00 00 00 00 :00\n8008 - 11 11 11 11 11 11 11 11 :88\n8010 - 22 22 22 22 22 22 22 22 :10\n8018 - 33 33 33 33 33 33 33 33 :98\n8020 - 44 44 44 44 44 44 44 44 :20\n8028 - 55 55 55 55 55 55 55 55 :A8\n8030 - 66 66 66 66 66 66 66 66 :30\n8038 - 77 77 77 77 77 77 77 77 :B8\n8040 - 88 88 88 88 88 88 88 88 :40\n8048 - 99 99 99 99 99 99 99 99 :C8\n8050 - 1010 1010 1010 1010 1010 1010 1010 1010 :80\n8058 - 1111 1111 1111 1111 1111 1111 1111 1111 :88\n8060 - 1212 1212 1212 1212 1212 1212 1212 1212 :90\n8068 - 1313 1313 1313 1313 1313 1313 1313 1313 :98\n8070 - 1414 1414 1414 1414 1414 1414 1414 1414 :A0\n8078 - 1515 1515 1515 1515 1515 1515 1515 1515 :A8\n8080 -\n\nEXIT - CONTROL E    FILE LEN 0080",
+            "reason": "Addresses advance by eight from 8000 to the empty 8080 input row. A blank row separates the file length and exit instruction from the memory display."
+          }
+        ]
       },
       "mle-insert-screen": {
         "block": "insert-labels",
         "excerpt": "8000 - 00 00 00 00 00 00 00 00 :00\n8008 - 11 11 11 11 11 11 11 11 :88\n8010 - 22 22 22 22 22 22 22 22 :10\n8018 - 33 33 33 33 33 33 33 33 :98\n8020 - 44 44 44 44 44 44 44 44 :20\n8028 - 55 55 55 55 55 55 55 55 :A8\n8030 - 66 66 66 66 66 66 66 66 :30\n8038 - 77 77 77 77 77 77 77 77 :B8\n8040 - 12 34 56 78    88 88 88\n8048 - 88 88 88 88 88 99 99 99 :73\n8050 - 99 99 99 99 99 1010 1010 1010 :2D\n8058 - 1010 1010 1010 1010 1010 1111 1111 1111 :83\n8060 - 1111 1111 1111 1111 1111 1212 1212 1212 :8B\n8068 - 1212 1212 1212 1212 1212 1313 1313 1313 :93\n8070 - 1313 1313 1313 1313 1313 1414 1414 1414 :9B\n8078 - 1414 1414 1414 1414 1414 1515 1515 1515 :A3\n8080 - 1515 1515 1515 1515 1515\n\n(X,D,I,<-,->,;,/,^E)   FILE LEN 0085",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "8000 - 00 00 00 00 00 00 00 00 :00\n8008 - 11 11 11 11 11 11 11 11 :88\n8010 - 22 22 22 22 22 22 22 22 :10\n8018 - 33 33 33 33 33 33 33 33 :98\n8020 - 44 44 44 44 44 44 44 44 :20\n8028 - 55 55 55 55 55 55 55 55 :A8\n8030 - 66 66 66 66 66 66 66 66 :30\n8038 - 77 77 77 77 77 77 77 77 :B8\n8040 - 12 34 56 78    88 88 88\n8048 - 88 88 88 88 88 99 99 99 :73\n8050 - 99 99 99 99 99 1010 1010 1010 :2D\n8058 - 1010 1010 1010 1010 1010 1111 1111 1111 :83\n8060 - 1111 1111 1111 1111 1111 1212 1212 1212 :8B\n8068 - 1212 1212 1212 1212 1212 1313 1313 1313 :93\n8070 - 1313 1313 1313 1313 1313 1414 1414 1414 :9B\n8078 - 1414 1414 1414 1414 1414 1515 1515 1515 :A3\n8080 - 1515 1515 1515 1515 1515\n\n(X,D,I,<-,->,;,/,^E)   FILE LEN 0085",
+            "reason": "Each address advances by eight even where the active insertion row has a gap. The last partial row begins at 8080 and a blank row precedes the controls and file length."
+          }
+        ]
       }
     },
     "0003": {
@@ -57,7 +71,14 @@
         "items": [
           "patches-a-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "토큰 테이블 변경\nD137- 41 +0041\nD138- 55 54 CF 54 52 41 43 C5 +0367\nD140- 4E 4F 54 52 41 43 C5 4E +02DA\nD148- 4F 52 4D 41 CC 49 4E 56 +02E8\nD150- 45 52 53 C5 46 4C 41 53 +02D5\nD158- C8 43 4F 4C 4F 52 BD 50 +0354\nD160- 4F D0 56 54 41 C2 48 49 +035D\nD168- 4D 45 4D BA 4C 4F 4D 45 +02C6\nD170- 4D BA 4F 4E 45 52 D2 52 +035F\nD178- 45 53 55 4D C5 52 45 43 +02D9\nD180- 41 4C CC 53 54 4F 52 C5 +0366\nD188- 53 50 45 45 44 BD 4C 45 +02BF\nD190- D4 47 4F 54 CF 52 55 CE +0402\nD198- 49 C6 52 45 53 54 4F 52 +02EE\nD1A0- C5 A6 47 4F 53 55 C2 52 +03BD\nD1A8- 45 54 55 52 CE 52 45 CD +0372\nD1B0- 53 54 4F D0 4F CE 57 41 +037B\nD1B8- 49 D4 4C 4F 41 C4 53 41 +0351\nD1C0- 56 C5 44 45 C6 50 4F 4B +0354\nD1C8- C5 50 52 49 4E D4 43 4F +0364\nD1D0- 4E D4 4C 49 53 D4 43 4C +036D\nD1D8- 45 41 D2 47 45 D4 4E 45 +034B\nD1E0- D7 54 41 42 A8 54 CF 46 +03BF\nD1E8- CE 53 50 43 A8 54 48 45 +033D\nD1F0- CE 41 D4 4E 4F D4 53 54 +03FB\nD1F8- 45 D0 AB AD AA AF DE 41 +04E5\nD200- 4E C4 4F D2 BE BD BC 53 +04BD\nD208- 47 CE 49 4E D4 41 42 D3 +03D6\nD210- 55 53 D2 46 52 C5 53 43 +036D\nD218- 52 4E A8 50 44 CC 50 4F +0347\nD220- D3 53 51 D2 52 4E C4 4C +03F9\nD228- 4F C7 45 58 D0 43 4F D3 +03E8\nD230- 53 49 CE 54 41 CE 41 54 +0362\nD238- CE 50 45 45 CB 4C 45 CE +03D2\nD240- 53 54 52 A4 56 41 CC 41 +0341\nD248- 53 C3 43 48 52 A4 4C 45 +0328\nD250- 46 54 A4 52 49 47 48 54 +02BC\nD258- A4 4D 49 44 A4 00 +0222\nD431- 20 E0 93 +0193　에러면 AUTO 모드 해제\nD44F- EF +00EF　리턴키이를 누르면 리턴코드가 1번만 발생하도록 함.\nD50C- 4C 3F D4 +015F\nD707- 4C +004C　리스트시 좌우 여백 제거\nD708- 12 D7 +00E9\nD893- 4C 9E 95 +017F　OK 출력루틴으로 점프\nDBCF- 20 +0020　INPUT 처리루틴으로 점프\nDBD0- D6 93 +0169\nDBDF- 4C +004C\nDBE0- D6 93 +0169\nF775- 4C 00 93 +00DF\nFA7B- 20 31 93 +00E4　리셋키이를 눌렀을 때 AUTO모드 해제\nFBDD- EA A9 A0 +0233　새로운 BELL 루틴\nFBE0- 85 FC A5 FC A8 8D 30 C0 +0547\nFBE8- 88 D0 FD C6 FC D0 F3 60 +063A\nFBF0- 20 3F 95 +00F4\nFC58- 20 60 95 EA +01FF\nFC73- 20 56 95 +010B\nFD14- 00 +0000　커서가 깜빡거리지 않게 함\nFD3D- 48 A6 24 +0112\nFD40- E8 E4 21 D0 09 A6 25 E8 +0479\nFD48- E4 23 D0 02 C6 08 68 4C +035B\nFD50- F0 FD +01ED\nFD67- 20 +0020　원래의 INPUT를 제거하고 $9400번지로 점프\nFD68- 8E FD EA EA EA EA EA 4C +0669\nFD70- 00 94 +0094\nFF6D- 20 AA 93 +015D",
+            "reason": "The token-table heading precedes individually addressed rows with trailing check fields. Address gaps mark separate patch sites, and annotations stay beside the corresponding checks."
+          }
+        ]
       },
       "hello-a-1": {
         "items": [
@@ -461,7 +482,14 @@
         "items": [
           "example-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B000- F3     DI\nB001- 3ED1   LD   A,D1H\nB003- D3A8   OUT  A8H,A\nB005-",
+            "reason": "The three addressed instructions occupy one, two and two bytes respectively. The final bare B005 address is the next entry prompt."
+          }
+        ]
       }
     },
     "0026": {
@@ -1850,7 +1878,14 @@
         "items": [
           "patches-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "FAA0- 4C 69 FF 4C 69 FF\nFAD2- 4C 69 FF\nFBDD- EA EA EA\nFBE0- EA EA A0 A0 A9 10 20 A8\nFBE8- FC AD 30 C0 88 D0 F5 60\nFD14- 00\nFEB0- 4C 50 F0 4C 50 F0",
+            "reason": "Each patch row starts with its own hexadecimal address. The FBE0 and FBE8 rows are contiguous eight-byte entries while the other address gaps separate patch sites."
+          }
+        ]
       }
     },
     "0044": {

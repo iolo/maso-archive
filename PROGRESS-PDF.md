@@ -6778,3 +6778,9 @@ commands, addressed rows and character echoes. Each X response repeats
 the same two-row register layout. Each edit from 9000 through 9007
 places a character beneath the edited value. All 26 June reader
 article projections matched.
+
+June 1985 articles 0002, 0003, 0025 and 0041, five editor and patch
+examples. Keep 110 boundaries. Both editor screens reach 8080 in
+eight-address steps. The input screen leaves that row empty and the
+insertion screen fills it partially. Each screen separates the controls
+from the memory rows. All 26 June reader article projections matched.
