@@ -1,0 +1,161 @@
+{
+  "volume": "1985-02",
+  "articles": {
+    "0020": {
+      "gr-digits": {
+        "blocks": [
+          "listing"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "1 Q$ = CHR$ (127):W$ = \"⟦spaces⟧\" + Q$\n    :Y$ = \"⟦spaces⟧\" + Q$:Z$ = Q$ + Q$:",
+            "replacement": "1 Q$ = CHR$ (127):W$ = \"⟦spaces⟧\" + Q$:Y$ = \"⟦spaces⟧\" + Q$:Z$ = Q$ + Q$:"
+          },
+          {
+            "match": ":Y$ = \"⟦spaces⟧\" + Q$:Z$ = Q$ + Q$:\n    A$ = W$ + Y$ + W$ + Z$ + W$ +",
+            "replacement": ":Y$ = \"⟦spaces⟧\" + Q$:Z$ = Q$ + Q$: A$ = W$ + Y$ + W$ + Z$ + W$ +"
+          },
+          {
+            "match": "A$ = W$ + Y$ + W$ + Z$ + W$ +\n    Y$ + Z$ + Y$ + Z$:B$ = \"7555",
+            "replacement": "A$ = W$ + Y$ + W$ + Z$ + W$ + Y$ + Z$ + Y$ + Z$:B$ = \"7555"
+          },
+          {
+            "match": "Y$ + Z$ + Y$ + Z$:B$ = \"7555\n    7222227174771717557117471774",
+            "replacement": "Y$ + Z$ + Y$ + Z$:B$ = \"75557222227174771717557117471774"
+          },
+          {
+            "match": "7222227174771717557117471774\n    757751117575775717\": VTAB 9:",
+            "replacement": "7222227174771717557117471774757751117575775717\": VTAB 9:"
+          },
+          {
+            "match": "757751117575775717\": VTAB 9:\n     GET D$: HOME :D$ = MID$ (B",
+            "replacement": "757751117575775717\": VTAB 9: GET D$: HOME :D$ = MID$ (B"
+          },
+          {
+            "match": "GET D$: HOME :D$ = MID$ (B\n    $,1 + VAL (D$) * 5,5): FOR",
+            "replacement": "GET D$: HOME :D$ = MID$ (B$,1 + VAL (D$) * 5,5): FOR"
+          },
+          {
+            "match": "$,1 + VAL (D$) * 5,5): FOR\n    I = 1 TO 5: VTAB I:Y = VAL",
+            "replacement": "$,1 + VAL (D$) * 5,5): FOR I = 1 TO 5: VTAB I:Y = VAL"
+          },
+          {
+            "match": "I = 1 TO 5: VTAB I:Y = VAL\n    ( MID$ (D$,I,1)): PRINT MID$",
+            "replacement": "I = 1 TO 5: VTAB I:Y = VAL ( MID$ (D$,I,1)): PRINT MID$"
+          },
+          {
+            "match": "( MID$ (D$,I,1)): PRINT MID$\n    (A$,3 * Y - 2,3): NEXT : GOTO",
+            "replacement": "( MID$ (D$,I,1)): PRINT MID$ (A$,3 * Y - 2,3): NEXT : GOTO"
+          },
+          {
+            "match": "(A$,3 * Y - 2,3): NEXT : GOTO\n    1",
+            "replacement": "(A$,3 * Y - 2,3): NEXT : GOTO 1"
+          }
+        ]
+      }
+    },
+    "0021": {
+      "panorama-ii": {
+        "blocks": [
+          "listing"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "1 SCREEN0,0,0:CLS:D=1:K=1:FORI=1TO1000:A=IMOD4\n+1:SCREENA,A,0:LINE(64-X,32-Y)-(X,Y),PSET,IMOD",
+            "replacement": "1 SCREEN0,0,0:CLS:D=1:K=1:FORI=1TO1000:A=IMOD4+1:SCREENA,A,0:LINE(64-X,32-Y)-(X,Y),PSET,IMOD"
+          },
+          {
+            "match": "+1:SCREENA,A,0:LINE(64-X,32-Y)-(X,Y),PSET,IMOD\n6+1:LINE(64-X,Y)-(X,32-Y),PSET,IMOD7:X=X+D:Y=Y",
+            "replacement": "+1:SCREENA,A,0:LINE(64-X,32-Y)-(X,Y),PSET,IMOD6+1:LINE(64-X,Y)-(X,32-Y),PSET,IMOD7:X=X+D:Y=Y"
+          },
+          {
+            "match": "6+1:LINE(64-X,Y)-(X,32-Y),PSET,IMOD7:X=X+D:Y=Y\n+K:IFX<0ORX>64THEND=D*-1:NEXT:ELSEIFY<0ORY>32T",
+            "replacement": "6+1:LINE(64-X,Y)-(X,32-Y),PSET,IMOD7:X=X+D:Y=Y+K:IFX<0ORX>64THEND=D*-1:NEXT:ELSEIFY<0ORY>32T"
+          },
+          {
+            "match": "+K:IFX<0ORX>64THEND=D*-1:NEXT:ELSEIFY<0ORY>32T\nHENK=K*-1:NEXTELSENEXT:GOTO1",
+            "replacement": "+K:IFX<0ORX>64THEND=D*-1:NEXT:ELSEIFY<0ORY>32THENK=K*-1:NEXTELSENEXT:GOTO1"
+          }
+        ]
+      }
+    },
+    "0022": {
+      "follower": {
+        "blocks": [
+          "listing"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "1 R=60:M=6^6:SCREEN0,0,4:LABEL\"C\n\":CIRCLE(PEEK(M),PEEK(M+1)),[PEE",
+            "replacement": "1 R=60:M=6^6:SCREEN0,0,4:LABEL\"C\":CIRCLE(PEEK(M),PEEK(M+1)),[PEE"
+          },
+          {
+            "match": "\":CIRCLE(PEEK(M),PEEK(M+1)),[PEE\nK(M+2),PEEK(M+3)],R,0:X=XMOD240+",
+            "replacement": "\":CIRCLE(PEEK(M),PEEK(M+1)),[PEEK(M+2),PEEK(M+3)],R,0:X=XMOD240+"
+          },
+          {
+            "match": "K(M+2),PEEK(M+3)],R,0:X=XMOD240+\nRND(1)*9:Y=YMOD181+RND(1)*9:A=AM",
+            "replacement": "K(M+2),PEEK(M+3)],R,0:X=XMOD240+RND(1)*9:Y=YMOD181+RND(1)*9:A=AM"
+          },
+          {
+            "match": "RND(1)*9:Y=YMOD181+RND(1)*9:A=AM\nOD99+RND(1)*9:B=BMOD99+RND(1)*9:",
+            "replacement": "RND(1)*9:Y=YMOD181+RND(1)*9:A=AMOD99+RND(1)*9:B=BMOD99+RND(1)*9:"
+          },
+          {
+            "match": "OD99+RND(1)*9:B=BMOD99+RND(1)*9:\nPOKEM,X,Y,A,B:CIRCLE(X,Y),[A,B],",
+            "replacement": "OD99+RND(1)*9:B=BMOD99+RND(1)*9:POKEM,X,Y,A,B:CIRCLE(X,Y),[A,B],"
+          },
+          {
+            "match": "POKEM,X,Y,A,B:CIRCLE(X,Y),[A,B],\nR,1:M=M+4+(M>6^6+60)*68:GOTO\"C\"",
+            "replacement": "POKEM,X,Y,A,B:CIRCLE(X,Y),[A,B],R,1:M=M+4+(M>6^6+60)*68:GOTO\"C\""
+          }
+        ]
+      }
+    },
+    "0023": {
+      "base-conversion": {
+        "blocks": [
+          "listing"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "1 T$ = \"0123456789ABCDEF\":J = 409\n    6: INPUT \"2-16?\";A: INPUT \"N",
+            "replacement": "1 T$ = \"0123456789ABCDEF\":J = 4096: INPUT \"2-16?\";A: INPUT \"N"
+          },
+          {
+            "match": "6: INPUT \"2-16?\";A: INPUT \"N\n    0(10)?\";B:L% = LOG (B) / LOG",
+            "replacement": "6: INPUT \"2-16?\";A: INPUT \"N0(10)?\";B:L% = LOG (B) / LOG"
+          },
+          {
+            "match": "0(10)?\";B:L% = LOG (B) / LOG\n    (A) + 1: FOR I = 1 TO L%:C =",
+            "replacement": "0(10)?\";B:L% = LOG (B) / LOG (A) + 1: FOR I = 1 TO L%:C ="
+          },
+          {
+            "match": "(A) + 1: FOR I = 1 TO L%:C =\n     INT (B / A): POKE J + I,B -",
+            "replacement": "(A) + 1: FOR I = 1 TO L%:C = INT (B / A): POKE J + I,B -"
+          },
+          {
+            "match": "INT (B / A): POKE J + I,B -\n    C * A:B = C: NEXT : FOR I =",
+            "replacement": "INT (B / A): POKE J + I,B - C * A:B = C: NEXT : FOR I ="
+          },
+          {
+            "match": "C * A:B = C: NEXT : FOR I =\n    1 TO L%: PRINT MID$ (T$, PEEK",
+            "replacement": "C * A:B = C: NEXT : FOR I = 1 TO L%: PRINT MID$ (T$, PEEK"
+          },
+          {
+            "match": "1 TO L%: PRINT MID$ (T$, PEEK\n    (J + L% - I + 1) + 1,1);: NEXT",
+            "replacement": "1 TO L%: PRINT MID$ (T$, PEEK (J + L% - I + 1) + 1,1);: NEXT"
+          },
+          {
+            "match": "(J + L% - I + 1) + 1,1);: NEXT\n    : PRINT : GOTO 1",
+            "replacement": "(J + L% - I + 1) + 1,1);: NEXT: PRINT : GOTO 1"
+          }
+        ]
+      }
+    }
+  }
+}

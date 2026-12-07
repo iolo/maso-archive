@@ -287,3 +287,9 @@ and its operand 7 starts the next. The following sentence repeats RST 7,
 confirming the join. The exporter checks that each selected excerpt occurs
 once in its pinned prose item. All 155 downloads matched the generated reader
 text and had a corresponding block in the assembled reader.
+
+### January 1985 · clipboard check after adding prose excerpts
+
+The rebuilt reader passed the 320-pixel Chromium copy check for all 155
+downloads, including the fourteen prose excerpts. The selected text, clipboard
+and decoded download agreed with the generated UTF-8 file in every case.
