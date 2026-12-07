@@ -98,7 +98,13 @@
           "missing_ordinals": [
             16
           ]
-        }
+        },
+        "logical_joins": [
+          {
+            "match": "printf(\"Program will report\n    on similar-sounding words\\n\");",
+            "replacement": "printf(\"Program will report on similar-sounding words\\n\");"
+          }
+        ]
       },
       "backup-code": {
         "blocks": [

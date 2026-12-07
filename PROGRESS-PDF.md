@@ -5285,3 +5285,10 @@ physical breaks inside Korean parameter comments in MakeIndexFile,
 InsKey and DelKey. The next-part reference prints BeforePartKey in its
 declaration and retains that spelling. See the
 [reference entries](archive/pdf/1991-09/restoration/whole-issue/articles/0012/article.json).
+
+March 1995 article 0017, Soundex main listing. Join printed rows 070
+and 071 inside the usage message. The first opens the quoted string
+after printf and ends at “report”. The next begins “on similar-sounding
+words” and supplies the escaped newline and closing quote. A single
+word space joins the two fragments after the printed ordinals are
+checked. See the [original listing](archive/pdf/1995-03/restoration/whole-issue/articles/0017/article.json).
