@@ -380,6 +380,253 @@
         ],
         "format": "bas"
       }
+    },
+    "0022": {
+      "cpm-pagezero": {
+        "items": [
+          "cpm-pagezero-text"
+        ],
+        "format": "txt"
+      },
+      "cpm-putc": {
+        "items": [
+          "cpm-putc-text"
+        ],
+        "format": "txt"
+      },
+      "cpm-getc": {
+        "items": [
+          "cpm-getc-text"
+        ],
+        "format": "txt"
+      },
+      "cpm-string-code": {
+        "items": [
+          "cpm-string-code-text"
+        ],
+        "format": "asm"
+      },
+      "cpm-delete-ddt": {
+        "items": [
+          "cpm-delete-ddt-text"
+        ],
+        "format": "txt"
+      },
+      "cpm-erase-com": {
+        "items": [
+          "cpm-erase-com-text"
+        ],
+        "format": "txt"
+      },
+      "cpm-dir": {
+        "items": [
+          "cpm-dir-text"
+        ],
+        "format": "txt"
+      },
+      "cpm-erase-del": {
+        "items": [
+          "cpm-erase-del-text"
+        ],
+        "format": "txt"
+      },
+      "cpm-dir-after": {
+        "items": [
+          "cpm-dir-after-text"
+        ],
+        "format": "txt"
+      },
+      "cpm-rename-ddt": {
+        "items": [
+          "cpm-rename-ddt-text"
+        ],
+        "format": "txt"
+      },
+      "cpm-rename-save": {
+        "items": [
+          "cpm-rename-save-text"
+        ],
+        "format": "txt"
+      },
+      "cpm-rename-prompt2": {
+        "items": [
+          "cpm-rename-prompt2-text"
+        ],
+        "format": "txt"
+      },
+      "cpm-rename-dir": {
+        "items": [
+          "cpm-rename-dir-text"
+        ],
+        "format": "txt"
+      },
+      "cpm-new-cmd": {
+        "items": [
+          "cpm-new-cmd-text"
+        ],
+        "format": "txt"
+      },
+      "cpm-new-dir": {
+        "items": [
+          "cpm-new-dir-text"
+        ],
+        "format": "txt"
+      },
+      "cpm-warm-code": {
+        "items": [
+          "cpm-warm-code-text"
+        ],
+        "format": "txt"
+      },
+      "cpm-warm-go": {
+        "items": [
+          "cpm-warm-go-text"
+        ],
+        "format": "txt"
+      },
+      "cpm-warm-out": {
+        "items": [
+          "cpm-warm-out-text"
+        ],
+        "format": "txt"
+      },
+      "cpm-direct-star": {
+        "items": [
+          "cpm-direct-star-text"
+        ],
+        "format": "txt"
+      },
+      "cpm-direct-key": {
+        "items": [
+          "cpm-direct-key-text"
+        ],
+        "format": "txt"
+      },
+      "cpm-s3": {
+        "items": [
+          "cpm-s3-text"
+        ],
+        "format": "txt"
+      },
+      "cpm-ioget-code": {
+        "items": [
+          "cpm-ioget-code-text"
+        ],
+        "format": "txt"
+      },
+      "cpm-ioget-out": {
+        "items": [
+          "cpm-ioget-out-text"
+        ],
+        "format": "txt"
+      },
+      "cpm-ioset-code": {
+        "items": [
+          "cpm-ioset-code-text"
+        ],
+        "format": "txt"
+      },
+      "cpm-buffer-code": {
+        "items": [
+          "cpm-buffer-code-text"
+        ],
+        "format": "txt"
+      },
+      "cpm-micro-five": {
+        "items": [
+          "cpm-micro-five-text"
+        ],
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "0110 09 05 4D 49 43 52 4F 00 00 00 00 00 00\n     00 00 00 ..MICRO.........",
+            "replacement": "0110 09 05 4D 49 43 52 4F 00 00 00 00 00 00 00 00 00 ..MICRO.........",
+            "reason": "The three unaddressed bytes complete the sixteen-byte dump at 0110."
+          }
+        ]
+      },
+      "cpm-micro-nine": {
+        "items": [
+          "cpm-micro-nine-text"
+        ],
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "0110 09 09 4D 49 43 52 4F 20 53 4F 46 00 00\n     00 00 00 ..MICRO SOF.....",
+            "replacement": "0110 09 09 4D 49 43 52 4F 20 53 4F 46 00 00 00 00 00 ..MICRO SOF.....",
+            "reason": "The three unaddressed bytes complete the sixteen-byte dump at 0110."
+          }
+        ]
+      },
+      "cpm-status-code": {
+        "items": [
+          "cpm-status-code-text"
+        ],
+        "format": "txt"
+      },
+      "cpm-version-code": {
+        "items": [
+          "cpm-version-code-text"
+        ],
+        "format": "txt"
+      },
+      "cpm-version-out": {
+        "items": [
+          "cpm-version-out-text"
+        ],
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "0000=H\n   HX-",
+            "reason": "The second register fragment is indented. Its relationship to the first is unclear."
+          }
+        ]
+      },
+      "cpm-versresult": {
+        "items": [
+          "cpm-versresult-text"
+        ],
+        "format": "txt"
+      },
+      "cpm-bbb-dump": {
+        "items": [
+          "cpm-bbb-dump-text"
+        ],
+        "format": "txt"
+      },
+      "cpm-sector-read": {
+        "items": [
+          "cpm-sector-read-text"
+        ],
+        "format": "txt"
+      },
+      "cpm-dma-1": {
+        "items": [
+          "cpm-dma-1-text"
+        ],
+        "format": "txt"
+      },
+      "cpm-fcb-1": {
+        "items": [
+          "cpm-fcb-1-text"
+        ],
+        "format": "txt"
+      },
+      "cpm-cr-show": {
+        "items": [
+          "cpm-cr-show-text"
+        ],
+        "format": "txt"
+      },
+      "cpm-dma-2": {
+        "items": [
+          "cpm-dma-2-text"
+        ],
+        "format": "txt"
+      }
     }
   }
 }

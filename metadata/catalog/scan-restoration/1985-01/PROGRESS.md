@@ -248,3 +248,12 @@ Each address advances by eight, including at column and page boundaries.
 The Star Trek BASIC program, disassembly and music test each have their own
 download. All 41 exports matched their reader projections, and every source
 item resolved to one assembled reader block. Runtime behavior remains unverified.
+
+### January 1985 · CP/M 입문 · article 0022
+
+The 37 examples contain 180 logical lines. Two DDT dumps requested 0110
+through 011F. In each, three unaddressed bytes and the character display wrap
+onto a second paper row. Joining those fragments restores one 16-byte record.
+The two-line register example beginning 0000=H remains Uncertain. Both lines
+and their indentation are retained. The exported dump rows each contain 16
+printed byte fields, and all 37 files matched their reader text byte for byte.
