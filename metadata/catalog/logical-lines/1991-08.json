@@ -762,7 +762,14 @@
           "a-p241-class-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "class CLASS {\n    public :\n        int member_data;\n        void member_function(void);\n};\nCLASS example;\nexample.member_data=1;// 멤버 데이타로 접근\nexample.member_function();// 멤버 함수의 호출",
+            "reason": "The declarations, statements and block delimiters occupy separate source rows."
+          }
+        ]
       },
       "protect-code": {
         "blocks": [
@@ -770,14 +777,28 @@
           "a-p242-protect-code-tail"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "class PROTECT {\n  private://이후 비공개부 생략이 가능하나 쓰는 것이 좋다.\n    int private_data;\n    void private_func(void);//함수도 비공개일 수 있다.\n  public://이후는 공개부\n    int public_data;\n    void public_func(void);\n};\nPROTECT example;\nexample.private_data=1;//error:비공개부의\n                       //데이터에 쓰기 읽기 금지\nexample.private_func();//error:외부에서의\n                        //비공개부 함수호출 금지\nexample.public_data=1; //공개부의 데이터에는\n                       //쓰기 읽기 가능\nexample.public_func(); //공개부의 함수는 외부에서 호출 가능",
+            "reason": "Declarations and executable statements have separate rows. Standalone explanation rows carry their own double-slash comment markers."
+          }
+        ]
       },
       "a-p242-impl-code": {
         "blocks": [
           "a-p242-impl-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int member;   // 전역 변수\nclass IMPL {\n  private:\n    int member; // member data\n  public:\n    int get_member(void) { return member; }\n          // 클래스 내부에서 정의\n    void set_member(int m) { member=m; }\n    void print_member(void);\n          // 외부에서 정의 위해 선언만을 함\n};\nvoid IMPL::print_member(void) {\n          // 외부에서 정의\n  printf(\"member in IMPL is xd\\n\",member);\n          // IMPL::member를 인쇄\n  printf(\"Global member is xd\\n\",::member);\n          // 전역변수 member를 인쇄\n}",
+            "reason": "Declarations and executable statements have separate rows. Standalone explanation rows carry their own double-slash comment markers."
+          }
+        ]
       },
       "a-p242-scope-syntax": {
         "blocks": [
@@ -792,7 +813,14 @@
           "a-p243-parent-child-code-tail"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "class PARENT {   // 선조 클래스\n  private:\n    int old_data;   // 선조의 멤버 데이타\n  public:\n    void set_old_data(int d) { old_data=d; }\n    int get_old_data(void) { return old_data; }\n    void print_data(void);\n};\nvoid PARENT::print_data(void) {\n// 선조에 의해 print_data가 정의됨\n  printf(\"PARENT::old_data = xd\\n\",old_data);\n}\nclass CHILD : public PARENT {\n          // 후손 클래스, 선조를 PARENT로 함\n  private:\n    int new_data;\n    // 후손에게서 새로 추가된 데이타, old_data도 있음\n  public:\n    void set_new_data(int d) { new_data=d; }\n    int get_new_data(void) { return new_data; }\n    void print_data(void);\n};\nvoid CHILD::print_data(void) {\n// 후손에 의해 print_data가 재정의\n  printf(\"CHILD::old_data = xd\\n\",get_old_data()); ── ㉠\n  printf(\"CHILD::new_data = xd\\n\",new_data);\n}\nPARENT parent;\nCHILD child;\nparent.set_old_data(10);// PARENT::set_old_data() 수행\nparent.set_new_data(11);// error : PARENT에는 set_new_data라는\n                       //        멤버함수가 없음\nchild.set_old_data(12); // PARENT::set_old_data() 수행\nchild.set_new_data(13); // CHILD::set_new_data() 수행\nparent.print_data();   // PARENT::print_data() 수행\nchild.print_data();    // CHILD::print_data() 수행",
+            "reason": "Declarations and executable statements have separate rows. Standalone explanation rows carry their own double-slash comment markers."
+          }
+        ]
       },
       "a-p243-private-error-code": {
         "blocks": [
@@ -811,6 +839,13 @@
             "match": "지정자〉 〈선조클\n래스의 형명〉 {",
             "replacement": "지정자〉 〈선조클래스의 형명〉 {"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "class 〈후손 클래스 형명〉 : 〈접근 허용 지정자〉 〈선조클래스의 형명〉 {\n....\n};",
+            "reason": "The declarations, statements and block delimiters occupy separate source rows."
+          }
         ]
       },
       "a-p244-get-div-code": {
@@ -818,7 +853,14 @@
           "a-p244-get-div-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int get_div(int x,int y) {\n  return x/y;\n}",
+            "reason": "The declarations, statements and block delimiters occupy separate source rows."
+          }
+        ]
       },
       "a-p244-macro-code": {
         "blocks": [
@@ -832,7 +874,14 @@
           "a-p244-macro-call-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int ans;\nans=get_div(10,5);\nans=get_div(10+5,5);",
+            "reason": "The declarations, statements and block delimiters occupy separate source rows."
+          }
+        ]
       },
       "expanded-code": {
         "blocks": [
@@ -840,7 +889,20 @@
           "a-p244-expanded-code-right"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "(10+5)\n            /5",
+            "replacement": "(10+5)/5",
+            "reason": "The division completes the intended expression in the preceding line comment. It has no new comment marker."
+          },
+          {
+            "decision": "Keep",
+            "match": "int ans;\nans=10/5;\nans=10+5/5;//여기서 우리가 원하는 식은 (10+5)/5이다.",
+            "reason": "The declarations, statements and block delimiters occupy separate source rows."
+          }
+        ]
       },
       "a-p244-parenthesized-macro-code": {
         "blocks": [
@@ -862,28 +924,56 @@
           "a-p245-inline-code-tail"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "inline int get_div(int x,int y) {\nreturn x/y;\n}",
+            "reason": "The declarations, statements and block delimiters occupy separate source rows."
+          }
+        ]
       },
       "a-p245-cpp-source-code": {
         "blocks": [
           "a-p245-cpp-source-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "inline int squ(int a) {\n  return a*a;\n}\nvoid main(void) {\n  for (int i=0;i!=3;) {\n    printf(\"the square of value xd is x2d.\\n\",i,squ(i++));\n  }\n}",
+            "reason": "The declarations, statements and block delimiters occupy separate source rows."
+          }
+        ]
       },
       "a-p245-expanded-source-code": {
         "blocks": [
           "a-p245-expanded-source-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void main(void) {\n  int _auto_i;\n  int _auto__Xa_squ_global;\n  for (_auto_i=0;_auto_i!=3;) {\n    printf(\"the square of value xd is x2d.\\n\",_auto_i,\n      ((_auto__Xa_squ_global=(_auto_i++)),(_auto__Xa_squ_global*\n        _auto__Xa_squ_global)));\n  }\n}",
+            "reason": "The expanded printf arguments and nested multiplication have successive levels of continuation indentation."
+          }
+        ]
       },
       "a-p245-default-code": {
         "blocks": [
           "a-p245-default-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int sum(int x=0,int y=0);\n// 디폴트 인자의 선언은 오로지 한번만!\n....\nint sum(int x,int y) {  // 함수의 본체\n  return x+y;\n  // int sum(int x=0,int y=0)이라고 또 쓰면 에러!\n}\nint ans;\nans=sum();   // sum(0,0)과 같음\nans=sum(1);  // sum(1,0)과 같음\nans=sum(2,3);// sum(2,3)\nans=sum(,4); // error : 구문에러,\n             // 앞의 인자를 생략할 수는 없음",
+            "reason": "Declarations and executable statements have separate rows. Standalone explanation rows carry their own double-slash comment markers."
+          }
+        ]
       },
       "b-p246-default-error-code": {
         "blocks": [
@@ -907,6 +997,19 @@
             "match": "트의 뒷부분에 와\n야 함",
             "replacement": "트의 뒷부분에 와야 함"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "w=11)\n;//",
+            "replacement": "w=11);//",
+            "reason": "The semicolon terminates the prototype before the inline comment, as in the following declaration."
+          },
+          {
+            "decision": "Keep",
+            "match": "void default_func1(int x,int y,int z=10,int w=11);// 맞음\nvoid default_func2(int x=0,int y,int z,int w=9);\n// error : 디폴트 인자는 인자 리스트의 뒷부분에 와야 함",
+            "reason": "The declarations, statements and block delimiters occupy separate source rows."
+          }
         ]
       },
       "b-p246-mixed-declaration-code": {
@@ -914,21 +1017,42 @@
           "b-p246-mixed-declaration-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "for (int i=0;i<MAX;i++) {....}\nchar* ptr=(char*)malloc(SIZE);",
+            "reason": "The declarations, statements and block delimiters occupy separate source rows."
+          }
+        ]
       },
       "b-p246-redeclare-code": {
         "blocks": [
           "b-p246-redeclare-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "for (int i=0;i<MAX;i++)\n  for (int j=0;j<MAX;j++) {....}",
+            "reason": "The indented second for header starts an inner loop."
+          }
+        ]
       },
       "b-p246-fixed-code": {
         "blocks": [
           "b-p246-fixed-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "for (int i=0,j;i<MAX;i++)\n  for (j=0;j<MAX;j++) {....}",
+            "reason": "The indented second for header starts an inner loop."
+          }
+        ]
       },
       "list1": {
         "blocks": [
@@ -947,6 +1071,13 @@
           {
             "match": "ib\\cs lib\n\\graphics",
             "replacement": "ib\\cs lib\\graphics"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "tcc −c turtdemo.cpp\ntcc −c turtle.cpp\ntlink lib\\c0s turtdemo turtle, turtdemo, lib\\cs lib\\graphics",
+            "reason": "Two compile commands produce the modules named by the subsequent linker command."
           }
         ]
       },

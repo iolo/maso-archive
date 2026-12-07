@@ -7537,3 +7537,9 @@ and read_node calls align with the first argument. Page 232 places
 the merge call at the column edge and indents its continuation one
 level. That boundary remains Uncertain. The regenerated August
 reader matched the prior export byte for byte.
+
+August 1991 article 0015, seventeen C++ and build examples. Joined
+the /5 fragment to the preceding macro-expansion comment and the
+prototype terminator to default_func1. Kept 118 other boundaries,
+including explanatory lines with their own double-slash prefixes.
+The regenerated August reader differed only at the two joins.
