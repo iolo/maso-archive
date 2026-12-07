@@ -7962,3 +7962,9 @@ opening parenthesis. Four other handlers show the complete call on one
 row. Kept the aligned OnVScroll parameters and the indented base-class
 initializer. Verified the full March reader export with only the two
 recorded joins applied.
+
+March 1995 articles 0024 and 0038. Reviewed the CreateWindow answer
+and all three class examples. Kept the indented style expression, the
+optional WITH clause in the class grammar, the nested procedure and
+class endings, and the two separately listed method names. Verified
+the full March reader export byte for byte against the preceding build.

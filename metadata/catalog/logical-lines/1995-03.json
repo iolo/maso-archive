@@ -222,7 +222,14 @@
           "q03-answer-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "hMyEdit = CreateWindow(\"Edit\", \"\",\n        WS_CHILD | WS_BORDER\n        | ES_AUTOHSCROLL, ...\n    );",
+            "reason": "The call sets its style flags on indented rows. The second style row begins with a bitwise OR, and the closing parenthesis aligns separately."
+          }
+        ]
       }
     },
     "0028": {
@@ -1028,21 +1035,42 @@
           "b-class-syntax"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "  [ADD OBJECT [PROTECTED] <객체명> AS <클래스명> [NOINIT]\n    [WITH 속성 리스트]]...",
+            "reason": "The optional WITH clause is indented under ADD OBJECT and closes the bracketed grammar group."
+          }
+        ]
       },
       "b-class-example": {
         "blocks": [
           "b-class-example"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DEFINE CLASS navButton AS navButton\n  PROCEDURE selectArea\n    SELECT Customer\n  ENDPROC\nENDDEFINE",
+            "reason": "The SELECT command forms the procedure body. ENDPROC and ENDDEFINE close the two nested declarations on separate rows."
+          }
+        ]
       },
       "b-method-example": {
         "blocks": [
           "b-method-example"
         ],
         "format": "prg",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "navButton.Click\nnavButton.SelectArea",
+            "reason": "Each row names a separate method of navButton."
+          }
+        ]
       }
     },
     "0039": {
