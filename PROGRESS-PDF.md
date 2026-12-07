@@ -9131,3 +9131,10 @@ from 1 through 2617 to the Pascal export, including empty rows. Recorded
 2,616 Keep boundaries and linked the panel review receipt. It identifies
 the curved continuation arrows and the cropped help-message endings.
 The 206-entry January reader reproduced the preceding build.
+
+December 1985 articles 0016, 0022 and 0047. Recorded 30 Keep
+boundaries in the original POKE routine, its monitor listing and three
+hex examples. The monitor addresses advance by the instruction lengths.
+The two 8000 examples have the same four records with and without
+checksums. Listing 7 ends with a partial record at 0820. All 118
+rebuilt December entries matched the collection reader.
