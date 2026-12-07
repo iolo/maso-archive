@@ -20,11 +20,17 @@ These rows meet unresolved glyphs or display strings whose spacing
 cannot be established. For example, the apparent number 200 at the
 start of the continuation of 7200 belongs to a quoted instruction.
 
-The library management article (0021) remains pending. Its 51 code
-blocks include a catalog manager, search and lending programs, and
-ten subject-classification data listings.
-All 91 reader displays, clipboard copies and downloads matched the
-export files at a 320-pixel viewport. Runtime behavior remains unverified.
+The follow-up pass covers all 51 code blocks of the library management
+article (0021). Its six BASIC programs and ten subject-classification
+listings bring the November 1983 total to 107 exports across 25 articles.
+The printed line numbers in the exports follow all 1,246 entries in the
+article's archived byte-range index. One additional fragment in the
+search program remains Uncertain. After line 3200 asks whether to change
+the entry, a blank row precedes `LL::N-NORMAL::T-TALL)`. The fragment
+resembles part of a size prompt, but joining it to the completed input
+statement would invent a relationship the surviving text cannot establish.
+The reader keeps the break. The archived transcription and byte ranges
+preserve the paper rows for further review.
 
 ## July 1995 logical listings · 2026-12-07
 
