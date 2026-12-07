@@ -7948,3 +7948,15 @@ directory rows above extend much farther right. Both short rows sit
 together between blank lines. The boxed transfer title below also has
 two centered display rows. Verified the figure against its inventory
 digest and the [restored caption](archive/scans/1987-06/restoration/whole-issue/articles/0042/reading.json).
+
+1987 unnumbered source examples in six figure captions. In February
+article 0001, figure 9, Keep the directives, INT instruction and omission
+marks on separate rows. Figure 10 pairs interrupt numbers with functions
+in a table. Figure 12 keeps the PROC/ENDP boundaries and separate colon
+placeholders inside the two procedures. In July article 0002, figure 3,
+the indentation puts procedures C and D inside B and E at B's level.
+Keep the declaration and body rows. August article 0002, figure 4, pairs
+each complete C initializer with its resulting array on the same row.
+In October article 0017, figure 2, Keep the declaration, Begin, Initialize
+call, program placeholder and End rows. Verified the six referenced
+figure assets against their reader inventory digests.
