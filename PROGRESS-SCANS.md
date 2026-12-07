@@ -113,3 +113,11 @@ semicolon. September article 0006 presents a three-statement pointer
 example and a six-row tree-node declaration. Keep all 17 internal
 boundaries across these six excerpts. Exact excerpts and source block
 references are in the dated logical-line catalogs.
+
+January 1987 article 0013, 연산과 제어 워드. Nine excerpts preserve the
+row structure of the conditional, selection and loop forms embedded in
+the tutorial. The two comparison examples are alternatives separated by
+an explanation. The second BEGIN/UNTIL example inserts a literal zero
+before UNTIL to illustrate an unconditional loop. Keep the placeholders,
+ellipsis rows, indentation and closing words in each form. The exact
+excerpts in the January catalog anchor the exports to six restored blocks.

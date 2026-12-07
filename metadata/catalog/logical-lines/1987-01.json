@@ -781,6 +781,51 @@
           3,
           8
         ]
+      },
+      "negative-if-syntax": {
+        "block": "negative-if",
+        "excerpt": "⋮\n조건값 발생처리\n-IF 거짓일 경우의 처리\nTHEN\n⋮",
+        "format": "txt"
+      },
+      "negative-comparison": {
+        "block": "negative-if",
+        "excerpt": "<\n-IF …",
+        "format": "txt"
+      },
+      "inverted-comparison": {
+        "block": "negative-if",
+        "excerpt": "< FNOT\n  IF …",
+        "format": "txt"
+      },
+      "select-syntax": {
+        "block": "select",
+        "excerpt": "SELECT\n  value 1\n  value 2\n  ⋮\n  valueN\nEND SELECT",
+        "format": "txt"
+      },
+      "case-syntax": {
+        "block": "case",
+        "excerpt": "CASE\n  value 0   word 0\n  value 1   word 1\n  ⋮\n  value N   word N\n  NOCASE    word_nocase\nENDCASE",
+        "format": "txt"
+      },
+      "loops-syntax": {
+        "block": "loops",
+        "excerpt": "n DO\n  반복처리\nLOOP",
+        "format": "txt"
+      },
+      "until-form-syntax": {
+        "block": "until-form",
+        "excerpt": "BEGIN\n  ⋮\n  반복처리\n  ⋮\n  조건값 발생처리\n  ⋮\nUNTIL",
+        "format": "txt"
+      },
+      "unconditional-loop": {
+        "block": "until-form",
+        "excerpt": "BEGIN\n  ⋮\n  반복처리\n  0  ← 강제적으로 0을 넣는다.\nUNTIL",
+        "format": "txt"
+      },
+      "repeat-syntax": {
+        "block": "repeat",
+        "excerpt": "BEGIN\n  ⋮\n  반복처리 1\n⋮\n조건값 발생처리\n⋮\nIF 반복처리 2\nREPEAT",
+        "format": "txt"
       }
     },
     "0014": {
