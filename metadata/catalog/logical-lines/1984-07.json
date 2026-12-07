@@ -2672,15 +2672,36 @@
     "0021": {
       "compiler-error": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": " 3.   0       DATA JUL/10,51,54,84,97,45,12,98,41,23,\n***** Error number: 77 in line: 3\n***** Error number: 38 in line: 3\n***** Error number: 79 in line: 3\n 4.  33               39,09,78,35,68,94,16,74,29,02/\n***** Error number: 89 in line: 4\n 5.  33       WRITE(*,1) JUL",
+            "reason": "Three diagnostics for line 3 intervene before source row 4, which lacks the continuation marker. Its own diagnostic precedes WRITE on row 5."
+          }
+        ]
       },
       "compiler-success": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": " 9.   0       DATA JUL/10,51,54,84,97,45,12,98,41,23,\n10.   0      A        39,09,78,35,68,94,16,74,29,02/\n11.  60       OPEN(6,FILE='PRINTER:')",
+            "reason": "Compiler row 10 repeats the marked continuation from the handwritten source. Row 11 starts OPEN and the listing reports zero errors."
+          }
+        ]
       },
       "handwritten-fortran": {
         "format": "f",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "      DATA JUL/10,51,54,84,97,45,12,98,41,23,\n     A        39,09,78,35,68,94,16,74,29,02/\n      WRITE(*,1) JUL",
+            "reason": "The A in column six continues DATA with the last ten of twenty values. Its closing slash ends the initializer before WRITE."
+          }
+        ]
       },
       "screen-1": {
         "format": "txt",

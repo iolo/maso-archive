@@ -8163,3 +8163,11 @@ The following labeled CONTINUE terminates DO 260. Added this evidence
 to the existing Keep record so the two rows can be distinguished even
 though the first is incomplete. Verified the August reader projection
 against the combined build.
+
+July 1984 article 0021, Fortran binary sort. The handwritten source
+and successful compiler listing both mark the second ten DATA values
+with A in column six. The unsuccessful listing leaves that position
+blank and reports four diagnostics on the two source rows. Recorded
+Keep separately for all three witnesses, including the closing slash
+before the following statement. Verified the July PDF reader exports
+against the combined build.
