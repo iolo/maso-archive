@@ -7664,3 +7664,10 @@ Reviewed ehan.c, ehan2.c, combine.c and key.c. Recorded Keep for 766
 boundaries. Parallel keyboard tables repeat the same column groupings,
 and the keypad comments label the values directly beneath them. All
 129 September reader exports matched the previous build byte for byte.
+
+September 1991 reader boundary review. Finished the remaining rows in
+article 0011 code3.c and run.c after their eleven joins. The indented
+second append_obj argument and the separate return controlled by the
+con_pop test retain their breaks. Checked all 129 September exports:
+104 multiline entries have recorded boundary decisions, and 25 are
+single-line entries. All matched the previous reader byte for byte.
