@@ -5984,3 +5984,12 @@ The Windows examples keep directive and entry rows distinct. The
 VBCTOOLS exports retain ordinals 1, 2 and 3 with their respective
 names. Regeneration reproduced all 65 reader article projections in
 the three volumes.
+
+June 1985 article 0031, pages 81–102. The remaining 17 listing exports
+have 307 Keep boundaries. Together with the five previously reviewed
+interfaces, all 22 exports now have exact passage decisions. The four
+mouse-input loops retain their individual labels and conditions. On
+page 97 the archived box shows five left-aligned Ada type declarations
+and indented Korean explanations. The restored text already joins the
+physical wraps inside those explanations. Regeneration reproduced all
+26 June reader article projections.

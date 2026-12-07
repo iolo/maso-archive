@@ -433,30 +433,65 @@
         "format": "txt",
         "items": [
           "p81-nest-1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TYPE queue =\nRECORD n, in, out: INTEGER;\n       (*n = no. of filled slots; initially 0*)\n       buffer: ARRAY [0 .. N-1] OF REAL;\n\n       PROCEDURE Put(x:REAL);\n       BEGIN IF n = N THEN HALT (*full*);\n             buffer[in]:=x; in:=(in+1)MOD N;n:=n+1\n       END;\n\n       PROCEDURE get(VAR x: REAL);\n       BEGIN If N = 0 THEN HALT (*empty*)\n             x:=buffer[out]; out:=(out+1) MOD N;n:= n-1\n       END\nEND",
+            "reason": "The record fields precede separate Put and get bodies. Blank rows divide those declarations."
+          }
         ]
       },
       "p86-formatter-1": {
         "format": "mod",
         "items": [
           "p86-formatter-1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "MODULE Formatter;\n  FROM FileSystem IMPORT File, Lookup, Close, ReadChar, WriteChar;\n  FROM InOut IMPORT ReadString, WriteString, Write;\n  CONST EOL = 36C;\n  VAR in, out: File;\n      name: ARRAY [0..31] OF CHAR;\n      ch: CHAR;\n      buf: ARRAY [0..1000] OF CHAR;\n      lim: CARDINAL;\nBEGIN\n  WriteString(\"in> \"); ReadString(name); Write(EOL);\n  Lookup(in, name, FALSE);\n  WriteString(\"out> \"); ReadString(name); Write(EOL);\n  Lookup(out, name, TRUE);\n  lim := 0; ReadChar(in, ch);\n  WHILE NOT in.eof DO\n    WHILE ch # EOL DO\n      lim := lim + 1; buf[lim] := ch; ReadChar(in, ch)\n    END;\n    lim := lim + 1; buf[lim] := \" \"; ReadChar(in, ch);\n    IF ch = EOL THEN Format; lim := 0; ReadChar(in, ch) END\n  END;\n  Close(in); Close(out)\nEND Formatter.",
+            "reason": "Imports and variable declarations precede the formatter body. Nested WHILE loops and their END rows delimit the input and line loops."
+          }
         ]
       },
       "p86-format-control-1": {
         "format": "mod",
         "items": [
           "p86-format-control-1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PROCEDURE Len(VAR s: ARRAY OF CHAR): CARDINAL;\n  VAR l: CARDINAL;\nBEGIN l := 0;\n  WHILE (l <= HIGH(s)) & (s[l] # 0C) DO l := l + 1 END;\n  RETURN l\nEND Len;",
+            "reason": "The length procedure separates its declaration, loop, RETURN and named END."
+          }
         ]
       },
       "p87-layout-a-1": {
         "format": "mod",
         "items": [
           "p87-layout-a-1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "MODULE Layout;\n  IMPORT buf, lim, out, WriteChar, EOL;\n  EXPORT Format, OutPage;\n  CONST len = 30; wid = 33; maxRow = 70;\n        maxCol = 3*len; bndCol = maxCol-len;\n        FF = 14C; (*form feed*)\n  VAR form: ARRAY [0..maxRow-1], [0..maxCol-1] OF CHAR;\n      row, col: CARDINAL; (*current coordinates*)\n\n  PROCEDURE OutPage;\n    VAR c, r, p: CARDINAL;\n  BEGIN r := 0;\n    WHILE r # maxRow DO c := 0;\n      WHILE c # col DO p := 0;\n        WHILE p # len DO WriteChar(out, form[r, c + p]); p := p + 1 END;\n        WHILE p # wid DO WriteChar(out, \" \"); p := p + 1 END;\n        c := c + len\n      END;\n      IF r < row THEN p := 0;\n        WHILE p # len DO WriteChar(out, form[r, c + p]); p := p + 1 END\n      END;\n      WriteChar(out, EOL);\n      r := r + 1\n    END;\n    WriteChar(out, FF)\n  END OutPage;\n\n  PROCEDURE Format;\n    VAR beg, cur, end, pos, wds, spc, rem: CARDINAL;\n  BEGIN\n    beg := 0; cur := 0;\n    REPEAT cur := cur + 1 UNTIL buf[cur] = \" \";\n    REPEAT wds := 0; beg := beg + 1;\n      LOOP\n        wds := wds + 1; end := cur;\n        IF end = lim THEN spc := 0; rem := 0; EXIT END;\n        REPEAT cur := cur + 1 UNTIL buf[cur] = \" \";\n        IF cur - beg > len THEN\n          IF wds > 1 THEN\n            spc := (len + beg - end) DIV (wds - 1);\n            rem := (len + beg - end) MOD (wds - 1)\n          END;\n          EXIT\n        END\n      END;\n      pos := 0;\n      WHILE pos # len DO form[row, col + pos] := \" \"; pos := pos + 1 END;\n      pos := 0;\n      WHILE beg # end DO\n        form[row, col + pos] := buf[beg];\n        IF buf[beg] = \" \" THEN pos := pos + spc;\n          IF rem > 0 THEN pos := pos + 1; rem := rem - 1 END\n        END;\n        pos := pos + 1; beg := beg + 1\n      END;\n      row := row + 1;\n      IF row = maxRow THEN\n        IF col = bndCol THEN OutPage; col := 0 ELSE col := col + len END;\n        row := 0\n      END;\n    UNTIL end = lim\n  END Format;\n\nBEGIN col := 0; row := 0\nEND Layout;",
+            "reason": "The declarations, OutPage and Format procedures, and module initialization form distinct sections. Nested control statements close on the indented END rows."
+          }
         ]
       },
       "p88-hidden-1": {
         "format": "mod",
         "items": [
           "p88-hidden-1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "BEGIN\n  WriteString(\"in> \"); ReadString(name); Write(EOL);\n  WHILE termCH # ESC DO\n    Lookup(in, name, FALSE);\n    WriteString(\"out> \"); ReadString(name); Write(EOL);\n    Lookup(out, name, TRUE);\n    lim := 0; ReadChar(in, ch);\n    IF ch = CTLF THEN ReadChar(in, ch);\n      IF ch = \"1\" THEN InitForm(96, 96, 70, 0)\n        ELSIF ch = \"2\" THEN InitForm(46, 49, 70, 1)\n        ELSIF ch = \"3\" THEN InitForm(30, 33, 70, 2)\n        ELSIF ch = \"4\" THEN InitForm(22, 24, 70, 3)\n        ELSE InitForm(96, 96, 70, 0)\n      END;\n      REPEAT ReadChar(in, ch) UNTIL ch = EOL;\n      ReadChar(in, ch)\n    ELSE InitForm(96, 96, 70, 0)\n    END;\n    WHILE NOT in.eof DO\n      WHILE ch # EOL DO lim := lim + 1; buf[lim] := ch; ReadChar(in, ch) END;\n      lim := lim + 1; buf[lim] := \" \"; ReadChar(in, ch);\n      IF ch = EOL THEN Format; lim := 0; ReadChar(in, ch) END\n    END;\n    OutPage;\n    Close(in); Close(out);\n    WriteString(\"in> \"); ReadString(name); Write(EOL)\n  END\nEND Formatter.",
+            "reason": "Each ELSIF selects one format. The input loop follows the selection and the named END closes the formatter."
+          }
         ]
       },
       "p89-interface-1": {
@@ -476,42 +511,91 @@
         "format": "mod",
         "items": [
           "p89-client-1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "IMPLEMENTATION MODULE TableHandler;\n  FROM Data IMPORT ObjPtr, Object, ObjClass, StrPtr, Structure, StrForm;\n    ...\n    PROCEDURE Find(id: CARDINAL): ObjPtr;\n      VAR objx: ObjPtr;\n    BEGIN Scope := topScope;\n      LOOP objx := FindInScope(id, Scope);\n        IF objx # NIL THEN EXIT\n        ELSIF Scope↑.kind = Module THEN\n          objx := FindImport(id, Scope);\n          IF objx = NIL THEN objx := FindInScope(id, universe) END ;\n          EXIT\n        ELSE Scope := Scope↑.base\n        END\n      END;\n      RETURN objx\n    END Find;\n  ...\nEND TableHandler.",
+            "reason": "The two ellipses mark omitted implementation text. The Find procedure between them keeps its lookup branches and RETURN on distinct rows."
+          }
         ]
       },
       "p92-get-1": {
         "format": "txt",
         "items": [
           "p92-get-1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "User N: REPEAT GetMouse(buttons, x, y);\n               DrawCursor(x, y); BusyRead(ch)\n        UNTIL (buttons # {}) OR (ch # 0C);\n\nUser A: REPEAT GetMouse(buttons, x, y);\n               DrawCursor(x, y); BusyRead(ch)\n        UNTIL (left IN buttons) OR (ch # 0C);\n\nUser B: REPEAT GetMouse(buttons, x, y);\n               DrawCursor(x DIV unit*unit, y DIV unit*unit); BusyRead(ch)\n        UNTIL (buttons # {}) OR (ch # 0C);\n\nUser C: REPEAT GetMouse(buttons, x, y);\n               IF x < wid THEN SetPattern(private) ELSE ResetPattern END;\n               DrawCursor(x, y); BusyRead(ch)\n        UNTIL (buttons # {}) OR (ch # 0C);",
+            "reason": "Four independently labeled user examples each contain a REPEAT body and UNTIL condition. Blank rows separate the four alternatives."
+          }
         ]
       },
       "p92-stop-1": {
         "format": "mod",
         "items": [
           "p92-stop-1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TYPE Window = [0..7]; (*subrange type*)\nTYPE Window; (*hidden type*)",
+            "reason": "The two Window declarations independently demonstrate a subrange and a hidden type."
+          }
         ]
       },
       "p93-count-1": {
         "format": "mod",
         "items": [
           "p93-count-1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TYPE RestoreProc = PROCEDURE(Window);\nPROCEDURE OpenWindow(VAR wdw: Window; x,y,w,h: CARDINAL;\n                     Repaint: RestoreProc);",
+            "reason": "RestoreProc is declared before OpenWindow. Its Repaint parameter aligns with the preceding parameter list."
+          }
         ]
       },
       "p93-monitor-1": {
         "format": "mod",
         "items": [
           "p93-monitor-1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PROCEDURE GenList;\n  CONST lim = 20;\n  VAR i, j, k, entry: CARDINAL;\n      list: ARRAY [0..50] OF RECORD name, next: CARDINAL END;\nBEGIN\n  list[0].name = 0; list[0].next := 1; (*sentinel*)\n  list[1].name := 1; list[1].next := 0; (*sentinel*)\n  entry := 2; (*create alphabetic list*)\n  LOOP\n    IF entry = lim THEN EXIT END;\n>   GetRegistration;\n    IF name = 0 THEN EXIT END;\n    list[entry].name := name;\n    k := 0; (*insert item*)\n    LOOP\n      i := list[list[k].next].name; j := name;\n      WHILE (buf[i] = buf[j]) & ((buf[i] # 0C) OR (buf[j] # 0C)) DO\n        i := i + 1; j := j + 1\n      END;\n      IF buf[i] > buf[j] THEN EXIT END;\n      k := list[k].next\n    END;\n    list[entry].next := list[k].next; list[k].next := entry;\n    entry := entry + 1\n  END;\n  IF entry = lim THEN (*create chronological list*)\n    LOOP\n>     GetRegistration;\n      IF name = 0 THEN EXIT END;\n      list [entry].name := name;\n      entry := entry + 1\n    END\n  END;\n  (*print list*)\n  k := list[0].next;\n  WHILE list[k].next # 0 DO i := list[k].name;\n    WHILE buf[i] # 0C DO WriteChar(out, buf[i]); i := i + 1 END;\n    WriteChar(out, EOL);\n    k := list[k].next\n  END;\n  WriteChar(out, EOL);\n  k := lim;\n  WHILE k < entry DO i := list[k].name;\n    WHILE buf[i] # 0C DO WriteChar(out, buf[i]); i := i + 1 END;\n    WriteChar(out, EOL);\n    k := k + 1\n  END;\n  WriteChar(out, FF)\nEND GenList;",
+            "reason": "The marked GetRegistration calls begin distinct rows in separate loops. The sentinel initialization and list output sections preserve their statement and comment rows."
+          }
         ]
       },
       "p94-monitor-end-1": {
         "format": "mod",
         "items": [
           "p94-monitor-end-1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "MODULE Lists;\n  FROM SYSTEM IMPORT ADDRESS, PROCESS, NEWPROCESS, TRANSFER;\n  FROM Program IMPORT AllocateHeap;\n  FROM FileSystem IMPORT File, Lookup, Close, ReadChar, WriteChar;\n  FROM InOut IMPORT ReadString, Write, WriteString;\n\n  CONST EOL = 36C; FF = 14C; (*form-feed*)\n  VAR buf: ARRAY [0..10000] OF CHAR;\n    name, i, cur: CARDINAL; ch: CHAR; A: ADDRESS;\n    main: PROCESS; handler: ARRAY [0..9] OF PROCESS;\n    in, out: File; fname: ARRAY [0..31] OF CHAR;\nBEGIN\n  buf[0] := 0C; buf[1] := 255C; buf[2] := 0C; i := 3;\n  FOR cur := 0 TO 9 DO\n    A := AllocateHeap(400); NEWPROCESS(GenList, A, 400, handler[cur])\n  END;\n  WriteString(\"in> \"); ReadString(fname); Write(EOL);\n  Lookup(in, fname, FALSE);\n  WriteString(\"out> \"); ReadString(fname); Write(EOL);\n  Lookup(out, fname, TRUE);\n  ReadChar(in, ch);\n  WHILE (ch >= \"0\") & (ch <= \"9\") DO\n    cur := ORD(ch) - ORD(\"0\"); name := i;\n    ReadChar(in, ch); ReadChar(in, ch);\n    WHILE (CAP(ch) >= \"A\") & (CAP(ch) <= \"Z\") DO\n      buf[i] := ch; i := i + 1; ReadChar(in, ch)\n    END;\n    buf[i] := 0C; i := i + 1;\n    TRANSFER(main, handler[cur]);\n    ReadChar(in, ch)\n  END;\n  name := 0;\n  FOR cur := 0 TO 9 DO TRANSFER(main, handler[cur]) END;\n  Close(in); Close(out)\nEND Lists.",
+            "reason": "Each import starts a new row. The process-creation loop, input loop, transfers and final cleanup retain their separate statements."
+          }
         ]
       },
       "p97-example-1": {
         "format": "txt",
         "items": [
           "p97-example-1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TYPE day IS (mon, tue, wed, thu, fri, sat, sun);\n  - 계수 타입.\nSUBTYPE weekday IS day RANGE mon..fri; -타입 day의 서브타입.\n  타입 day의 값은 타입 week day의 data구성요소에 저장될 수 있고, 타입 week day의 값도 타입 day의 구성요소에 저장될 수 있다.\nTYPE mid week IS NEW day RANGE tue..thu; -타입 day로 부터 새로운 타입이 파생되었다. 타입 midweek의 값들은 타입 day 혹은 weekday의 데이터 구성요소에 저장될 수 없다. 이와 똑같이 타입 day와 weekday의 값들은 타입 midweek의 데이터 구성 요소에 저장될 수 없다.\nSUBTYPE nibble IS integer RANGE 0.255; -타입 정수의 서브타입이다. 타입 nibble의 값은 타입 정수의 데이터 구성요소에 저장될 수 있다. 그리고 역방향의 저장도 가능하다.\nTYPE byte IS NEW nibble; -타입 nibble에서 파생된 새로운 타입이다.\n  타입 byte의 값들은 타입 nibble 혹은 정수의 데이터 구성요소에 저장될 수 없다. 이와 유사하게, 타입 nibble 과 정수의 값들은 타입 byte의 데이터 구성요소에 저장될 수 없다.",
+            "reason": "The five TYPE and SUBTYPE declarations begin at the left edge of the printed box. The indented Korean annotation rows explain the preceding declaration. The restored text already joins the column wraps within those explanations."
+          }
         ]
       },
       "module-a": {
@@ -556,6 +640,13 @@
         "item_rows": [
           9,
           23
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "IMPLEMENTATION MODULE a;\n  FROM b IMPORT q;\n  PROCEDURE p(x: INTEGER);\n  BEGIN\n    (* statements defining the behavior of p *)\n  END p;\n  PROCEDURE r(x: INTEGER);\n  BEGIN\n    (* statements defining the behavior of r *)\n    q(x,4); (* a call on the procedure q from module b *)\n    (* more statements defining the rest of r *)\n  END r;\nBEGIN\n  (* statements for initializing a *)\nEND a.",
+            "reason": "Procedures p and r and module initialization occupy separate blocks. The call to q remains between two comment rows."
+          }
         ]
       },
       "implementation-b": {
@@ -566,6 +657,13 @@
         "item_rows": [
           24,
           38
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "IMPLEMENTATION MODULE b;\n  FROM a IMPORT p;\n  PROCEDURE q(x,y: INTEGER);\n  BEGIN\n  (* statements defining the behavior of p *)\n  END q;\n  PROCEDURE r(x: INTEGER);\n  BEGIN\n    (* statements defining the behavior of r *)\n    p(2); (* a call on the procedure p from module a *)\n    (* more statements defining the rest of r *)\n  END r;\nBEGIN\n  (* statements for initializing a *)\nEND b.",
+            "reason": "Procedures q and r and module initialization occupy separate blocks. The call to p remains between two comment rows."
+          }
         ]
       },
       "p102-example-1": {
@@ -585,12 +683,26 @@
         "format": "mod",
         "items": [
           "p102-example-3"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "MODULE b;\n  FROM a IMPORT p;\n  (* declarations for b *)\nBEGIN\n  (* statements initializing b *)\n  p(32,2); (* calls the procedure p from module a *)\n  (* other statements defining the behavior of b *)\nEND b.",
+            "reason": "The import and declarations precede the module body, where the call to p is a separate row."
+          }
         ]
       },
       "p102-example-5": {
         "format": "mod",
         "items": [
           "p102-example-5"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "IMPLEMENTATION MODULE a;\n  PROCEDURE p(x,y: INTEGER);\n  BEGIN\n    (* statements defining the behavior of p *)\n  END p;\nBEGIN\n  (* statements initializing the module a *)\nEND a.",
+            "reason": "The two-argument p implementation ends before the module initialization block."
+          }
         ]
       },
       "p102-example-7": {
@@ -610,6 +722,13 @@
         "format": "mod",
         "items": [
           "p102-example-9"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "IMPLEMENTATION MODULE a;\n  PROCEDURE p(x: INTEGER);\n  BEGIN\n    (* statements defining the behavior of p *)\n  END p;\nBEGIN\n  (* statements initializing the module a *)\nEND a.",
+            "reason": "The revised one-argument p implementation ends before the module initialization block."
+          }
         ]
       }
     },
