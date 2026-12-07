@@ -10526,3 +10526,12 @@ reviewed breaks across export rows 1–66 and 66–68. Compared the entire
 inventory with the previous run and verified that only the 23 passage
 links were added. Every explicit decision in the per-volume article
 recipe boundary lists checked by this pass has a reader location.
+
+Collection check of the separate joins and logical_joins recipe lists.
+Located the replacement text for 10,019 of their 10,285 entries in 530
+paper exports across 24 witnesses. Four additional occurrences bring the
+total to 10,023 locations. For every entry, checked the cataloged
+occurrence count, the single newline in its printed match and the exact
+replacement at each recorded character offset. Each record identifies
+its recipe list and entry index. The other 266 entries still require
+reconciliation with subsequent edits or repeated export text.

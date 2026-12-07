@@ -377,10 +377,11 @@ def reader_inventory(data, projection):
         key = article_id.rsplit('-', 1)[1]
         catalog = catalogs.get(output, {})
         recipes = catalog.get('articles', {}).get(key, {})
-        boundary_recipes = {
+        listing_recipes = {
             f"{spec.get('basename', group)}.{spec.get('format', 'bas')}": spec
             for group, spec in recipes.items()
-            if isinstance(spec, dict) and isinstance(spec.get('boundaries'), list)
+            if isinstance(spec, dict) and any(isinstance(spec.get(field), list)
+                                             for field in ('boundaries', 'joins', 'logical_joins'))
         }
         listings = entries.get(article_id, [])
         blocks = {b['scanBlockId']: b for b in doc['blocks'] if b.get('scanBlockId')}
@@ -403,8 +404,22 @@ def reader_inventory(data, projection):
                 raise ValueError(f'{target}: export differs from reader')
             record = dict(**source, kind='export', blocks=listing['blocks'], path=str(target.relative_to(ROOT)),
                        format=target.suffix[1:], sha256=hashlib.sha256(content).hexdigest())
-            recipe = boundary_recipes.get(filename)
-            if recipe:
+            recipe = listing_recipes.get(filename, {})
+            for field in ('joins', 'logical_joins'):
+                joins = recipe.get(field)
+                if not isinstance(joins, list) or not joins:
+                    continue
+                text = listing['text']
+                locations = []
+                for index, join in enumerate(joins):
+                    replacement = join['replacement']
+                    if not replacement or text.count(replacement) != join.get('occurrences', 1):
+                        continue
+                    offsets = [m.start() for m in re.finditer(re.escape(replacement), text)]
+                    locations.append(dict(join_index=index, start_chars=offsets))
+                if locations:
+                    record[f'catalog_{field}'] = locations
+            if isinstance(recipe.get('boundaries'), list):
                 decisions = {b['match']: b['decision'] for b in recipe['boundaries']
                              if isinstance(b, dict) and b.get('match', '').count('\n') == 1
                              and b.get('decision') in ('Keep', 'Uncertain')}
