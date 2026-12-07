@@ -166,3 +166,17 @@ the following row starts exactly after the preceding row's byte cells.
 An address gap, mixed text or an unaddressed fragment ends this
 automatic evidence chain. Other boundaries require their own evidence.
 The entries retain the archive package, block or figure references.
+
+The reader audit also records `keep_numbered_basic_rows` in paper-derived
+BASIC exports. Each interior boundary separates two restored rows that
+start with increasing line numbers and recognized statement keywords.
+An unnumbered continuation, repeated number, or unrecognized statement
+ends the span. These records describe boundaries in the exported text.
+Existing article notes supply the evidence for joins within those rows.
+
+The December 7 audit recorded 27,659 such boundaries across 1,387
+exports, including separate editions of the same listing where present.
+In the March 1987 volume, the captions for article 0004's `hang-loader`
+and article 0005's `e03-sr-loader` each contain one numbered BASIC
+statement followed by an editorial explanation of the quoted glyphs.
+The caption break ends the listing in each case.

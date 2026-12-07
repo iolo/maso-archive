@@ -77,6 +77,28 @@ def addressed_boundaries(text):
     return spans
 
 
+NUMBERED_BASIC = re.compile(
+    r'^[ \t]*(\d{1,5})[ \t]+(?:PRINT|FOR|REM|IF|NEXT|INPUT|GOTO|DATA|POKE|DIM|HOME|GOSUB|END)\b',
+    re.I,
+)
+
+
+def numbered_basic_boundaries(text):
+    """Group adjacent restored BASIC statements with increasing line numbers."""
+    spans = []
+    previous = None
+    for row, line in enumerate(text.splitlines(), 1):
+        match = NUMBERED_BASIC.match(line)
+        current = int(match[1]) if match else None
+        if previous is not None and current is not None and previous < current:
+            if spans and spans[-1]['last_row'] == row - 1:
+                spans[-1]['last_row'] = row
+            else:
+                spans.append(dict(first_row=row - 1, last_row=row))
+        previous = current
+    return spans
+
+
 def reader_inventory(data, projection):
     entries = read(projection)
     tables = {p.stem: read(p).get('reviewed_tables', {}) for p in
@@ -115,6 +137,10 @@ def reader_inventory(data, projection):
             spans = addressed_boundaries(listing['text'])
             if spans:
                 record['keep_addressed_rows'] = spans
+            if target.suffix == '.bas':
+                spans = numbered_basic_boundaries(listing['text'])
+                if spans:
+                    record['keep_numbered_basic_rows'] = spans
             yield record
         files_by_region = {}
         for listing in listings:
