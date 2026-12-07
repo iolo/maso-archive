@@ -8582,3 +8582,10 @@ example, bitmap Listing 1 and OpenGL example. The five overlapping
 OpenGL rows 136–140 match on both panels and appear once in the export.
 All 565 internal breaks are retained. All four downloads matched the
 archival replay and the July rebuild reproduced all 322 reader entries.
+
+July 1995 article 0035, remaining grid-control boundaries. Checked the
+existing decisions against the exported rows and recorded the remaining
+67 Keep boundaries in seven procedures. The getter and setter preserve
+their coordinate save and restore sequences. The keydown handler keeps
+its nested row and column tests and its printed omission marker.
+Rebuilt and compared all 322 July reader entries.

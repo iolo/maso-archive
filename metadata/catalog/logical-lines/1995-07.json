@@ -831,6 +831,16 @@
             "decision": "Keep",
             "match": "  grd.Row = r\n  grd.Col = c",
             "reason": "The getter restores the saved row and column with separate assignments, as does the setter."
+          },
+          {
+            "decision": "Keep",
+            "match": "Function get_grid_val(grd As Grid, ByVal Row As Integer, ByVal Col As Integer) As String\n  Dim r, c As Integer\n\n  r = grd.Row\n  c = grd.Col\n  grd.Row = Row\n  grd.Col = Col\n  If IsNull(grd) Then\n    get_grid_val = \"\"\n  Else\n    get_grid_val = grd\n  End If\n  grd.Row = r",
+            "reason": "The function selects the requested cell, handles the null case, then restores the saved coordinates before End Function."
+          },
+          {
+            "decision": "Keep",
+            "match": "  grd.Col = c\nEnd Function",
+            "reason": "The function selects the requested cell, handles the null case, then restores the saved coordinates before End Function."
           }
         ]
       },
@@ -859,6 +869,16 @@
             "decision": "Keep",
             "match": "    g_text.Visible = True\n    g_text.SetFocus",
             "reason": "Showing the text box and giving it focus are separate statements, repeated in the keypress handler."
+          },
+          {
+            "decision": "Keep",
+            "match": "Sub g_grid_click()\n  Call push_grid_pos(g_grid)\n  If g_grid.CellSelected Then\n    g_text.Visible = True",
+            "reason": "The click handler saves the position and tests selection before showing the editor. End If and End Sub terminate different blocks."
+          },
+          {
+            "decision": "Keep",
+            "match": "    g_text.SetFocus\n  End If\nEnd Sub",
+            "reason": "The click handler saves the position and tests selection before showing the editor. End If and End Sub terminate different blocks."
           }
         ]
       },
@@ -887,6 +907,16 @@
             "decision": "Keep",
             "match": "    g_text.Visible = True\n    g_text.SetFocus",
             "reason": "The same two statements appear in the click handler."
+          },
+          {
+            "decision": "Keep",
+            "match": "Sub g_grid_keypress(keyascii As Integer)\n  If keyascii = KEY_RETURN Then\n    Call push_grid_pos(g_grid)\n    g_text.Visible = True",
+            "reason": "Return triggers the position save and editor activation inside the conditional. The conditional and event have distinct terminators."
+          },
+          {
+            "decision": "Keep",
+            "match": "    g_text.SetFocus\n  End If\nEnd Sub",
+            "reason": "Return triggers the position save and editor activation inside the conditional. The conditional and event have distinct terminators."
           }
         ]
       },
@@ -915,6 +945,16 @@
             "decision": "Keep",
             "match": "    Call g_text_gotfocus\n(.....이하 생략.....)\n  End Select",
             "reason": "The printed omission occupies a row between the focus call and End Select."
+          },
+          {
+            "decision": "Keep",
+            "match": "Sub g_text_keydown(keycode As Integer, shift As Integer)\n  Dim tmp As String\n\n  tmp = g_text.Text\n  Select Case keycode\n  Case KEY_RETURN\n      keycode = 0\n    If (shift And SHIFT_MASK) > 0 Then\n      Call set_grid_val(tmp, g_grid, gridrow, gridcol)\n      If g_grid.Col > g_grid.FixedCols Then\n        g_grid.Col = g_grid.Col - 1\n      End If\n      Call g_text_gotfocus\n    Else\n      Call set_grid_val(tmp, g_grid, gridrow, gridcol)\n      If g_grid.Col + 1 < g_grid.Cols Then\n        g_grid.Col = g_grid.Col + 1\n      Else\n      If g_grid.Row + 1 < g_grid.Rows Then\n        g_grid.Row = g_grid.Row + 1\n        g_grid.Col = g_grid.FixedCols\n        g_grid.LeftCol = g_grid.FixedCols\n      End If\n    End If\n  End If\n    Call g_text_gotfocus",
+            "reason": "The key handler uses separate selection cases, coordinate assignments and nested conditionals to advance or retreat through the grid. End Sub follows End Select."
+          },
+          {
+            "decision": "Keep",
+            "match": "  End Select\nEnd Sub",
+            "reason": "The key handler uses separate selection cases, coordinate assignments and nested conditionals to advance or retreat through the grid. End Sub follows End Select."
           }
         ]
       },
@@ -948,6 +988,16 @@
             "decision": "Keep",
             "match": "  grd.Row = r\n  grd.Col = c",
             "reason": "The setter restores the saved coordinates with the same two assignments as the getter."
+          },
+          {
+            "decision": "Keep",
+            "match": "Sub set_grid_val(ByVal gval As String, grd As Grid, ByVal Row As Integer, ByVal Col As Integer)\n  Dim r, c As Integer\n\n  r = grd.Row\n  c = grd.Col\n  grd.Row = Row\n  grd.Col = Col\n\n  If IsNull(gval) Then\n    grd = \"\"\n  Else\n    grd = Trim(gval)\n  End If\n  grd.Row = r",
+            "reason": "The procedure saves and selects the row and column before testing and assigning the value. End Sub follows the coordinate restore."
+          },
+          {
+            "decision": "Keep",
+            "match": "  grd.Col = c\nEnd Sub",
+            "reason": "The procedure saves and selects the row and column before testing and assigning the value. End Sub follows the coordinate restore."
           }
         ]
       },
@@ -962,6 +1012,16 @@
             "decision": "Keep",
             "match": "  grd.Row = gridrow\n  grd.Col = gridcol",
             "reason": "Each assignment restores one coordinate saved by the push routine."
+          },
+          {
+            "decision": "Keep",
+            "match": "Sub pop_grid_pos(grd As Grid)\n  grd.Row = gridrow",
+            "reason": "The header precedes the coordinate restores and End Sub terminates the procedure."
+          },
+          {
+            "decision": "Keep",
+            "match": "  grd.Col = gridcol\nEnd Sub",
+            "reason": "The header precedes the coordinate restores and End Sub terminates the procedure."
           }
         ]
       },
@@ -976,6 +1036,16 @@
             "decision": "Keep",
             "match": "  gridrow = grd.Row\n  gridcol = grd.Col",
             "reason": "The routine saves one coordinate per statement. The pop routine reverses the assignments."
+          },
+          {
+            "decision": "Keep",
+            "match": "Sub push_grid_pos(grd As Grid)\n  gridrow = grd.Row",
+            "reason": "The header precedes the coordinate saves and End Sub terminates the procedure."
+          },
+          {
+            "decision": "Keep",
+            "match": "  gridcol = grd.Col\nEnd Sub",
+            "reason": "The header precedes the coordinate saves and End Sub terminates the procedure."
           }
         ]
       },
