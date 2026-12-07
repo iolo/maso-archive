@@ -1143,6 +1143,481 @@
         "format": "txt",
         "joins": []
       }
+    },
+    "0046": {
+      "disk-save-command": {
+        "blocks": [
+          "disk-save-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "tape-save-command": {
+        "blocks": [
+          "tape-save-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "tape-load-command": {
+        "blocks": [
+          "tape-load-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "centering-example": {
+        "blocks": [
+          "centering-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "low-score-basic": {
+        "blocks": [
+          "basic-a",
+          "basic-b",
+          "basic-c",
+          "basic-d",
+          "basic-e",
+          "basic-f"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "35 HIMEM: 8192: POKE 232,0: POKE 233,6\n4",
+            "replacement": "35 HIMEM: 8192: POKE 232,0: POKE 233,64"
+          },
+          {
+            "match": "40 TEXT : DIM B(12),SC(10,3),X(15),Y(1\n5)",
+            "replacement": "40 TEXT : DIM B(12),SC(10,3),X(15),Y(15)"
+          },
+          {
+            "match": "50 VTAB 2:A$ = \"LOW SCORE II\": GOSUB 6\n70:A$ = \"BY JUNGBOSIDAE\": GOSUB 670",
+            "replacement": "50 VTAB 2:A$ = \"LOW SCORE II\": GOSUB 670:A$ = \"BY JUNGBOSIDAE\": GOSUB 670"
+          },
+          {
+            "match": "50 VTAB 2:A$ = \"LOW SCORE II\": GOSUB 670:A$ = \"BY JUNGBOSIDAE\": GOSUB 670\n:A$ = \"1-1-85\": GOSUB 670",
+            "replacement": "50 VTAB 2:A$ = \"LOW SCORE II\": GOSUB 670:A$ = \"BY JUNGBOSIDAE\": GOSUB 670:A$ = \"1-1-85\": GOSUB 670"
+          },
+          {
+            "match": "65 IF Q = 1 THEN HOME : PRINT : FLASH\n:A$ = \"NO MOVES AVAIABLE\": GOSUB 67",
+            "replacement": "65 IF Q = 1 THEN HOME : PRINT : FLASH:A$ = \"NO MOVES AVAIABLE\": GOSUB 67"
+          },
+          {
+            "match": "65 IF Q = 1 THEN HOME : PRINT : FLASH:A$ = \"NO MOVES AVAIABLE\": GOSUB 67\n0: FOR W = 1 TO 30:X = PEEK ( - 16",
+            "replacement": "65 IF Q = 1 THEN HOME : PRINT : FLASH:A$ = \"NO MOVES AVAIABLE\": GOSUB 670: FOR W = 1 TO 30:X = PEEK ( - 16"
+          },
+          {
+            "match": "65 IF Q = 1 THEN HOME : PRINT : FLASH:A$ = \"NO MOVES AVAIABLE\": GOSUB 670: FOR W = 1 TO 30:X = PEEK ( - 16\n336): NEXT : FOR W = 1 TO 2500: NEXT",
+            "replacement": "65 IF Q = 1 THEN HOME : PRINT : FLASH:A$ = \"NO MOVES AVAIABLE\": GOSUB 670: FOR W = 1 TO 30:X = PEEK ( - 16336): NEXT : FOR W = 1 TO 2500: NEXT"
+          },
+          {
+            "match": "65 IF Q = 1 THEN HOME : PRINT : FLASH:A$ = \"NO MOVES AVAIABLE\": GOSUB 670: FOR W = 1 TO 30:X = PEEK ( - 16336): NEXT : FOR W = 1 TO 2500: NEXT\n: NORMAL :Q = 0: POP : GOTO 520",
+            "replacement": "65 IF Q = 1 THEN HOME : PRINT : FLASH:A$ = \"NO MOVES AVAIABLE\": GOSUB 670: FOR W = 1 TO 30:X = PEEK ( - 16336): NEXT : FOR W = 1 TO 2500: NEXT: NORMAL :Q = 0: POP : GOTO 520"
+          },
+          {
+            "match": "70 IF C = 1 AND PL$(J) = \"APPLE II\" THEN\nON T - 1 GOSUB 120,125,135,145,160",
+            "replacement": "70 IF C = 1 AND PL$(J) = \"APPLE II\" THEN ON T - 1 GOSUB 120,125,135,145,160"
+          },
+          {
+            "match": "70 IF C = 1 AND PL$(J) = \"APPLE II\" THEN ON T - 1 GOSUB 120,125,135,145,160\n,175,195,215,240,265,295",
+            "replacement": "70 IF C = 1 AND PL$(J) = \"APPLE II\" THEN ON T - 1 GOSUB 120,125,135,145,160,175,195,215,240,265,295"
+          },
+          {
+            "match": "100 IF B(K) + B(L) = 2 AND L + K = T THEN\nRETURN",
+            "replacement": "100 IF B(K) + B(L) = 2 AND L + K = T THEN RETURN"
+          },
+          {
+            "match": "125 IF B(1) + B(2) = 2 THEN A(1) = 1:A\n(2) = 2: RETURN",
+            "replacement": "125 IF B(1) + B(2) = 2 THEN A(1) = 1:A(2) = 2: RETURN"
+          },
+          {
+            "match": "135 IF B(1) + B(3) = 2 THEN A(1) = 3:A\n(2) = 1: RETURN",
+            "replacement": "135 IF B(1) + B(3) = 2 THEN A(1) = 3:A(2) = 1: RETURN"
+          },
+          {
+            "match": "145 IF B(2) + B(3) = 2 THEN A(1) = 2:A\n(2) = 3: RETURN",
+            "replacement": "145 IF B(2) + B(3) = 2 THEN A(1) = 2:A(2) = 3: RETURN"
+          },
+          {
+            "match": "150 IF B(4) + B(1) = 2 THEN A(1) = 4:A\n(2) = 1: RETURN",
+            "replacement": "150 IF B(4) + B(1) = 2 THEN A(1) = 4:A(2) = 1: RETURN"
+          },
+          {
+            "match": "160 IF B(4) + B(2) = 2 THEN A(1) = 4:A\n(2) = 2: RETURN",
+            "replacement": "160 IF B(4) + B(2) = 2 THEN A(1) = 4:A(2) = 2: RETURN"
+          },
+          {
+            "match": "165 IF B(5) + B(1) = 2 THEN A(1) = 5:A\n(2) = 1: RETURN",
+            "replacement": "165 IF B(5) + B(1) = 2 THEN A(1) = 5:A(2) = 1: RETURN"
+          },
+          {
+            "match": "175 IF B(3) + B(4) = 2 THEN A(1) = 3:A\n(2) = 4: RETURN",
+            "replacement": "175 IF B(3) + B(4) = 2 THEN A(1) = 3:A(2) = 4: RETURN"
+          },
+          {
+            "match": "180 IF B(5) + B(2) = 2 THEN A(1) = 5:A\n(2) = 2: RETURN",
+            "replacement": "180 IF B(5) + B(2) = 2 THEN A(1) = 5:A(2) = 2: RETURN"
+          },
+          {
+            "match": "185 IF B(6) + B(1) = 2 THEN A(1) = 6:A\n(2) = 1: RETURN",
+            "replacement": "185 IF B(6) + B(1) = 2 THEN A(1) = 6:A(2) = 1: RETURN"
+          },
+          {
+            "match": "195 IF B(5) + B(3) = 2 THEN A(1) = 5:A\n(2) = 3: RETURN",
+            "replacement": "195 IF B(5) + B(3) = 2 THEN A(1) = 5:A(2) = 3: RETURN"
+          },
+          {
+            "match": "200 IF B(6) + B(2) = 2 THEN A(1) = 6:A\n(2) = 2: RETURN",
+            "replacement": "200 IF B(6) + B(2) = 2 THEN A(1) = 6:A(2) = 2: RETURN"
+          },
+          {
+            "match": "205 IF B(7) + B(1) = 2 THEN A(1) = 7:A\n(2) = 1: RETURN",
+            "replacement": "205 IF B(7) + B(1) = 2 THEN A(1) = 7:A(2) = 1: RETURN"
+          },
+          {
+            "match": "215 IF B(5) + B(4) = 2 THEN A(1) = 5:A\n(2) = 4: RETURN",
+            "replacement": "215 IF B(5) + B(4) = 2 THEN A(1) = 5:A(2) = 4: RETURN"
+          },
+          {
+            "match": "220 IF B(6) + B(3) = 2 THEN A(1) = 6:A\n(2) = 3: RETURN",
+            "replacement": "220 IF B(6) + B(3) = 2 THEN A(1) = 6:A(2) = 3: RETURN"
+          },
+          {
+            "match": "225 IF B(7) + B(2) = 2 THEN A(1) = 7:A\n(2) = 2: RETURN",
+            "replacement": "225 IF B(7) + B(2) = 2 THEN A(1) = 7:A(2) = 2: RETURN"
+          },
+          {
+            "match": "230 IF B(8) + B(1) = 2 THEN A(1) = 8:A\n(2) = 1: RETURN",
+            "replacement": "230 IF B(8) + B(1) = 2 THEN A(1) = 8:A(2) = 1: RETURN"
+          },
+          {
+            "match": "240 IF B(6) + B(4) = 2 THEN A(1) = 6:A\n(2) = 4: RETURN",
+            "replacement": "240 IF B(6) + B(4) = 2 THEN A(1) = 6:A(2) = 4: RETURN"
+          },
+          {
+            "match": "245 IF B(7) + B(3) = 2 THEN A(1) = 7:A\n(2) = 3: RETURN",
+            "replacement": "245 IF B(7) + B(3) = 2 THEN A(1) = 7:A(2) = 3: RETURN"
+          },
+          {
+            "match": "250 IF B(8) + B(2) = 2 THEN A(1) = 8:A\n(2) = 2: RETURN",
+            "replacement": "250 IF B(8) + B(2) = 2 THEN A(1) = 8:A(2) = 2: RETURN"
+          },
+          {
+            "match": "255 IF B(9) + B(1) = 2 THEN A(1) = 9:A\n(2) = 1: RETURN",
+            "replacement": "255 IF B(9) + B(1) = 2 THEN A(1) = 9:A(2) = 1: RETURN"
+          },
+          {
+            "match": "265 IF B(6) + B(5) = 2 THEN A(1) = 6:A\n(2) = 5: RETURN",
+            "replacement": "265 IF B(6) + B(5) = 2 THEN A(1) = 6:A(2) = 5: RETURN"
+          },
+          {
+            "match": "270 IF B(10) + B(1) = 2 THEN A(1) = 10\n:A(2) = 1: RETURN",
+            "replacement": "270 IF B(10) + B(1) = 2 THEN A(1) = 10:A(2) = 1: RETURN"
+          },
+          {
+            "match": "275 IF B(9) + B(2) = 2 THEN A(1) = 9:A\n(2) = 2: RETURN",
+            "replacement": "275 IF B(9) + B(2) = 2 THEN A(1) = 9:A(2) = 2: RETURN"
+          },
+          {
+            "match": "280 IF B(8) + B(3) = 2 THEN A(1) = 8:A\n(2) = 3: RETURN",
+            "replacement": "280 IF B(8) + B(3) = 2 THEN A(1) = 8:A(2) = 3: RETURN"
+          },
+          {
+            "match": "285 IF B(7) + B(4) = 2 THEN A(1) = 7:A\n(2) = 4: RETURN",
+            "replacement": "285 IF B(7) + B(4) = 2 THEN A(1) = 7:A(2) = 4: RETURN"
+          },
+          {
+            "match": "295 IF B(11) + B(1) = 2 THEN A(1) = 11\n:A(2) = 1: RETURN",
+            "replacement": "295 IF B(11) + B(1) = 2 THEN A(1) = 11:A(2) = 1: RETURN"
+          },
+          {
+            "match": "300 IF B(10) + B(2) = 2 THEN A(1) = 10\n:A(2) = 2: RETURN",
+            "replacement": "300 IF B(10) + B(2) = 2 THEN A(1) = 10:A(2) = 2: RETURN"
+          },
+          {
+            "match": "305 IF B(9) + B(3) = 2 THEN A(1) = 9:A\n(2) = 3: RETURN",
+            "replacement": "305 IF B(9) + B(3) = 2 THEN A(1) = 9:A(2) = 3: RETURN"
+          },
+          {
+            "match": "310 IF B(8) + B(4) = 2 THEN A(1) = 8:A\n(2) = 4: RETURN",
+            "replacement": "310 IF B(8) + B(4) = 2 THEN A(1) = 8:A(2) = 4: RETURN"
+          },
+          {
+            "match": "315 IF B(7) + B(5) = 2 THEN A(1) = 7:A\n(2) = 5: RETURN",
+            "replacement": "315 IF B(7) + B(5) = 2 THEN A(1) = 7:A(2) = 5: RETURN"
+          },
+          {
+            "match": "330 POKE 34,5: HOME : VTAB 12: PRINT \"\nDO YOU WANT TO PLAY THE COMPUTER ?",
+            "replacement": "330 POKE 34,5: HOME : VTAB 12: PRINT \"DO YOU WANT TO PLAY THE COMPUTER ?"
+          },
+          {
+            "match": "330 POKE 34,5: HOME : VTAB 12: PRINT \"DO YOU WANT TO PLAY THE COMPUTER ?\n\";: GET P$: IF P$ = \"Y\" THEN C = 1",
+            "replacement": "330 POKE 34,5: HOME : VTAB 12: PRINT \"DO YOU WANT TO PLAY THE COMPUTER ?\";: GET P$: IF P$ = \"Y\" THEN C = 1"
+          },
+          {
+            "match": "335 P = 2: VTAB 15: PRINT : PRINT \"ENTE\nR YOUR NAME: \": VTAB 18",
+            "replacement": "335 P = 2: VTAB 15: PRINT : PRINT \"ENTER YOUR NAME: \": VTAB 18"
+          },
+          {
+            "match": "340 IF C = 1 THEN FOR I = 1 TO P - 1:\nGOTO 350",
+            "replacement": "340 IF C = 1 THEN FOR I = 1 TO P - 1: GOTO 350"
+          },
+          {
+            "match": "350 PRINT \"PLAYER NO. \";I;\" \";: INPUT\nPL$(I): NEXT",
+            "replacement": "350 PRINT \"PLAYER NO. \";I;\" \";: INPUT PL$(I): NEXT"
+          },
+          {
+            "match": "360 PRINT : INPUT \"NUMBER OF ROUNDS (M\nAX.10) : \";R$:R = VAL (R$): IF R <",
+            "replacement": "360 PRINT : INPUT \"NUMBER OF ROUNDS (MAX.10) : \";R$:R = VAL (R$): IF R <"
+          },
+          {
+            "match": "360 PRINT : INPUT \"NUMBER OF ROUNDS (MAX.10) : \";R$:R = VAL (R$): IF R <\n1 OR R > 10 THEN HOME : GOTO 360",
+            "replacement": "360 PRINT : INPUT \"NUMBER OF ROUNDS (MAX.10) : \";R$:R = VAL (R$): IF R < 1 OR R > 10 THEN HOME : GOTO 360"
+          },
+          {
+            "match": "365 FOR I = 1 TO R: FOR J = 1 TO P:SC(\nI,J) = 0: NEXT J,I",
+            "replacement": "365 FOR I = 1 TO R: FOR J = 1 TO P:SC(I,J) = 0: NEXT J,I"
+          },
+          {
+            "match": "380 TEXT : HOME : HGR : ROT= 0: SCALE=\n1: HCOLOR= 3",
+            "replacement": "380 TEXT : HOME : HGR : ROT= 0: SCALE= 1: HCOLOR= 3"
+          },
+          {
+            "match": "385 HPLOT 0,0 TO 259,0 TO 259,40 TO 0,\n40 TO 0,0: HPLOT 43,0 TO 43,40: HPLOT",
+            "replacement": "385 HPLOT 0,0 TO 259,0 TO 259,40 TO 0,40 TO 0,0: HPLOT 43,0 TO 43,40: HPLOT"
+          },
+          {
+            "match": "385 HPLOT 0,0 TO 259,0 TO 259,40 TO 0,40 TO 0,0: HPLOT 43,0 TO 43,40: HPLOT\n86,0 TO 86,40: HPLOT 129,0 TO 129,4",
+            "replacement": "385 HPLOT 0,0 TO 259,0 TO 259,40 TO 0,40 TO 0,0: HPLOT 43,0 TO 43,40: HPLOT 86,0 TO 86,40: HPLOT 129,0 TO 129,4"
+          },
+          {
+            "match": "385 HPLOT 0,0 TO 259,0 TO 259,40 TO 0,40 TO 0,0: HPLOT 43,0 TO 43,40: HPLOT 86,0 TO 86,40: HPLOT 129,0 TO 129,4\n0: HPLOT 172,0 TO 172,40: HPLOT 215",
+            "replacement": "385 HPLOT 0,0 TO 259,0 TO 259,40 TO 0,40 TO 0,0: HPLOT 43,0 TO 43,40: HPLOT 86,0 TO 86,40: HPLOT 129,0 TO 129,40: HPLOT 172,0 TO 172,40: HPLOT 215"
+          },
+          {
+            "match": "385 HPLOT 0,0 TO 259,0 TO 259,40 TO 0,40 TO 0,0: HPLOT 43,0 TO 43,40: HPLOT 86,0 TO 86,40: HPLOT 129,0 TO 129,40: HPLOT 172,0 TO 172,40: HPLOT 215\n,0 TO 215,40",
+            "replacement": "385 HPLOT 0,0 TO 259,0 TO 259,40 TO 0,40 TO 0,0: HPLOT 43,0 TO 43,40: HPLOT 86,0 TO 86,40: HPLOT 129,0 TO 129,40: HPLOT 172,0 TO 172,40: HPLOT 215,0 TO 215,40"
+          },
+          {
+            "match": "390 HPLOT 0,50 TO 259,50 TO 259,90 TO\n0,90 TO 0,50: HPLOT 43,50 TO 43,90:",
+            "replacement": "390 HPLOT 0,50 TO 259,50 TO 259,90 TO 0,90 TO 0,50: HPLOT 43,50 TO 43,90:"
+          },
+          {
+            "match": "390 HPLOT 0,50 TO 259,50 TO 259,90 TO 0,90 TO 0,50: HPLOT 43,50 TO 43,90:\nHPLOT 86,50 TO 86,90: HPLOT 129,50",
+            "replacement": "390 HPLOT 0,50 TO 259,50 TO 259,90 TO 0,90 TO 0,50: HPLOT 43,50 TO 43,90: HPLOT 86,50 TO 86,90: HPLOT 129,50"
+          },
+          {
+            "match": "390 HPLOT 0,50 TO 259,50 TO 259,90 TO 0,90 TO 0,50: HPLOT 43,50 TO 43,90: HPLOT 86,50 TO 86,90: HPLOT 129,50\nTO 129,90: HPLOT 172,50 TO 172,90:",
+            "replacement": "390 HPLOT 0,50 TO 259,50 TO 259,90 TO 0,90 TO 0,50: HPLOT 43,50 TO 43,90: HPLOT 86,50 TO 86,90: HPLOT 129,50 TO 129,90: HPLOT 172,50 TO 172,90:"
+          },
+          {
+            "match": "390 HPLOT 0,50 TO 259,50 TO 259,90 TO 0,90 TO 0,50: HPLOT 43,50 TO 43,90: HPLOT 86,50 TO 86,90: HPLOT 129,50 TO 129,90: HPLOT 172,50 TO 172,90:\nHPLOT 215,50 TO 215,90",
+            "replacement": "390 HPLOT 0,50 TO 259,50 TO 259,90 TO 0,90 TO 0,50: HPLOT 43,50 TO 43,90: HPLOT 86,50 TO 86,90: HPLOT 129,50 TO 129,90: HPLOT 172,50 TO 172,90: HPLOT 215,50 TO 215,90"
+          },
+          {
+            "match": "395 FOR W = 1 TO 15: READ X(W): NEXT :\nFOR W = 1 TO 15: READ Y(W): NEXT",
+            "replacement": "395 FOR W = 1 TO 15: READ X(W): NEXT : FOR W = 1 TO 15: READ Y(W): NEXT"
+          },
+          {
+            "match": "400 FOR W = 1 TO 9: DRAW W AT X(W),Y(W\n): NEXT",
+            "replacement": "400 FOR W = 1 TO 9: DRAW W AT X(W),Y(W): NEXT"
+          },
+          {
+            "match": "405 DRAW 1 AT X(10),Y(10): DRAW 10 AT\nX(11),Y(11): DRAW 1 AT X(12),Y(12):",
+            "replacement": "405 DRAW 1 AT X(10),Y(10): DRAW 10 AT X(11),Y(11): DRAW 1 AT X(12),Y(12):"
+          },
+          {
+            "match": "405 DRAW 1 AT X(10),Y(10): DRAW 10 AT X(11),Y(11): DRAW 1 AT X(12),Y(12):\nDRAW 1 AT X(13),Y(13): DRAW 1 AT X",
+            "replacement": "405 DRAW 1 AT X(10),Y(10): DRAW 10 AT X(11),Y(11): DRAW 1 AT X(12),Y(12): DRAW 1 AT X(13),Y(13): DRAW 1 AT X"
+          },
+          {
+            "match": "405 DRAW 1 AT X(10),Y(10): DRAW 10 AT X(11),Y(11): DRAW 1 AT X(12),Y(12): DRAW 1 AT X(13),Y(13): DRAW 1 AT X\n(14),Y(14): DRAW 2 AT X(15),Y(15):",
+            "replacement": "405 DRAW 1 AT X(10),Y(10): DRAW 10 AT X(11),Y(11): DRAW 1 AT X(12),Y(12): DRAW 1 AT X(13),Y(13): DRAW 1 AT X(14),Y(14): DRAW 2 AT X(15),Y(15):"
+          },
+          {
+            "match": "410 HPLOT 0,100 TO 259,100 TO 259,159 TO\n0,159 TO 0,100",
+            "replacement": "410 HPLOT 0,100 TO 259,100 TO 259,159 TO 0,159 TO 0,100"
+          },
+          {
+            "match": "430 PRINT PL$(J)\"’S TURN\": POKE 34,21:\nHOME",
+            "replacement": "430 PRINT PL$(J)\"’S TURN\": POKE 34,21: HOME"
+          },
+          {
+            "match": "435 IF C = 1 AND PL$(J) = \"APPLE II\" THEN\n445",
+            "replacement": "435 IF C = 1 AND PL$(J) = \"APPLE II\" THEN 445"
+          },
+          {
+            "match": "440 VTAB 24: HTAB 5: INVERSE : PRINT \"\nPRESS ANY KEY TO ROLL DICE.\";: GET",
+            "replacement": "440 VTAB 24: HTAB 5: INVERSE : PRINT \"PRESS ANY KEY TO ROLL DICE.\";: GET"
+          },
+          {
+            "match": "440 VTAB 24: HTAB 5: INVERSE : PRINT \"PRESS ANY KEY TO ROLL DICE.\";: GET\nA$: NORMAL : HOME",
+            "replacement": "440 VTAB 24: HTAB 5: INVERSE : PRINT \"PRESS ANY KEY TO ROLL DICE.\";: GET A$: NORMAL : HOME"
+          },
+          {
+            "match": "445 D(1) = INT ( RND (1) * 6 + 1):D(2)\n= INT ( RND (1) * 6 + 1):T = D(1)",
+            "replacement": "445 D(1) = INT ( RND (1) * 6 + 1):D(2) = INT ( RND (1) * 6 + 1):T = D(1)"
+          },
+          {
+            "match": "445 D(1) = INT ( RND (1) * 6 + 1):D(2) = INT ( RND (1) * 6 + 1):T = D(1)\n+ D(2)",
+            "replacement": "445 D(1) = INT ( RND (1) * 6 + 1):D(2) = INT ( RND (1) * 6 + 1):T = D(1) + D(2)"
+          },
+          {
+            "match": "450 DRAW (D(1) + 11) AT 100,120: DRAW\n(D(2) + 11) AT 120,120: GOSUB 60",
+            "replacement": "450 DRAW (D(1) + 11) AT 100,120: DRAW (D(2) + 11) AT 120,120: GOSUB 60"
+          },
+          {
+            "match": "455 IF C = 1 AND PL$(J) = \"APPLE II\" THEN\nFOR W = 1 TO 3000: NEXT : GOTO 470",
+            "replacement": "455 IF C = 1 AND PL$(J) = \"APPLE II\" THEN FOR W = 1 TO 3000: NEXT : GOTO 470"
+          },
+          {
+            "match": "460 HOME : PRINT : INPUT \"SELECT NUMBE\nR TO FLIPPED (A,B) : \";A$(1),A$(2)",
+            "replacement": "460 HOME : PRINT : INPUT \"SELECT NUMBER TO FLIPPED (A,B) : \";A$(1),A$(2)"
+          },
+          {
+            "match": "465 A(1) = VAL (A$(1)):A(2) = VAL (A$\n(2))",
+            "replacement": "465 A(1) = VAL (A$(1)):A(2) = VAL (A$(2))"
+          },
+          {
+            "match": "470 IF A(1) < 1 OR A(1) > T THEN GOSUB\n615: GOTO 460: REM *** ERROR ROUTI",
+            "replacement": "470 IF A(1) < 1 OR A(1) > T THEN GOSUB 615: GOTO 460: REM *** ERROR ROUTI"
+          },
+          {
+            "match": "470 IF A(1) < 1 OR A(1) > T THEN GOSUB 615: GOTO 460: REM *** ERROR ROUTI\nNE",
+            "replacement": "470 IF A(1) < 1 OR A(1) > T THEN GOSUB 615: GOTO 460: REM *** ERROR ROUTINE"
+          },
+          {
+            "match": "475 IF A(1) + A(2) < > T THEN GOSUB\n615: GOTO 460",
+            "replacement": "475 IF A(1) + A(2) < > T THEN GOSUB 615: GOTO 460"
+          },
+          {
+            "match": "480 IF B(A(1)) = 1 THEN B(A(1)) = 0: GOTO\n490",
+            "replacement": "480 IF B(A(1)) = 1 THEN B(A(1)) = 0: GOTO 490"
+          },
+          {
+            "match": "490 IF A(2) = 0 THEN S(J) = S(J) + T: GOSUB\n620: GOSUB 625: HOME : GOTO 430",
+            "replacement": "490 IF A(2) = 0 THEN S(J) = S(J) + T: GOSUB 620: GOSUB 625: HOME : GOTO 430"
+          },
+          {
+            "match": "495 IF B(A(2)) = 1 THEN B(A(2)) = 0: GOTO\n505",
+            "replacement": "495 IF B(A(2)) = 1 THEN B(A(2)) = 0: GOTO 505"
+          },
+          {
+            "match": "505 S(J) = S(J) + T: GOSUB 625: GOSUB 6\n20: HOME : IF S(J) = 78 THEN 515",
+            "replacement": "505 S(J) = S(J) + T: GOSUB 625: GOSUB 620: HOME : IF S(J) = 78 THEN 515"
+          },
+          {
+            "match": "530 HOME : IF I > 1 THEN PRINT PL$(J)\n\"’S SCORE AFTER \";I;\" ROUNDS : \";TS",
+            "replacement": "530 HOME : IF I > 1 THEN PRINT PL$(J)\"’S SCORE AFTER \";I;\" ROUNDS : \";TS"
+          },
+          {
+            "match": "530 HOME : IF I > 1 THEN PRINT PL$(J)\"’S SCORE AFTER \";I;\" ROUNDS : \";TS\n:TS = 0: GOTO 540",
+            "replacement": "530 HOME : IF I > 1 THEN PRINT PL$(J)\"’S SCORE AFTER \";I;\" ROUNDS : \";TS:TS = 0: GOTO 540"
+          },
+          {
+            "match": "540 FOR W = 1 TO 3000: NEXT : POKE 34,\n20: HOME",
+            "replacement": "540 FOR W = 1 TO 3000: NEXT : POKE 34,20: HOME"
+          },
+          {
+            "match": "565 FOR J = 1 TO P: FOR I = 1 TO R:S(J\n) = S(J) + SC(I,J): NEXT : NEXT",
+            "replacement": "565 FOR J = 1 TO P: FOR I = 1 TO R:S(J) = S(J) + SC(I,J): NEXT : NEXT"
+          },
+          {
+            "match": "570 FOR I = 1 TO P: FOR J = 1 TO P - 1\n: LET S = S(J): LET S1 = S(J + 1):P",
+            "replacement": "570 FOR I = 1 TO P: FOR J = 1 TO P - 1: LET S = S(J): LET S1 = S(J + 1):P"
+          },
+          {
+            "match": "570 FOR I = 1 TO P: FOR J = 1 TO P - 1: LET S = S(J): LET S1 = S(J + 1):P\nL$ = PL$(J):A$ = PL$(J + 1): IF S <",
+            "replacement": "570 FOR I = 1 TO P: FOR J = 1 TO P - 1: LET S = S(J): LET S1 = S(J + 1):PL$ = PL$(J):A$ = PL$(J + 1): IF S <"
+          },
+          {
+            "match": "570 FOR I = 1 TO P: FOR J = 1 TO P - 1: LET S = S(J): LET S1 = S(J + 1):PL$ = PL$(J):A$ = PL$(J + 1): IF S <\nS1 THEN 580",
+            "replacement": "570 FOR I = 1 TO P: FOR J = 1 TO P - 1: LET S = S(J): LET S1 = S(J + 1):PL$ = PL$(J):A$ = PL$(J + 1): IF S < S1 THEN 580"
+          },
+          {
+            "match": "575 S(J) = S1:S(J + 1) = S:PL$(J) = A$:\nPL$(J + 1) = PL$",
+            "replacement": "575 S(J) = S1:S(J + 1) = S:PL$(J) = A$: PL$(J + 1) = PL$"
+          },
+          {
+            "match": "585 TEXT : HOME :A$ = \"FINAL TOTALS\": GOSUB\n670: PRINT \"⟦등호띠1⟧",
+            "replacement": "585 TEXT : HOME :A$ = \"FINAL TOTALS\": GOSUB 670: PRINT \"⟦등호띠1⟧"
+          },
+          {
+            "match": "585 TEXT : HOME :A$ = \"FINAL TOTALS\": GOSUB 670: PRINT \"⟦등호띠1⟧\n⟦등호띠2⟧\"",
+            "replacement": "585 TEXT : HOME :A$ = \"FINAL TOTALS\": GOSUB 670: PRINT \"⟦등호띠1⟧⟦등호띠2⟧\""
+          },
+          {
+            "match": "590 FOR I = 1 TO P: IF I = 1 AND S(I) <\nS(I + 1) THEN INVERSE",
+            "replacement": "590 FOR I = 1 TO P: IF I = 1 AND S(I) < S(I + 1) THEN INVERSE"
+          },
+          {
+            "match": "595 PRINT I\". \";PL$(I);: PRINT TAB( 3\n5);S(I): IF I = 1 THEN NORMAL",
+            "replacement": "595 PRINT I\". \";PL$(I);: PRINT TAB( 35);S(I): IF I = 1 THEN NORMAL"
+          },
+          {
+            "match": "605 VTAB 24: PRINT \"ANOTHER GAME ? \";:\nGET YN$: IF YN$ = \"N\" THEN TEXT :",
+            "replacement": "605 VTAB 24: PRINT \"ANOTHER GAME ? \";: GET YN$: IF YN$ = \"N\" THEN TEXT :"
+          },
+          {
+            "match": "605 VTAB 24: PRINT \"ANOTHER GAME ? \";: GET YN$: IF YN$ = \"N\" THEN TEXT :\nHOME : PRINT : PRINT \"THANKS FOR T",
+            "replacement": "605 VTAB 24: PRINT \"ANOTHER GAME ? \";: GET YN$: IF YN$ = \"N\" THEN TEXT : HOME : PRINT : PRINT \"THANKS FOR T"
+          },
+          {
+            "match": "605 VTAB 24: PRINT \"ANOTHER GAME ? \";: GET YN$: IF YN$ = \"N\" THEN TEXT : HOME : PRINT : PRINT \"THANKS FOR T\nHE GAME\": END",
+            "replacement": "605 VTAB 24: PRINT \"ANOTHER GAME ? \";: GET YN$: IF YN$ = \"N\" THEN TEXT : HOME : PRINT : PRINT \"THANKS FOR THE GAME\": END"
+          },
+          {
+            "match": "615 FLASH : PRINT \"ENTRY ERROR !\": FOR\nW = 1 TO 1500: NEXT : NORMAL : RETURN",
+            "replacement": "615 FLASH : PRINT \"ENTRY ERROR !\": FOR W = 1 TO 1500: NEXT : NORMAL : RETURN"
+          },
+          {
+            "match": "620 HCOLOR= 4: DRAW (D(1) + 11) AT 100\n,120: DRAW (D(2) + 11) AT 120,120: HCOLOR",
+            "replacement": "620 HCOLOR= 4: DRAW (D(1) + 11) AT 100,120: DRAW (D(2) + 11) AT 120,120: HCOLOR"
+          },
+          {
+            "match": "620 HCOLOR= 4: DRAW (D(1) + 11) AT 100,120: DRAW (D(2) + 11) AT 120,120: HCOLOR\n3: RETURN",
+            "replacement": "620 HCOLOR= 4: DRAW (D(1) + 11) AT 100,120: DRAW (D(2) + 11) AT 120,120: HCOLOR 3: RETURN"
+          },
+          {
+            "match": "630 IF A(W) > 0 AND A(W) < 10 THEN DRAW\nA(W) AT X(A(W)),Y(A(W)): GOTO 655",
+            "replacement": "630 IF A(W) > 0 AND A(W) < 10 THEN DRAW A(W) AT X(A(W)),Y(A(W)): GOTO 655"
+          },
+          {
+            "match": "640 IF A(W) = 10 THEN DRAW 1 AT X(10)\n,Y(10): DRAW 10 AT X(11),Y(11): GOTO",
+            "replacement": "640 IF A(W) = 10 THEN DRAW 1 AT X(10),Y(10): DRAW 10 AT X(11),Y(11): GOTO"
+          },
+          {
+            "match": "640 IF A(W) = 10 THEN DRAW 1 AT X(10),Y(10): DRAW 10 AT X(11),Y(11): GOTO\n655",
+            "replacement": "640 IF A(W) = 10 THEN DRAW 1 AT X(10),Y(10): DRAW 10 AT X(11),Y(11): GOTO 655"
+          },
+          {
+            "match": "645 IF A(W) = 11 THEN DRAW 1 AT X(12)\n,Y(12): DRAW 1 AT X(13),Y(13): GOTO",
+            "replacement": "645 IF A(W) = 11 THEN DRAW 1 AT X(12),Y(12): DRAW 1 AT X(13),Y(13): GOTO"
+          },
+          {
+            "match": "645 IF A(W) = 11 THEN DRAW 1 AT X(12),Y(12): DRAW 1 AT X(13),Y(13): GOTO\n655",
+            "replacement": "645 IF A(W) = 11 THEN DRAW 1 AT X(12),Y(12): DRAW 1 AT X(13),Y(13): GOTO 655"
+          },
+          {
+            "match": "650 IF A(W) = 12 THEN DRAW 1 AT X(14)\n,Y(14): DRAW 2 AT X(15),Y(15)",
+            "replacement": "650 IF A(W) = 12 THEN DRAW 1 AT X(14),Y(14): DRAW 2 AT X(15),Y(15)"
+          },
+          {
+            "match": "660 DATA 20,60,100,140,185,225,20,60,1\n00,135,145,180,190,220,230,10,10,10",
+            "replacement": "660 DATA 20,60,100,140,185,225,20,60,100,135,145,180,190,220,230,10,10,10"
+          },
+          {
+            "match": "660 DATA 20,60,100,140,185,225,20,60,100,135,145,180,190,220,230,10,10,10\n,10,10,10,60,60,60,60,60,60,60,60,6",
+            "replacement": "660 DATA 20,60,100,140,185,225,20,60,100,135,145,180,190,220,230,10,10,10,10,10,10,60,60,60,60,60,60,60,60,6"
+          },
+          {
+            "match": "660 DATA 20,60,100,140,185,225,20,60,100,135,145,180,190,220,230,10,10,10,10,10,10,60,60,60,60,60,60,60,60,6\n0",
+            "replacement": "660 DATA 20,60,100,140,185,225,20,60,100,135,145,180,190,220,230,10,10,10,10,10,10,60,60,60,60,60,60,60,60,60"
+          }
+        ]
+      }
     }
   }
 }
