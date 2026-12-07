@@ -6631,3 +6631,9 @@ display row from 0000 through 0070 in panel1 starts a DB directive.
 The disk copier's title box supplies line-ending bytes on every DB
 row, and the RAM control diagram aligns bits across comment rows.
 Both volumes' reader article projections regenerated exactly.
+
+June 1987 article 0042, Cross Assistant Version 1.0. Keep all 1,060
+breaks. The ASCII table spans many source rows, but each AscScr call
+has its own closed argument list. The table separators invoke Line 67,
+and the calculator screen uses separate DB and DS directives. The June
+reader article projections regenerated exactly.
