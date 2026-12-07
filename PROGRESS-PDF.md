@@ -8399,3 +8399,11 @@ backslashes between header path components and directives ending in
 line comments, excluding a comment ending in a continuation backslash.
 This identified 36 additional Keep boundaries in seven exports. The
 7,742-export audit preserved all prior fields and boundary decisions.
+
+Collection C preprocessing review, macros defined as strings or single
+identifiers. November 1987 article 0035 defines the translation table
+filename, beginning marker and ending marker in successive HTRANS.c
+directives. Recognizing the closed strings and single-token replacements
+established 24 additional Keep boundaries across 11 exports. Checked
+escaped quotation marks and an incomplete string. The collection reader
+audit preserved all earlier decisions across 7,742 paper exports.
