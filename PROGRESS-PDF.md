@@ -9368,3 +9368,13 @@ numerical order. Kept the printed order and the standalone line numbers
 in high-school questions 19 and 22 and middle-school question 33.
 Recorded the 17 Keep decisions in the stack and permutation examples
 separately. All 196 May exports matched the preceding reader build.
+
+May 1984, numbered BASIC listings outside examination article 0033.
+Checked all 42 exports against the per-statement wrap decisions. After
+locating the 27 retained Uncertain continuations by their parent statement,
+the remaining 2,956 internal breaks each introduce a numbered statement.
+Eight uncertain fragments themselves start with digits. Seven are display
+text in the Apple Fugitive listing (1150, 1160 and 1500–1540), and the
+eighth is the isolated 28 after Happy Words DATA line 1920. Their leading
+digits do not establish BASIC statement boundaries. The May export
+rebuild matched the preceding reader for all 196 entries.
