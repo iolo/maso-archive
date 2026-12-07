@@ -6849,3 +6849,9 @@ December 1985 articles 0010, 0014, 0017, 0022 and 0038, seven hex
 dumps. Keep the separate group headings, addressed rows, rules and
 SUM rows. The animals dump starts with a single byte at 8FFF before
 the aligned rows begin at 9000. All December reader projections matched.
+
+December 1985 articles 0002, 0011, 0023, 0035, 0040, 0047 and 0048,
+eleven command, disassembly and output examples. Keep the Return-marked
+commands, numbered statements, prompts and addressed instructions.
+The MOVE DATA session closes with a LIST response showing the newly
+added line 40. All 24 December reader projections matched.

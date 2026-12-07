@@ -8,7 +8,14 @@
         "items": [
           "t04-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 A$=\"ㅏㅓㅏπ\"\n20 PRINT RIGHT$(A$,1)\n\nrun\nP\nOk",
+            "reason": "The numbered assignment and PRINT statement precede a blank row, the run command, the result and Ok."
+          }
+        ]
       },
       "table-11": {
         "items": [
@@ -244,7 +251,14 @@
       "worked-session": {
         "block": "example-labels",
         "excerpt": "〈실행예〉\n① 생략\n② 사용자 프로그램 작성.\n10 FOR I = 1 TO 10\n20 READ M\n30 NEXT I\n③ 모니터 모드에서 베이직 프로그램의 시작번지를 $4001으로 정한다.\n]CALL-151\n*67:01 40\n*4000:00\n④ ]RUN MOVE DATA\n⑤ 「MOVE DATA」 프로그램 실행시 화면에 나타난 메시지.\nLINE NUMBER ?40\nSTART OF READ ADDRESS ?F000\nEND OF READ ADDRESS ?F009\nLINE NUMBER ?\n⑥ 다시 모니터 모드에서 베이직 프로그램의 시작번지를 $801로 정한다.\n]CALL-151\n*67:01 08\n⑦ LIST 명령으로 사용자 프로그램을 확인하면 DATA문이 확장되어 있다.\n]LIST\n10 FOR I = 1 TO 10\n20 READ M\n30 NEXT I\n40 DATA 32,35,236,169,0,133,171,32,170,231",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "〈실행예〉\n① 생략\n② 사용자 프로그램 작성.\n10 FOR I = 1 TO 10\n20 READ M\n30 NEXT I\n③ 모니터 모드에서 베이직 프로그램의 시작번지를 $4001으로 정한다.\n]CALL-151\n*67:01 40\n*4000:00\n④ ]RUN MOVE DATA\n⑤ 「MOVE DATA」 프로그램 실행시 화면에 나타난 메시지.\nLINE NUMBER ?40\nSTART OF READ ADDRESS ?F000\nEND OF READ ADDRESS ?F009\nLINE NUMBER ?\n⑥ 다시 모니터 모드에서 베이직 프로그램의 시작번지를 $801로 정한다.\n]CALL-151\n*67:01 08\n⑦ LIST 명령으로 사용자 프로그램을 확인하면 DATA문이 확장되어 있다.\n]LIST\n10 FOR I = 1 TO 10\n20 READ M\n30 NEXT I\n40 DATA 32,35,236,169,0,133,171,32,170,231",
+            "reason": "Circled steps introduce distinct actions, monitor commands have prompts, and each DATA-entry question occupies its own row. The final LIST response gives separately numbered BASIC statements."
+          }
+        ]
       }
     },
     "0012": {
@@ -574,12 +588,26 @@
       "reset-mx80": {
         "block": "mx-end-1",
         "excerpt": "MAXFILES = 1 〈RETURN〉\nCLEAR200, &HF380 〈RETURN〉\nCALL MX80 〈RETURN〉",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "MAXFILES = 1 〈RETURN〉\nCLEAR200, &HF380 〈RETURN〉\nCALL MX80 〈RETURN〉",
+            "reason": "Each command ends in its own explicit Return marker."
+          }
+        ]
       },
       "binary-file-syntax": {
         "block": "file-end-2",
         "excerpt": "BSAVE 화일이름, A$시작주소 L$ 길이,\nBLOAD 화일이름",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "BSAVE 화일이름, A$시작주소 L$ 길이,\nBLOAD 화일이름",
+            "reason": "BSAVE and BLOAD introduce separate command forms, despite the trailing comma after the save length."
+          }
+        ]
       }
     },
     "0025": {
@@ -617,7 +645,14 @@
         "items": [
           "do-fid-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "POKE 2051,96\nBLOAD FID\nPOKE 2132,169\nPOKE 2133,120\nCALL 2051",
+            "reason": "Each row starts a distinct POKE, BLOAD or CALL command."
+          }
+        ]
       }
     },
     "0038": {
@@ -708,7 +743,14 @@
       "load-and-run": {
         "block": "save-2",
         "excerpt": "CLOAD “IBLOCK” 〈RETURN〉\nRUN 〈RETURN〉",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CLOAD “IBLOCK” 〈RETURN〉\nRUN 〈RETURN〉",
+            "reason": "Both CLOAD and RUN have their own explicit Return marker."
+          }
+        ]
       }
     },
     "0042": {
@@ -1139,7 +1181,14 @@
         "items": [
           "list3-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "POKE 1012,0\nCALL-151\nD000<D000.FFFFM\nC083\nC083\nD1D4:4C 4C 4C\nCATALOG",
+            "reason": "The BASIC commands and monitor entries each occupy a row. The two successive C083 accesses are repeated entries."
+          }
+        ]
       },
       "listing-4": {
         "items": [
@@ -1186,19 +1235,40 @@
         "items": [
           "list1-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "C000- 3EA8    LD   A,A8H\nC002- D3A8    OUT  A8H,A\nC004- 210080  LD   HL,8000H\nC007- 110040  LD   DE,4000H\nC00A- 010040  LD   BC,4000H\nC00D- EDB0    LDIR\nC00F- 3EA0    LD   A,A0H\nC011- D3A8    OUT  A8H,A\nC013- C9      RET",
+            "reason": "Every instruction starts with a separate address and contiguous object-code field. The address advances by the preceding instruction length."
+          }
+        ]
       },
       "no1-1": {
         "items": [
           "list1b-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "8100- 21FF7F  LD   HL,7FFFH\n8103- 11FFAF  LD   DE,AFFFH\n8106- 010030  LD   BC,3000H\n8109- EDB8    LDDR\n810B- C32780  JP   8027H",
+            "reason": "Every instruction starts with a separate address and contiguous object-code field. The address advances by the preceding instruction length."
+          }
+        ]
       },
       "no2": {
         "items": [
           "list2-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "8F00- F3      DI\n8F01- 217FD3  LD   HL,D37FH\n8F04- 117FF3  LD   DE,F37FH\n8F07- 017F43  LD   BC,437FH\n8F0A- EDB8    LDDR\n8F0C- 3EA8    LD   A,A8H\n8F0E- D3A8    OUT  A8H,A\n8F10- C30041  JP   4100H",
+            "reason": "Every instruction starts with a separate address and contiguous object-code field. The address advances by the preceding instruction length."
+          }
+        ]
       },
       "steps12-2-commands": {
         "block": "steps12-2",
@@ -1208,7 +1278,14 @@
       "steps12-3-commands": {
         "block": "steps12-3",
         "excerpt": "BLOAD “NO1”\nBLOAD “NO1-1”",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "BLOAD “NO1”\nBLOAD “NO1-1”",
+            "reason": "Each BLOAD names a separate file."
+          }
+        ]
       },
       "steps34-1-commands": {
         "block": "steps34-1",
