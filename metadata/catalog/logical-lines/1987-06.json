@@ -1098,7 +1098,14 @@
         "items": [
           "fun"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PROMPT ^B$g\nPROMPT Yaho$hoo$ho$h",
+            "reason": "Each example starts with its own PROMPT command."
+          }
+        ]
       },
       "clear": {
         "items": [
@@ -1110,7 +1117,14 @@
         "items": [
           "keycmds"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PROMPT $e[0;59;\"DIR A:\"13p\nPROMPT\nPROMPT $e[0;60;\"DIR B:\"13p\nPROMPT\nPROMPT $e[0;61;\"COPY \"p\nPROMPT\nPROMPT $e[0;62;\"TYPE \"p",
+            "reason": "Each PROMPT starts a separate command, including the standalone resets between key assignments."
+          }
+        ]
       }
     },
     "0017": {
@@ -1643,7 +1657,14 @@
           "]"
         ],
         "from_figure_caption": true,
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "]NEW\n]10 HOME\n]20 PRIMT \"APPLE COMPUTER\"\n20 PRIMT<?> \"APPLE COMPUTER\"\n]20 PRINT \"APPLE COMPUTER\"\n]30 GOTO 999\n30 GOTO 999<#>\n]LIST\n10 HOME\n20 PRINT \"APPLE COMPUTER\"\n30 GOTO 999\n]",
+            "reason": "Bracket prompts mark input. Each diagnostic echoes the offending numbered line, while LIST displays the three stored statements separately."
+          }
+        ]
       },
       "debug-list-result": {
         "region": "f7",
@@ -1653,7 +1674,14 @@
           "30 GOTO 999"
         ],
         "from_figure_caption": true,
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 HOME\n20 PRINT \"APPLE COMPUTER\"\n30 GOTO 999",
+            "reason": "The three LIST output rows have distinct BASIC line numbers."
+          }
+        ]
       }
     },
     "0020": {
@@ -1690,13 +1718,27 @@
         "items": [
           "c1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "/wcs6~\n{right}\n/wcs6~\n{right}\n/wcs6~\n{right}\n/wcs6~",
+            "reason": "Each width-setting cell alternates with a right movement to the next column."
+          }
+        ]
       },
       "c2": {
         "items": [
           "c2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "/wcs6~\n{right}\n/xg\\W~",
+            "reason": "The width command, right movement and transfer back to the named macro occupy separate cells."
+          }
+        ]
       },
       "c3": {
         "items": [
@@ -1715,13 +1757,27 @@
         "items": [
           "c4"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "/xlEnter column width:  ~BLANK~\n/xnHow many times?  ~TOTAL~\n/xiTOTAL=0~/xq\n/wcs\n9\n~\n{right}\n/dfTOTAL~TOTAL-1~1~~\n/xgTEST~",
+            "reason": "The article identifies C4 as /wcs, C5 as the width text and C6 as Return. Later cells move right, decrement TOTAL and branch to TEST."
+          }
+        ]
       },
       "c5": {
         "items": [
           "c5"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "\\D   {?} {down}\n     /xg/D~",
+            "reason": "The named macro cell accepts input and moves down. The following cell transfers control back to the macro."
+          }
+        ]
       }
     },
     "0037": {

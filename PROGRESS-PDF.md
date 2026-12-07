@@ -7100,3 +7100,9 @@ eight-byte addressed rows. In MAD80 the partial rows at C948 and CEA0
 flank the existing note for the missing C950–CE9F range. Their addresses
 establish the boundaries while the missing bytes remain unresolved.
 All 20 June reader outputs matched after regeneration.
+
+June 1987 articles 0016, 0019 and 0021, eight DOS prompt, debugger
+and worksheet examples. Keep 37 boundaries. The worksheet article
+places /wcs, the width text and Return in three separate cells
+(C4–C6). The debugger echoes a faulty input on a separate row before
+the user enters its correction. All 20 June reader outputs matched.
