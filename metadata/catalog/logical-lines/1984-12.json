@@ -4025,70 +4025,80 @@
           "p120-fig30"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The ED invocation and editor commands precede a display numbered 1 through 17."
       },
       "p120-fig31": {
         "blocks": [
           "p120-fig31"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The editor assigns distinct prompts to the inserted title, the empty line 2 and the B command."
       },
       "p120-fig32": {
         "blocks": [
           "p120-fig32"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The type command is followed by seventeen numbered rows beginning with the replacement title."
       },
       "p121-fig33": {
         "blocks": [
           "p121-fig33"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each type command displays its requested numbered rows. Repeated numbers mark successive editor commands or responses."
       },
       "p121-fig34": {
         "blocks": [
           "p121-fig34"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The T command at the end of line 13 produces an empty output row. Moving back three characters and typing again displays the suffix DE on its own row."
       },
       "p121-fig35": {
         "blocks": [
           "p121-fig35"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Search and display commands alternate with numbered results for CALL and PUSH."
       },
       "p122-fig36": {
         "blocks": [
           "p122-fig36"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The first insertion appears as a separately numbered comment in the verification display. The second insertion and PUSH HL share line 6 in the final response."
       },
       "p122-fig37": {
         "blocks": [
           "p122-fig37"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each deletion is followed by a newly numbered display. Each displayed instruction has its own editor line number."
       },
       "p122-fig38": {
         "blocks": [
           "p122-fig38"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The type command displays eighteen numbered source rows before the merge."
       },
       "p123-fig39": {
         "blocks": [
           "p123-fig39"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. After RASCGET, the display runs from 1 through 28. The empty numbered row 14 separates END START from the resumed PUSH sequence."
       },
       "p123-fig40": {
         "blocks": [

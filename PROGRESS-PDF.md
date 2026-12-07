@@ -9718,3 +9718,9 @@ from figure 24 for each traced instruction. Figure 26's dump addresses
 advance by sixteen despite uncertain byte readings, and figure 29's
 editor numbers each source row. All 174 reader entries matched the
 preceding December export.
+
+December 1984 article 0012, figures 30–39, pages 120–123. Reviewed
+the ten ED transcripts. The line numbers and repeated command responses
+support Keep, including the partial-line output DE in figure 34 and
+the numbered empty line 14 in the merged listing in figure 39.
+All 174 December reader entries matched the preceding export.
