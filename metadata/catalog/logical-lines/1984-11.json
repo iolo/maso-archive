@@ -308,6 +308,69 @@
           "18": "A"
         },
         "joins": []
+      },
+      "p119-function-relation": {
+        "block": "p119-function-relation-block",
+        "rows": [
+          1,
+          4
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p120-sub-relation": {
+        "block": "p120-sub-relation-block",
+        "rows": [
+          1,
+          12
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p120-symbols-main": {
+        "block": "p120-symbols-main-block",
+        "rows": [
+          1,
+          15
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p121-symbols-write": {
+        "block": "p121-symbols-write-block",
+        "rows": [
+          1,
+          6
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p121-symbols-rad": {
+        "block": "p121-symbols-rad-block",
+        "rows": [
+          1,
+          6
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p121-diagnostic": {
+        "block": "p121-diagnostic-block",
+        "rows": [
+          1,
+          2
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p121-numeric-output": {
+        "block": "p121-numeric-output-block",
+        "rows": [
+          1,
+          26
+        ],
+        "format": "txt",
+        "joins": []
       }
     },
     "0037": {

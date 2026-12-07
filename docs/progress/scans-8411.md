@@ -556,3 +556,12 @@ preserve the input data, worksheet formulas and screen results row for row,
 including the fifteen addition formulas and fifteen subtraction formulas.
 All 20 exports matched their reader projections. The figure exports were
 also checked against every row of the original native transcription.
+
+### 애플 포트란 · November 1984 · compiler and program output, pages 119–121
+
+Seven companion downloads preserve the two argument mappings, three symbol
+tables, compiler diagnostic and numeric output. The printed diagnostic
+reports 33 lines and zero errors. It belongs to the historical compiler run.
+The numeric table preserves the printed precision and tabs between columns.
+All seven files matched their complete archived blocks, including the final
+newlines and uncertainty markers, and matched their reader text.
