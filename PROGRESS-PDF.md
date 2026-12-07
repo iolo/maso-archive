@@ -10051,3 +10051,11 @@ sixteen listings and excerpts against the printed ordinals. Eighty
 additional object-code rows continue their preceding statements. Article
 0003 passes from ordinal 165 to 167 in the restored evidence. The July
 reader export matched its pre-review build byte for byte.
+
+August and September 1985 numbered listing review. In August, twelve
+listings have 3,126 separately numbered source rows. The two listings
+beginning on pages 61 and 64 have increasing statement numbers with
+variable increments and 196 additional object-code rows between them.
+In September, nine listings have 1,909 numbered source rows. The listing
+beginning on page 137 accounts for all 19 object-code continuations.
+Both reader exports matched their respective pre-review builds.
