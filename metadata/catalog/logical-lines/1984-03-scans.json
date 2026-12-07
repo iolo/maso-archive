@@ -9,7 +9,8 @@
           "a-command-format"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 5 internal breaks. Each DB name is followed by its own DW handler address. The omission marker and terminating DB occupy separate rows."
       },
       "a-command-table": {
         "blocks": [
@@ -28,7 +29,8 @@
           "a-function-format"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 4 internal breaks. The name, execution address and function type use separate directives. The omission marker and final DB occupy their own rows."
       },
       "a-function-table": {
         "blocks": [
@@ -65,7 +67,8 @@
           "b-example-addresses"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 3 internal breaks. Each row pairs two successive memory addresses from the same part of the example."
       },
       "b-hangul-listing": {
         "blocks": [
@@ -2157,14 +2160,16 @@
           "opening-load-examples"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 2 internal breaks. Each circled number introduces a separate monitor input."
       },
       "opening-main-dump": {
         "blocks": [
           "opening-main-dump"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 1 internal break. The two monitor rows start at 1000 and 1008 and the first contains eight values."
       },
       "opening-main-input": {
         "blocks": [
@@ -2183,7 +2188,8 @@
           "opening-main-run-output"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 1 internal break. The monitor command runs the program. Its alphabet output starts on the following row."
       },
       "opening-additional-dump": {
         "blocks": [
@@ -2198,7 +2204,8 @@
           "opening-screen-code-image-text"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 2 internal breaks. The screen image labels each row by its starting address, 300, 308 or 310."
       },
       "opening-game-keyboard-dump-image-text": {
         "blocks": [
@@ -2250,7 +2257,8 @@
           "test-a"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 6 internal breaks. The heading, declaration, loop header and body occupy distinct rows."
       },
       "binary-a": {
         "blocks": [
@@ -2264,14 +2272,16 @@
           "factorial"
         ],
         "format": "pas",
-        "pdf_wraps": "factorial"
+        "pdf_wraps": "factorial",
+        "boundary_review": "Keep all 4 internal breaks. The IF and ELSE branches occupy separate rows within the procedure."
       },
       "direct": {
         "blocks": [
           "direct"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 4 internal breaks. The recursive call sits between two explicit omission markers and the procedure ends on a separate row."
       },
       "indirect": {
         "blocks": [
@@ -3953,14 +3963,16 @@
           "p206-listing1"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 4 internal breaks. Each row pairs the object bytes with one instruction, from LSR through LDA."
       },
       "p207-spc-character-example": {
         "blocks": [
           "p207-spc-character-example"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 1 internal break. LD sets the register before the following CALL."
       },
       "p208-listing2": {
         "blocks": [
@@ -3981,7 +3993,8 @@
           "p209-z80-example"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 1 internal break. LD sets DE to the start address before the following CALL."
       },
       "p209-listing3": {
         "blocks": [

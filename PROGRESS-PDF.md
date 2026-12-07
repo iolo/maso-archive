@@ -9259,3 +9259,10 @@ and numbered statements in the compression transcript. Matched every
 download and reader entry, accounting for the two prompt joins. The
 catalog has 45 exports without an internal break and 81 multiline
 exports with boundary decisions.
+
+March 1984 articles 0001, 0019, 0020 and 0030. Matched thirteen
+examples across the scan and PDF catalogs, including the interpreter
+table definitions, monitor commands, recursive procedure examples and
+short instruction sequences. Their restored text agrees on 38 internal
+breaks. Recorded Keep separately for each witness. All 261 rebuilt
+reader entries matched their collection projections.
