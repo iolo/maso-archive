@@ -14773,7 +14773,7 @@
       }
     },
     "0032": {
-      "superleague-through-3850": {
+      "superleague-through-5150": {
         "anchor": "opening-explanation",
         "format": "bas",
         "joins": [],
@@ -15332,6 +15332,258 @@
               "3830 REM && INIT TWO",
               "3840 COLOR0:CLS",
               "3850 PLAY200"
+            ]
+          },
+          {
+            "region": "sl219-code-left",
+            "segment": "opening",
+            "sha256": "ae3e0950d94c9d6c8cf6ed7faaaa8517d2fb9f1739549c13cb9cfdeecefab6e2",
+            "lines": [
+              "3860 BEEP",
+              "3870 LOCATE0,0",
+              "3880 COLOR3",
+              {
+                "rows": [
+                  "3890 PRINT\"INPUT 1 PLAYER'S NAME",
+                  "[5letter]\""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "3900 COLOR0",
+              "3910 N1$=\"\"",
+              "3920 FORI=1TO5",
+              "3930 LOCATEI+1,2",
+              "3940 I$=INKEY$(1):BEEP",
+              "3950 LOCATE1+I,2:PRINTI$",
+              "3960 N1$=N1$+I$",
+              "3970 NEXT",
+              "3980 PLAY\"O3C3D3E3F3\"",
+              "3990 LOCATE0,3",
+              "4000 COLOR2",
+              {
+                "rows": [
+                  "4010 PRINT\"YOU MUST USE KEY [W]&",
+                  "[S]\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "4020 PLAY\"O3G3A3B3+C3\"",
+              "4030 LOCATE0,6",
+              "4040 COLOR3",
+              {
+                "rows": [
+                  "4050 PRINT\"INPUT 2 PLAYER'S NAME",
+                  "[5letter]\""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "4060 BEEP",
+              "4070 COLOR0",
+              "4080 N2$=\"\"",
+              "4090 FORI=1TO5",
+              "4100 LOCATEI+1,8",
+              "4110 I$=INKEY$(1):BEEP",
+              "4120 LOCATE1+I,8:PRINTI$",
+              "4130 N2$=N2$+I$",
+              "4140 NEXT",
+              "4150 PLAY\"O5C3D3E3F3\"",
+              "4160 LOCATE0,9",
+              "4170 COLOR2",
+              {
+                "rows": [
+                  "4180 PRINT\"YOU MUST USE KEY [O]&",
+                  "[L]\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "4190 PLAY\"O5G3A3B3+C3O5\"",
+              "4200 COLOR0",
+              "4210 LOCATE11,12",
+              "4220 PRINT\"GOOD LUCK\"",
+              "4230 PLAY\"C5R0C5G5R0G5A5R0A5G7\"",
+              "4240 PLAY\"F5R0F5E5R0E5D5R0D5C7\"",
+              "4250 SL=0:SR=0:T=600",
+              "4260 DR=1:PT=0",
+              "4270 BX=15:BY=8",
+              "4280 LOCATE8,12",
+              "4290 COLOR3",
+              "4300 PRINT\"PUSH THE SPACE\"",
+              "4310 COLOR0",
+              "4320 I$=INKEY$",
+              "4330 IFI$<>\" \"THEN4320",
+              "4340 CLS",
+              "4350 BEEP",
+              "4360 RETURN",
+              "4370 REM && INIT THREE",
+              "4380 L=5:R=5:BY=8",
+              {
+                "rows": [
+                  "4390 IFLS=1THENBX=15:LS=0:GOTO44",
+                  "10"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "4400 IFRS=1THENBX=16:RS=0:GOTO44",
+                  "30"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "4410 IFRND(1)>.5THENDR=2ELSEDR=3",
+              "4420 GOTO4440",
+              "4430 IFRND(1)>.5THENDR=1ELSEDR=4",
+              "4440 RETURN",
+              "4450 REM && ARRAY DATA INPUT",
+              "4460 RESTORE6310",
+              "4470 DIM LR(4),IN(4,2)",
+              "4480 FOR I=1 TO 4",
+              "4490 READ D",
+              "4500 LR(I)=D",
+              "4510 NEXTI",
+              "4520 FOR I=1 TO 4"
+            ]
+          },
+          {
+            "region": "sl219-code-right",
+            "segment": "opening",
+            "sha256": "1b6231c64fad230f54512b2e75c811077d98500f4cc7100d75b450adb20a9583",
+            "lines": [
+              "4530 FOR J=1 TO 2",
+              "4540 READ E",
+              "4550 IN(I,J)=E",
+              "4560 NEXTJ,I",
+              "4570 RETURN",
+              "4580 REM && DESIGN LP & RP",
+              {
+                "rows": [
+                  "4590 S$=CHR$(29)+CHR$(31)+\" \"+CH",
+                  "R$(29)+CHR$(31)+\" \"+CHR$(29)+CHR",
+                  "$(31)"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "4600 L1$=\"▯\"+S$+\"▯\"+S$+\"▯\"",
+              "4610 R1$=\"▣\"+S$+\"▣\"+S$+\"▣\"",
+              {
+                "rows": [
+                  "4620 P1$=CHR$(28)+CHR$(28)+CHR$(",
+                  "28)+CHR$(28)+CHR$(28)+CHR$(28)+C",
+                  "HR$(28)"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "4630 P2$=P1$+P1$+CHR$(28)",
+              {
+                "rows": [
+                  "4640 P3$=CHR$(30)+CHR$(30)+CHR$(",
+                  "30)+CHR$(30)+CHR$(30)+CHR$(30)"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "4650 L$=L1$+P2$+P3$+L1$",
+              "4660 R$=R1$+P2$+P3$+R1$",
+              "4670 RETURN",
+              "4680 REM && TIME OUT",
+              "4690 PLAY\"+C3B3A3G3F3E3D3C3\"",
+              "4700 FORI=4TO1STEP-1",
+              "4710 LINE(0,0)-(63,31),PSET,I,BF",
+              "4720 BEEP",
+              "4730 NEXT",
+              "4740 COLOR5",
+              "4750 LOCATE11,2",
+              "4760 PRINT\"TIME OUT\"",
+              "4770 IFSL<SRTHENP$=N2$",
+              "4780 IFSL>SRTHENP$=N1$",
+              "4790 IFSL=SRTHEN5030",
+              "4800 COLOR2",
+              "4810 LOCATE6,4",
+              "4820 PRINT\"THE WINER IS \";P$",
+              "4830 FORI=1TO50",
+              "4840 LOCATE6,6",
+              "4850 COLOR3",
+              "4860 PRINT\"GAME AGAIN ? [Y/N]\"",
+              "4870 GOSUB4920",
+              "4880 COLOR0",
+              "4890 LOCATE19,6:PRINT\"[Y/N]\"",
+              "4900 GOSUB4920",
+              "4910 NEXT",
+              "4920 FORJ=1TO70",
+              "4930 I$=INKEY$",
+              "4940 IFI$=\"Y\"THEN1140",
+              "4950 IFI$=\"N\"THEN4980",
+              "4960 NEXT",
+              "4970 RETURN",
+              "4980 BEEP:BEEP",
+              "4990 COLOR0:CLS",
+              "5000 LOCATE12,5",
+              "5010 PRINT\"BYE BYE!\"",
+              "5020 LOCATE0,14:END",
+              "5030 LOCATE6,4",
+              "5040 PRINT\"THE GAME IS A DRAW\"",
+              "5050 LOCATE1,6",
+              {
+                "rows": [
+                  "5060 PRINT\"If you fight to the e",
+                  "nd then\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "5070 LOCATE1,7",
+              "5080 PRINT\"push the 'F' key.\"",
+              "5090 LOCATE1,8",
+              {
+                "rows": [
+                  "5100 PRINT\"But if you thing of f",
+                  "riendship.\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "5110 LOCATE1,9",
+              {
+                "rows": [
+                  "5120 PRINT\"Therefore you want to",
+                  "finish\""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "5130 LOCATE1,10",
+              {
+                "rows": [
+                  "5140 PRINT\"the game then push th",
+                  "e 'E'.\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "5150 LOCATE1,11"
             ]
           }
         ]
