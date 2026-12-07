@@ -143,6 +143,488 @@
         "joins": []
       }
     },
+    "0014": {
+      "like-baseball": {
+        "blocks": [
+          "like-baseball"
+        ],
+        "format": "pro",
+        "joins": []
+      },
+      "king-korea": {
+        "blocks": [
+          "king-korea"
+        ],
+        "format": "pro",
+        "joins": []
+      },
+      "likes-facts": {
+        "blocks": [
+          "likes-facts"
+        ],
+        "format": "pro",
+        "joins": []
+      },
+      "query-younghee": {
+        "blocks": [
+          "query-younghee"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "query-mija": {
+        "blocks": [
+          "query-mija"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "variable-session": {
+        "blocks": [
+          "query-variable-first",
+          "query-variable-second"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "anonymous-query": {
+        "blocks": [
+          "anonymous-query"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "and-query": {
+        "blocks": [
+          "and-query"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "cycle-query": {
+        "blocks": [
+          "cycle-query"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "rule-head-body": {
+        "blocks": [
+          "rule-head-body"
+        ],
+        "format": "pro",
+        "joins": []
+      },
+      "rule-query": {
+        "blocks": [
+          "rule-query"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "female-rule": {
+        "blocks": [
+          "female-rule"
+        ],
+        "format": "pro",
+        "joins": []
+      },
+      "female-facts": {
+        "blocks": [
+          "female-facts"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "female-result": {
+        "blocks": [
+          "female-result"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "ans-facts": {
+        "blocks": [
+          "ans-facts"
+        ],
+        "format": "pro",
+        "joins": []
+      },
+      "ans-query": {
+        "blocks": [
+          "ans-query"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "ans-result": {
+        "blocks": [
+          "ans-result"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "ans-more": {
+        "blocks": [
+          "ans-more"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "backtrack-facts": {
+        "blocks": [
+          "backtrack-facts"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "example1-rule": {
+        "blocks": [
+          "example1-rule"
+        ],
+        "format": "pro",
+        "joins": []
+      },
+      "reign-example": {
+        "blocks": [
+          "reign-example"
+        ],
+        "format": "pro",
+        "joins": []
+      },
+      "book-term": {
+        "blocks": [
+          "book-term"
+        ],
+        "format": "pro",
+        "joins": []
+      },
+      "book-queries": {
+        "blocks": [
+          "book-queries"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "?-own(chulsu, book(micro_software, jungbosidae,\n10)>.",
+            "replacement": "?-own(chulsu, book(micro_software, jungbosidae, 10)>."
+          },
+          {
+            "match": "?-own(namsu, book(micro_software, jungbosidae,\n_)).",
+            "replacement": "?-own(namsu, book(micro_software, jungbosidae, _))."
+          }
+        ]
+      },
+      "list-examples": {
+        "blocks": [
+          "list-examples"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "member-rules": {
+        "blocks": [
+          "member-rules"
+        ],
+        "format": "pro",
+        "joins": []
+      },
+      "member-query": {
+        "blocks": [
+          "member-query"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "member-result": {
+        "blocks": [
+          "member-result"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "go-rules": {
+        "blocks": [
+          "go-rules"
+        ],
+        "format": "pro",
+        "joins": []
+      },
+      "door-facts": {
+        "blocks": [
+          "door-facts"
+        ],
+        "format": "pro",
+        "joins": []
+      },
+      "go-rules-improved": {
+        "blocks": [
+          "go-rules-improved"
+        ],
+        "format": "pro",
+        "joins": []
+      },
+      "go-query": {
+        "blocks": [
+          "go-query"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "cut-facts": {
+        "blocks": [
+          "cut-facts"
+        ],
+        "format": "pro",
+        "joins": []
+      },
+      "cut-result": {
+        "blocks": [
+          "cut-result"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "cut-example": {
+        "blocks": [
+          "cut-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "not-rules": {
+        "blocks": [
+          "not-rules"
+        ],
+        "format": "pro",
+        "joins": []
+      },
+      "derivative-rules": {
+        "blocks": [
+          "derivative-first",
+          "derivative-rest"
+        ],
+        "format": "pro",
+        "joins": []
+      },
+      "derivative-query": {
+        "blocks": [
+          "derivative-query"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "derivative-result": {
+        "blocks": [
+          "derivative-result"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "grammar-program": {
+        "blocks": [
+          "grammar-program"
+        ],
+        "format": "pro",
+        "joins": []
+      },
+      "sentence-tests": {
+        "blocks": [
+          "sentence-tests"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "output-session": {
+        "blocks": [
+          "output-session"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "input-session": {
+        "blocks": [
+          "input-session"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "put-session": {
+        "blocks": [
+          "put-session"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "get-session": {
+        "blocks": [
+          "get-session"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "file-output-example": {
+        "blocks": [
+          "file-output-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "file-input-example": {
+        "blocks": [
+          "file-input-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "consult-examples": {
+        "blocks": [
+          "consult-examples"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "listing-move-session": {
+        "blocks": [
+          "listing-move-session"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "clause-session": {
+        "blocks": [
+          "clause-session"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "human-session": {
+        "blocks": [
+          "human-session"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "functor-session": {
+        "blocks": [
+          "functor-session"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "arg-session": {
+        "blocks": [
+          "arg-session"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "univ-session": {
+        "blocks": [
+          "univ-session"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "name-session": {
+        "blocks": [
+          "name-session"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "repeat-rules": {
+        "blocks": [
+          "repeat-rules"
+        ],
+        "format": "pro",
+        "joins": []
+      },
+      "repeat-example": {
+        "blocks": [
+          "repeat-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "trace-session": {
+        "blocks": [
+          "trace-session"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "factorial-first": {
+        "blocks": [
+          "factorial-first"
+        ],
+        "format": "pro",
+        "joins": []
+      },
+      "if-code": {
+        "blocks": [
+          "if-code"
+        ],
+        "format": "pro",
+        "joins": []
+      },
+      "hanoi-session": {
+        "blocks": [
+          "hanoi-session"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "syllogism-session": {
+        "blocks": [
+          "syllogism-session"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "money-session": {
+        "blocks": [
+          "money-session"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "copy-program": {
+        "blocks": [
+          "copy-program"
+        ],
+        "format": "pro",
+        "joins": []
+      },
+      "startup-session": {
+        "blocks": [
+          "startup-session"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "error-session": {
+        "blocks": [
+          "error-session"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "editor-session": {
+        "blocks": [
+          "editor-session"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "interrupt-session": {
+        "blocks": [
+          "interrupt-session"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
     "0023": {
       "l3-code": {
         "blocks": [
