@@ -8589,3 +8589,10 @@ existing decisions against the exported rows and recorded the remaining
 their coordinate save and restore sequences. The keydown handler keeps
 its nested row and column tests and its printed omission marker.
 Rebuilt and compared all 322 July reader entries.
+
+July 1995 articles 0017 and 0050, two makefiles and the filter-menu
+handler. Earlier reviews covered target-to-recipe breaks and the
+recordset close, filter and reopen sequence. Recorded the remaining
+22 makefile and 41 handler boundaries as Keep. The existing join in
+the search-word assignment remains in effect. The July rebuild matched
+all 322 reader entries.

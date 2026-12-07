@@ -173,6 +173,31 @@
             "decision": "Keep",
             "match": "clean:\n    rmedit main.odisplay.outils.o",
             "reason": "The target and its indented recipe start on separate rows. Each command occupies its own row."
+          },
+          {
+            "decision": "Keep",
+            "match": "# ===============\nA Simple 메이크 파일\n# ===============\nedit : main.odisplay.outils.o",
+            "reason": "The heading occupies three rows. After each recipe the next target begins a separate rule."
+          },
+          {
+            "decision": "Keep",
+            "match": "  cc -oedit main.odisplay.outils.o\nmain.o : main.cdefs.h",
+            "reason": "The heading occupies three rows. After each recipe the next target begins a separate rule."
+          },
+          {
+            "decision": "Keep",
+            "match": "  cc -cmain.c\ndisplay.o : display.cdefs.hbuffer.h",
+            "reason": "The heading occupies three rows. After each recipe the next target begins a separate rule."
+          },
+          {
+            "decision": "Keep",
+            "match": "  cc -cdisplay.c\nutils.o : utils.cdefs.h",
+            "reason": "The heading occupies three rows. After each recipe the next target begins a separate rule."
+          },
+          {
+            "decision": "Keep",
+            "match": "  cc -cutils.c\nclean:",
+            "reason": "The heading occupies three rows. After each recipe the next target begins a separate rule."
           }
         ]
       },
@@ -440,6 +465,31 @@
             "decision": "Keep",
             "match": "samasm.o: samasm.s\n      as -o samasm.s",
             "reason": "The target and its indented recipe start on separate rows. Each command occupies its own row."
+          },
+          {
+            "decision": "Keep",
+            "match": "#\n# test makefile\n#\n\nLIB=/usr/yim/lib\nLIBF=$(LIB)/samlib.o\n\ntest: main.o sample1.o sample2.o samasm.o $(LIBF)",
+            "reason": "The introductory comments and library assignments occupy distinct rows. Blank separators divide successive target and recipe pairs."
+          },
+          {
+            "decision": "Keep",
+            "match": "  cc -o test main.o sample1.o sample2.o samasm.o $(LIBF)\n\nmain.o: main.c",
+            "reason": "The introductory comments and library assignments occupy distinct rows. Blank separators divide successive target and recipe pairs."
+          },
+          {
+            "decision": "Keep",
+            "match": "    cc -c main.c\n\nsample1.o: sample1.c",
+            "reason": "The introductory comments and library assignments occupy distinct rows. Blank separators divide successive target and recipe pairs."
+          },
+          {
+            "decision": "Keep",
+            "match": "      cc -c sample1.c\n\nsample2.o: sample2.c",
+            "reason": "The introductory comments and library assignments occupy distinct rows. Blank separators divide successive target and recipe pairs."
+          },
+          {
+            "decision": "Keep",
+            "match": "      cc -o sample2.c\n\nsamasm.o: samasm.s",
+            "reason": "The introductory comments and library assignments occupy distinct rows. Blank separators divide successive target and recipe pairs."
           }
         ]
       },
@@ -2505,6 +2555,16 @@
             "decision": "Keep",
             "match": "    m_pSet->Close();\n    m_pSet->m_strFilter =strFilter;\n    m_pSet->Open();",
             "reason": "The recordset closes, receives the filter and reopens in three statements. The auxiliary table example repeats this sequence."
+          },
+          {
+            "decision": "Keep",
+            "match": "void CMdbView::OnFilter()\n{\n  ...\n  임시 변수의 초기화\n  ...\n  CFilterDlg FilterDlg(this);\n    // 대화 상자와 View가 통신하기 위해 뷰 포인터인 this 포인터를 건네준다\n    //임시 보관하고 있는 데이터를 세팅(현재 데이터의 필터 상태)\n\n  if(FilterDlg.DoModal() == IDOK)\n  {\n    m_FilterDlgStruct.m_FileName =FilterDlg.m_FileName;\n    m_FilterDlgStruct.m_SearchWord=FilterDlg.m_SearchWord;\n    m_FilterDlgStruct.m_Title =FilterDlg.m_Title;\n    m_FilterDlgStruct.m_AndOr =FilterDlg.m_AndOr;\n    //0=AND, 1=OR\n\n    필터 대화 상자를 참조해 필터링할 문장을 만든다.\n    ...\n    필터 문장의 오른쪽 끝에 AND 또는 OR를 제거\n    ...\n    레코드 세트를 닫고 필터 문장을 세팅한 후 다시 오픈\n\n    m_pSet->Close();",
+            "reason": "The filter handler separates its field assignments, explanatory rows and omitted sections. The screen-mode branches open the selected document or invalidate the view, then reset the dialog flag."
+          },
+          {
+            "decision": "Keep",
+            "match": "    m_pSet->Open();\n\n  ...\n  // 필터 시 단일 화면이면 m_FilePath에 지정된 파일명을 읽어서 처리\n  // 다중 화면이면 Invalidate();\n  if(m_nScreenFlag == SETSINGLESCREEN)\n  {\n    CMdbDoc* pDoc = GetDocument();\n    ASSERT_VALID(pDoc);\n    pDoc->OnOpenDocument(m_pSet->m_FilePath);\n    //m_pSet->m_FilePath에 저장된 파일을 도큐먼트로 읽어들임\n\n    OnSingleScreen();\n  }else if (m_nScreenFlag == SETMULTISCREEN)\n  {\n    Invalidate();\n  }\n  m_bFilterDlgFlag = FALSE; // 필터 대화 상자가 닫혔다.\n}",
+            "reason": "The filter handler separates its field assignments, explanatory rows and omitted sections. The screen-mode branches open the selected document or invalidate the view, then reset the dialog flag."
           }
         ]
       },
