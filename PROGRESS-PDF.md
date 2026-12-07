@@ -5456,3 +5456,11 @@ catalog now records both sides of twelve previously reviewed Uncertain
 string breaks. The indexed comparison verifies each exact pair and
 the statement labels on both sides of the retained continuation rows.
 Regenerating the February exports reproduced the previous reader text.
+
+March 1984 article 0025. The opening and ending groups together contain
+256 numbered statements. The ending index also identifies 19 unnumbered
+fragments. Eighteen have exact joins in the export recipe. The nineteenth
+follows the opening quote at the end of line 12010. Preserve that break
+as Uncertain because the display spacing is unresolved. The catalog
+records the indexed fragment IDs and text, checked against their archived
+byte ranges, and the audit matches the complete numbered sequence.

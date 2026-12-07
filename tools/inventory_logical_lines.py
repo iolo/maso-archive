@@ -388,6 +388,16 @@ def indexed_basic_inventory(folder):
                     if not all(parts):
                         continue
                     rows = [row for part in parts for row in part]
+                if spec.get('indexed_continuations'):
+                    fragments = spec['indexed_continuations']
+                    article_blocks = read(archive.with_name('article.json'))['blocks']
+                    texts = {block['id']: block['text'] for block in article_blocks}
+                    source = ''.join(texts[block] for block in spec['blocks']).encode()
+                    indexed = {r['line_id']: source[r['utf8_byte_start']:r['utf8_byte_end_exclusive']].decode().removesuffix('\n')
+                               for r in rows if r.get('printed_line') is None}
+                    if indexed != fragments:
+                        raise ValueError(f'{volume}/{article}/{name}: indexed continuations changed')
+                    rows = [r for r in rows if r['line_id'] not in fragments]
                 if any(type(row.get('printed_line')) is not int for row in rows):
                     continue
                 expected = [row['printed_line'] for row in rows]

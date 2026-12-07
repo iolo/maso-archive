@@ -4517,7 +4517,39 @@
             "match": "12550 LOCATE4,14:PRINT\"INPUT DATA NEW\":FOR U=1 TO 2500:NEXT:LOCATE4,14:PRINT SPC\n(30):RESUME 11390",
             "replacement": "12550 LOCATE4,14:PRINT\"INPUT DATA NEW\":FOR U=1 TO 2500:NEXT:LOCATE4,14:PRINT SPC(30):RESUME 11390"
           }
-        ]
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "12010 PRINT\"n\";:GOSUB12370:PRINT\" \";:GOSUB12370:PRINT\"k\";:GOSUB12370:PRINT\"\n\";:GOSUB12370",
+            "reason": "The break falls inside a quoted display field. Its intended width is unresolved."
+          }
+        ],
+        "indexed_label_groups": [
+          "listing-opening",
+          "listing-ending-a"
+        ],
+        "indexed_continuations": {
+          "listing-ending-a:unnumbered:1": "TA0:GOSUB12060",
+          "listing-ending-a:unnumbered:2": "XTA0:GOSUB12060",
+          "listing-ending-a:unnumbered:3": "XTSS:GOSUB12060",
+          "listing-ending-a:unnumbered:4": "OSUB12060",
+          "listing-ending-a:unnumbered:5": "\";:GOSUB12370",
+          "listing-ending-a:unnumbered:6": "OSUB12370:PRINT\"u\";:GOSUB12370",
+          "listing-ending-a:unnumbered:7": ":PRINT\"T-$\"",
+          "listing-ending-a:unnumbered:8": "*I",
+          "listing-ending-a:unnumbered:9": "*O",
+          "listing-ending-a:unnumbered:10": "NTA3*Q",
+          "listing-ending-a:unnumbered:11": "*J",
+          "listing-ending-a:unnumbered:12": "*K",
+          "listing-ending-a:unnumbered:13": "NTA6*P",
+          "listing-ending-a:unnumbered:14": "*N",
+          "listing-ending-a:unnumbered:15": "NTA8*L",
+          "listing-ending-a:unnumbered:16": "NTA9*M",
+          "listing-ending-a:unnumbered:17": "E2,13:PRINT SPC(30):LOCATE28,11:PRINT SPC(30):RESUME 10100",
+          "listing-ending-a:unnumbered:18": "1\":COLOR 0",
+          "listing-ending-a:unnumbered:19": "(30):RESUME 11390"
+        }
       }
     },
     "0028": {
