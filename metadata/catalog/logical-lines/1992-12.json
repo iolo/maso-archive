@@ -1497,6 +1497,11 @@
             "match": "                int getshadedcolor(int color, double\nillumination);",
             "replacement": "                int getshadedcolor(int color, double illumination);",
             "reason": "The flush-left fragment continues the preceding parameter, argument or expression."
+          },
+          {
+            "decision": "Keep",
+            "match": "// clrctrl.hpp\n\n#ifndef CLRCTRL_HPP\n#define CLRCTRL_HPP\n\n// interface ---------------------------------------------------\n\nclass colorcontroler\n{\n        public:\n                colorcontroler()\n                        {};\n                ~colorcontroler()\n                        {};\n\n                colorcontroler &get()\n                        {return *this;};\n                int getshadedcolor(int color, double illumination);\n};\n\n#endif CLRCTRL_HPP",
+            "reason": "The constructor, destructor and getter each place the inline body below the signature."
           }
         ]
       },
@@ -1507,7 +1512,14 @@
           43
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "// clrctrl.cpp\n\n#include \"clrctrl.hpp\"\n\n// implementation -----------------------------------------------\n\nint colorcontroler::getshadedcolor(int color, double illumination)\n{\n        if (illumination > 1)\n                illumination = 1;\n        else if (illumination < 0)\n                illumination = 0;\n\n        int tempcolor;\n\n        if (color == 15)\n                return ((int)(illumination * 15 + 0.5) + 16);\n        else\n                return color;\n}",
+            "reason": "Each illumination bound has a separate test and assignment, followed by the two return branches."
+          }
+        ]
       },
       "sspace-header": {
         "block": "b-list2",
@@ -1536,6 +1548,11 @@
             "match": "                        {status = status_a; direction =\ndirection_a; lux = lux_a;};",
             "replacement": "                        {status = status_a; direction = direction_a; lux = lux_a;};",
             "reason": "The flush-left fragment continues the preceding parameter, argument or expression."
+          },
+          {
+            "decision": "Keep",
+            "match": "// sspace.hpp\n\n#ifndef SSPACE_HPP\n#define SSPACE_HPP\n\n#include \"error.hpp\"\n#include \"vector.hpp\"\n#include \"pixel.hpp\"\n#include \"line.hpp\"\n#include \"plane.hpp\"\n#include \"screen.hpp\"\n#include \"space.hpp\"\n#include \"splane.hpp\"\n#include \"solid.hpp\"\n#include \"object.hpp\"\n#include \"clrctrl.hpp\"\n\n// interface ---------------------------------------------------\n\nclass light\n{\n        public:\n                int status;\n                v3double direction;\n                double lux;\n\n                light()\n                        {status = INACTIVE;};\n                light(int status_a, const v3double &direction_a,\n                        double lux_a)\n                        {status = status_a; direction = direction_a; lux = lux_a;};\n                light(const light &light_a)\n                        {status = light_a.status;\n                                direction = light_a.direction;\n                                lux = light_a.lux;};\n                ~light()\n                        {};\n\n                void set(int status_a, const v3double &direction_a, int lux_a)\n                        {status = status_a; direction = direction_a; lux = lux_a;};\n                void set(const light &light_a)\n                        {status = light_a.status;\n                                direction = light_a.direction;\n                                lux = light_a.lux;};\n                light &get()\n                        {return *this;};\n                light operator =(const light &rval)\n                        {set(rval); return *this;};\n};\n\nclass sspace : public space\n{\n        protected:\n                int lightnum;\n                light *lightptr;\n                colorcontroler *colorctrl;\n                error_handler error;\n\n        public:\n                sspace(int camera_a = 0, int lightnum_a = 0);\n                ~sspace();\n\n                void setlightnum(int lightnum_a);\n                void setlight(int index, const light &light_a);\n                void setcolorctrl(colorcontroler *colorctrl_a)\n                        {colorctrl = colorctrl_a;};\n                int getlightnum()\n                        {return lightnum;};\n                light &getlight(int index)\n                        {return lightptr[index];};\n                colorcontroler &getcolorctrl()\n                        {return *colorctrl;};\n                sspace &get()\n                        {return *this;};\n                double getillumination(v3double *edge);\n                sspace &operator <<(plane3d &rval);\n};\n\n#endif SSPACE_HPP",
+            "reason": "The getters repeat the pattern of an indented return body following the signature. Member declarations and header guards occupy distinct rows."
           }
         ]
       },
@@ -1583,6 +1600,11 @@
             "match": "        if ((lightptr = new light[lightnum = lightnum_a]) ==\nNULL)",
             "replacement": "        if ((lightptr = new light[lightnum = lightnum_a]) == NULL)",
             "reason": "The flush-left fragment continues the preceding parameter, argument or expression."
+          },
+          {
+            "decision": "Keep",
+            "match": "// sspace.cpp\n\n#include \"error.hpp\"\n#include \"vector.hpp\"\n#include \"pixel.hpp\"\n#include \"line.hpp\"\n#include \"plane.hpp\"\n#include \"screen.hpp\"\n#include \"space.hpp\"\n#include \"splane.hpp\"\n#include \"solid.hpp\"\n#include \"object.hpp\"\n#include \"clrctrl.hpp\"\n#include \"sspace.hpp\"\n\n// implementation -----------------------------------------------\n\nsspace::sspace(int cameranum_a, int lightnum_a)\n        : space(cameranum_a), error(\"class sspace error:\")\n{\n        if ((lightptr = new light[lightnum = lightnum_a]) == NULL)\n                error.terminate(\"not enough sspace for %d lights\", lightnum);\n}\n\nsspace::~sspace()\n{\n        if (lightnum > 0)\n                delete [lightnum]lightptr;\n}\n\nvoid sspace::setlightnum(int lightnum_a)\n{\n        if (lightnum != lightnum_a)\n        {\n                if (lightnum > 0)\n                        delete [lightnum]lightptr;\n\n                if ((lightptr = new light[lightnum = lightnum_a]) == NULL)\n                        error.terminate(\"not enough sspace for %d lights\", lightnum);\n        }\n}\n\nvoid sspace::setlight(int index, const light &light_a)\n{\n        lightptr[index] = light_a;\n}\n\ndouble sspace::getillumination(v3double *edge)\n{\n        v3double tv3double((edge[2] - edge[1])\n                 (edge[0] - edge[1]));\n\n        double bright = 0;\n\n        for (int i = 0; i < lightnum; i++)\n                if (lightptr[i].status == ACTIVE)\n                        bright += (lightptr[i].lux * ((-(tv3double * lightptr[i].direction) / (abs(tv3double) * abs(lightptr[i].direction)) + 1) / 2) );\n\n        return bright;\n}\n\nsspace &sspace::operator <<(plane3d &rval)\n{\n        int tempcolor;\n\n        tempcolor = rval.color;\n\n        double brightness;\n        brightness = getillumination(rval.vertexptr);\n\n        rval.color = colorctrl->getshadedcolor(rval.color, brightness);\n\n        space::get() << rval;\n\n        rval.color = tempcolor;\n\n        return *this;\n}",
+            "reason": "The two edge differences are aligned across two rows in the vector expression. The loop accumulates the contributions of active lights before returning the result."
           }
         ]
       },
@@ -1601,6 +1623,11 @@
             "match": "                : object(shapefile, location_a,\ndirection_a), error(\"class sobject error:\")",
             "replacement": "                : object(shapefile, location_a, direction_a), error(\"class sobject error:\")",
             "reason": "The flush-left fragment continues the preceding parameter, argument or expression."
+          },
+          {
+            "decision": "Keep",
+            "match": "// sobject.hpp\n\n#ifndef SOBJECT_HPP\n#define SOBJECT_HPP\n\n#include \"error.hpp\"\n#include \"vector.hpp\"\n#include \"pixel.hpp\"\n#include \"line.hpp\"\n#include \"plane.hpp\"\n#include \"screen.hpp\"\n#include \"space.hpp\"\n#include \"splane.hpp\"\n#include \"solid.hpp\"\n#include \"object.hpp\"\n#include \"clrctrl.hpp\"\n#include \"sspace.hpp\"\n\n// interface ---------------------------------------------------\n\nclass sobject : public object\n{\n        protected:\n                int tempcolornum;\n                int *tempcolorptr;\n                error_handler error;\n\n        public:\n                sobject()\n                        : error(\"class sobject error:\")\n                        {tempcolornum = 0;};\n                sobject(const solid &shape_a,\n                        const v3double &location_a,\n                        const v3double &direction_a)\n                : object(shape_a, location_a, direction_a),\n                        error(\"class sobject error:\")\n\n                        {tempcolornum = 0;};\n                sobject(char *shapefile, const v3double\n                        &location_a, const v3double &direction_a)\n                : object(shapefile, location_a, direction_a), error(\"class sobject error:\")\n                        {tempcolornum = 0;};\n                ~sobject();\n\n                void settempcolornum(int tempcolornum_a);\n                sobject &get()\n                        {return *this;};\n                friend sspace &operator <<(sspace &lval,\n                        sobject &rval);\n};\n\n#endif SOBJECT_HPP",
+            "reason": "The solid constructor aligns two vector arguments below its first parameter. Its base and error initializers precede the indented body."
           }
         ]
       },
@@ -1666,6 +1693,11 @@
             "match": "                        rval.tempvertex[j].rotate(X_AXIS,\nrval.direction.x);",
             "replacement": "                        rval.tempvertex[j].rotate(X_AXIS, rval.direction.x);",
             "reason": "The flush-left fragment continues the preceding parameter, argument or expression."
+          },
+          {
+            "decision": "Keep",
+            "match": "// sobject.cpp\n\n#include \"error.hpp\"\n#include \"vector.hpp\"\n#include \"pixel.hpp\"\n#include \"line.hpp\"\n#include \"plane.hpp\"\n#include \"screen.hpp\"\n#include \"space.hpp\"\n#include \"splane.hpp\"\n#include \"solid.hpp\"\n#include \"object.hpp\"\n#include \"clrctrl.hpp\"\n#include \"sspace.hpp\"\n#include \"sobject.hpp\"\n\n// implementation -----------------------------------------------\n\nsobject::~sobject()\n{\n        if (tempcolornum > 0)\n                delete [tempcolornum]tempcolorptr;\n}\n\nvoid sobject::settempcolornum(int tempcolornum_a)\n{\n        if (tempcolornum != tempcolornum_a)\n        {\n                if (tempcolornum > 0)\n                        delete [tempcolornum]tempcolorptr;\n\n                if ((tempcolorptr = new int[tempcolornum\n                        = tempcolornum_a]) == NULL)\n                        error.message(\"not enough sspace for %d temp colors\", tempcolornum);\n        }\n}\n\nsspace &operator <<(sspace &lval, sobject &rval)\n{\n        if (rval.tempvertexnum < rval.shape.getvertexnum())\n                rval.settempvertexnum(rval.shape.getvertexnum());\n\n        if (rval.tempcolornum < rval.shape.getplanenum())\n                rval.settempcolornum(rval.shape.getplanenum());\n\n        int i, j, k;\n        camera tcamera;\n        solid tsolid;\n        double brightness;\n        v3double tempedge[3];\n\n        for (i = 0; i < lval.getcameranum(); i++)\n        {\n                tcamera = lval.getcamera(i);\n\n                for (j = 0; j < rval.shape.getvertexnum(); j++)\n                {\n                        rval.tempvertex[j] = rval.shape.getvertex(\n                        rval.tempvertex[j].rotate(X_AXIS, rval.direction.x);\n                        rval.tempvertex[j].rotate(Y_AXIS, rval.direction.y);\n                        rval.tempvertex[j].rotate(Z_AXIS, rval.direction.z);\n                        rval.tempvertex[j] += rval.location;\n                        rval.tempvertex[j].x = tcamera.location.x - rval.tempvertex[j].x;\n                        rval.tempvertex[j].y -= tcamera.location.y;\n                        rval.tempvertex[j].z -= tcamera.location.z;\n                        rval.tempvertex[j].rotate(X_AXIS, tcamera.direction.x);\n                        rval.tempvertex[j].rotate(Y_AXIS, tcamera.direction.y);\n                        rval.tempvertex[j].rotate(Z_AXIS, tcamera.direction.z);\n                }\n\n                for (j = 0; j < rval.shape.getplanenum(); j++)\n                        rval.tempcolorptr[j]\n                                = rval.shape.getplane(j).color;\n\n                for (j = 0; j < rval.shape.getplanenum(); j++)\n                {\n                        for (k = 0; k < 3; k++)\n                                tempedge[k] = rval.tempvertex[\n                                        rval.shape.getplane(\n                                                j\n                                                ).vertexindexptr[k]\n                                        ];\n\n                        brightness = lval.getillumination(tempedge)\n\n                        rval.shape.getplane(j).color\n                                = lval.getcolorctrl().getshadedcolor(rval.shape.getplane(j).color, brightness);\n                }\n\n                tsolid.set(\n                        rval.shape.getvertexnum(),\n                        rval.shape.getplanenum(),\n                        rval.tempvertex,\n                        &(rval.shape.getplane(0))\n                        );\n\n                for (j = 0; j < rval.shape.getplanenum(); j++)\n                        rval.shape.getplane(j).color\n                                = rval.tempcolorptr[j];\n\n                *(tcamera.monitor) << tsolid;\n        }\n\n        return lval;\n}",
+            "reason": "The tsolid.set call places one argument per indented row. The assignments restoring plane colors repeat the indentation of the earlier color updates."
           }
         ]
       },
@@ -1676,7 +1708,14 @@
           40
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "// test3.cpp\n\n#include <conio.h>\n#include <math.h>\n#include <graphics.h>\n#include \"dips.hpp\"\n\nvoid main()\n{\n        initgraphics(SVGA256, SVGA640x480);\n\n        screen crt;\n\n        v3double cl(700, 0, 0), cd(0, 0, 0), ld(100, 100, -100);\n        camera cam(ACTIVE, cl, cd, &crt);\n        light cap(ACTIVE, ld, 1);\n        sspace world(1, 1);\n        world.setcamera(0, cam);\n        world.setlight(0, cap);\n\n        v3double ml(0, 0, 0), md(0, 0, 0);\n        sobject marble(\"MARBLE\", ml, md);\n\n        do\n        {\n                cleardevice();\n\n                world << marble;\n\n                marble.getdirection().x += 2 * M_PI / 180;\n                marble.getdirection().y += 3 * M_PI / 180;\n                marble.getdirection().z += 4 * M_PI / 180;\n\n                getch();\n        } while (!kbhit());\n\n        getch();\n\n        closegraph();\n}",
+            "reason": "The demonstration rotates the marble separately around x, y and z within the drawing loop."
+          }
+        ]
       }
     },
     "0016": {

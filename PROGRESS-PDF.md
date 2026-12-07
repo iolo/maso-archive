@@ -7783,3 +7783,10 @@ December 1992 article 0024, assembly listings 1–5. Recorded Keep for
 directive. In listings 2–5 each indented nonblank row starts with an
 instruction, macro invocation or directive. The data rows repeat DB or
 DW. All 237 December exports matched the preceding reader byte for byte.
+
+December 1992 article 0015, seven lighting-library source and header
+files. Recorded Keep for 388 boundaries after the previous joins.
+The inline getters place their bodies beneath their signatures, and
+tsolid.set aligns one argument per row. The demonstration rotates the
+object around each axis in a separate statement. All 237 December
+reader exports matched the previous build byte for byte.
