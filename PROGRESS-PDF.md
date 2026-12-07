@@ -6669,6 +6669,6 @@ volumes' reader article projections regenerated exactly.
 
 January 1985 article 0022, eleven CP/M BDOS examples. Keep the
 addressed instruction rows and the bare next-address prompts at the end
-of five examples. Every adjacent address difference matches the
+of six examples. Every adjacent address difference matches the
 preceding 8080 instruction length. The January reader article
 projections regenerated exactly.
