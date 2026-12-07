@@ -7752,3 +7752,15 @@ its own indentation. Keep those source lines. The create and open
 examples are separate calls with distinct failure actions. The restored
 loop spellings and ellipses remain visible. See the
 [article reading text](archive/scans/1985-05/restoration/whole-issue/articles/0023/reading.json).
+
+December 1987 article 0021. In the proposed PLOT procedure heading,
+join the isolated return type real to the preceding function parameter.
+Keep the next two parameter groups on their own lines. The sine
+function and the proposed replacement expression for its body are
+separate examples. All three excerpts preserve the article's spellings.
+See the [plotting article](archive/scans/1987-12/restoration/whole-issue/articles/0021/reading.json).
+
+September 1987 article 0008. Keep the address arrows beside the two
+end statements in the nested-call example. The text identifies them as
+return locations and discusses call order separately below the example.
+See the [stack article](archive/scans/1987-09/restoration/whole-issue/articles/0008/reading.json).

@@ -552,6 +552,38 @@
           "first": 1,
           "rows": 37
         }
+      },
+      "sine-function": {
+        "block": "p194-02",
+        "prose_rows": [
+          11,
+          14
+        ],
+        "format": "pas"
+      },
+      "damped-cosine-expression": {
+        "block": "p194-02",
+        "prose_rows": [
+          18,
+          18
+        ],
+        "format": "pas"
+      },
+      "plot-procedure-heading": {
+        "block": "p194-02",
+        "prose_rows": [
+          22,
+          25
+        ],
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "Procedure PLOT (function F(x:read):\n                                      real;",
+            "replacement": "Procedure PLOT (function F(x:read):real;",
+            "reason": "The nested function result type completes the first parameter group. The next two rows start separate parameter groups."
+          }
+        ]
       }
     },
     "0022": {
@@ -1184,6 +1216,9 @@
       "p068-01",
       "p071-03",
       "p090-01"
+    ],
+    "0021": [
+      "p194-02"
     ]
   },
   "mixed_prose_regions": {
@@ -1211,6 +1246,10 @@
       "p090-02",
       "p090-03",
       "p091-01"
+    ],
+    "0021": [
+      "p194-02",
+      "p195-01"
     ]
   }
 }

@@ -282,6 +282,14 @@
           "first": 1,
           "rows": 387
         }
+      },
+      "return-address-example": {
+        "block": "d",
+        "prose_rows": [
+          9,
+          17
+        ],
+        "format": "txt"
       }
     },
     "0009": {
@@ -1141,6 +1149,9 @@
       "b38l",
       "b42m",
       "b45m"
+    ],
+    "0008": [
+      "d"
     ]
   },
   "mixed_prose_regions": {
@@ -1189,6 +1200,12 @@
       "b46l",
       "b46m",
       "b46r"
+    ],
+    "0008": [
+      "d",
+      "e",
+      "f",
+      "g"
     ]
   }
 }
