@@ -8029,3 +8029,10 @@ for each coordinate. The click and keypress handlers repeat the same
 two statements to show and focus the text box. Recorded seven Keep
 decisions, including the omission in the keydown handler. Verified
 the full July reader export byte for byte against the preceding build.
+
+July 1995 article 0032, four numbered Visual Basic form listings.
+Recorded Keep for the calculator's separately numbered continuation
+comment, the visibility handler ending, the checkbox result branches,
+and the file dialog cancellation handler. The existing filter-string
+join remains in the fourth form. Verified the full July reader export
+byte for byte against the preceding build.

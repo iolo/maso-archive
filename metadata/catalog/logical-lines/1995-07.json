@@ -406,7 +406,14 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 335
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "297:   ClearFlag2 = -1            '= 버튼에 의한 클리어\n298:                              '플래그를 설정한다.",
+            "reason": "The continued explanation has its own apostrophe and numbered row aligned with the inline comment."
+          }
+        ]
       },
       "a-beep-code": {
         "blocks": [
@@ -472,7 +479,14 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 47
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "42:   command3.Visible = Not command3.Visible\n43: End Sub",
+            "reason": "The visibility assignment ends before the separately numbered procedure terminator."
+          }
+        ]
       },
       "b-listing3": {
         "blocks": [
@@ -484,7 +498,14 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 149
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "120:   If check1 Then\n121:     abc$ = abc$ + \"OK.\" + Chr$(13) + Chr$(10)\n122:   Else\n123:     abc$ = abc$ + \"Failed.\" + Chr$(13) + Chr$(10)\n124:   End If",
+            "reason": "The success and failure strings each contain their own CR/LF expression. Else and End If delimit the alternatives on separately numbered rows."
+          }
+        ]
       },
       "b-listing4": {
         "blocks": [
@@ -505,6 +526,13 @@
           {
             "match": "  CMDialog1.Filter = \"All Files (*.*)¦*.*¦Text Files (*.txt)¦\n    *.txt¦Batch Files (*.bat)¦*.bat\"",
             "replacement": "  CMDialog1.Filter = \"All Files (*.*)¦*.*¦Text Files (*.txt)¦*.txt¦Batch Files (*.bat)¦*.bat\""
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "52: ErrProc:\n53:   Print \"Cancel Pressed\"\n54:   Exit Sub",
+            "reason": "The error label, cancellation message and exit statement have consecutive source numbers."
           }
         ]
       }
