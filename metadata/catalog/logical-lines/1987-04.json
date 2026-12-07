@@ -568,6 +568,13 @@
         "annotation_suffixes": [
           "  ← 5354H와 같다.",
           "   ← 0053H와 같다."
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DW    ('ST')\nDW    ('S')",
+            "reason": "Each DW directive defines a separate word."
+          }
         ]
       },
       "string-example": {
@@ -725,7 +732,14 @@
         "items": [
           "cc-block"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "[CC 식\n    ⋮\n  포쓰 표현\n  어셈블러 표현\n  다른 의사명령\n    ⋮\nCC]",
+            "reason": "The opening and closing directives enclose separate example rows. Vertical omission marks occupy their own rows."
+          }
+        ]
       },
       "title-syntax": {
         "items": [
@@ -760,6 +774,13 @@
         "annotation_suffixes": [
           " ← 바이트형 변수 확보",
           " ← 32바이트의 배열 확보"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DATA    DS\nBUFFER  DS",
+            "reason": "DATA and BUFFER label distinct DS directives."
+          }
         ]
       },
       "dbbox": {
@@ -794,7 +815,14 @@
         "items": [
           "build"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CC target -k〈RETURN〉\nL2 target -d〈RETURN〉",
+            "reason": "Return ends the compiler command before the linker command."
+          }
+        ]
       },
       "syntax": {
         "items": [
@@ -806,13 +834,27 @@
         "items": [
           "target"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "cc target -k〈RETURN〉\nl2 target -d〈RETURN〉\ncdb target〈RETURN〉",
+            "reason": "The compiler, linker and debugger invocations each end with Return."
+          }
+        ]
       },
       "compile": {
         "items": [
           "compile"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "cc foo.c -k〈RETURN〉\ncc bar.c -k〈RETURN〉\ncc lib.c -k〈RETURN〉",
+            "reason": "Each Return submits a separate compilation for a different source file."
+          }
+        ]
       },
       "link": {
         "items": [
@@ -830,7 +872,14 @@
         "items": [
           "grammar"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "expression := *expression\n              primary\nprimary := integer\n           identifier\n           (expression)\n           primary[expression]\n           primary. identifier\n           primary identifier",
+            "reason": "Indentation aligns alternatives beneath expression and primary. A new production begins at the left margin."
+          }
+        ]
       },
       "submitbuild": {
         "items": [
@@ -855,7 +904,14 @@
         "items": [
           "separate"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A> /〈RETURN〉\n   } 커맨드 1 〈RETURN〉\n   } 커맨드 2 〈RETURN〉\n   ⋮\n   } 커맨드 n 〈RETURN〉\n   } 〈RETURN〉",
+            "reason": "Each command has a separate prompt and Return. The vertical ellipsis represents omitted commands before the final empty submission."
+          }
+        ]
       }
     },
     "0008": {
@@ -889,7 +945,14 @@
         "items": [
           "examples"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "\"\\t Micro Software\\n\"\n\"Boys Be Ambitious!\"\n'\\n', 'A', 'a', '!'",
+            "reason": "The two complete string examples and the list of character constants occupy separate rows."
+          }
+        ]
       },
       "helloformat": {
         "items": [
@@ -914,13 +977,27 @@
         "items": [
           "forloop"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "for(초기값;경계값;증가량) {\n    순환몸체\n}",
+            "reason": "The loop header opens the block, followed by the indented body and closing brace."
+          }
+        ]
       },
       "forever": {
         "items": [
           "forever"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "for(;;) {\n    순환몸체\n}",
+            "reason": "The empty for clauses belong on the header row. The body and closing brace each occupy their own row."
+          }
+        ]
       },
       "fib": {
         "items": [

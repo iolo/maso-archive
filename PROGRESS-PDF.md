@@ -7034,3 +7034,10 @@ printed blocks. Each begins with a DW directive. The MSX-DOS dump
 advances by 10H per row, and the CP/M example consistently pairs
 filename and allocation rows before the E5 padding. All 16 March
 and 25 April reader outputs matched after regeneration.
+
+April 1987 articles 0006–0008, eleven assembler, compiler and C
+examples. Keep 31 boundaries. Return ends each submitted command.
+In the grammar excerpt the left margin starts a production and
+indentation aligns its alternatives. Both loop examples place the
+body between separate opening and closing rows. All 25 April reader
+outputs matched after regeneration.
