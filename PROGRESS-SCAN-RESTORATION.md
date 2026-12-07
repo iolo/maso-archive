@@ -7940,3 +7940,11 @@ the relevant commands on the same row. Figure 10 gives one disk prompt
 for each drive, then requests RETURN. Working... and Transfer complete
 are distinct status rows. Both figures end with SAVE and CROSS on
 separate command rows.
+
+June 1987 article 0042, figure 11, CPMXFR boot prompt. Keep the break
+after “Insert Apple DOS 3.3 disk”. In the original monospaced panel
+“and hit RETURN to boot:” begins at the same prompt margin, while the
+directory rows above extend much farther right. Both short rows sit
+together between blank lines. The boxed transfer title below also has
+two centered display rows. Verified the figure against its inventory
+digest and the [restored caption](archive/scans/1987-06/restoration/whole-issue/articles/0042/reading.json).
