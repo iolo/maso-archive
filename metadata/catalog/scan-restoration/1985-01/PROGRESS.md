@@ -226,3 +226,13 @@ python3 -m tools.pdf_restore.page_issue archive/scans/1985-01/packages/issue/sel
 python3 -m tools.pdf_restore.image_issue --recipe archive/scans/1985-01/packages/issue/recipe.json --output work/scan-restoration/1985-01-whole/fresh-volume
 python3 -m tools.pdf_restore.image_issue --check --output work/scan-restoration/1985-01-whole/fresh-volume
 ```
+
+### January 1985 logical lines · first six articles
+
+Articles 0005, 0010–0013 and 0031 have nine BASIC downloads covering 286
+numbered lines. Their reviewed reading items already join the mapped columns.
+Each sort in 애플 팁 and each graphics example in SPC-1000 팁 has a separate
+download. The exporter verifies the map and reading file against their catalog
+pins and checks the order of the code items and coverage of the code regions
+for each selected article. All nine downloads matched their reader projections
+and each had a matching block in the assembled reader. Execution is unverified.

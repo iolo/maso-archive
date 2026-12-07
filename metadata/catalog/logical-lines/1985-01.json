@@ -1,0 +1,73 @@
+{
+  "volume": "1985-01",
+  "source": "scans",
+  "layout": "reading-items",
+  "articles": {
+    "0005": {
+      "factorial": {
+        "items": [
+          "prog-a-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0010": {
+      "brick": {
+        "items": [
+          "brick-basic-l-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0011": {
+      "draw": {
+        "items": [
+          "one-1"
+        ],
+        "format": "bas"
+      },
+      "xdraw": {
+        "items": [
+          "two-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0012": {
+      "bubble-sort": {
+        "items": [
+          "sorting-bubble"
+        ],
+        "format": "bas"
+      },
+      "shell-sort": {
+        "items": [
+          "sorting-shell"
+        ],
+        "format": "bas"
+      },
+      "quick-sort": {
+        "items": [
+          "sorting-quick"
+        ],
+        "format": "bas"
+      }
+    },
+    "0013": {
+      "sprite-animation": {
+        "items": [
+          "listing-left-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0031": {
+      "graphics-example": {
+        "items": [
+          "listing-1"
+        ],
+        "format": "bas"
+      }
+    }
+  }
+}

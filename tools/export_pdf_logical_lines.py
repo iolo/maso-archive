@@ -4,6 +4,8 @@ import hashlib
 import json
 from pathlib import Path
 
+from tools.export_april_1984_logical_lines import logical_text
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -297,11 +299,41 @@ def project_numbered_panels(spec, corrections, folder):
     return text, len(text.splitlines())
 
 
+def export_reading_items(plan, output, reader):
+    catalog = ROOT / 'metadata/catalog/scan-restoration' / plan['volume']
+    counts = {}
+    for key, groups in plan['articles'].items():
+        descriptor = read(catalog / f'{key}.json')
+        mapping, reading = [checked(ROOT / descriptor[k]['path'], descriptor[k])
+                            for k in ('map', 'reading')]
+        code = {i['id']: i for i in reading['items'] if i['kind'] == 'code'}
+        used = [item for spec in groups.values() for item in spec['items']]
+        if used != list(code):
+            raise ValueError(f'{key}: incomplete or reordered reader code')
+        regions = {r['id'] for r in mapping['regions'] if r['kind'] == 'code'}
+        if regions != {r for item in code.values() for r in item['region_ids']}:
+            raise ValueError(f'{key}: incomplete mapped code coverage')
+        entries = []
+        for group, spec in groups.items():
+            ids = spec['items']
+            text = logical_text([code[i] for i in ids], spec)
+            path = output / key / f"{group}.{spec['format']}"
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_bytes(text.encode())
+            counts[f'{key}/{group}'] = len(text.splitlines())
+            entries.append(dict(blocks=ids, file=path.name, text=text, row=1))
+        if reader is not None:
+            reader['scan-' + descriptor['toc_entry_id']] = entries
+    return counts
+
+
 def export(plan, output, reader=None):
     source = plan.get('source', 'pdf')
     if source not in ('pdf', 'scans'):
         raise ValueError(f'Unknown paper source: {source}')
     volume = ROOT / 'archive' / source / plan['volume']
+    if source == 'scans' and plan.get('layout') == 'reading-items':
+        return export_reading_items(plan, output, reader)
     storage = read(volume / 'reference/storage.json')
     if source == 'scans':
         pin = storage['selection']
