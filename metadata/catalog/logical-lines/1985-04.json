@@ -1,0 +1,188 @@
+{
+  "volume": "1985-04",
+  "source": "scans",
+  "layout": "reading-items",
+  "articles": {
+    "0007": {
+      "before": {
+        "items": [
+          "before-1"
+        ],
+        "format": "bas"
+      },
+      "after": {
+        "items": [
+          "after-1"
+        ],
+        "format": "bas"
+      },
+      "corrected-dump": {
+        "items": [
+          "dump1-1",
+          "dump2-1",
+          "dump3-1",
+          "dump4-1",
+          "dump5-1",
+          "dump6-1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0010": {
+      "one-line": {
+        "items": [
+          "one-line-1"
+        ],
+        "format": "bas"
+      },
+      "playback": {
+        "items": [
+          "playback-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0013": {
+      "loader": {
+        "items": [
+          "loader-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0014": {
+      "examples": {
+        "items": [
+          "examples-1"
+        ],
+        "format": "txt"
+      },
+      "disassembly": {
+        "items": [
+          "disassembly-1"
+        ],
+        "format": "txt"
+      },
+      "poke": {
+        "items": [
+          "poke-1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0015": {
+      "scroll-test": {
+        "items": [
+          "listing-left-1",
+          "listing-right-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0022": {
+      "normal-list": {
+        "items": [
+          "normal-list-1"
+        ],
+        "format": "bas"
+      },
+      "dual-list": {
+        "items": [
+          "dual-list-1"
+        ],
+        "format": "bas"
+      },
+      "third": {
+        "items": [
+          "third-1"
+        ],
+        "format": "bas"
+      },
+      "fourth": {
+        "items": [
+          "fourth-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0028": {
+      "standard": {
+        "items": [
+          "standard-1"
+        ],
+        "format": "txt"
+      },
+      "combined": {
+        "items": [
+          "combined-1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0029": {
+      "listing-one": {
+        "items": [
+          "listing-one-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "first": 0,
+          "rows": 24,
+          "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: [0-9A-F]{2,8}(?= |$))?",
+          "source_column": 19
+        }
+      },
+      "trace-one": {
+        "items": [
+          "trace-one-1"
+        ],
+        "format": "txt"
+      },
+      "listing-two": {
+        "items": [
+          "listing-two-1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "first": 0,
+          "rows": 42,
+          "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: [0-9A-F]{2,8}(?= |$))?",
+          "source_column": 19
+        }
+      },
+      "trace-two": {
+        "items": [
+          "trace-two-1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0031": {
+      "function-graph": {
+        "items": [
+          "basic-first-1",
+          "basic-more-1",
+          "basic-left-1",
+          "basic-right-1"
+        ],
+        "format": "bas"
+      },
+      "function-graph-dump": {
+        "items": [
+          "hex-left-1",
+          "hex-middle-1",
+          "hex-right-1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0032": {
+      "commands": {
+        "items": [
+          "commands-1"
+        ],
+        "format": "txt"
+      }
+    }
+  }
+}

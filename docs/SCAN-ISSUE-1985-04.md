@@ -63,3 +63,17 @@ python3 -m tools.scan_cleanup --verify archive/scans/1985-04
 ```
 
 See [progress](../PROGRESS-SCANS.md) and the [plan](../PLAN-SCANS.md).
+
+## April 1985 logical-line pass
+
+Ten articles contribute the first 23 downloads. The scroll test and
+Function Graph II each continue across multiple reading regions as one
+BASIC program. The errata column presents the original and corrected
+line order separately. Its six dump panels form 128 addressed rows.
+Function Graph II's three dump panels form 70 rows. Both address
+sequences advance in eight-byte steps throughout. The two Z80 examples
+retain 24 and 42 source lines, with their register traces available as
+separate transcripts. Every exported BASIC listing in this batch has
+strictly increasing line numbers. All 23 files matched their generated
+reader text byte for byte. The remaining articles and browser clipboard
+checks are pending.
