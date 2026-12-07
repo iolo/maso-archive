@@ -8523,3 +8523,9 @@ The sprite-display range test crosses a page inside its arguments.
 Its remaining expression breaks have no decisive indication of source
 formatting. Preserved those rows and the six existing display joins.
 All 322 regenerated July reader entries matched the collection build.
+
+July 1995 article 0053, eight Visual Basic system-monitor, configuration
+and input-mode excerpts. Recorded 135 Keep boundaries after the existing
+joins. Each profile API declaration retains its complete argument list,
+and each of the four control-border edges has a comment followed by a
+complete Line command. Verified all 322 July reader entries after rebuild.

@@ -2762,6 +2762,13 @@
             "match": "Declare Function WritePrivateProfileString Lib \"Kernel\" ( ByVal lpApplicationName As String, lpKeyName As Any, lpString As Any,\n  ByVal lplFileName As String) As Integer",
             "replacement": "Declare Function WritePrivateProfileString Lib \"Kernel\" ( ByVal lpApplicationName As String, lpKeyName As Any, lpString As Any, ByVal lplFileName As String) As Integer"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "  ' ini file 관련 function 선언\nDeclare Function GetProfileInt Lib \"Kernel\" ( ByVal lpAppName As String, ByVal lpKeyName As String, ByVal nDefault As Integer) As Integer\nDeclare Function GetProfileString Lib \"Kernel\" ( ByVal lpAppName As String, lpKeyName As Any, ByVal lpDefault As String, ByVal lpReturnedString As String, ByVal nSize As Integer) As Integer\nDeclare Function WriteProfileString Lib \"Kernel\" ( ByVal lpApplicationName As String, lpKeyName As Any, lpString As Any) As Integer\nDeclare Function GetPrivateProfileInt Lib \"Kernel\" ( ByVal lpApplicationName As String, ByVal lpKeyName As String, ByVal nDefault As Integer, ByVal lpFilename As String) As Integer\nDeclare Function GetPrivateProfileString Lib \"Kernel\" ( ByVal lpApplicationName As String, lpKeyName As Any, ByVal lpDefault As String, ByVal lpReturnedString As String, ByVal nSize As Integer, ByVal lpFilename As String) As Integer\nDeclare Function WritePrivateProfileString Lib \"Kernel\" ( ByVal lpApplicationName As String, lpKeyName As Any, lpString As Any, ByVal lplFileName As String) As Integer",
+            "reason": "The introductory comment precedes six distinct Declare Function statements. Each declaration has a complete parameter list and return type."
+          }
         ]
       },
       "a-showresources": {
@@ -2794,6 +2801,13 @@
           {
             "match": "      msg = msg + \"User: \" + Format$( shi.wUserFreePercent) + \"%\" + Space$(9) + \"GDI: \" + Format$(\n        shi.wGDIFreePercent) + \"%\"",
             "replacement": "      msg = msg + \"User: \" + Format$( shi.wUserFreePercent) + \"%\" + Space$(9) + \"GDI: \" + Format$( shi.wGDIFreePercent) + \"%\""
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Sub ShowResources (L As Control)\n  Dim nl As String\n  Dim msg As String\n  Dim ver As Long\n  Dim ver1 As Integer\n  Dim ver_major As String\n  Dim ver_minor As String\n  Dim status As Long\n  Dim memory As Long\n  nl = Chr$(10)\n① ver = GetVersion()\n  ver_major = Format$(ver And &HFF)\n  ver_minor = Format$((ver \\ &H100) And &HFF, \"00\")\n  msg = msg + nl + nl\n  msg = \"Microsoft Windows version \"\n  msg = msg + ver_major + \".\" + ver_minor + nl\n\n② status = GetWinFlags()\n  If status And WF_CPU286 Then msg = msg + \"286\"\n  If status And WF_CPU386 Then msg = msg + \"386\"\n  If status And WF_CPU486 Then msg = msg + \"386\"\n\n  If status And WF_STANDARD Then msg = msg & \"Standard Mode\" + nl\n  If status And WF_ENHANCED Then msg = msg & \"Standard Mode\" + nl\n\n  If status And WF_80x87 Then\n    msg = msg + \"Math Co-processor Present\"\n  Else\n    msg = msg + \"Math Co-processor none\"\n  End If\n  msg = msg + nl\n\n③ memory = getFreeSpace(0)\n  msg = msg + \"Memory: \"\n  msg = msg + Format$(memory \\ 1024, \"###,###,###\") + \"Kb\" + nl\n\n④ memory = GlobalCompact(&HFFFFFFFF)\n  msg = msg + \"Largest Free Block: \"\n  msg = msg + Format$(memory \\ 1024, \"###,###,###\") + \"Kb\" + nl\n\n  If ver >= &H310 Then\n    Dim shi As SYSHEAPINFO\n    shi.dwSize = Len(shi)\n⑤   If SystemHeapInfo(shi) Then\n      msg = msg + \"User: \" + Format$( shi.wUserFreePercent) + \"%\" + Space$(9) + \"GDI: \" + Format$( shi.wGDIFreePercent) + \"%\"\n    End If\n  End If\n  'Debug.Print String$(255, \"_\")\n  'Debug.Print msg\n  L.Caption = msg\nEnd Sub",
+            "reason": "The declarations precede the version, status and memory queries. Each message assignment has its own row. The nested heap tests close separately before the debug comments and caption assignment."
           }
         ]
       },
@@ -2834,6 +2848,13 @@
             "match": "  sysmon.Graphboard.Line (GDIPos.x, GDIPos.y)-(GDIPos.x +\n      TimeGap, GDIFreePercent)",
             "replacement": "  sysmon.Graphboard.Line (GDIPos.x, GDIPos.y)-(GDIPos.x + TimeGap, GDIFreePercent)"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Sub DrowSysInfo (UserFreePercent As Integer, GDIFreePercent As Integer)\n\n  sysmon.Graphboard.ForeColor = RGB(255, 255, 0)\n  sysmon.Graphboard.Line (UserPos.x, UserPos.y)- (UserPos.x + TimeGap, UserFreePercent)\n  sysmon.Graphboard.ForeColor = RGB(255, 0, 0)\n  sysmon.Graphboard.Line (GDIPos.x, GDIPos.y)-(GDIPos.x + TimeGap, GDIFreePercent)\n  UserPos.y = UserFreePercent\n  GDIPos.y = GDIFreePercent\n  If UserPos.x + TimeGap >= X_MAX Then\n    sysmon.Graphboard.Cls\n    DrawInit\n    UserPos.x = 0\n    GDIPos.x = 0\n  Else\n    UserPos.x = UserPos.x + TimeGap\n    GDIPos.x = GDIPos.x + TimeGap\n  End If\nEnd Sub",
+            "reason": "The two color and line pairs draw separate traces. The conditional either resets both coordinates or advances each one, with separate Else and End If rows."
+          }
         ]
       },
       "a-ini-example": {
@@ -2871,6 +2892,13 @@
           {
             "match": "  result = WritePrivateProfileString(\"COMMON\", \"NewID\",\n    readbuf, \"CTRL_PC.INI\")",
             "replacement": "  result = WritePrivateProfileString(\"COMMON\", \"NewID\", readbuf, \"CTRL_PC.INI\")"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "' ini file 사용 예\nGlobal PortNo As Integer\nGlobal HostName As String * 20\n\nSub SystermInit()\nDim result As Integer\nDim newidstr As newidstr\nDim NewID As Long\nDim newidstr As String * 20\nDim result As Integer\n\n' Host name, Port No 읽기\nresult = GetPrivateProfileString(\"HASANG\", \"HostName\", \"\", HostName, 20, \"CTRL_PC.INI\")\nPortNo = GetPrivateProfileInt(\"HASANG\", \"PortNo\", 0, \"CTRL_PC.INI\")\n\n' NewID를 읽어서 1 증가시킨 후 다시 쓰기\n  result = GetPrivateProfileString(\"COMMON\", \"NewID\", \"\", newidstr, 20, \"CTRL_PC.INI\")\n  NewID = Val(newidstr)\n  readbuf = Str$(NewID + 1)\n  result = WritePrivateProfileString(\"COMMON\", \"NewID\", readbuf, \"CTRL_PC.INI\")\nEnd Sub",
+            "reason": "The globals precede the initialization procedure. Two comment rows introduce the configuration reads and the identifier update. Each call and assignment is complete on its row."
           }
         ]
       },
@@ -2990,6 +3018,13 @@
           {
             "match": "    f.Line (c.Left + 1, c.Top + c.Height + 1)-(c.Left +\n      c.Width + 1, c.Top + c.Height + 1), WHITE",
             "replacement": "    f.Line (c.Left + 1, c.Top + c.Height + 1)-(c.Left + c.Width + 1, c.Top + c.Height + 1), WHITE"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Sub Control3d (c As Control)\n  Const LIGHTGRAY = &H80000005\n  Const DARKGRAY = &H808080\n  Const BLACK = &H0&\n  Const WHITE = &HFFFFFF\n\n  Dim f As Form\n  Set f = c.Parent\n\n    ' Setup then form for drowing . . .\n    f.ScaleMode = 3 ' Pixel\n    f.DrawWidth = 2\n    f.AutoRedraw = True ' Just to be sure . . .\n\n    ' draw the Top shadow\n    f.Line (c.Left - 1, c.Top - 1)-(c.Left + c.Width + 1, c.Top - 1), DARKGRAY\n\n    ' draw the Left shadow\n    f.Line (c.Left - 1, c.Top - 1)-(c.Left - 1, c.Top + c.Height + 1), DARKGRAY\n\n    ' draw the Right highlight\n    f.Line (c.Left + c.Width + 1, c.Top + 1)-(c.Left + c.Width + 1, c.Top + c.Height + 1), WHITE\n\n    ' draw the Bottom highlight\n    f.Line (c.Left + 1, c.Top + c.Height + 1)-(c.Left + c.Width + 1, c.Top + c.Height + 1), WHITE\nEnd Sub",
+            "reason": "The four color constants and setup statements have separate rows. Each shadow or highlight has its own comment and complete Line command, separated from the next edge by a blank row."
           }
         ]
       },
@@ -3136,6 +3171,13 @@
             "match": "Declare Sub SetImeMode Lib \"VBCTOOLS.DLL\" (\n  ByVal hWnd As Integer, ByVal bHangul As Integer)",
             "replacement": "Declare Sub SetImeMode Lib \"VBCTOOLS.DLL\" ( ByVal hWnd As Integer, ByVal bHangul As Integer)"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Declare Function GetImeMode Lib \"VBCTOOLS.DLL\" ( ByVal hWnd As Integer) As Integer\nDeclare Sub SetImeMode Lib \"VBCTOOLS.DLL\" ( ByVal hWnd As Integer, ByVal bHangul As Integer)",
+            "reason": "The complete function declaration returns an integer. The following subroutine declaration takes the window and input-mode arguments."
+          }
         ]
       },
       "b-formload-code": {
@@ -3143,14 +3185,28 @@
           "b-formload-code"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Sub Form_Load ()\nDim result As Integer\n\n  result = GetImeMode(Hwnd)\n  'MsgBox \" Mode : \" + Str$(result)\n  If result = 0 Then\n    Option2.Value = True\n  End If\nEnd Sub",
+            "reason": "The load handler reads the mode, retains the commented message and sets the option inside an If block before End Sub."
+          }
+        ]
       },
       "b-options-code": {
         "blocks": [
           "b-options-code"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Sub Option1_Click ()\n  ' Set Kor\n  SetImeMode Hwnd, 1\nEnd Sub\n\nSub Option2_Click ()\n  ' Set Eng\nSetImeMode Hwnd, 0\n  End Sub",
+            "reason": "The two event handlers each contain a language comment and a mode-setting call. A blank row separates End Sub from the next declaration."
+          }
+        ]
       }
     },
     "0054": {
