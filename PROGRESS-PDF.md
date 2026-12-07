@@ -7126,3 +7126,9 @@ displays advances from 00 to F8 in eight-byte steps. The directory
 listing repeats its drive identifier on each output row, and the
 environment examples separate variable assignments and commands.
 All 20 July reader outputs matched after regeneration.
+
+July 1987 articles 0003, 0005, 0012, 0017, 0019 and 0031, thirteen
+assembly and batch listings. Keep 458 boundaries. Twelve listings
+have uninterrupted printed line-number sequences. In article 0003
+the LOOP label stands between the initialization of HL and the ADD
+instruction. All 20 July reader outputs matched after regeneration.

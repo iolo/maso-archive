@@ -199,7 +199,14 @@
         "scan_assembly_columns": {
           "prefix": "[ 0-9A-F']{21}",
           "rows": 22
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "                     ;MSX_MACHINE_LANGUAGE 11-1\n                     ;=========================\n                     ;\n                             .Z80\n                             ORG     0D000H\nD000'   23                   INC     HL\nD001'   23                   INC     HL\nD002'   E5                   PUSH    HL\nD003'   4E                   LD      C,(HL)\nD004'   06 00                LD      B,0\nD006'   21 0000              LD      HL,0000H\nD009'                LOOP:\nD009'   09                   ADD     HL,BC\nD00A'   0D                   DEC     C\nD00B'   20 FC                JR      NZ,LOOP\nD00D'   EB                   EX      DE,HL\nD00E'   E1                   POP     HL\nD00F'   73                   LD      (HL),E\nD010'   23                   INC     HL\nD011'   72                   LD      (HL),D\nD012'   C9                   RET\n                             END",
+            "reason": "The header comments, processor and origin directives, standalone LOOP label and individual instructions occupy distinct rows."
+          }
+        ]
       },
       "basic": {
         "items": [
@@ -277,7 +284,14 @@
           "prefix": "(?P<ordinal>\\d{3})(?:[ 0-9A-F']{20}|$)",
           "first": 1,
           "rows": 242
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "001                    ;BASIC_CHECK_SUM 1.0\n002                    ;CRE/JCYMBT 87.06.01:06.03\n003                    ;=========================\n004                    ;\n005  0010              $CHRGTR EQU 00010H\n006  0018              $OUTDO EQU 00018H\n007  00BA              $ISCNTC EQU 000BAH\n008                    ;\n009  3412              $LINOUT EQU 03412H\n010  527B              $PRTSTR EQU 0527BH\n011  5284              $SETBUF EQU 05284H\n012  7328              $INICUR EQU 07328H\n013                    ;\n014  F55E              LINBUF EQU 0F55EH\n015  FF11              H_DIRD EQU 0FF11H\n016  FF89              H_LIST EQU 0FF89H\n017                    ;\n018\n019                    .Z80\n020\n021                    ORG 0DB00H\n022  DB00'  F3         DI\n023  DB01'  18 06      JR ACT\n024  DB03'  23         INC HL\n025  DB04'  23         INC HL\n026  DB05'  7E         LD A,(HL)\n027  DB06'  B7         OR A\n028  DB07'  28 2F      JR Z,NOACT\n029  DB09'             ACT:\n030  DB09'  21 FF11    LD HL,H_DIRD\n031  DB0C'  11 DC3D'   LD DE,BUFF1\n032  DB0F'  01 0005    LD BC,5\n033  DB12'  ED B0      LDIR\n034  DB14'  21 FF89    LD HL,H_LIST\n035  DB17'  11 DC42'   LD DE,BUFF2\n036  DB1A'  01 0005    LD BC,5\n037  DB1D'  ED B0      LDIR\n038  DB1F'  21 FF11    LD HL,H_DIRD\n039  DB22'  11 DB4F'   LD DE,DIRECT\n040  DB25'  36 C3      LD (HL),0C3H\n041  DB27'  23         INC HL\n042  DB28'  73         LD (HL),E\n043  DB29'  23         INC HL\n044  DB2A'  72         LD (HL),D\n045  DB2B'  21 FF89    LD HL,H_LIST\n046  DB2E'  11 DBEB'   LD DE,LISTER\n047  DB31'  36 C3      LD (HL),0C3H\n048  DB33'  23         INC HL\n049  DB34'  73         LD (HL),E\n050  DB35'  23         INC HL\n051  DB36'  72         LD (HL),D\n052  DB37'  C9         RET\n053  DB38'             NOACT:\n054  DB38'  21 DC3D'   LD HL,BUFF1\n055  DB3B'  11 FF11    LD DE,H_DIRD\n056  DB3E'  01 0005    LD BC,5\n057  DB41'  ED B0      LDIR\n058  DB43'  21 DC42'   LD HL,BUFF2\n059  DB46'  11 FF89    LD DE,H_LIST\n060  DB49'  01 0005    LD BC,5\n061  DB4C'  ED B0      LDIR\n062  DB4E'  C9         RET\n063  DB4F'             DIRECT:\n064  DB4F'  C5         PUSH BC\n065  DB50'  D5         PUSH DE\n066  DB51'  E5         PUSH HL\n067  DB52'  F5         PUSH AF\n068  DB53'  DD E5      PUSH IX\n069  DB55'  FD E5      PUSH IY\n070  DB57'  AF         XOR A\n071  DB58'  32 DC3C'   LD (FLAG),A\n072  DB5B'  21 F55E    LD HL,LINBUF\n073  DB5E'  D7         RST $CHRGTR\n074  DB5F'  30 07      JR NC,EXIT\n075  DB61'             DIRE1:\n076  DB61'  D7         RST $CHRGTR\n077  DB62'  38 FD      JR C,DIRE1\n078  DB64'  2B         DEC HL\n079  DB65'  CD DB71'   CALL SUMINI\n080  DB68'             EXIT:\n081  DB68'  FD E1      POP IY\n082  DB6A'  DD E1      POP IX\n083  DB6C'  F1         POP AF\n084  DB6D'  E1         POP HL\n085  DB6E'  D1         POP DE\n086  DB6F'  C1         POP BC\n087  DB70'  C9         RET\n088  DB71'             SUMINI:\n089  DB71'  16 00      LD D,0\n090  DB73'  06 FF      LD B,0FFH\n091  DB75'  23         INC HL\n092  DB76'  7E         LD A,(HL)\n093  DB77'  2B         DEC HL\n094  DB78'  FE 27      CP 27H ;’\n095  DB7A'  28 28      JR Z,SUMOUT\n096  DB7C'             SLOOP:\n097  DB7C'  CD DBE5'   CALL PEEKCOD\n098  DB7F'  20 04      JR NZ,NEXT\n099  DB81'  3C         INC A\n100  DB82'  3D         DEC A\n101  DB83'  28 1F      JR Z,SUMOUT\n102  DB85'             NEXT:\n103  DB85'  FE 22      CP '\"'\n104  DB87'  20 16      JR NZ,NOSTR\n105  DB89'  CD DBCA'   CALL SUMPRO\n106  DB8C'             STRNXT:\n107  DB8C'  23         INC HL\n108  DB8D'  7E         LD A,(HL)\n109  DB8E'  FE 22      CP '\"'\n110  DB90'  28 0C      JR Z,STREND\n111  DB92'  FE 20      CP 20H\n112  DB94'  38 08      JR C,STREND\n113  DB96'  CD DBCA'   CALL SUMPRO\n114  DB99'  10 F1      DJNZ STRNXT\n115  DB9B'  2B         DEC HL\n116  DB9C'  18 06      JR SUMOUT\n117  DB9E'             STREND:\n118  DB9E'  2B         DEC HL\n119  DB9F'             NOSTR:\n120  DB9F'  CD DBCA'   CALL SUMPRO\n121  DBA2'  10 D8      DJNZ SLOOP\n122  DBA4'             SUMOUT:\n123  DBA4'  7A         LD A,D\n124  DBA5'  F5         PUSH AF\n125  DBA6'  3A DC3C'   LD A,(FLAG)\n126  DBA9'  B7         OR A\n127  DBAA'  CC DBDE'   CALL Z,EQOUT\n128  DBAD'  F1         POP AF\n129  DBAE'  F5         PUSH AF\n130  DBAF'  E6 F0      AND 11110000B\n131  DBB1'  0F         RRCA\n132  DBB2'  0F         RRCA\n133  DBB3'  0F         RRCA\n134  DBB4'  0F         RRCA\n135  DBB5'  CD DBCE'   CALL HEX\n136  DBB8'  DF         RST $OUTDO\n137  DBB9'  F1         POP AF\n138  DBBA'  E6 0F      AND 00001111B\n139  DBBC'  CD DBCE'   CALL HEX\n140  DBBF'  DF         RST $OUTDO\n141  DBC0'  3A DC3C'   LD A,(FLAG)\n142  DBC3'  B7         OR A\n143  DBC4'  20 18      JR NZ,EQOUT\n144  DBC6'  CD DBD7'   CALL CRLF\n145  DBC9'  C9         RET\n146  DBCA'             SUMPRO:\n147  DBCA'  82         ADD A,D\n148  DBCB'  0F         RRCA\n149  DBCC'  57         LD D,A\n150  DBCD'  C9         RET\n151  DBCE'             HEX:\n152  DBCE'  FE 0A      CP 10\n153  DBD0'  38 02      JR C,HEX1\n154  DBD2'  C6 07      ADD A,7\n155  DBD4'             HEX1:\n156  DBD4'  C6 30      ADD A,30H\n157  DBD6'  C9         RET\n158  DBD7'             CRLF:\n159  DBD7'  3E 0D      LD A,0DH\n160  DBD9'  DF         RST $OUTDO\n161  DBDA'  3E 0A      LD A,0AH\n162  DBDC'  DF         RST $OUTDO\n163  DBDD'  C9         RET\n164  DBDE'             EQOUT:\n165  DBDE'  3E 3E      LD A,'>'\n166  DBE0'  DF         RST $OUTDO\n167  DBE1'  3E 20      LD A,' '\n168  DBE3'  DF         RST $OUTDO\n169  DBE4'  C9         RET\n170  DBE5'             PEEKCOD:\n171  DBE5'  D5         PUSH DE\n172  DBE6'  C5         PUSH BC\n173  DBE7'  D7         RST $CHRGTR\n174  DBE8'  C1         POP BC\n175  DBE9'  D1         POP DE\n176  DBEA'  C9         RET\n177                    ;\n178                    ;list mode(LISTL)\n179                    ;\n180  DBEB'             LISTER:\n181  DBEB'  C8         RET Z\n182  DBEC'  7E         LD A,(HL)\n183  DBED'  FE 4C      CP 'L'\n184  DBEF'  C0         RET NZ\n185  DBF0'  23         INC HL\n186  DBF1'  F1         POP AF\n187  DBF2'  C5         PUSH BC\n188  DBF3'  D5         PUSH DE\n189  DBF4'  E5         PUSH HL\n190  DBF5'  F5         PUSH AF\n191  DBF6'  DD E5      PUSH IX\n192  DBF8'  FD E5      PUSH IY\n193  DBFA'  3E 01      LD A,1\n194  DBFC'  32 DC3C'   LD (FLAG),A\n195  DBFF'             LOOPIN:\n196  DBFF'  2A F676    LD HL,(0F676H)\n197  DC02'             LOOP:\n198  DC02'  CD 00BA    CALL $ISCNTC\n199  DC05'  4E         LD C,(HL)\n200  DC06'  23         INC HL\n201  DC07'  46         LD B,(HL)\n202  DC08'  23         INC HL\n203  DC09'  79         LD A,C\n204  DC0A'  B0         OR B\n205  DC0B'  28 2C      JR Z,LISEXT\n206  DC0D'  C5         PUSH BC\n207  DC0E'  4E         LD C,(HL)\n208  DC0F'  23         INC HL\n209  DC10'  46         LD B,(HL)\n210  DC11'  23         INC HL\n211  DC12'  C5         PUSH BC\n212  DC13'  CD 5284    CALL $SETBUF\n213  DC16'             LOOP1:\n214  DC16'  21 F55D    LD HL,LINBUF-1\n215  DC19'  CD DB71'   CALL SUMINI\n216  DC1C'  E1         POP HL\n217  DC1D'  CD 3412    CALL $LINOUT\n218  DC20'  3E 20      LD A,' '\n219  DC22'  DF         RST $OUTDO\n220  DC23'  21 F55E    LD HL,LINBUF\n221  DC26'  CD 527B    CALL $PRTSTR\n222  DC29'  CD 7328    CALL $INICUR\n223  DC2C'  E1         POP HL\n224  DC2D'  18 D3      JR LOOP\n225\n226  DC2F'  E1         POP HL\n227  DC30'  23         INC HL\n228  DC31'  7E         LD A,(HL)\n229  DC32'  B7         OR A\n230  DC33'  20 E1      JR NZ,LOOP1\n231  DC35'  C1         POP BC\n232  DC36'  E1         POP HL\n233  DC37'  18 C9      JR LOOP\n234  DC39'             LISEXT:\n235  DC39'  C3 DB68'   JP EXIT\n236  DC3C'             FLAG:\n237  DC3C'             DS 1\n238  DC3D'             BUFF1:\n239  DC3D'             DS 5\n240  DC42'             BUFF2:\n241  DC42'             DS 5\n242                    END",
+            "reason": "Each row starts with its own printed line number, from 1 through 242 in steps of 1."
+          }
+        ]
       },
       "sym": {
         "items": [
@@ -789,7 +803,14 @@
           "first": 1,
           "step": 1,
           "rows": 70
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "01 :The Entertainer by scott Joplin\n02\n03 T80             :Prelude\n04\n05 O4MLL64C#MNL16DECO3L8AL16BMSL8G\n06 MLL64C#MNL16DECO2L8AL16BL8MSGMN\n07 O2MLL64C#MNL16DECO1L8AL16BAA-\n08 MSL8GMNP4O3L8GO2L16MLDMND#\n09\n10 MLO2L16EMSL8O3CMLO2L16EO3MSL8C\n11 MNO2L16EO3L4C.L16O4CDD#\n12 ECDL8EL16O3BO4MSL8D\n13 MNCL16O3MLEGO4MSL8CMLO2L16DMND#\n14 MLO2L16EMSL8O3CMLO2L16EO3MSL8C\n15 MLO2L16EO3L4C.L16MLAMNG\n16 F#AO4CL8EL16DCO3A\n17 O4L4D,O1L16MLDMND#\n18 MLO2L16EMSL8O3CMLO2L16EO3MSL8C\n19 MNO2L16EO3L4C.L16O4CDD#\n20 ECDL8EL16O3BO4MSL8D\n21 MNCL16O3MLEGO4MSL8CMNL16CD\n22 ECDL8EL16CDC\n23 ECDL8EL16CDC\n24 ECDL8EL16O3BO4L8MSDMN\n25 L5MLC.MNL16O3EFF#\n26\n27 O3L8MSGMNL16AL8GL16EFF#\n28 MSL8GMNL16AL8GL16MSECO2G\n29 MLL16ABO3CDEDCD\n30 MLO2GMLO3EFGAGEMNF\n31 L8MSGMNL16AL8GL16EFF#\n32 L8MSGMNL16AL8GL16GAA#\n33 BL8BL16L8BL16AF#D\n34 L5MLG.MNL16EFF#\n35 MSL8GMNL16AL8GL16EFF#\n36 L8MSGMNL16AL8GL16MLECO3MNG\n37 MLABO4CDEDCD\n38 MSL8MLCL16EGMSO5CO4MNGF#G\n39 MSO5L8CO4MNL16AO5L8CL16O4AO5CO4A\n40 GO5CEL8GL16ECO4G\n41 MSL8AO5CMNL16EL8D\n42 L4C..L16O4EFF#\n43 MSL8GMNL16AL8GL16EFF#\n44 L8GL16AL8GL16MSECO3G\n45 MNABO4CDEDCD\n46 O3GO4EFGAGEF\n47 MSL8GMNL16AL8GL16EFF#\n48 L8GL16AL8GL16GAA#\n49 BL8BBL16AF#D\n50 MLL64GAGAGAGAGAGAGAGAGL16MNEFF#\n51 L8MSGL16AL8GL16EFF#\n52 L8GL16AL8GL16MSECO3G\n53 MNABO4CDEDCD\n54 MSL8CL16MLEGO5MNCO4GF#G\n55 O5MSL8CO4MNL16AMLO5L8CL16O4AO5\n56 CO4AGO5CEL8GL16ECO4G\n57 L8MSAO5CMNL16EL8DL16MLC\n58 L4CL8C\n59\n60 : Greensleeves\n61\n62 O3A O4L2CL4D E.L8FL4E L2DL4O3B G.L8AL4B O4L2CO3L4A\n63 A.L8G#L4A L2BL4G# O3L2EL4A\n64 O4L2CL4D E.L8FL4E L2DL4O3B G.L8AL4B O4L4C.O3L8BL4A\n65 L4G#.L8F#L4G# L2A. L2A.\n66 O4L2G. L4G.L8F#L4E L2DO3L4B G.L8AL4B L2O4CO3L4A\n67 A.L8G#L4A L2BL4G# L2E.\n68 O4L2G. L4G.L8F#L4E L2DO3L4B G.L8AL4B\n69 O4L4C.O3L8BL4A G#.L8F#L4G# L2A. A.\n70",
+            "reason": "Each row starts with its own printed line number, from 1 through 70 in steps of 1."
+          }
+        ]
       }
     },
     "0013": {
@@ -1063,7 +1084,14 @@
           "first": 1000,
           "step": 10,
           "rows": 62
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1000   ;--------------------------\n1010   ;  REPEAT - UNTIL for MSX\n1020   ;     By Cha.Jae. CHoon\n1030   ;--------------------------\n1040         ORG 0B800H\n1050         ;\n1060  H_CMD  EQU 0FE0DH\n1070  H_RUNC EQU 0FECBH\n1080  STKPNT EQU $-2\n1090         ;\n1100  INIT:  LD HL,MAIN\n1110         LD (H_CMD+1),HL   ;Set H.CMD Hook\n1120         LD HL,INIT2\n1130         LD (H_RUNC+1),HL  ;Set H.RUNC Hook\n1140         LD A,0C3H         ; (for clear stack when RUN\n1150         LD (H_CMD),A\n1160         LD (H_RUNC),A\n1170  INIT2: LD HL,STACK+2     ;Clear stack\n1180         LD (STKPNT),HL      (Stack pointer = addr of stack)\n1190         RET\n1200         ;\n1210  MAIN:  POP AF            ;Pop Return addr for (for Skip error)\n1220         DEC HL\n1230         RST 10H           ;Get a token from text\n1240         CP 82H            ;\"FOR\" ?\n1250         JP NZ,UNTIL       ;Then Jump to UNTIL\n1260         ;\n1270  REPEAT:RST 10H           ;Set text pointer at next token\n1280         EX DE,HL          ;DE=Text pointer\n1290         LD HL,(STKPNT)\n1300         LD (HL),E         ;HL=Stack pointer\n1310         INC HL            ;(HL) = DE\n1320         LD (HL),D         ;Stack pointer = HL+2\n1330         INC HL            ; (Push text pointer for UNTIL)\n1340         LD(STKPNT),HL\n1350         EX DE,HL          ;HL=Text poiner\n1360         RST\n1370         ;\n1380  UNTIL: EXX               ;Select back side registers\n1390         LD HL,(STKPNT)\n1400         DEC HL            ;HL = Stack pointer\n1410         LD D,HL           ;DE = (HL-2)\n1420         DEC HL            ;BC = HL-2\n1430         LD E,HL           ; (Pop DE,BC = New stack pointer)\n1440         LD A,D\n1450         OR E              ;If DE = 0 ? (Check end of stack)\n1460         LD BC,HL\n1470         EXX               ;Select back side registers\n1480         JP Z,475AH        ;If DE=0 then \"Illeral function call\"\n1490         CALL 4C64H\n1500         PUSH HL           ;Save Text pointer\n1510         CALL 2EA1H        ;A = If True or false\n1520         EXX               ;Select back side registers\n1530         POP HL            ;Load text pointer\n1540         OR A              ;A=0 ? (if false ?)\n1550         EX HL,DE          ;if A=0 then Go to REPEAT\n1560         RET Z                          (Text pointer = DE)\n1570         EX HL,DE          ;A is true.(Do next command)\n1580         LD (STKPNT),BC    ;Stack pointer = New stack pointer\n1590         RET\n1600         ;\n1610  STACK: DW 0              ;End of Stack mark(0000H)",
+            "reason": "Each row starts with its own printed line number, from 1000 through 1610 in steps of 10."
+          }
+        ]
       }
     },
     "0019": {
@@ -1168,7 +1196,14 @@
           "prefix": "(?P<ordinal>\\d+) : ",
           "first": 1,
           "rows": 8
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1 : echo off\n2 : cls\n3 : echo ***Will erase the following files:***\n4 : dir %1*.bak\n5 : echo ^@\n6 : echo ^GPress CTRL-BREAK to cancel, or\n7 : pause\n8 : erase %1*.bak",
+            "reason": "Each row starts with its own printed line number, from 1 through 8 in steps of 1."
+          }
+        ]
       },
       "dirsub": {
         "items": [
@@ -1179,7 +1214,14 @@
           "prefix": "(?P<ordinal>\\d+) : ",
           "first": 1,
           "rows": 4
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1 : echo off\n2 : echo ***Subdirectories in %1 ***\n3 : echo ^@\n4 : dir %1| find “<”",
+            "reason": "Each row starts with its own printed line number, from 1 through 4 in steps of 1."
+          }
+        ]
       },
       "newdir": {
         "items": [
@@ -1196,7 +1238,14 @@
           "prefix": "(?P<ordinal>\\d+) : ",
           "first": 1,
           "rows": 11
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1 : echo off\n2 : copy %1 %2\n3 : cls\n4 : echo Files in target directory:\n5 : echo ^@\n6 : dir %2\n7 : echo ^@\n8 : echo If files to be moved are not in directory,\n9 : echo press Ctrl-Break to cancel. Otherwise\n10 : pause\n11 : erase %1",
+            "reason": "Each row starts with its own printed line number, from 1 through 11 in steps of 1."
+          }
+        ]
       },
       "syntax": {
         "items": [
@@ -1219,7 +1268,14 @@
           "prefix": "(?P<ordinal>\\d+) : ",
           "first": 1,
           "rows": 8
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1 : echo off\n2 : : start\n3 : if .%1==. goto done\n4 : echo ***Archiving %1***\n5 : if not exist a:%1 copy a:\n6 : shift\n7 : goto start\n8 : : done",
+            "reason": "Each row starts with its own printed line number, from 1 through 8 in steps of 1."
+          }
+        ]
       },
       "archout": {
         "items": [
@@ -1323,7 +1379,14 @@
           "prefix": "(?P<ordinal>\\d+) : ",
           "first": 1,
           "rows": 13
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1 : echo off\n2 : : start\n3 : if .%1==. goto done\n4 : cls\n5 : echo〈Spacebar〉〈Tab〉〈Tab〉*** FILENAME : %1***\n6 : echo ^@\n7 : type %1\n8 : echo ^@\n9 : echo ^@\n10 : pause\n11 : shift\n12 : goto start\n13 : done",
+            "reason": "Each row starts with its own printed line number, from 1 through 13 in steps of 1."
+          }
+        ]
       },
       "scanbat": {
         "items": [
@@ -1334,7 +1397,14 @@
           "prefix": "(?P<ordinal>\\d+) : ",
           "first": 1,
           "rows": 5
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1 : echo off\n2 : cls\n3 : echo〈Spacebar〉〈Tab〉*** LINES IN %1 THAT CONTAIN %2***\n4 : echo ^@\n5 : for %%p in (%1) do find “%2” %%p",
+            "reason": "Each row starts with its own printed line number, from 1 through 5 in steps of 1."
+          }
+        ]
       },
       "counthead": {
         "items": [
@@ -1345,7 +1415,14 @@
           "prefix": "(?P<ordinal>\\d+) : ",
           "first": 1,
           "rows": 5
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1 : echo off\n2 : cls\n3 : echo〈Spacebar〉〈Tab〉〈Tab〉 **NUMBER OF LINES IN %1 THAT CONTAIN %2***\n4 : echo ^@\n5 : for %%p in (%1) do find /C “%2” %%p",
+            "reason": "Each row starts with its own printed line number, from 1 through 5 in steps of 1."
+          }
+        ]
       },
       "scanall": {
         "items": [
@@ -1356,7 +1433,14 @@
           "prefix": "(?P<ordinal>\\d+) : ",
           "first": 1,
           "rows": 12
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1 : echo off\n2 : : start\n3 : if .%1==. goto done\n4 : cls\n5 : echo ***LINES IN *.DOC THAT CONTAIN %1***\n6 : echo ^@\n7 : for %%p in (*.doc) do find /C “%1” %%p\n8 : echo ^@\n9 : pause\n10 : shift\n11 : goto start\n12 : : done",
+            "reason": "Each row starts with its own printed line number, from 1 through 12 in steps of 1."
+          }
+        ]
       }
     },
     "0020": {
@@ -1660,7 +1744,14 @@
           "first": 2540,
           "step": 10,
           "rows": 9
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "2540    EPRINT:\n2550             LD      A,(HL)\n2560             PUSH    AF\n2570             CALL    LPTOUT\n2580             POP     AF\n2590             CALL    LPTOUT\n2600             INC     HL\n2610             DJNZ    PRINT\n2620             RET",
+            "reason": "Each row starts with its own printed line number, from 2540 through 2620 in steps of 10."
+          }
+        ]
       }
     },
     "0036": {
