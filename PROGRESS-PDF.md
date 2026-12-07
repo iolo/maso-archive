@@ -5620,3 +5620,18 @@ DB directives and an ENDIF, followed by the addressed terminator and
 a page comment. This structure establishes the boundaries even where
 a transcribed address interrupts progression, as at 1C5A in the RND
 entry. The repeated DB on the addressed LOG row remains as transcribed.
+
+March 1984 article 0001, command table and three dumps. The PDF and
+scan restorations both retain 103 rows in the command table, with
+identical text. Keep all 102 breaks in each. In particular, GO and TO
+have separate labels and DB directives before DW GOTO. DEF and FN
+likewise occupy distinct DB rows. The conditional assembly at the
+end has explicit IF and ENDIF lines around whole directives.
+
+Both witnesses also establish Keep for every break in the printer
+dump (16), interpreter dump (511), and support dump (256). Each data
+row has 16 cells. The addresses progress by 10H from 8C00H to 8CF0H,
+0000H to 1FF0H, and C000H to CFF0H respectively. The printer and
+support dumps each begin with a separate monitor command. These
+checks use the ordered address fields independently in each witness.
+Differences in the transcribed payloads remain outside this pass.
