@@ -5538,3 +5538,10 @@ intact example of its width. The catalog pins fifteen Uncertain passages
 across MAIN, DICT, CHECK, STEST and DMAKE, including the blank before
 the cancellation option and the horizontal bands with unresolved glyph
 counts. Regeneration reproduced the existing March reader text.
+
+March 1985 articles 0043, 0046 and 0047. In article 0046 the centering
+routine on page 221 ends line 670 with PRINT A$: RETURN. The scan
+shows the colon and the indented RETURN. Join those physical rows.
+Twenty further passages across the three programs retain Uncertain
+breaks inside display strings and graphic DATA fields. The rebuild
+changed only line 670 in the low-score program.

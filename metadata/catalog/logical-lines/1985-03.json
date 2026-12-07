@@ -5503,6 +5503,53 @@
             "match": "60120 DATA 14,0B,ED,78,FE,FB,28,\n01",
             "replacement": "60120 DATA 14,0B,ED,78,FE,FB,28,01"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "4010 GOSUB\"CLS2\":LOCATE7,7:PRINT\"* bonus game *\":SOUND7,60:SOUND8,10:SOUND9,10:SOUND1,2:SOUND3,2:FORI=1TO255:SOUND0,I:SOUND2,ABS(255-I):FORJ=1TO10:NEXT:NEXT:SOUND7,63:LOCATE7,7:PRINT\"\n     \"",
+            "reason": "The wrap lies within a display field whose exact spacing is unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "4510 LOCATE4,7:PRINT\"your bonus game is end\":SOUND7,60:SOUND8,10:SOUND9,10:SOUND1,2:SOUND3,2:FOR I=1TO255:SOUND0,I:SOUND2,ABS(255-I):FORJ=1TO10:NEXT:NEXT:SOUND7,63:LOCATE4,7:PRINT\"\n        \";GOTO 6070",
+            "reason": "The wrap lies within a display field whose exact spacing is unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "6090 FORI=1TO30:LOCATEI,8:PRINTMID$(\"⟦날개형⟧ ** next stage ** ⟦사선조각형⟧\n⟦날개조각형⟧\",I,1):SOUND1,I:SOUND8,16:SOUND12,10:SOUND13,0:SOUND7,62:FORJ=1 TO200:NEXT:NEXT",
+            "reason": "Graphic fields cross the printed break. The transcription preserves the markers, but their original widths and encoded characters are unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "9010 FORIX=0TO14STEP2:JX=JX-2:LOCATEJX,0:PRINT\"⟦가방형⟧\":LOCATEIX,0:PRINT\"⟦가방형⟧\":FORIY=2TO15:LOCATEIX,IY:PRINT\" ⟦검은방울형⟧ \":LOCATEIX,IY-1:PRINT\"\n \":BEEPIX*3:BEEPIY*6",
+            "reason": "Graphic fields cross the printed break. The transcription preserves the markers, but their original widths and encoded characters are unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "10010 LOCATE 4,0:PRINT\"⟦반복뾰족띠⟧\n⟦반복뾰족띠⟧\":LOCATE4,2:PRINT\"⟦반복뾰족띠⟧\"",
+            "reason": "Graphic fields cross the printed break. The transcription preserves the markers, but their original widths and encoded characters are unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "10015 FORI=0 TO 4:FORJ=0TO1:BEEP:LOCATEI+(J*27),0:PRINTMID$(\"⟦장식띠첫조각⟧\n⟦장식띠끝조각⟧\",I+1,1):LOCATEI+(J*27),1:PRINTMID$(\"⟦그래픽⟧FA⟦테두리⟧\",I+1,1):LOCATEI+(J*27),2:PRINTMID$(\"⟦테두리⟧CLUB⟦테두리⟧\",I+1,1):GOSUB 20010:NEXT:NEXT:SOUND7,63:PLAY \"V10\"",
+            "reason": "Graphic fields cross the printed break. The transcription preserves the markers, but their original widths and encoded characters are unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "10100 LOCATE2,1:PRINT\"⟦모래시계연속띠⟧\n⟦모래시계연속띠⟧\":LOCATE0,15:PRINT\"⟦가로대형⟧\";",
+            "reason": "Graphic fields cross the printed break. The transcription preserves the markers, but their original widths and encoded characters are unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "60005 A$=\"⟦상단실선띠⟧\n⟦가로실선띠⟧⟦체커조각⟧LOADING⟦체커조각⟧ASCII⟦체커조각⟧\n⟦체커조각⟧⟦체커조각⟧DEFINITION DATA NOW!!⟦체커조각⟧\n⟦체커조각⟧JUST⟦체커조각⟧MOMENT⟦체커조각⟧\n⟦체커조각⟧⟦하단실선띠⟧\n⟦하단실선띠⟧\"",
+            "reason": "Graphic fields cross the printed break. The transcription preserves the markers, but their original widths and encoded characters are unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "60040 FORI=0 TO 2:LOCATE 0,6:COLOR I:PRINT\"PUSH PLAY BUTTON !!\":PLAY\"O5CC-C-CCC-C-CCC-C-C\":COLOR 0:LOCATE 0,6:PRINT\"\n       \":FORJ=1 TO 300:NEXT:NEXT",
+            "reason": "The wrap lies within a display field whose exact spacing is unresolved."
+          }
         ]
       },
       "list2": {
@@ -6385,6 +6432,24 @@
             "match": "660 DATA 20,60,100,140,185,225,20,60,100,135,145,180,190,220,230,10,10,10,10,10,10,60,60,60,60,60,60,60,60,6\n0",
             "replacement": "660 DATA 20,60,100,140,185,225,20,60,100,135,145,180,190,220,230,10,10,10,10,10,10,60,60,60,60,60,60,60,60,60"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "45 TEXT : HOME : PRINT \"⟦더하기기호띠1⟧\n⟦더하기기호띠2⟧\n++\n\n++\n⟦더하기기호띠3⟧\n⟦더하기기호띠4⟧\"\n",
+            "reason": "Graphic fields cross the printed break. The transcription preserves the markers, but their original widths and encoded characters are unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "535 HOME : PRINT PL$(J)\"’S SCORE AFTER\n\";I;\" ROUND : \";TS:TS = 0",
+            "reason": "The wrap lies within a display field whose exact spacing is unresolved."
+          },
+          {
+            "decision": "Join",
+            "match": "670 HTAB 20 - LEN (A$) / 2: PRINT A$;\nRETURN",
+            "replacement": "670 HTAB 20 - LEN (A$) / 2: PRINT A$: RETURN",
+            "reason": "Page 221 shows a colon after A$ and an indented RETURN in the centering routine on line 670."
+          }
         ]
       }
     },
@@ -6657,6 +6722,53 @@
           {
             "match": "2990 DATA A2,A,A,A,G,F,F,E,D,D,F,A,+D,+D,+D,+C,#A,#A,A,G,G,A,#A,A,#A,A,+#C,#A,A,A,G,F,F,#E,D,E,E\n,E,E,E,E,E,G,F,#E,D,D,D,D,D5",
             "replacement": "2990 DATA A2,A,A,A,G,F,F,E,D,D,F,A,+D,+D,+D,+C,#A,#A,A,G,G,A,#A,A,#A,A,+#C,#A,A,A,G,F,F,#E,D,E,E,E,E,E,E,E,G,F,#E,D,D,D,D,D5"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "1320 IF SCRN$ ( 4, 10, 8 ) = \"⟦그림검사7앞⟧\n⟦그림검사7뒤⟧\" AND SCRN$ ( 4, 11, 8 ) = \"⟦그림검사8⟧\" THEN 1940",
+            "reason": "Graphic fields cross the printed break. The transcription preserves the markers, but their original widths and encoded characters are unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "1670 CA$ = \"⟦CA띠1⟧fgh⟦CA문자2⟧c⟦CA문자3⟧ij⟦CA문자4⟧kel\n⟦CA문자5⟧KEY.S⟦CA문자6⟧h⟦CA문자7⟧mnopq.⟦CA띠8⟧\"",
+            "reason": "Graphic fields cross the printed break. The transcription preserves the markers, but their original widths and encoded characters are unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "2070 SS$ = \"fgh rsdt uqv pzwxy\nabc. cp `p(#b)[Y/N]\"",
+            "reason": "The wrap lies within a display field whose exact spacing is unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "2930 DATA ⟦그림DATA2930앞⟧\n⟦그림DATA2930뒤⟧",
+            "reason": "Graphic fields cross the printed break. The transcription preserves the markers, but their original widths and encoded characters are unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "2940 DATA ⟦그림DATA2940행1⟧\n⟦그림DATA2940행2왼쪽⟧,⟦그림DATA2940행2오른쪽⟧\n⟦그림DATA2940행3왼쪽⟧,⟦그림DATA2940행3오른쪽⟧\n⟦그림DATA2940행4왼쪽⟧,⟦그림DATA2940행4오른쪽⟧\n⟦그림DATA2940행5⟧",
+            "reason": "Graphic fields cross the printed break. The transcription preserves the markers, but their original widths and encoded characters are unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "2950 DATA ⟦그림DATA2950행1⟧\n⟦그림DATA2950행2왼쪽⟧,⟦그림DATA2950행2오른쪽⟧\n⟦그림DATA2950행3왼쪽⟧,⟦그림DATA2950행3오른쪽⟧\n⟦그림DATA2950행4⟧",
+            "reason": "Graphic fields cross the printed break. The transcription preserves the markers, but their original widths and encoded characters are unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "2960 DATA ⟦그림DATA2960왼쪽⟧ J.KEY ⟦그림DATA2960중간1⟧ ghi L.KEY ⟦그림DATA2960오른쪽⟧\njiel ⟦그림DATA2960행2왼쪽⟧,⟦그림DATA2960행2오른쪽⟧\n⟦그림DATA2960행3⟧",
+            "reason": "Graphic fields cross the printed break. The transcription preserves the markers, but their original widths and encoded characters are unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "2970 DATA ⟦그림DATA2970왼쪽⟧ I.KEY ⟦그림DATA2970중간1⟧ kl K.KEY ⟦그림DATA2970오른쪽⟧\nmel ⟦그림DATA2970행2왼쪽⟧,⟦그림DATA2970행2오른쪽⟧\n⟦그림DATA2970행3⟧",
+            "reason": "Graphic fields cross the printed break. The transcription preserves the markers, but their original widths and encoded characters are unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "2980 DATA ⟦그림DATA2980왼쪽⟧ RESISTANCE SOFT\n⟦그림DATA2980행2왼쪽⟧,⟦그림DATA2980행2오른쪽⟧\n⟦그림DATA2980행3⟧",
+            "reason": "Graphic fields cross the printed break. The transcription preserves the markers, but their original widths and encoded characters are unresolved."
           }
         ]
       },
