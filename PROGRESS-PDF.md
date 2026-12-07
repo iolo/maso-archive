@@ -5066,3 +5066,10 @@ B0 0D. The print also reads 00 00 before 38 0D at the end of row 1A20;
 that zero pair is retained. The page turn and both column boundaries
 are Keep. The twelve-panel export now covers 0800 through 1B1F in 612
 addressed rows. Pages 229–231 remain open.
+
+The page 229 panels continue at 1B20, 1CC8 and 1E70. Each new
+panel starts eight bytes after the previous panel's last row. All 159
+rows retain their printed boundaries, including repeated rows of 00,
+80, 28, A8, 50 and D0 in the center column. These repetitions occupy
+distinct addresses. The export now covers 0800–2017 in 771 rows.
+Pages 230–231 remain open.
