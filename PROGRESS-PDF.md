@@ -10917,3 +10917,11 @@ corresponding complete export row. The inventory identifies each pair
 by block, region and panel row. For example, statement 10 of article
 0020 splits GOTO between GO and TO30. The export preserves GOTO30.
 All 478 indexed BASIC comparisons passed.
+
+October 1985 BASIC statements with successive wraps. Verified 254
+additional joins, bringing the panel-row comparison to 409 joins in
+302 statements across 15 exports. Two statements each occupy six
+archived rows. Each intermediate join follows the catalog order and
+the complete result matches its export line. In listings with retained
+continuations, those rows are accounted for when locating subsequent
+statements. All 478 indexed BASIC comparisons passed.

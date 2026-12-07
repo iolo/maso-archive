@@ -1255,22 +1255,35 @@ def native_basic_inventory(folder, volume, article, archive, recipes, correction
         matches = {}
         for index, join in enumerate(spec.get('joins', [])):
             matches.setdefault(join['match'], []).append((index, join['replacement']))
-        if kind == 'matching-labels' and matches:
+        if kind != 'label-difference' and matches:
             groups = []
             for i, row in enumerate(rows):
                 if i in joined:
                     groups[-1].extend(row['fragments'])
                 else:
                     groups.append(list(row['fragments']))
-            for number, (parts, line) in enumerate(zip(groups, lines), 1):
-                if len(parts) != 2:
+            continuations = {item['export_row'] for item in retained}
+            openings = ((n, line) for n, line in enumerate(lines, 1) if n not in continuations)
+            for parts, (number, line) in zip(groups, openings, strict=True):
+                if number + 1 in continuations:
                     continue
-                physical = '\n'.join(part['transcription_excerpt'] for part in parts)
-                candidates = matches.get(physical, [])
-                if len(candidates) == 1 and candidates[0][1] == line:
-                    indexed_joins.append(dict(export_row=number, join_index=candidates[0][0],
-                                              source_rows=[dict(region=p['region_id'], row=p['panel_row'],
-                                                                block=p['block_id']) for p in parts]))
+                if len(parts) < 2:
+                    continue
+                merged = parts[0]['transcription_excerpt']
+                traced = []
+                for left, right in zip(parts, parts[1:]):
+                    candidates = matches.get(merged + '\n' + right['transcription_excerpt'], [])
+                    if len(candidates) != 1:
+                        break
+                    index, merged = candidates[0]
+                    if traced and index <= traced[-1]['join_index']:
+                        break
+                    traced.append(dict(export_row=number, join_index=index,
+                                       source_rows=[dict(region=p['region_id'], row=p['panel_row'],
+                                                         block=p['block_id']) for p in (left, right)]))
+                else:
+                    if merged == line:
+                        indexed_joins.extend(traced)
         yield dict(volume=volume, article=article, medium='pdf', group=name,
                    indexed_groups=list(dict.fromkeys(row['group_id'] for row in rows)),
                    index='basic_logical_line_index', indexed_joins=indexed_joins, archive=str(archive.relative_to(ROOT)),
