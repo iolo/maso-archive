@@ -1489,7 +1489,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 39
+          "rows": 39,
+          "boundary_review": "Keep all 38 boundaries between numbered rows. The procedure has the same row boundaries at rows 308–346 in Listing 5. The 2 recorded joins restore unnumbered comment fragments."
         },
         "boundaries": [
           {
@@ -1529,7 +1530,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 43
+          "rows": 43,
+          "boundary_review": "Keep all 42 boundaries between numbered rows. The procedure has the same row boundaries at rows 262–304 in Listing 5. The 5 recorded joins restore unnumbered comment fragments."
         },
         "boundaries": [
           {
@@ -1569,7 +1571,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 37
+          "rows": 37,
+          "boundary_review": "Keep all 36 boundaries between numbered rows. The procedure has the same row boundaries at rows 350–386 in Listing 5. The 5 recorded joins restore unnumbered comment fragments."
         },
         "boundaries": [
           {
@@ -1626,7 +1629,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 81
+          "rows": 81,
+          "boundary_review": "Keep all 80 boundaries between numbered rows. The procedure has the same row boundaries at rows 390–470 in Listing 5. The 9 recorded joins restore unnumbered comment fragments."
         },
         "boundaries": [
           {
@@ -1682,7 +1686,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 516
+          "rows": 516,
+          "boundary_review": "Keep all 515 boundaries between numbered rows. The four separately printed procedures confirm their boundaries within the complete program."
         },
         "boundaries": [
           {

@@ -8803,3 +8803,10 @@ boundaries. Seventeen rows end in explicit continuation semicolons.
 Listing 6 crosses from row 41 to the blank row numbered 43 at the
 panel boundary. Preserved that blank row and the gap in the numbering.
 All 185 March reader entries matched the preceding verified build.
+
+March 1993 article 0018, DOSINFO Listings 1–5. Replayed all 716
+numbered rows and the 21 existing joins in unnumbered Korean comment
+fragments. Recorded 711 Keep boundaries. The four standalone procedures
+span rows 308–346, 262–304, 350–386 and 390–470 respectively in the
+full listing. Each replay matched its download and all 185 March reader
+entries matched after regeneration.
