@@ -5531,3 +5531,10 @@ Uncertain breaks in the blank string on line 589 and the dash band on
 line 2025. Together with the seven keyboard-diagram breaks in article
 0005, these account for the remaining differences. All 23 October native
 comparisons and all 478 indexed BASIC comparisons now have dispositions.
+
+March 1985 article 0042, Word Power. All four BS$ initializers wrap
+inside the quoted field, so comparison across the programs supplies no
+intact example of its width. The catalog pins fifteen Uncertain passages
+across MAIN, DICT, CHECK, STEST and DMAKE, including the blank before
+the cancellation option and the horizontal bands with unresolved glyph
+counts. Regeneration reproduced the existing March reader text.

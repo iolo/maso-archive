@@ -3461,6 +3461,18 @@
             "match": "4000 PRINT \"*** ERR4\";:HTAB 1:VTAB 1:FOR J=1 T\nO 1000:NEXT J:RUN",
             "replacement": "4000 PRINT \"*** ERR4\";:HTAB 1:VTAB 1:FOR J=1 TO 1000:NEXT J:RUN"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "3045 PRINT \"⟦가로 대시띠⟧\";A$;\"⟦가로 대시띠⟧\n⟦가로 대시띠⟧\";A$;\" E   MBASIC\"",
+            "reason": "The archived horizontal band has an unresolved glyph count. Preserve its display rows."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "9100 PRINT \"⟦가로 대시띠⟧\n⟦가로 대시띠⟧\";\nRETURN",
+            "reason": "The archived horizontal band has an unresolved glyph count. Preserve its display rows. The separate RETURN row has no verified statement separator."
+          }
         ]
       },
       "dict": {
@@ -3641,6 +3653,18 @@
           {
             "match": "1620 VTAB 17:FOR I=1 TO 5:HTAB 37:PRINT \":\":NE\nXT I:RETURN",
             "replacement": "1620 VTAB 17:FOR I=1 TO 5:HTAB 37:PRINT \":\":NEXT I:RETURN"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "110 BW$=\"                         \":BS$=\"\n      \"",
+            "reason": "All four initializers wrap the quoted BS$ field. The repeated layout does not establish its encoded width."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "1550 PRINT TAB(6);\"⟦가로 대시띠⟧\n⟦가로 대시띠⟧\"",
+            "reason": "The archived horizontal band has an unresolved glyph count. Preserve its display rows."
           }
         ]
       },
@@ -3915,6 +3939,23 @@
           {
             "match": "2250 GET 3,1:IF D2=CVI(SO$) THEN LSET SO$=MKI$\n(D2+1):PUT 3,1",
             "replacement": "2250 GET 3,1:IF D2=CVI(SO$) THEN LSET SO$=MKI$(D2+1):PUT 3,1"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "110 BW$=\"                         \":BS$=\"\n      \"",
+            "reason": "All four initializers wrap the quoted BS$ field. The repeated layout does not establish its encoded width."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "870 VTAB 3:PRINT \"  CANCEL DATA ?\n\n      [Y] CANCEL input words & explanations",
+            "reason": "The cancellation prompt spans a blank row before the Y option. The quoted field spacing is unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "1610 PRINT TAB(6);\"⟦가로 대시띠⟧\n⟦가로 대시띠⟧\"",
+            "reason": "The archived horizontal band has an unresolved glyph count. Preserve its display rows."
           }
         ]
       },
@@ -4199,6 +4240,43 @@
             "match": "3200 PRINT:FOR J=1 TO 4:HTAB 8:PRINT \"(\";J;\")\"\n:NEXT J",
             "replacement": "3200 PRINT:FOR J=1 TO 4:HTAB 8:PRINT \"(\";J;\")\":NEXT J"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "80 BW$=\"                         \":BS$=\"\n      \"",
+            "reason": "All four initializers wrap the quoted BS$ field. The repeated layout does not establish its encoded width."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "2620 PRINT:PRINT\"⟦가로 대시띠⟧\n⟦가로 대시띠⟧\n⟦가로 대시띠⟧\"",
+            "reason": "The archived horizontal band has an unresolved glyph count. Preserve its display rows."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "2640 PRINT\"⟦가로 대시띠⟧\n⟦가로 대시띠⟧\"",
+            "reason": "The archived horizontal band has an unresolved glyph count. Preserve its display rows."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "2660 PRINT \"⟦가로 대시띠⟧\n⟦가로 대시띠⟧:\"",
+            "reason": "The archived horizontal band has an unresolved glyph count. Preserve its display rows."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "2690 PRINT\"⟦가로 대시띠⟧\n⟦가로 대시띠⟧\"",
+            "reason": "The archived horizontal band has an unresolved glyph count. Preserve its display rows."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "2790 A$=\"      ⟦가로 별표띠⟧\n⟦가로 별표띠⟧      \"",
+            "reason": "The archived horizontal band has an unresolved glyph count. Preserve its display rows."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "2900 PRINT \"     ⟦가로 대시띠⟧\n ⟦가로 대시띠⟧\"",
+            "reason": "The archived horizontal band has an unresolved glyph count. Preserve its display rows."
+          }
         ]
       },
       "check": {
@@ -4412,6 +4490,13 @@
           {
             "match": "1940 GET 1,S:LSET L2$=L2$:LSET M2$=M2$:LSET WD\n$=W1$:LSET SY$=SY$:LSET AY$=AY$",
             "replacement": "1940 GET 1,S:LSET L2$=L2$:LSET M2$=M2$:LSET WD$=W1$:LSET SY$=SY$:LSET AY$=AY$"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "20 BW$=\"                         \":BS$=\"\n      \"",
+            "reason": "All four initializers wrap the quoted BS$ field. The repeated layout does not establish its encoded width."
           }
         ]
       },
