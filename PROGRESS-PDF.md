@@ -5089,3 +5089,28 @@ initial AB transcription. The second byte of row 2988 is faint at the
 left edge of the character and is transcribed as 08. The printed
 column images remain the evidence for both readings. The listing has
 not been compared with an independent binary or run on hardware.
+
+### September 1984, 로미티이, article 0033, pages 233–235
+
+The six-panel BASIC listing has 144 numbered statements, from 60 to
+1490. The catalog preserves 409 physical source rows and 265 joins.
+All five panel transitions are Keep. Each of the nine sprite definitions
+in lines 100–180 yields twelve hexadecimal values, matching the loop in
+line 90. In line 150 the final 2 on one row and the initial 8 on the
+next form the single value 28.
+
+Lines 900–1490 store 60 maze strings. The program tests for a space
+at a specific position in line 260, then replaces one cell in line
+270. To recover those positions, each continuation was read on the
+printed 32-character grid. Interior spaces survive the join even when
+they end one physical row or begin the next. The transcript ends each
+maze string at its last visible wall. Invisible padding after that wall
+cannot be recovered from the page. The first cluster of line 1080 is
+faint at the overlap in the page 234 right panel.
+
+The plain text uses ▯ for a maze wall. The six pictured items in line
+190 are represented consistently as ◉, ◇, ▣, ◈, ▥ and ♦. The player,
+collision and fill pictures also use visual Unicode substitutes.
+These are transcription conventions. Their native character byte
+values and emulator execution remain unverified. The six pinned crops
+preserve the printed shapes.

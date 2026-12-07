@@ -5834,6 +5834,1530 @@
           }
         ]
       }
+    },
+    "0033": {
+      "romitio": {
+        "format": "bas",
+        "figure_panels": [
+          {
+            "region": "p233r01",
+            "sha256": "a434651c11afd6d8d13fd5c045e262db311de2a734cc4fc264d9f10ad3fa84f0",
+            "transcript": [
+              "60 SCREEN1,1,0:CLS:CLEAR:DEFINTL",
+              "    ,W,Z:PLAY1200:FORI=0TO13:SOUNDI,",
+              "    0:NEXT",
+              "70 DIMA$(2),MA$(100),PR$(6):A$(0",
+              "    )=CHR$(&HFF)+STRING$(10,&H81)+CH",
+              "    R$(&HFF):A$(1)=CHR$(0)+CHR$(&H7E",
+              "    )+STRING$(8,&H42)+CHR$(&H7E)+CHR",
+              "    $(0):A$(2)=STRING$(2,0)+CHR$(&H3",
+              "    C)+STRING$(6,&H24)+CHR$(&H3C)+ST",
+              "    RING$(2,0)",
+              "80 PRINTCHR$(22):BEEP:PLAY1200:P",
+              "    LAY\"V15\"",
+              "90 FORG=129TO137:A$=\"\":FORF=1TO1",
+              "    2:READB$:A$=A$+CHR$(VAL(\"&H\"+B$)",
+              "    ):NEXT:DEFCHR$(G)=A$:NEXT",
+              "100 DATA18,7E,99,7E,18,18,7E,FF,",
+              "    BD,BD,24,66",
+              "110 DATA18,3C,3C,7E,7E,FF,FF,7E,",
+              "    7E,3C,3C,18",
+              "120 DATA81,42,24,18,24,5A,5A,24,",
+              "    18,24,42,81",
+              "130 DATA3C,3C,3C,3C,3C,3C,3C,3C,",
+              "    3C,3C,3C,3C",
+              "140 DATA0,0,88,44,BA,BA,BA,BA,44",
+              "    ,88,0,0",
+              "150 DATA0,10,28,44,AA,D6,AA,44,2",
+              "    8,10,0,0",
+              "160 DATA0,3E,63,5D,55,5D,5D,55,5",
+              "    D,63,3E,0",
+              "170 DATA0,8,14,2A,3E,2A,2A,3E,2A",
+              "    ,14,8,0",
+              "180 DATA3C,42,BD,B5,AD,B5,AD,B5,",
+              "    AD,BD,42,3C",
+              "190 DATA ◉,◇,▣,◈,▥,♦",
+              "200 FORG=1TO6:READPR$(G):NEXT",
+              "210 GOSUB\"START\"",
+              "220 CLS:ME=300:EM=300:SP=6:RO=1:",
+              "    W=0",
+              "230 IFRO>5THENRESTORE1170ELSERES",
+              "    TORE900",
+              "240 FORG=1TO33READMA$(G):NEXT",
+              "250 FORG=1TO6:ZX=RND(1)*20+8",
+              "260 ZY=RND(1)*LEN(MA$(ZX))+1:IF",
+              "    MID$(MA$(ZX),ZY,1)<>\" \"THEN 260",
+              "270 MA$(ZX)=LEFT$(MA$(ZX),ZY-1)+",
+              "    PR$(G)+RIGHT$(MA$(ZX),LEN(MA$(ZX",
+              "    ))-ZY):NEXT",
+              "280 X=9:Y=2:PR$=\"◉ ◇ ▣ ◈ ▥\"",
+              "290 LOCATE21,1:PRINT\"B   O   X\":",
+              "    LOCATE21,2:PRINT\"=========\":LOCA",
+              "    TE20,7:PRINT\"TIME=\":LOCATE20,11:",
+              "    PRINT\"REST=\";SP-1:LOCATE20,13:PR",
+              "    INT\"ROUND=\":COLOR1:PRINTRO:COLO",
+              "    R0",
+              "300 COLOR1:LOCATE20,3:PRINT\"####",
+              "    #######\":LOCATE20,4:PRINT\"#▯#▯#▯",
+              "    #▯#▯#\":LOCATE20,5:PRINT\"########",
+              "    ###\":COLOR0:LOCATE20,9:PRINT\"SCO",
+              "    RE=\"",
+              "310 LINE(0,0)-(19,15),\"█\",BF",
+              "320 POKE&H36,0,0:GOTO480",
+              "330 A$=INKEY$(0):COLOR3:LOCATE26",
+              "    ,9:PRINTUSING\"######\";SC:LOCATE2",
+              "    5,7:PRINTUSING\"###\";TI:COLOR0",
+              "340 SC=SC+.1:SOUND0,56:SOUND1,12",
+              "    :SOUND6,21:SOUND7,56:SOUND8,16:S",
+              "    OUND11,230:SOUND12,4:SOUND13,0",
+              "350 TI=ME-((PEEK(&H86)+PEEK(&H87",
+              "    )*256)/60)"
+            ],
+            "joins": [
+              {
+                "match": ":CLS:CLEAR:DEFINTL\n    ,W,Z:PLAY1200:FORI=0",
+                "replacement": ":CLS:CLEAR:DEFINTL,W,Z:PLAY1200:FORI=0"
+              },
+              {
+                "match": "FORI=0TO13:SOUNDI,\n    0:NEXT",
+                "replacement": "FORI=0TO13:SOUNDI,0:NEXT"
+              },
+              {
+                "match": "$(100),PR$(6):A$(0\n    )=CHR$(&HFF)+STRING$",
+                "replacement": "$(100),PR$(6):A$(0)=CHR$(&HFF)+STRING$"
+              },
+              {
+                "match": "TRING$(10,&H81)+CH\n    R$(&HFF):A$(1)=CHR$(",
+                "replacement": "TRING$(10,&H81)+CHR$(&HFF):A$(1)=CHR$("
+              },
+              {
+                "match": "=CHR$(0)+CHR$(&H7E\n    )+STRING$(8,&H42)+CH",
+                "replacement": "=CHR$(0)+CHR$(&H7E)+STRING$(8,&H42)+CH"
+              },
+              {
+                "match": "42)+CHR$(&H7E)+CHR\n    $(0):A$(2)=STRING$(2",
+                "replacement": "42)+CHR$(&H7E)+CHR$(0):A$(2)=STRING$(2"
+              },
+              {
+                "match": "ING$(2,0)+CHR$(&H3\n    C)+STRING$(6,&H24)+C",
+                "replacement": "ING$(2,0)+CHR$(&H3C)+STRING$(6,&H24)+C"
+              },
+              {
+                "match": "H24)+CHR$(&H3C)+ST\n    RING$(2,0)",
+                "replacement": "H24)+CHR$(&H3C)+STRING$(2,0)"
+              },
+              {
+                "match": "2):BEEP:PLAY1200:P\n    LAY\"V15\"",
+                "replacement": "2):BEEP:PLAY1200:PLAY\"V15\""
+              },
+              {
+                "match": "37:A$=\"\":FORF=1TO1\n    2:READB$:A$=A$+CHR$(",
+                "replacement": "37:A$=\"\":FORF=1TO12:READB$:A$=A$+CHR$("
+              },
+              {
+                "match": "+CHR$(VAL(\"&H\"+B$)\n    ):NEXT:DEFCHR$(G)=A$",
+                "replacement": "+CHR$(VAL(\"&H\"+B$)):NEXT:DEFCHR$(G)=A$"
+              },
+              {
+                "match": "99,7E,18,18,7E,FF,\n    BD,BD,24,66",
+                "replacement": "99,7E,18,18,7E,FF,BD,BD,24,66"
+              },
+              {
+                "match": "3C,7E,7E,FF,FF,7E,\n    7E,3C,3C,18",
+                "replacement": "3C,7E,7E,FF,FF,7E,7E,3C,3C,18"
+              },
+              {
+                "match": "24,18,24,5A,5A,24,\n    18,24,42,81",
+                "replacement": "24,18,24,5A,5A,24,18,24,42,81"
+              },
+              {
+                "match": "3C,3C,3C,3C,3C,3C,\n    3C,3C,3C,3C",
+                "replacement": "3C,3C,3C,3C,3C,3C,3C,3C,3C,3C"
+              },
+              {
+                "match": ",44,BA,BA,BA,BA,44\n    ,88,0,0",
+                "replacement": ",44,BA,BA,BA,BA,44,88,0,0"
+              },
+              {
+                "match": "8,44,AA,D6,AA,44,2\n    8,10,0,0",
+                "replacement": "8,44,AA,D6,AA,44,28,10,0,0"
+              },
+              {
+                "match": "3,5D,55,5D,5D,55,5\n    D,63,3E,0",
+                "replacement": "3,5D,55,5D,5D,55,5D,63,3E,0"
+              },
+              {
+                "match": ",2A,3E,2A,2A,3E,2A\n    ,14,8,0",
+                "replacement": ",2A,3E,2A,2A,3E,2A,14,8,0"
+              },
+              {
+                "match": "BD,B5,AD,B5,AD,B5,\n    AD,BD,42,3C",
+                "replacement": "BD,B5,AD,B5,AD,B5,AD,BD,42,3C"
+              },
+              {
+                "match": ":EM=300:SP=6:RO=1:\n    W=0",
+                "replacement": ":EM=300:SP=6:RO=1:W=0"
+              },
+              {
+                "match": "RESTORE1170ELSERES\n    TORE900",
+                "replacement": "RESTORE1170ELSERESTORE900"
+              },
+              {
+                "match": "*LEN(MA$(ZX))+1:IF\n    MID$(MA$(ZX),ZY,1)<>",
+                "replacement": "*LEN(MA$(ZX))+1:IF MID$(MA$(ZX),ZY,1)<>"
+              },
+              {
+                "match": "FT$(MA$(ZX),ZY-1)+\n    PR$(G)+RIGHT$(MA$(ZX",
+                "replacement": "FT$(MA$(ZX),ZY-1)+PR$(G)+RIGHT$(MA$(ZX"
+              },
+              {
+                "match": "MA$(ZX),LEN(MA$(ZX\n    ))-ZY):NEXT",
+                "replacement": "MA$(ZX),LEN(MA$(ZX))-ZY):NEXT"
+              },
+              {
+                "match": ":PRINT\"B   O   X\":\n    LOCATE21,2:PRINT\"===",
+                "replacement": ":PRINT\"B   O   X\":LOCATE21,2:PRINT\"==="
+              },
+              {
+                "match": "NT\"=========\":LOCA\n    TE20,7:PRINT\"TIME=\":",
+                "replacement": "NT\"=========\":LOCATE20,7:PRINT\"TIME=\":"
+              },
+              {
+                "match": "IME=\":LOCATE20,11:\n    PRINT\"REST=\";SP-1:LO",
+                "replacement": "IME=\":LOCATE20,11:PRINT\"REST=\";SP-1:LO"
+              },
+              {
+                "match": "P-1:LOCATE20,13:PR\n    INT\"ROUND=\":COLOR1:P",
+                "replacement": "P-1:LOCATE20,13:PRINT\"ROUND=\":COLOR1:P"
+              },
+              {
+                "match": "OLOR1:PRINTRO:COLO\n    R0",
+                "replacement": "OLOR1:PRINTRO:COLOR0"
+              },
+              {
+                "match": "ATE20,3:PRINT\"####\n    #######\":LOCATE20,4:",
+                "replacement": "ATE20,3:PRINT\"###########\":LOCATE20,4:"
+              },
+              {
+                "match": "E20,4:PRINT\"#▯#▯#▯\n    #▯#▯#\":LOCATE20,5:PR",
+                "replacement": "E20,4:PRINT\"#▯#▯#▯#▯#▯#\":LOCATE20,5:PR"
+              },
+              {
+                "match": "0,5:PRINT\"########\n    ###\":COLOR0:LOCATE20",
+                "replacement": "0,5:PRINT\"###########\":COLOR0:LOCATE20"
+              },
+              {
+                "match": "CATE20,9:PRINT\"SCO\n    RE=\"",
+                "replacement": "CATE20,9:PRINT\"SCORE=\""
+              },
+              {
+                "match": "0):COLOR3:LOCATE26\n    ,9:PRINTUSING\"######",
+                "replacement": "0):COLOR3:LOCATE26,9:PRINTUSING\"######"
+              },
+              {
+                "match": "######\";SC:LOCATE2\n    5,7:PRINTUSING\"###\";",
+                "replacement": "######\";SC:LOCATE25,7:PRINTUSING\"###\";"
+              },
+              {
+                "match": "OUND0,56:SOUND1,12\n    :SOUND6,21:SOUND7,56",
+                "replacement": "OUND0,56:SOUND1,12:SOUND6,21:SOUND7,56"
+              },
+              {
+                "match": "ND7,56:SOUND8,16:S\n    OUND11,230:SOUND12,4",
+                "replacement": "ND7,56:SOUND8,16:SOUND11,230:SOUND12,4"
+              },
+              {
+                "match": "EK(&H86)+PEEK(&H87\n    )*256)/60)",
+                "replacement": "EK(&H86)+PEEK(&H87)*256)/60)"
+              }
+            ]
+          },
+          {
+            "region": "p233r02",
+            "sha256": "12dfb7a303fe687e2cbea093680da6a3ff175e9dda51918a9a27f3d4bc3d93a4",
+            "transcript": [
+              "360 IFTI<=0THENSP=SP-1:POKE&H36,",
+              "    0,0:ME=EM:LOCATE12,7:PRINT\"⚒\":PL",
+              "    AY\"V15\":FORG=0TO10:FORF=0TO127:B",
+              "    EEPF:NEXT:NEXT:FORG=0TO5000:NEXT",
+              "    :X=9:Y=2:COLOR1:LOCATE24,11:PRIN",
+              "    TSP-1:COLOR0:IFSP=0THENGOSUB\"END",
+              "    \"ELSE480",
+              "370 IFA$=\"J\"THENX=X-1:DI=-1:RE=0",
+              "    :GOTO 460",
+              "380 IFA$=\"K\"THENX=X+1:DI=1:RE=0:",
+              "    GOTO 460",
+              "390 IFA$=\"I\"THENY=Y-1:DI=0:RE=-1",
+              "    :GOTO 460",
+              "400 IFA$=\"M\"THENY=Y+1:DI=0:RE=1:",
+              "    GOTO 460",
+              "410 IFS<1THENI=1ELSEIFS>1THENI=-",
+              "    1",
+              "420 S=S+I:DEFCHR$(128)=A$(S)",
+              "430 LOCATE 12,7:PRINT\"♟\"",
+              "440 AX=X:AY=Y",
+              "450 GOTO 330",
+              "460 SOUND7,7:SOUND7,255:SOUND8,9",
+              "    0:SOUND12,40:SOUND13,8",
+              "470 IF SCRN$(12+DI,7+RE,1)=\"▯\"TH",
+              "    ENX=AX:Y=AY:GOTO 410",
+              "480 FORG=5TO9",
+              "490 ONROGOSUB500,510,520,530,540",
+              "    ,500,510,520,530,540:COLORW:LOCA",
+              "    TE7,G:PRINTMID$(MA$(Y+G),X,10):C",
+              "    OLOR0:GOTO550",
+              "500 RETURN",
+              "510 IFW=0THENW=1ELSEW=0:RETURN",
+              "520 IFW=0THENW=1ELSEW=2ELSEW=3:R",
+              "    ETURN",
+              "530 IFW=0THENW=1ELSEW=2ELSEW=3EL",
+              "    SEW=0:RETURN",
+              "540 W=RND(1)*4:RETURN",
+              "550 NEXT",
+              "560 COLOR1:K$=SCRN$(12,7,1):IFK$",
+              "    =\"◉\"THENSC=SC+1200:LOCATE21,4:PR",
+              "    INTK$:GOSUB630",
+              "570 IFK$=\"◇\"THENSC=SC+1000:LOCAT",
+              "    E23,4:PRINTK$:GOSUB630",
+              "580 IFK$=\"▣\"THENSC=SC+800:LOCATE",
+              "    25,4:PRINTK$:GOSUB630",
+              "590 IFK$=\"◈\"THENSC=SC+600:LOCATE",
+              "    27,4:PRINTK$:GOSUB630",
+              "600 IFK$=\"▥\"THENSC=SC+500:LOCATE",
+              "    29,4:PRINTK$:GOSUB630",
+              "610 IFK$=\"♦\"ANDEA=5THENGOSUB680",
+              "620 COLOR0:GOTO 410",
+              "630 MA$(Y+7)=LEFT$(MA$(Y+7),(X+5",
+              "    )-1)+\" \"+RIGHT$(MA$(Y+7),LEN(MA$",
+              "    (Y+7))-(X+5))",
+              "640 EA=EA+1",
+              "650 SOUND 7,56:FOR G=1 TO 50",
+              "660 SOUND 4,G:SOUND 5,0:SOUND 10",
+              "    ,15:NEXT:FORI=0TO13:SOUNDI,0:NEX",
+              "    T:I=1",
+              "670 RETURN",
+              "680 FORG=1TO200:NEXT:BEEP:RO=RO+",
+              "    1:EA=0:ME=ME-INT(RND(1)*20):IFME",
+              "    <120THENME=120",
+              "690 EM=ME:COLOR0:FORF=1TO2:FORG=",
+              "    0TO31:LINE(G,0)-(G,15),MID$(\"▯ \"",
+              "    ,F,1):BEEP:BEEPG+96:NEXT:NEXT:W=",
+              "    0:IFRO=2ORRO=3ORRO=7ORRO=9THENSP",
+              "    =SP+1:GOTO230ELSE230"
+            ],
+            "joins": [
+              {
+                "match": "NSP=SP-1:POKE&H36,\n    0,0:ME=EM:LOCATE12,7",
+                "replacement": "NSP=SP-1:POKE&H36,0,0:ME=EM:LOCATE12,7"
+              },
+              {
+                "match": "TE12,7:PRINT\"⚒\":PL\n    AY\"V15\":FORG=0TO10:F",
+                "replacement": "TE12,7:PRINT\"⚒\":PLAY\"V15\":FORG=0TO10:F"
+              },
+              {
+                "match": "TO10:FORF=0TO127:B\n    EEPF:NEXT:NEXT:FORG=",
+                "replacement": "TO10:FORF=0TO127:BEEPF:NEXT:NEXT:FORG="
+              },
+              {
+                "match": ":FORG=0TO5000:NEXT\n    :X=9:Y=2:COLOR1:LOCA",
+                "replacement": ":FORG=0TO5000:NEXT:X=9:Y=2:COLOR1:LOCA"
+              },
+              {
+                "match": "1:LOCATE24,11:PRIN\n    TSP-1:COLOR0:IFSP=0T",
+                "replacement": "1:LOCATE24,11:PRINTSP-1:COLOR0:IFSP=0T"
+              },
+              {
+                "match": "FSP=0THENGOSUB\"END\n    \"ELSE480",
+                "replacement": "FSP=0THENGOSUB\"END\"ELSE480"
+              },
+              {
+                "match": "ENX=X-1:DI=-1:RE=0\n    :GOTO 460",
+                "replacement": "ENX=X-1:DI=-1:RE=0:GOTO 460"
+              },
+              {
+                "match": "ENX=X+1:DI=1:RE=0:\n    GOTO 460",
+                "replacement": "ENX=X+1:DI=1:RE=0:GOTO 460"
+              },
+              {
+                "match": "ENY=Y-1:DI=0:RE=-1\n    :GOTO 460",
+                "replacement": "ENY=Y-1:DI=0:RE=-1:GOTO 460"
+              },
+              {
+                "match": "ENY=Y+1:DI=0:RE=1:\n    GOTO 460",
+                "replacement": "ENY=Y+1:DI=0:RE=1:GOTO 460"
+              },
+              {
+                "match": "=1ELSEIFS>1THENI=-\n    1",
+                "replacement": "=1ELSEIFS>1THENI=-1"
+              },
+              {
+                "match": "OUND7,255:SOUND8,9\n    0:SOUND12,40:SOUND13",
+                "replacement": "OUND7,255:SOUND8,90:SOUND12,40:SOUND13"
+              },
+              {
+                "match": "2+DI,7+RE,1)=\"▯\"TH\n    ENX=AX:Y=AY:GOTO 410",
+                "replacement": "2+DI,7+RE,1)=\"▯\"THENX=AX:Y=AY:GOTO 410"
+              },
+              {
+                "match": "00,510,520,530,540\n    ,500,510,520,530,540",
+                "replacement": "00,510,520,530,540,500,510,520,530,540"
+              },
+              {
+                "match": "30,540:COLORW:LOCA\n    TE7,G:PRINTMID$(MA$(",
+                "replacement": "30,540:COLORW:LOCATE7,G:PRINTMID$(MA$("
+              },
+              {
+                "match": "$(MA$(Y+G),X,10):C\n    OLOR0:GOTO550",
+                "replacement": "$(MA$(Y+G),X,10):COLOR0:GOTO550"
+              },
+              {
+                "match": "=1ELSEW=2ELSEW=3:R\n    ETURN",
+                "replacement": "=1ELSEW=2ELSEW=3:RETURN"
+              },
+              {
+                "match": "=1ELSEW=2ELSEW=3EL\n    SEW=0:RETURN",
+                "replacement": "=1ELSEW=2ELSEW=3ELSEW=0:RETURN"
+              },
+              {
+                "match": "SCRN$(12,7,1):IFK$\n    =\"◉\"THENSC=SC+1200:L",
+                "replacement": "SCRN$(12,7,1):IFK$=\"◉\"THENSC=SC+1200:L"
+              },
+              {
+                "match": "1200:LOCATE21,4:PR\n    INTK$:GOSUB630",
+                "replacement": "1200:LOCATE21,4:PRINTK$:GOSUB630"
+              },
+              {
+                "match": "ENSC=SC+1000:LOCAT\n    E23,4:PRINTK$:GOSUB6",
+                "replacement": "ENSC=SC+1000:LOCATE23,4:PRINTK$:GOSUB6"
+              },
+              {
+                "match": "ENSC=SC+800:LOCATE\n    25,4:PRINTK$:GOSUB63",
+                "replacement": "ENSC=SC+800:LOCATE25,4:PRINTK$:GOSUB63"
+              },
+              {
+                "match": "ENSC=SC+600:LOCATE\n    27,4:PRINTK$:GOSUB63",
+                "replacement": "ENSC=SC+600:LOCATE27,4:PRINTK$:GOSUB63"
+              },
+              {
+                "match": "ENSC=SC+500:LOCATE\n    29,4:PRINTK$:GOSUB63",
+                "replacement": "ENSC=SC+500:LOCATE29,4:PRINTK$:GOSUB63"
+              },
+              {
+                "match": "EFT$(MA$(Y+7),(X+5\n    )-1)+\" \"+RIGHT$(MA$(",
+                "replacement": "EFT$(MA$(Y+7),(X+5)-1)+\" \"+RIGHT$(MA$("
+              },
+              {
+                "match": "$(MA$(Y+7),LEN(MA$\n    (Y+7))-(X+5))",
+                "replacement": "$(MA$(Y+7),LEN(MA$(Y+7))-(X+5))"
+              },
+              {
+                "match": "SOUND 5,0:SOUND 10\n    ,15:NEXT:FORI=0TO13:",
+                "replacement": "SOUND 5,0:SOUND 10,15:NEXT:FORI=0TO13:"
+              },
+              {
+                "match": "0TO13:SOUNDI,0:NEX\n    T:I=1",
+                "replacement": "0TO13:SOUNDI,0:NEXT:I=1"
+              },
+              {
+                "match": "0:NEXT:BEEP:RO=RO+\n    1:EA=0:ME=ME-INT(RND",
+                "replacement": "0:NEXT:BEEP:RO=RO+1:EA=0:ME=ME-INT(RND"
+              },
+              {
+                "match": "NT(RND(1)*20):IFME\n    <120THENME=120",
+                "replacement": "NT(RND(1)*20):IFME<120THENME=120"
+              },
+              {
+                "match": "R0:FORF=1TO2:FORG=\n    0TO31:LINE(G,0)-(G,1",
+                "replacement": "R0:FORF=1TO2:FORG=0TO31:LINE(G,0)-(G,1"
+              },
+              {
+                "match": ")-(G,15),MID$(\"▯ \"\n    ,F,1):BEEP:BEEPG+96:",
+                "replacement": ")-(G,15),MID$(\"▯ \",F,1):BEEP:BEEPG+96:"
+              },
+              {
+                "match": "PG+96:NEXT:NEXT:W=\n    0:IFRO=2ORRO=3ORRO=7",
+                "replacement": "PG+96:NEXT:NEXT:W=0:IFRO=2ORRO=3ORRO=7"
+              },
+              {
+                "match": "ORRO=7ORRO=9THENSP\n    =SP+1:GOTO230ELSE230",
+                "replacement": "ORRO=7ORRO=9THENSP=SP+1:GOTO230ELSE230"
+              }
+            ]
+          },
+          {
+            "region": "p234r01",
+            "sha256": "4fb6df2f868fa97c3440983509eb31eeff1998070990eb97455418a9577cd1d9",
+            "transcript": [
+              "700 LABEL\"START\":COLOR0",
+              "710 SCREEN0,0,0:CLS:S$=\" MAZE GA",
+              "    ME \":U$=\" ♟ E.T.. ♟ \"",
+              "720 COLOR1:LOCATE7,0:PRINT\"#####",
+              "    ############\":LOCATE7,1:PRINT\"##",
+              "    #           ###\":LOCATE7,2:PRINT",
+              "    \"###           ###\":LOCATE7,3:PR",
+              "    INT\"#################\":COLOR0",
+              "730 FORG=1TO11:LOCATE10,2:PRINTR",
+              "    IGHT$(S$,G):LOCATE10,1:PRINTLEFT",
+              "    $(U$,G):FORF=1TO50:BEEPG*11:NEXT",
+              "    :PLAY\"R9R9\":NEXT",
+              "740 COLOR3:LINE(3,5)-(27,13),\"#\"",
+              "    ,B:LOCATE7,5:PRINT\" KEY  FUNCTIO",
+              "    NS \":COLOR0:LOCATE13,7:PRINT\"[I]",
+              "    UP\":LOCATE5,9:PRINT\"LEFT [J] +",
+              "    [K] RIGHT\":LOCATE13,11:PRINT\"[M]",
+              "    DOWN\"",
+              "750 LOCATE3,14:PRINT\"START [S] O",
+              "    R [SPACE] KEY!\"",
+              "760 FORG=0TO127STEP2:A$=INKEY$(0",
+              "    ):BEEPG:IFA$=\"S\"ORA$=\" \"THENBEEP",
+              "    0:GOSUB790:RETURNELSENEXT",
+              "770 FORG=127TO0STEP-2:A$=INKEY$(",
+              "    0):BEEPG:IFA$=\"S\"ORA$=\" \"THENBEE",
+              "    P0:GOSUB790:RETURNELSENEXT",
+              "780 GOTO760",
+              "790 FORF=1TO6:FORG=0TO31:BEEPG+9",
+              "    6:LINE(G,0)-(G,15),MID$(\"◉◇▣◈▥ \"",
+              "    ,F,1):NEXTG,F:LOCATE5,7:PRINT\" S",
+              "        T    A    R    T\":FORF=0TO5:",
+              "    PRINTCHR$(4):FORG=126TO1STEP-1:B",
+              "    EEPG:BEEPG+1:BEEPG-1:NEXT:PRINTC",
+              "    HR$(3):NEXT:RETURN",
+              "800 LABEL\"END\":SCREEN0,0,0:CLS",
+              "810 LOCATE5,7:PRINT\"Try again [Y",
+              "    /N] ? \"",
+              "820 LO=RND(1)*4:COLORLO:A$=INKEY",
+              "    $(0):IFA$=\"Y\"THENCOLOR0:CLS:GOTO220",
+              "830 IFA$<>\"N\"THEN810",
+              "840 COLOR0:CLS:LOCATE3,2",
+              "850 PRINT\" ▯▯▯▯   ▯▯▯    ▯▯▯   ▯",
+              "▯▯▯       ▯      ▯   ▯  ▯   ▯  ▯",
+              "   ▯      ▯  ▯▯  ▯   ▯  ▯   ▯  ▯",
+              "   ▯      ▯   ▯  ▯   ▯  ▯   ▯  ▯",
+              "   ▯       ▯▯▯▯   ▯▯▯    ▯▯▯   ▯",
+              "▯▯▯\"",
+              "860 LOCATE3,8:PRINT\"▯▯▯▯   ▯   ▯",
+              "  ▯▯▯▯▯   ▯▯▯       ▯   ▯  ▯   ▯",
+              "  ▯       ▯▯▯       ▯▯▯▯    ▯ ▯ ",
+              "  ▯▯▯▯▯    ▯        ▯   ▯    ▯  ",
+              "  ▯                 ▯▯▯▯     ▯  ",
+              "  ▯▯▯▯▯    \"",
+              "870 PLAY120:PLAY\"V15G6E3E5DCCDEG",
+              "    GAG8R5\"",
+              "880 PLAY\"E6E3G5GAAGGE6E3GEDCD8R5",
+              "    \"",
+              "890 PLAY\"O5C6C3O4A5GCDEAGFEDC8R5",
+              "    \":SCREEN0,0,0:END",
+              "900 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "910 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "920 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+            ],
+            "joins": [
+              {
+                "match": "0:CLS:S$=\" MAZE GA\n    ME \":U$=\" ♟ E.T.. ♟ ",
+                "replacement": "0:CLS:S$=\" MAZE GAME \":U$=\" ♟ E.T.. ♟ "
+              },
+              {
+                "match": "ATE7,0:PRINT\"#####\n    ############\":LOCATE",
+                "replacement": "ATE7,0:PRINT\"#################\":LOCATE"
+              },
+              {
+                "match": "LOCATE7,1:PRINT\"##\n    #           ###\":LOC",
+                "replacement": "LOCATE7,1:PRINT\"###           ###\":LOC"
+              },
+              {
+                "match": "#\":LOCATE7,2:PRINT\n    \"###           ###\":",
+                "replacement": "#\":LOCATE7,2:PRINT\"###           ###\":"
+              },
+              {
+                "match": " ###\":LOCATE7,3:PR\n    INT\"################",
+                "replacement": " ###\":LOCATE7,3:PRINT\"################"
+              },
+              {
+                "match": ":LOCATE10,2:PRINTR\n    IGHT$(S$,G):LOCATE10",
+                "replacement": ":LOCATE10,2:PRINTRIGHT$(S$,G):LOCATE10"
+              },
+              {
+                "match": "CATE10,1:PRINTLEFT\n    $(U$,G):FORF=1TO50:B",
+                "replacement": "CATE10,1:PRINTLEFT$(U$,G):FORF=1TO50:B"
+              },
+              {
+                "match": "TO50:BEEPG*11:NEXT\n    :PLAY\"R9R9\":NEXT",
+                "replacement": "TO50:BEEPG*11:NEXT:PLAY\"R9R9\":NEXT"
+              },
+              {
+                "match": "E(3,5)-(27,13),\"#\"\n    ,B:LOCATE7,5:PRINT\" ",
+                "replacement": "E(3,5)-(27,13),\"#\",B:LOCATE7,5:PRINT\" "
+              },
+              {
+                "match": "RINT\" KEY  FUNCTIO\n    NS \":COLOR0:LOCATE13",
+                "replacement": "RINT\" KEY  FUNCTIONS \":COLOR0:LOCATE13"
+              },
+              {
+                "match": "CATE13,7:PRINT\"[I]\n    UP\":LOCATE5,9:PRINT\"",
+                "replacement": "CATE13,7:PRINT\"[I] UP\":LOCATE5,9:PRINT\""
+              },
+              {
+                "match": "9:PRINT\"LEFT [J] +\n    [K] RIGHT\":LOCATE13,",
+                "replacement": "9:PRINT\"LEFT [J] + [K] RIGHT\":LOCATE13,"
+              },
+              {
+                "match": "ATE13,11:PRINT\"[M]\n    DOWN\"",
+                "replacement": "ATE13,11:PRINT\"[M] DOWN\""
+              },
+              {
+                "match": ":PRINT\"START [S] O\n    R [SPACE] KEY!\"",
+                "replacement": ":PRINT\"START [S] OR [SPACE] KEY!\""
+              },
+              {
+                "match": "7STEP2:A$=INKEY$(0\n    ):BEEPG:IFA$=\"S\"ORA$",
+                "replacement": "7STEP2:A$=INKEY$(0):BEEPG:IFA$=\"S\"ORA$"
+              },
+              {
+                "match": "S\"ORA$=\" \"THENBEEP\n    0:GOSUB790:RETURNELS",
+                "replacement": "S\"ORA$=\" \"THENBEEP0:GOSUB790:RETURNELS"
+              },
+              {
+                "match": "0STEP-2:A$=INKEY$(\n    0):BEEPG:IFA$=\"S\"ORA",
+                "replacement": "0STEP-2:A$=INKEY$(0):BEEPG:IFA$=\"S\"ORA"
+              },
+              {
+                "match": "\"S\"ORA$=\" \"THENBEE\n    P0:GOSUB790:RETURNEL",
+                "replacement": "\"S\"ORA$=\" \"THENBEEP0:GOSUB790:RETURNEL"
+              },
+              {
+                "match": "FORG=0TO31:BEEPG+9\n    6:LINE(G,0)-(G,15),M",
+                "replacement": "FORG=0TO31:BEEPG+96:LINE(G,0)-(G,15),M"
+              },
+              {
+                "match": ",15),MID$(\"◉◇▣◈▥ \"\n    ,F,1):NEXTG,F:LOCATE",
+                "replacement": ",15),MID$(\"◉◇▣◈▥ \",F,1):NEXTG,F:LOCATE"
+              },
+              {
+                "match": "LOCATE5,7:PRINT\" S\n        T    A    R    T",
+                "replacement": "LOCATE5,7:PRINT\" S    T    A    R    T"
+              },
+              {
+                "match": "R    T\":FORF=0TO5:\n    PRINTCHR$(4):FORG=12",
+                "replacement": "R    T\":FORF=0TO5:PRINTCHR$(4):FORG=12"
+              },
+              {
+                "match": "ORG=126TO1STEP-1:B\n    EEPG:BEEPG+1:BEEPG-1",
+                "replacement": "ORG=126TO1STEP-1:BEEPG:BEEPG+1:BEEPG-1"
+              },
+              {
+                "match": "EEPG-1:NEXT:PRINTC\n    HR$(3):NEXT:RETURN",
+                "replacement": "EEPG-1:NEXT:PRINTCHR$(3):NEXT:RETURN"
+              },
+              {
+                "match": "PRINT\"Try again [Y\n    /N] ? \"",
+                "replacement": "PRINT\"Try again [Y/N] ? \""
+              },
+              {
+                "match": "4:COLORLO:A$=INKEY\n    $(0):IFA$=\"Y\"THENCOL",
+                "replacement": "4:COLORLO:A$=INKEY$(0):IFA$=\"Y\"THENCOL"
+              },
+              {
+                "match": "850 PRINT\" ▯▯▯▯   ▯▯▯    ▯▯▯   ▯\n▯▯▯       ▯      ▯   ▯  ▯   ▯  ▯",
+                "replacement": "850 PRINT\" ▯▯▯▯   ▯▯▯    ▯▯▯   ▯▯▯▯       ▯      ▯   ▯  ▯   ▯  ▯"
+              },
+              {
+                "match": "850 PRINT\" ▯▯▯▯   ▯▯▯    ▯▯▯   ▯▯▯▯       ▯      ▯   ▯  ▯   ▯  ▯\n   ▯      ▯  ▯▯  ▯   ▯  ▯   ▯  ▯",
+                "replacement": "850 PRINT\" ▯▯▯▯   ▯▯▯    ▯▯▯   ▯▯▯▯       ▯      ▯   ▯  ▯   ▯  ▯   ▯      ▯  ▯▯  ▯   ▯  ▯   ▯  ▯"
+              },
+              {
+                "match": "850 PRINT\" ▯▯▯▯   ▯▯▯    ▯▯▯   ▯▯▯▯       ▯      ▯   ▯  ▯   ▯  ▯   ▯      ▯  ▯▯  ▯   ▯  ▯   ▯  ▯\n   ▯      ▯   ▯  ▯   ▯  ▯   ▯  ▯",
+                "replacement": "850 PRINT\" ▯▯▯▯   ▯▯▯    ▯▯▯   ▯▯▯▯       ▯      ▯   ▯  ▯   ▯  ▯   ▯      ▯  ▯▯  ▯   ▯  ▯   ▯  ▯   ▯      ▯   ▯  ▯   ▯  ▯   ▯  ▯"
+              },
+              {
+                "match": "850 PRINT\" ▯▯▯▯   ▯▯▯    ▯▯▯   ▯▯▯▯       ▯      ▯   ▯  ▯   ▯  ▯   ▯      ▯  ▯▯  ▯   ▯  ▯   ▯  ▯   ▯      ▯   ▯  ▯   ▯  ▯   ▯  ▯\n   ▯       ▯▯▯▯   ▯▯▯    ▯▯▯   ▯",
+                "replacement": "850 PRINT\" ▯▯▯▯   ▯▯▯    ▯▯▯   ▯▯▯▯       ▯      ▯   ▯  ▯   ▯  ▯   ▯      ▯  ▯▯  ▯   ▯  ▯   ▯  ▯   ▯      ▯   ▯  ▯   ▯  ▯   ▯  ▯   ▯       ▯▯▯▯   ▯▯▯    ▯▯▯   ▯"
+              },
+              {
+                "match": "850 PRINT\" ▯▯▯▯   ▯▯▯    ▯▯▯   ▯▯▯▯       ▯      ▯   ▯  ▯   ▯  ▯   ▯      ▯  ▯▯  ▯   ▯  ▯   ▯  ▯   ▯      ▯   ▯  ▯   ▯  ▯   ▯  ▯   ▯       ▯▯▯▯   ▯▯▯    ▯▯▯   ▯\n▯▯▯\"",
+                "replacement": "850 PRINT\" ▯▯▯▯   ▯▯▯    ▯▯▯   ▯▯▯▯       ▯      ▯   ▯  ▯   ▯  ▯   ▯      ▯  ▯▯  ▯   ▯  ▯   ▯  ▯   ▯      ▯   ▯  ▯   ▯  ▯   ▯  ▯   ▯       ▯▯▯▯   ▯▯▯    ▯▯▯   ▯▯▯▯\""
+              },
+              {
+                "match": "860 LOCATE3,8:PRINT\"▯▯▯▯   ▯   ▯\n  ▯▯▯▯▯   ▯▯▯       ▯   ▯  ▯   ▯",
+                "replacement": "860 LOCATE3,8:PRINT\"▯▯▯▯   ▯   ▯  ▯▯▯▯▯   ▯▯▯       ▯   ▯  ▯   ▯"
+              },
+              {
+                "match": "860 LOCATE3,8:PRINT\"▯▯▯▯   ▯   ▯  ▯▯▯▯▯   ▯▯▯       ▯   ▯  ▯   ▯\n  ▯       ▯▯▯       ▯▯▯▯    ▯ ▯ ",
+                "replacement": "860 LOCATE3,8:PRINT\"▯▯▯▯   ▯   ▯  ▯▯▯▯▯   ▯▯▯       ▯   ▯  ▯   ▯  ▯       ▯▯▯       ▯▯▯▯    ▯ ▯ "
+              },
+              {
+                "match": "860 LOCATE3,8:PRINT\"▯▯▯▯   ▯   ▯  ▯▯▯▯▯   ▯▯▯       ▯   ▯  ▯   ▯  ▯       ▯▯▯       ▯▯▯▯    ▯ ▯ \n  ▯▯▯▯▯    ▯        ▯   ▯    ▯  ",
+                "replacement": "860 LOCATE3,8:PRINT\"▯▯▯▯   ▯   ▯  ▯▯▯▯▯   ▯▯▯       ▯   ▯  ▯   ▯  ▯       ▯▯▯       ▯▯▯▯    ▯ ▯   ▯▯▯▯▯    ▯        ▯   ▯    ▯  "
+              },
+              {
+                "match": "860 LOCATE3,8:PRINT\"▯▯▯▯   ▯   ▯  ▯▯▯▯▯   ▯▯▯       ▯   ▯  ▯   ▯  ▯       ▯▯▯       ▯▯▯▯    ▯ ▯   ▯▯▯▯▯    ▯        ▯   ▯    ▯  \n  ▯                 ▯▯▯▯     ▯  ",
+                "replacement": "860 LOCATE3,8:PRINT\"▯▯▯▯   ▯   ▯  ▯▯▯▯▯   ▯▯▯       ▯   ▯  ▯   ▯  ▯       ▯▯▯       ▯▯▯▯    ▯ ▯   ▯▯▯▯▯    ▯        ▯   ▯    ▯    ▯                 ▯▯▯▯     ▯  "
+              },
+              {
+                "match": "860 LOCATE3,8:PRINT\"▯▯▯▯   ▯   ▯  ▯▯▯▯▯   ▯▯▯       ▯   ▯  ▯   ▯  ▯       ▯▯▯       ▯▯▯▯    ▯ ▯   ▯▯▯▯▯    ▯        ▯   ▯    ▯    ▯                 ▯▯▯▯     ▯  \n  ▯▯▯▯▯    \"",
+                "replacement": "860 LOCATE3,8:PRINT\"▯▯▯▯   ▯   ▯  ▯▯▯▯▯   ▯▯▯       ▯   ▯  ▯   ▯  ▯       ▯▯▯       ▯▯▯▯    ▯ ▯   ▯▯▯▯▯    ▯        ▯   ▯    ▯    ▯                 ▯▯▯▯     ▯    ▯▯▯▯▯    \""
+              },
+              {
+                "match": "AY\"V15G6E3E5DCCDEG\n    GAG8R5\"",
+                "replacement": "AY\"V15G6E3E5DCCDEGGAG8R5\""
+              },
+              {
+                "match": "5GAAGGE6E3GEDCD8R5\n    \"",
+                "replacement": "5GAAGGE6E3GEDCD8R5\""
+              },
+              {
+                "match": "3O4A5GCDEAGFEDC8R5\n    \":SCREEN0,0,0:END",
+                "replacement": "3O4A5GCDEAGFEDC8R5\":SCREEN0,0,0:END"
+              },
+              {
+                "match": "900 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "900 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "900 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "900 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "910 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "910 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "910 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "910 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "920 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "920 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "920 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "920 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              }
+            ]
+          },
+          {
+            "region": "p234r02",
+            "sha256": "96bde7e9dbae4a5f9e9097495b66168803f989c8e8df7d6b508d2eb9e314326f",
+            "transcript": [
+              "930 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "940 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "950 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "960 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "970 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯     ▯  ",
+              "     ▯   ▯   ▯      ▯ ▯ ▯ ▯   ▯ ",
+              "      ▯ ▯   ▯▯▯▯▯  ▯",
+              "980 DATA ▯▯▯▯▯▯▯▯▯▯    ▯ ▯▯▯▯▯ ▯",
+              "▯▯▯▯ ▯▯▯ ▯ ▯ ▯▯▯▯▯ ▯▯ ▯ ▯ ▯ ▯ ▯ ",
+              "▯▯▯▯  ▯   ▯     ▯  ▯",
+              "990 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯ ▯ ▯      ",
+              " ▯ ▯   ▯ ▯ ▯    ▯     ▯   ▯ ▯ ▯▯",
+              "▯  ▯▯ ▯▯▯ ▯ ▯ ▯ ▯  ▯",
+              "1000 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯ ▯ ▯ ▯▯ ▯",
+              "▯▯▯ ▯▯▯▯▯ ▯ ▯▯▯▯ ▯▯▯ ▯ ▯ ▯   ▯ ▯",
+              "   ▯▯  ▯   ▯ ▯ ▯▯▯ ▯▯",
+              "1010 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯   ▯  ▯ ▯",
+              "          ▯ ▯      ▯▯▯ ▯ ▯ ▯▯▯  ",
+              "      ▯▯ ▯ ▯ ▯ ▯▯▯ ▯▯",
+              "1020 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯ ▯ ▯▯▯▯ ▯",
+              "▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯▯ ▯     ▯ ▯ ▯ ▯",
+              "▯▯▯▯     ▯▯▯ ▯ ▯     ▯",
+              "1030 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯      ▯",
+              "▯▯▯▯▯▯ ▯    ▯ ▯ ▯▯   ▯ ▯ ▯▯▯ ▯  ",
+              "   ▯   ▯▯▯   ▯ ▯ ▯▯▯ ▯",
+              "1040 DATA ▯▯▯▯▯▯▯▯▯▯▯   ▯▯▯▯▯▯ ▯",
+              "     ▯ ▯  ▯ ▯ ▯  ▯▯▯▯▯ ▯ ▯   ▯▯▯",
+              "▯▯▯▯ ▯   ▯ ▯ ▯▯▯ ▯ ▯ ▯",
+              "1050 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯    ▯ ▯",
+              "   ▯   ▯▯▯▯ ▯ ▯▯   ▯   ▯ ▯ ▯▯▯ ▯",
+              "   ▯ ▯▯▯▯▯ ▯     ▯ ▯ ▯",
+              "1060 DATA ▯▯▯▯▯▯▯▯▯▯  ▯ ▯  ▯▯▯ ▯",
+              "▯▯▯▯ ▯▯▯    ▯    ▯ ▯▯▯ ▯ ▯   ▯  ",
+              " ▯     ▯   ▯▯▯▯▯▯▯ ▯ ▯",
+              "1070 DATA ▯▯▯▯▯▯▯▯▯▯▯   ▯   ▯   ",
+              "   ▯   ▯ ▯▯▯▯ ▯▯ ▯   ▯ ▯ ▯▯▯ ▯ ▯",
+              "▯▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯     ▯",
+              "1080 DATA ▯▯▯▯▯▯▯▯▯▯▯▯ ▯▯ ▯ ▯▯▯▯",
+              "▯▯ ▯ ▯ ▯ ▯     ▯ ▯▯▯ ▯ ▯ ▯   ▯  ",
+              "     ▯ ▯ ▯ ▯   ▯ ▯ ▯▯",
+              "1090 DATA ▯▯▯▯▯▯▯▯▯▯▯  ▯  ▯ ▯   ",
+              " ▯ ▯▯▯ ▯▯▯ ▯▯▯▯▯▯▯   ▯▯▯ ▯ ▯ ▯ ▯",
+              "▯▯ ▯▯▯ ▯ ▯ ▯▯  ▯ ▯ ▯ ▯",
+              "1100 DATA ▯▯▯▯▯▯▯▯▯▯     ▯▯ ▯▯▯▯",
+              " ▯     ▯ ▯   ▯      ▯▯ ▯ ▯ ▯▯▯  ",
+              " ▯ ▯   ▯ ▯  ▯ ▯▯ ▯ ▯ ▯",
+              "1110 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯▯        ",
+              " ▯ ▯▯▯▯▯ ▯ ▯▯▯▯▯▯ ▯    ▯     ▯▯▯",
+              " ▯ ▯ ▯▯▯ ▯▯ ▯    ▯ ▯ ▯",
+              "1120 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯▯▯▯ ▯▯▯▯▯",
+              "▯▯       ▯ ▯    ▯ ▯ ▯▯ ▯ ▯ ▯   ▯",
+              " ▯ ▯ ▯    ▯ ▯▯▯▯▯▯ ▯ ▯",
+              "1130 DATA ▯▯▯▯▯▯▯▯▯▯ ▯   ▯ ▯    ",
+              "   ▯▯▯▯▯▯▯ ▯ ▯▯▯▯ ▯ ▯  ▯ ▯▯▯▯▯ ▯",
+              "▯▯▯▯ ▯▯▯▯ ▯ ▯      ▯ ▯",
+              "1140 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯▯ ▯ ▯ ▯▯▯",
+              "▯▯▯▯ ▯   ▯ ▯    ▯ ▯ ▯    ▯ ▯ ▯  ",
+              " ▯   ▯  ▯▯▯ ▯ ▯ ▯▯▯▯ ▯",
+              "1150 DATA ▯▯▯▯▯▯▯▯▯▯  ▯    ▯  ▯ ",
+              "  ▯    ▯ ▯ ▯▯▯▯ ▯ ▯▯▯ ▯▯▯▯   ▯ ▯",
+              " ▯▯▯▯▯ ▯▯   ▯ ▯      ▯"
+            ],
+            "joins": [
+              {
+                "match": "930 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "930 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "930 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "930 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "940 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "940 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "940 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "940 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "950 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "950 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "950 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "950 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "960 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "960 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "960 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "960 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "970 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯     ▯  \n     ▯   ▯   ▯      ▯ ▯ ▯ ▯   ▯ ",
+                "replacement": "970 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯     ▯       ▯   ▯   ▯      ▯ ▯ ▯ ▯   ▯ "
+              },
+              {
+                "match": "970 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯     ▯       ▯   ▯   ▯      ▯ ▯ ▯ ▯   ▯ \n      ▯ ▯   ▯▯▯▯▯  ▯",
+                "replacement": "970 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯     ▯       ▯   ▯   ▯      ▯ ▯ ▯ ▯   ▯       ▯ ▯   ▯▯▯▯▯  ▯"
+              },
+              {
+                "match": "980 DATA ▯▯▯▯▯▯▯▯▯▯    ▯ ▯▯▯▯▯ ▯\n▯▯▯▯ ▯▯▯ ▯ ▯ ▯▯▯▯▯ ▯▯ ▯ ▯ ▯ ▯ ▯ ",
+                "replacement": "980 DATA ▯▯▯▯▯▯▯▯▯▯    ▯ ▯▯▯▯▯ ▯▯▯▯▯ ▯▯▯ ▯ ▯ ▯▯▯▯▯ ▯▯ ▯ ▯ ▯ ▯ ▯ "
+              },
+              {
+                "match": "980 DATA ▯▯▯▯▯▯▯▯▯▯    ▯ ▯▯▯▯▯ ▯▯▯▯▯ ▯▯▯ ▯ ▯ ▯▯▯▯▯ ▯▯ ▯ ▯ ▯ ▯ ▯ \n▯▯▯▯  ▯   ▯     ▯  ▯",
+                "replacement": "980 DATA ▯▯▯▯▯▯▯▯▯▯    ▯ ▯▯▯▯▯ ▯▯▯▯▯ ▯▯▯ ▯ ▯ ▯▯▯▯▯ ▯▯ ▯ ▯ ▯ ▯ ▯ ▯▯▯▯  ▯   ▯     ▯  ▯"
+              },
+              {
+                "match": "990 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯ ▯ ▯      \n ▯ ▯   ▯ ▯ ▯    ▯     ▯   ▯ ▯ ▯▯",
+                "replacement": "990 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯ ▯ ▯       ▯ ▯   ▯ ▯ ▯    ▯     ▯   ▯ ▯ ▯▯"
+              },
+              {
+                "match": "990 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯ ▯ ▯       ▯ ▯   ▯ ▯ ▯    ▯     ▯   ▯ ▯ ▯▯\n▯  ▯▯ ▯▯▯ ▯ ▯ ▯ ▯  ▯",
+                "replacement": "990 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯ ▯ ▯       ▯ ▯   ▯ ▯ ▯    ▯     ▯   ▯ ▯ ▯▯▯  ▯▯ ▯▯▯ ▯ ▯ ▯ ▯  ▯"
+              },
+              {
+                "match": "1000 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯ ▯ ▯ ▯▯ ▯\n▯▯▯ ▯▯▯▯▯ ▯ ▯▯▯▯ ▯▯▯ ▯ ▯ ▯   ▯ ▯",
+                "replacement": "1000 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯ ▯ ▯ ▯▯ ▯▯▯▯ ▯▯▯▯▯ ▯ ▯▯▯▯ ▯▯▯ ▯ ▯ ▯   ▯ ▯"
+              },
+              {
+                "match": "1000 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯ ▯ ▯ ▯▯ ▯▯▯▯ ▯▯▯▯▯ ▯ ▯▯▯▯ ▯▯▯ ▯ ▯ ▯   ▯ ▯\n   ▯▯  ▯   ▯ ▯ ▯▯▯ ▯▯",
+                "replacement": "1000 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯ ▯ ▯ ▯▯ ▯▯▯▯ ▯▯▯▯▯ ▯ ▯▯▯▯ ▯▯▯ ▯ ▯ ▯   ▯ ▯   ▯▯  ▯   ▯ ▯ ▯▯▯ ▯▯"
+              },
+              {
+                "match": "1010 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯   ▯  ▯ ▯\n          ▯ ▯      ▯▯▯ ▯ ▯ ▯▯▯  ",
+                "replacement": "1010 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯   ▯  ▯ ▯          ▯ ▯      ▯▯▯ ▯ ▯ ▯▯▯  "
+              },
+              {
+                "match": "1010 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯   ▯  ▯ ▯          ▯ ▯      ▯▯▯ ▯ ▯ ▯▯▯  \n      ▯▯ ▯ ▯ ▯ ▯▯▯ ▯▯",
+                "replacement": "1010 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯   ▯  ▯ ▯          ▯ ▯      ▯▯▯ ▯ ▯ ▯▯▯        ▯▯ ▯ ▯ ▯ ▯▯▯ ▯▯"
+              },
+              {
+                "match": "1020 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯ ▯ ▯▯▯▯ ▯\n▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯▯ ▯     ▯ ▯ ▯ ▯",
+                "replacement": "1020 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯ ▯ ▯▯▯▯ ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯▯ ▯     ▯ ▯ ▯ ▯"
+              },
+              {
+                "match": "1020 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯ ▯ ▯▯▯▯ ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯▯ ▯     ▯ ▯ ▯ ▯\n▯▯▯▯     ▯▯▯ ▯ ▯     ▯",
+                "replacement": "1020 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯ ▯ ▯▯▯▯ ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯▯ ▯     ▯ ▯ ▯ ▯▯▯▯▯     ▯▯▯ ▯ ▯     ▯"
+              },
+              {
+                "match": "1030 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯      ▯\n▯▯▯▯▯▯ ▯    ▯ ▯ ▯▯   ▯ ▯ ▯▯▯ ▯  ",
+                "replacement": "1030 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯      ▯▯▯▯▯▯▯ ▯    ▯ ▯ ▯▯   ▯ ▯ ▯▯▯ ▯  "
+              },
+              {
+                "match": "1030 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯      ▯▯▯▯▯▯▯ ▯    ▯ ▯ ▯▯   ▯ ▯ ▯▯▯ ▯  \n   ▯   ▯▯▯   ▯ ▯ ▯▯▯ ▯",
+                "replacement": "1030 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯      ▯▯▯▯▯▯▯ ▯    ▯ ▯ ▯▯   ▯ ▯ ▯▯▯ ▯     ▯   ▯▯▯   ▯ ▯ ▯▯▯ ▯"
+              },
+              {
+                "match": "1040 DATA ▯▯▯▯▯▯▯▯▯▯▯   ▯▯▯▯▯▯ ▯\n     ▯ ▯  ▯ ▯ ▯  ▯▯▯▯▯ ▯ ▯   ▯▯▯",
+                "replacement": "1040 DATA ▯▯▯▯▯▯▯▯▯▯▯   ▯▯▯▯▯▯ ▯     ▯ ▯  ▯ ▯ ▯  ▯▯▯▯▯ ▯ ▯   ▯▯▯"
+              },
+              {
+                "match": "1040 DATA ▯▯▯▯▯▯▯▯▯▯▯   ▯▯▯▯▯▯ ▯     ▯ ▯  ▯ ▯ ▯  ▯▯▯▯▯ ▯ ▯   ▯▯▯\n▯▯▯▯ ▯   ▯ ▯ ▯▯▯ ▯ ▯ ▯",
+                "replacement": "1040 DATA ▯▯▯▯▯▯▯▯▯▯▯   ▯▯▯▯▯▯ ▯     ▯ ▯  ▯ ▯ ▯  ▯▯▯▯▯ ▯ ▯   ▯▯▯▯▯▯▯ ▯   ▯ ▯ ▯▯▯ ▯ ▯ ▯"
+              },
+              {
+                "match": "1050 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯    ▯ ▯\n   ▯   ▯▯▯▯ ▯ ▯▯   ▯   ▯ ▯ ▯▯▯ ▯",
+                "replacement": "1050 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯    ▯ ▯   ▯   ▯▯▯▯ ▯ ▯▯   ▯   ▯ ▯ ▯▯▯ ▯"
+              },
+              {
+                "match": "1050 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯    ▯ ▯   ▯   ▯▯▯▯ ▯ ▯▯   ▯   ▯ ▯ ▯▯▯ ▯\n   ▯ ▯▯▯▯▯ ▯     ▯ ▯ ▯",
+                "replacement": "1050 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯    ▯ ▯   ▯   ▯▯▯▯ ▯ ▯▯   ▯   ▯ ▯ ▯▯▯ ▯   ▯ ▯▯▯▯▯ ▯     ▯ ▯ ▯"
+              },
+              {
+                "match": "1060 DATA ▯▯▯▯▯▯▯▯▯▯  ▯ ▯  ▯▯▯ ▯\n▯▯▯▯ ▯▯▯    ▯    ▯ ▯▯▯ ▯ ▯   ▯  ",
+                "replacement": "1060 DATA ▯▯▯▯▯▯▯▯▯▯  ▯ ▯  ▯▯▯ ▯▯▯▯▯ ▯▯▯    ▯    ▯ ▯▯▯ ▯ ▯   ▯  "
+              },
+              {
+                "match": "1060 DATA ▯▯▯▯▯▯▯▯▯▯  ▯ ▯  ▯▯▯ ▯▯▯▯▯ ▯▯▯    ▯    ▯ ▯▯▯ ▯ ▯   ▯  \n ▯     ▯   ▯▯▯▯▯▯▯ ▯ ▯",
+                "replacement": "1060 DATA ▯▯▯▯▯▯▯▯▯▯  ▯ ▯  ▯▯▯ ▯▯▯▯▯ ▯▯▯    ▯    ▯ ▯▯▯ ▯ ▯   ▯   ▯     ▯   ▯▯▯▯▯▯▯ ▯ ▯"
+              },
+              {
+                "match": "1070 DATA ▯▯▯▯▯▯▯▯▯▯▯   ▯   ▯   \n   ▯   ▯ ▯▯▯▯ ▯▯ ▯   ▯ ▯ ▯▯▯ ▯ ▯",
+                "replacement": "1070 DATA ▯▯▯▯▯▯▯▯▯▯▯   ▯   ▯      ▯   ▯ ▯▯▯▯ ▯▯ ▯   ▯ ▯ ▯▯▯ ▯ ▯"
+              },
+              {
+                "match": "1070 DATA ▯▯▯▯▯▯▯▯▯▯▯   ▯   ▯      ▯   ▯ ▯▯▯▯ ▯▯ ▯   ▯ ▯ ▯▯▯ ▯ ▯\n▯▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯     ▯",
+                "replacement": "1070 DATA ▯▯▯▯▯▯▯▯▯▯▯   ▯   ▯      ▯   ▯ ▯▯▯▯ ▯▯ ▯   ▯ ▯ ▯▯▯ ▯ ▯▯▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯     ▯"
+              },
+              {
+                "match": "1080 DATA ▯▯▯▯▯▯▯▯▯▯▯▯ ▯▯ ▯ ▯▯▯▯\n▯▯ ▯ ▯ ▯ ▯     ▯ ▯▯▯ ▯ ▯ ▯   ▯  ",
+                "replacement": "1080 DATA ▯▯▯▯▯▯▯▯▯▯▯▯ ▯▯ ▯ ▯▯▯▯▯▯ ▯ ▯ ▯ ▯     ▯ ▯▯▯ ▯ ▯ ▯   ▯  "
+              },
+              {
+                "match": "1080 DATA ▯▯▯▯▯▯▯▯▯▯▯▯ ▯▯ ▯ ▯▯▯▯▯▯ ▯ ▯ ▯ ▯     ▯ ▯▯▯ ▯ ▯ ▯   ▯  \n     ▯ ▯ ▯ ▯   ▯ ▯ ▯▯",
+                "replacement": "1080 DATA ▯▯▯▯▯▯▯▯▯▯▯▯ ▯▯ ▯ ▯▯▯▯▯▯ ▯ ▯ ▯ ▯     ▯ ▯▯▯ ▯ ▯ ▯   ▯       ▯ ▯ ▯ ▯   ▯ ▯ ▯▯"
+              },
+              {
+                "match": "1090 DATA ▯▯▯▯▯▯▯▯▯▯▯  ▯  ▯ ▯   \n ▯ ▯▯▯ ▯▯▯ ▯▯▯▯▯▯▯   ▯▯▯ ▯ ▯ ▯ ▯",
+                "replacement": "1090 DATA ▯▯▯▯▯▯▯▯▯▯▯  ▯  ▯ ▯    ▯ ▯▯▯ ▯▯▯ ▯▯▯▯▯▯▯   ▯▯▯ ▯ ▯ ▯ ▯"
+              },
+              {
+                "match": "1090 DATA ▯▯▯▯▯▯▯▯▯▯▯  ▯  ▯ ▯    ▯ ▯▯▯ ▯▯▯ ▯▯▯▯▯▯▯   ▯▯▯ ▯ ▯ ▯ ▯\n▯▯ ▯▯▯ ▯ ▯ ▯▯  ▯ ▯ ▯ ▯",
+                "replacement": "1090 DATA ▯▯▯▯▯▯▯▯▯▯▯  ▯  ▯ ▯    ▯ ▯▯▯ ▯▯▯ ▯▯▯▯▯▯▯   ▯▯▯ ▯ ▯ ▯ ▯▯▯ ▯▯▯ ▯ ▯ ▯▯  ▯ ▯ ▯ ▯"
+              },
+              {
+                "match": "1100 DATA ▯▯▯▯▯▯▯▯▯▯     ▯▯ ▯▯▯▯\n ▯     ▯ ▯   ▯      ▯▯ ▯ ▯ ▯▯▯  ",
+                "replacement": "1100 DATA ▯▯▯▯▯▯▯▯▯▯     ▯▯ ▯▯▯▯ ▯     ▯ ▯   ▯      ▯▯ ▯ ▯ ▯▯▯  "
+              },
+              {
+                "match": "1100 DATA ▯▯▯▯▯▯▯▯▯▯     ▯▯ ▯▯▯▯ ▯     ▯ ▯   ▯      ▯▯ ▯ ▯ ▯▯▯  \n ▯ ▯   ▯ ▯  ▯ ▯▯ ▯ ▯ ▯",
+                "replacement": "1100 DATA ▯▯▯▯▯▯▯▯▯▯     ▯▯ ▯▯▯▯ ▯     ▯ ▯   ▯      ▯▯ ▯ ▯ ▯▯▯   ▯ ▯   ▯ ▯  ▯ ▯▯ ▯ ▯ ▯"
+              },
+              {
+                "match": "1110 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯▯        \n ▯ ▯▯▯▯▯ ▯ ▯▯▯▯▯▯ ▯    ▯     ▯▯▯",
+                "replacement": "1110 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯▯         ▯ ▯▯▯▯▯ ▯ ▯▯▯▯▯▯ ▯    ▯     ▯▯▯"
+              },
+              {
+                "match": "1110 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯▯         ▯ ▯▯▯▯▯ ▯ ▯▯▯▯▯▯ ▯    ▯     ▯▯▯\n ▯ ▯ ▯▯▯ ▯▯ ▯    ▯ ▯ ▯",
+                "replacement": "1110 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯▯         ▯ ▯▯▯▯▯ ▯ ▯▯▯▯▯▯ ▯    ▯     ▯▯▯ ▯ ▯ ▯▯▯ ▯▯ ▯    ▯ ▯ ▯"
+              },
+              {
+                "match": "1120 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯▯▯▯ ▯▯▯▯▯\n▯▯       ▯ ▯    ▯ ▯ ▯▯ ▯ ▯ ▯   ▯",
+                "replacement": "1120 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯▯▯▯ ▯▯▯▯▯▯▯       ▯ ▯    ▯ ▯ ▯▯ ▯ ▯ ▯   ▯"
+              },
+              {
+                "match": "1120 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯▯▯▯ ▯▯▯▯▯▯▯       ▯ ▯    ▯ ▯ ▯▯ ▯ ▯ ▯   ▯\n ▯ ▯ ▯    ▯ ▯▯▯▯▯▯ ▯ ▯",
+                "replacement": "1120 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯▯▯▯ ▯▯▯▯▯▯▯       ▯ ▯    ▯ ▯ ▯▯ ▯ ▯ ▯   ▯ ▯ ▯ ▯    ▯ ▯▯▯▯▯▯ ▯ ▯"
+              },
+              {
+                "match": "1130 DATA ▯▯▯▯▯▯▯▯▯▯ ▯   ▯ ▯    \n   ▯▯▯▯▯▯▯ ▯ ▯▯▯▯ ▯ ▯  ▯ ▯▯▯▯▯ ▯",
+                "replacement": "1130 DATA ▯▯▯▯▯▯▯▯▯▯ ▯   ▯ ▯       ▯▯▯▯▯▯▯ ▯ ▯▯▯▯ ▯ ▯  ▯ ▯▯▯▯▯ ▯"
+              },
+              {
+                "match": "1130 DATA ▯▯▯▯▯▯▯▯▯▯ ▯   ▯ ▯       ▯▯▯▯▯▯▯ ▯ ▯▯▯▯ ▯ ▯  ▯ ▯▯▯▯▯ ▯\n▯▯▯▯ ▯▯▯▯ ▯ ▯      ▯ ▯",
+                "replacement": "1130 DATA ▯▯▯▯▯▯▯▯▯▯ ▯   ▯ ▯       ▯▯▯▯▯▯▯ ▯ ▯▯▯▯ ▯ ▯  ▯ ▯▯▯▯▯ ▯▯▯▯▯ ▯▯▯▯ ▯ ▯      ▯ ▯"
+              },
+              {
+                "match": "1140 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯▯ ▯ ▯ ▯▯▯\n▯▯▯▯ ▯   ▯ ▯    ▯ ▯ ▯    ▯ ▯ ▯  ",
+                "replacement": "1140 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯▯ ▯ ▯ ▯▯▯▯▯▯▯ ▯   ▯ ▯    ▯ ▯ ▯    ▯ ▯ ▯  "
+              },
+              {
+                "match": "1140 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯▯ ▯ ▯ ▯▯▯▯▯▯▯ ▯   ▯ ▯    ▯ ▯ ▯    ▯ ▯ ▯  \n ▯   ▯  ▯▯▯ ▯ ▯ ▯▯▯▯ ▯",
+                "replacement": "1140 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯▯ ▯ ▯ ▯▯▯▯▯▯▯ ▯   ▯ ▯    ▯ ▯ ▯    ▯ ▯ ▯   ▯   ▯  ▯▯▯ ▯ ▯ ▯▯▯▯ ▯"
+              },
+              {
+                "match": "1150 DATA ▯▯▯▯▯▯▯▯▯▯  ▯    ▯  ▯ \n  ▯    ▯ ▯ ▯▯▯▯ ▯ ▯▯▯ ▯▯▯▯   ▯ ▯",
+                "replacement": "1150 DATA ▯▯▯▯▯▯▯▯▯▯  ▯    ▯  ▯   ▯    ▯ ▯ ▯▯▯▯ ▯ ▯▯▯ ▯▯▯▯   ▯ ▯"
+              },
+              {
+                "match": "1150 DATA ▯▯▯▯▯▯▯▯▯▯  ▯    ▯  ▯   ▯    ▯ ▯ ▯▯▯▯ ▯ ▯▯▯ ▯▯▯▯   ▯ ▯\n ▯▯▯▯▯ ▯▯   ▯ ▯      ▯",
+                "replacement": "1150 DATA ▯▯▯▯▯▯▯▯▯▯  ▯    ▯  ▯   ▯    ▯ ▯ ▯▯▯▯ ▯ ▯▯▯ ▯▯▯▯   ▯ ▯ ▯▯▯▯▯ ▯▯   ▯ ▯      ▯"
+              }
+            ]
+          },
+          {
+            "region": "p235r01",
+            "sha256": "eb2f520377bb043dcfd196abe1d7ae75962195212a5805e6af5a12f3403a9e79",
+            "transcript": [
+              "1160 DATA ▯▯▯▯▯▯▯▯▯▯▯   ▯       ",
+              "▯   ▯  ▯   ▯      ▯   ▯    ▯   ▯",
+              "            ▯ ▯ ▯▯▯▯▯",
+              "1170 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "1180 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "1190 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "1200 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "1210 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "1220 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "1230 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯        ",
+              "      ▯▯▯▯▯▯▯   ▯ ▯   ▯ ▯ ▯     ",
+              "        ▯▯▯▯▯▯▯▯ ▯ ▯     ▯ ▯    ",
+              "   ▯    ▯ ▯  ▯▯  ▯▯▯",
+              "1240 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯▯▯▯▯",
+              "▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯   ▯   ▯ ▯ ▯▯▯▯",
+              "▯▯▯▯▯▯▯ ▯ ▯▯▯▯▯▯ ▯ ▯   ▯   ▯   ▯",
+              "   ▯ ▯▯ ▯  ▯▯  ▯▯  ▯",
+              "1250 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯      ",
+              "    ▯ ▯   ▯   ▯ ▯ ▯▯▯▯▯   ▯ ▯  ▯",
+              "  ▯   ▯ ▯ ▯▯▯▯▯▯ ▯ ▯   ▯   ▯   ▯",
+              "   ▯ ▯▯ ▯  ▯▯  ▯▯  ▯",
+              "1260 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯▯▯▯▯",
+              "▯▯▯ ▯ ▯ ▯     ▯ ▯     ▯ ▯ ▯ ▯   ",
+              "      ▯   ▯      ▯ ▯▯▯▯▯▯▯ ▯ ▯▯▯",
+              "▯▯ ▯ ▯▯ ▯   ▯▯  ▯▯ ▯",
+              "1270 DATA ▯▯▯▯▯▯▯▯▯▯ ▯         ▯",
+              " ▯  ▯ ▯ ▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯ ",
+              "▯▯ ▯▯ ▯ ▯▯▯▯ ▯ ▯▯▯ ▯       ▯    ",
+              "   ▯ ▯▯ ▯ ▯        ▯",
+              "1280 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯▯▯▯▯▯▯▯▯",
+              " ▯ ▯▯ ▯▯▯▯▯▯▯ ▯         ▯   ▯   ",
+              "        ▯    ▯     ▯   ▯▯▯▯▯▯▯▯▯",
+              "   ▯  ▯ ▯▯▯▯▯▯▯▯▯▯ ▯",
+              "1290 DATA ▯▯▯▯▯▯▯▯▯▯ ▯         ▯",
+              " ▯ ▯          ▯         ▯ ▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯  ▯ ▯▯▯▯▯  ▯▯       ▯",
+              "▯  ▯▯ ▯            ▯",
+              "1300 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯▯       ▯",
+              " ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯     ",
+              "          ▯  ▯       ▯▯  ▯▯▯▯▯  ",
+              "▯▯ ▯▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯",
+              "1310 DATA ▯▯▯▯▯▯▯▯▯▯   ▯ ▯▯▯▯▯ ▯",
+              " ▯ ▯ ▯                ▯ ▯ ▯ ▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯ ▯  ▯▯▯▯▯▯▯ ▯  ▯▯   ▯▯ ",
+              " ▯ ▯  ▯            ▯",
+              "1320 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯     ▯ ▯",
+              " ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯ ▯   ",
+              "          ▯  ▯▯    ▯    ▯▯  ▯  ▯",
+              " ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯"
+            ],
+            "joins": [
+              {
+                "match": "1160 DATA ▯▯▯▯▯▯▯▯▯▯▯   ▯       \n▯   ▯  ▯   ▯      ▯   ▯    ▯   ▯",
+                "replacement": "1160 DATA ▯▯▯▯▯▯▯▯▯▯▯   ▯       ▯   ▯  ▯   ▯      ▯   ▯    ▯   ▯"
+              },
+              {
+                "match": "1160 DATA ▯▯▯▯▯▯▯▯▯▯▯   ▯       ▯   ▯  ▯   ▯      ▯   ▯    ▯   ▯\n            ▯ ▯ ▯▯▯▯▯",
+                "replacement": "1160 DATA ▯▯▯▯▯▯▯▯▯▯▯   ▯       ▯   ▯  ▯   ▯      ▯   ▯    ▯   ▯            ▯ ▯ ▯▯▯▯▯"
+              },
+              {
+                "match": "1170 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "1170 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "1170 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "1170 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "1170 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "1170 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "1180 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "1180 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "1180 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "1180 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "1180 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "1180 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "1190 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "1190 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "1190 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "1190 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "1190 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "1190 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "1200 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "1200 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "1200 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "1200 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "1200 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "1200 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "1210 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "1210 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "1210 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "1210 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "1210 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "1210 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "1220 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "1220 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "1220 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "1220 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "1220 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "1220 DATA ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "1230 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯        \n      ▯▯▯▯▯▯▯   ▯ ▯   ▯ ▯ ▯     ",
+                "replacement": "1230 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯              ▯▯▯▯▯▯▯   ▯ ▯   ▯ ▯ ▯     "
+              },
+              {
+                "match": "1230 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯              ▯▯▯▯▯▯▯   ▯ ▯   ▯ ▯ ▯     \n        ▯▯▯▯▯▯▯▯ ▯ ▯     ▯ ▯    ",
+                "replacement": "1230 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯              ▯▯▯▯▯▯▯   ▯ ▯   ▯ ▯ ▯             ▯▯▯▯▯▯▯▯ ▯ ▯     ▯ ▯    "
+              },
+              {
+                "match": "1230 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯              ▯▯▯▯▯▯▯   ▯ ▯   ▯ ▯ ▯             ▯▯▯▯▯▯▯▯ ▯ ▯     ▯ ▯    \n   ▯    ▯ ▯  ▯▯  ▯▯▯",
+                "replacement": "1230 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯              ▯▯▯▯▯▯▯   ▯ ▯   ▯ ▯ ▯             ▯▯▯▯▯▯▯▯ ▯ ▯     ▯ ▯       ▯    ▯ ▯  ▯▯  ▯▯▯"
+              },
+              {
+                "match": "1240 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯▯▯▯▯\n▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯   ▯   ▯ ▯ ▯▯▯▯",
+                "replacement": "1240 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯   ▯   ▯ ▯ ▯▯▯▯"
+              },
+              {
+                "match": "1240 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯   ▯   ▯ ▯ ▯▯▯▯\n▯▯▯▯▯▯▯ ▯ ▯▯▯▯▯▯ ▯ ▯   ▯   ▯   ▯",
+                "replacement": "1240 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯   ▯   ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯▯▯▯▯▯ ▯ ▯   ▯   ▯   ▯"
+              },
+              {
+                "match": "1240 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯   ▯   ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯▯▯▯▯▯ ▯ ▯   ▯   ▯   ▯\n   ▯ ▯▯ ▯  ▯▯  ▯▯  ▯",
+                "replacement": "1240 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯   ▯   ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯▯▯▯▯▯ ▯ ▯   ▯   ▯   ▯   ▯ ▯▯ ▯  ▯▯  ▯▯  ▯"
+              },
+              {
+                "match": "1250 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯      \n    ▯ ▯   ▯   ▯ ▯ ▯▯▯▯▯   ▯ ▯  ▯",
+                "replacement": "1250 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯          ▯ ▯   ▯   ▯ ▯ ▯▯▯▯▯   ▯ ▯  ▯"
+              },
+              {
+                "match": "1250 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯          ▯ ▯   ▯   ▯ ▯ ▯▯▯▯▯   ▯ ▯  ▯\n  ▯   ▯ ▯ ▯▯▯▯▯▯ ▯ ▯   ▯   ▯   ▯",
+                "replacement": "1250 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯          ▯ ▯   ▯   ▯ ▯ ▯▯▯▯▯   ▯ ▯  ▯  ▯   ▯ ▯ ▯▯▯▯▯▯ ▯ ▯   ▯   ▯   ▯"
+              },
+              {
+                "match": "1250 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯          ▯ ▯   ▯   ▯ ▯ ▯▯▯▯▯   ▯ ▯  ▯  ▯   ▯ ▯ ▯▯▯▯▯▯ ▯ ▯   ▯   ▯   ▯\n   ▯ ▯▯ ▯  ▯▯  ▯▯  ▯",
+                "replacement": "1250 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯          ▯ ▯   ▯   ▯ ▯ ▯▯▯▯▯   ▯ ▯  ▯  ▯   ▯ ▯ ▯▯▯▯▯▯ ▯ ▯   ▯   ▯   ▯   ▯ ▯▯ ▯  ▯▯  ▯▯  ▯"
+              },
+              {
+                "match": "1260 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯▯▯▯▯\n▯▯▯ ▯ ▯ ▯     ▯ ▯     ▯ ▯ ▯ ▯   ",
+                "replacement": "1260 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯     ▯ ▯     ▯ ▯ ▯ ▯   "
+              },
+              {
+                "match": "1260 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯     ▯ ▯     ▯ ▯ ▯ ▯   \n      ▯   ▯      ▯ ▯▯▯▯▯▯▯ ▯ ▯▯▯",
+                "replacement": "1260 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯     ▯ ▯     ▯ ▯ ▯ ▯         ▯   ▯      ▯ ▯▯▯▯▯▯▯ ▯ ▯▯▯"
+              },
+              {
+                "match": "1260 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯     ▯ ▯     ▯ ▯ ▯ ▯         ▯   ▯      ▯ ▯▯▯▯▯▯▯ ▯ ▯▯▯\n▯▯ ▯ ▯▯ ▯   ▯▯  ▯▯ ▯",
+                "replacement": "1260 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯     ▯ ▯     ▯ ▯ ▯ ▯         ▯   ▯      ▯ ▯▯▯▯▯▯▯ ▯ ▯▯▯▯▯ ▯ ▯▯ ▯   ▯▯  ▯▯ ▯"
+              },
+              {
+                "match": "1270 DATA ▯▯▯▯▯▯▯▯▯▯ ▯         ▯\n ▯  ▯ ▯ ▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯ ",
+                "replacement": "1270 DATA ▯▯▯▯▯▯▯▯▯▯ ▯         ▯ ▯  ▯ ▯ ▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯ "
+              },
+              {
+                "match": "1270 DATA ▯▯▯▯▯▯▯▯▯▯ ▯         ▯ ▯  ▯ ▯ ▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯ \n▯▯ ▯▯ ▯ ▯▯▯▯ ▯ ▯▯▯ ▯       ▯    ",
+                "replacement": "1270 DATA ▯▯▯▯▯▯▯▯▯▯ ▯         ▯ ▯  ▯ ▯ ▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯ ▯▯ ▯▯ ▯ ▯▯▯▯ ▯ ▯▯▯ ▯       ▯    "
+              },
+              {
+                "match": "1270 DATA ▯▯▯▯▯▯▯▯▯▯ ▯         ▯ ▯  ▯ ▯ ▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯ ▯▯ ▯▯ ▯ ▯▯▯▯ ▯ ▯▯▯ ▯       ▯    \n   ▯ ▯▯ ▯ ▯        ▯",
+                "replacement": "1270 DATA ▯▯▯▯▯▯▯▯▯▯ ▯         ▯ ▯  ▯ ▯ ▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯ ▯▯ ▯▯ ▯ ▯▯▯▯ ▯ ▯▯▯ ▯       ▯       ▯ ▯▯ ▯ ▯        ▯"
+              },
+              {
+                "match": "1280 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯▯▯▯▯▯▯▯▯\n ▯ ▯▯ ▯▯▯▯▯▯▯ ▯         ▯   ▯   ",
+                "replacement": "1280 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯▯▯▯▯▯▯▯▯ ▯ ▯▯ ▯▯▯▯▯▯▯ ▯         ▯   ▯   "
+              },
+              {
+                "match": "1280 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯▯▯▯▯▯▯▯▯ ▯ ▯▯ ▯▯▯▯▯▯▯ ▯         ▯   ▯   \n        ▯    ▯     ▯   ▯▯▯▯▯▯▯▯▯",
+                "replacement": "1280 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯▯▯▯▯▯▯▯▯ ▯ ▯▯ ▯▯▯▯▯▯▯ ▯         ▯   ▯           ▯    ▯     ▯   ▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "1280 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯▯▯▯▯▯▯▯▯ ▯ ▯▯ ▯▯▯▯▯▯▯ ▯         ▯   ▯           ▯    ▯     ▯   ▯▯▯▯▯▯▯▯▯\n   ▯  ▯ ▯▯▯▯▯▯▯▯▯▯ ▯",
+                "replacement": "1280 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯▯▯▯▯▯▯▯▯ ▯ ▯▯ ▯▯▯▯▯▯▯ ▯         ▯   ▯           ▯    ▯     ▯   ▯▯▯▯▯▯▯▯▯   ▯  ▯ ▯▯▯▯▯▯▯▯▯▯ ▯"
+              },
+              {
+                "match": "1290 DATA ▯▯▯▯▯▯▯▯▯▯ ▯         ▯\n ▯ ▯          ▯         ▯ ▯▯▯▯▯▯",
+                "replacement": "1290 DATA ▯▯▯▯▯▯▯▯▯▯ ▯         ▯ ▯ ▯          ▯         ▯ ▯▯▯▯▯▯"
+              },
+              {
+                "match": "1290 DATA ▯▯▯▯▯▯▯▯▯▯ ▯         ▯ ▯ ▯          ▯         ▯ ▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯  ▯ ▯▯▯▯▯  ▯▯       ▯",
+                "replacement": "1290 DATA ▯▯▯▯▯▯▯▯▯▯ ▯         ▯ ▯ ▯          ▯         ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯  ▯ ▯▯▯▯▯  ▯▯       ▯"
+              },
+              {
+                "match": "1290 DATA ▯▯▯▯▯▯▯▯▯▯ ▯         ▯ ▯ ▯          ▯         ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯  ▯ ▯▯▯▯▯  ▯▯       ▯\n▯  ▯▯ ▯            ▯",
+                "replacement": "1290 DATA ▯▯▯▯▯▯▯▯▯▯ ▯         ▯ ▯ ▯          ▯         ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯  ▯ ▯▯▯▯▯  ▯▯       ▯▯  ▯▯ ▯            ▯"
+              },
+              {
+                "match": "1300 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯▯       ▯\n ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯     ",
+                "replacement": "1300 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯▯       ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯     "
+              },
+              {
+                "match": "1300 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯▯       ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯     \n          ▯  ▯       ▯▯  ▯▯▯▯▯  ",
+                "replacement": "1300 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯▯       ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯               ▯  ▯       ▯▯  ▯▯▯▯▯  "
+              },
+              {
+                "match": "1300 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯▯       ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯               ▯  ▯       ▯▯  ▯▯▯▯▯  \n▯▯ ▯▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "1300 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯▯       ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯               ▯  ▯       ▯▯  ▯▯▯▯▯  ▯▯ ▯▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "1310 DATA ▯▯▯▯▯▯▯▯▯▯   ▯ ▯▯▯▯▯ ▯\n ▯ ▯ ▯                ▯ ▯ ▯ ▯▯▯▯",
+                "replacement": "1310 DATA ▯▯▯▯▯▯▯▯▯▯   ▯ ▯▯▯▯▯ ▯ ▯ ▯ ▯                ▯ ▯ ▯ ▯▯▯▯"
+              },
+              {
+                "match": "1310 DATA ▯▯▯▯▯▯▯▯▯▯   ▯ ▯▯▯▯▯ ▯ ▯ ▯ ▯                ▯ ▯ ▯ ▯▯▯▯\n▯▯▯▯▯▯▯▯▯ ▯  ▯▯▯▯▯▯▯ ▯  ▯▯   ▯▯ ",
+                "replacement": "1310 DATA ▯▯▯▯▯▯▯▯▯▯   ▯ ▯▯▯▯▯ ▯ ▯ ▯ ▯                ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯  ▯▯▯▯▯▯▯ ▯  ▯▯   ▯▯ "
+              },
+              {
+                "match": "1310 DATA ▯▯▯▯▯▯▯▯▯▯   ▯ ▯▯▯▯▯ ▯ ▯ ▯ ▯                ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯  ▯▯▯▯▯▯▯ ▯  ▯▯   ▯▯ \n ▯ ▯  ▯            ▯",
+                "replacement": "1310 DATA ▯▯▯▯▯▯▯▯▯▯   ▯ ▯▯▯▯▯ ▯ ▯ ▯ ▯                ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯  ▯▯▯▯▯▯▯ ▯  ▯▯   ▯▯  ▯ ▯  ▯            ▯"
+              },
+              {
+                "match": "1320 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯     ▯ ▯\n ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯ ▯   ",
+                "replacement": "1320 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯     ▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯ ▯   "
+              },
+              {
+                "match": "1320 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯     ▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯ ▯   \n          ▯  ▯▯    ▯    ▯▯  ▯  ▯",
+                "replacement": "1320 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯     ▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯ ▯             ▯  ▯▯    ▯    ▯▯  ▯  ▯"
+              },
+              {
+                "match": "1320 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯     ▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯ ▯             ▯  ▯▯    ▯    ▯▯  ▯  ▯\n ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯",
+                "replacement": "1320 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯     ▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯ ▯             ▯  ▯▯    ▯    ▯▯  ▯  ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯"
+              }
+            ]
+          },
+          {
+            "region": "p235r02",
+            "sha256": "e15968d36438a9cafc1bebfb8c95295060e47c7eaed504ef0c702b17c6b4719f",
+            "transcript": [
+              "1330 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯▯▯▯▯ ▯ ▯",
+              " ▯ ▯ ▯ ▯            ▯ ▯ ▯ ▯ ▯ ▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯  ▯▯   ▯ ▯ ▯   ▯   ▯",
+              " ▯ ▯ ▯▯        ▯   ▯",
+              "1340 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯     ▯ ▯",
+              " ▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯ ▯   ▯ ▯ ▯   ",
+              "        ▯   ▯  ▯▯  ▯ ▯ ▯▯▯▯▯▯▯ ▯",
+              " ▯ ▯ ▯▯ ▯ ▯▯▯▯ ▯ ▯▯▯",
+              "1350 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯▯▯ ▯",
+              " ▯ ▯ ▯ ▯ ▯        ▯ ▯ ▯ ▯ ▯ ▯ ▯▯",
+              "▯▯▯▯ ▯▯▯▯▯▯ ▯▯     ▯ ▯     ▯   ▯",
+              " ▯ ▯ ▯▯ ▯ ▯  ▯ ▯   ▯",
+              "1360 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯     ▯ ▯",
+              " ▯ ▯ ▯ ▯ ▯     ▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯ ",
+              "          ▯  ▯▯    ▯ ▯▯▯▯  ▯  ▯▯",
+              " ▯ ▯ ▯▯ ▯ ▯  ▯ ▯ ▯ ▯",
+              "1370 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯▯▯▯▯ ▯ ▯",
+              " ▯ ▯ ▯ ▯ ▯▯▯▯     ▯ ▯ ▯ ▯ ▯ ▯ ▯ ",
+              "▯▯▯▯▯▯▯▯▯ ▯   ▯▯ ▯ ▯ ▯  ▯▯   ▯▯ ",
+              "   ▯ ▯▯ ▯ ▯  ▯ ▯   ▯",
+              "1380 DATA ▯▯▯▯▯▯▯▯▯▯   ▯     ▯ ▯",
+              " ▯ ▯ ▯ ▯ ▯        ▯ ▯▯▯ ▯ ▯ ▯ ▯ ",
+              "  ▯   ▯   ▯ ▯ ▯▯ ▯ ▯ ▯▯  ▯▯▯▯▯  ",
+              "▯▯ ▯  ▯ ▯ ▯  ▯ ▯▯  ▯",
+              "1390 DATA ▯▯▯▯▯▯▯▯▯▯▯▯ ▯▯▯▯▯▯▯ ▯",
+              " ▯   ▯   ▯ ▯▯▯▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯ ",
+              "▯   ▯   ▯ ▯ ▯ ▯▯ ▯ ▯  ▯▯       ▯",
+              "▯  ▯▯ ▯ ▯ ▯  ▯ ▯  ▯▯",
+              "1400 DATA ▯▯▯▯▯▯▯▯▯▯    ▯      ▯",
+              " ▯ ▯ ▯   ▯          ▯ ▯ ▯ ▯ ▯ ▯▯",
+              "▯▯▯ ▯▯▯▯▯▯▯ ▯ ▯  ▯ ▯   ▯▯▯▯▯▯▯▯▯",
+              "  ▯▯▯ ▯ ▯ ▯  ▯ ▯   ▯",
+              "1410 DATA ▯▯▯▯▯▯▯▯▯▯    ▯ ▯▯▯▯▯▯",
+              " ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ",
+              "         ▯  ▯ ▯ ▯▯ ▯ ▯         ▯",
+              "   ▯▯ ▯ ▯ ▯  ▯ ▯ ▯ ▯",
+              "1420 DATA ▯▯▯▯▯▯▯▯▯▯    ▯    ▯  ",
+              "   ▯ ▯                  ▯ ▯ ▯ ▯ ",
+              "▯▯▯▯▯▯▯▯ ▯  ▯ ▯  ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯",
+              "▯▯ ▯  ▯ ▯ ▯▯ ▯ ▯ ▯ ▯",
+              "1430 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯▯▯▯▯  ▯  ",
+              "▯▯▯▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯ ",
+              "▯      ▯ ▯  ▯ ▯▯ ▯ ▯ ▯ ▯        ",
+              "   ▯ ▯▯ ▯    ▯   ▯ ▯",
+              "1440 DATA ▯▯▯▯▯▯▯▯▯▯      ▯  ▯  ",
+              "      ▯ ▯      ▯      ▯   ▯ ▯ ▯ ",
+              "▯ ▯▯▯▯ ▯ ▯  ▯ ▯  ▯ ▯ ▯ ▯ ▯ ▯▯▯▯▯",
+              "▯▯ ▯ ▯▯ ▯▯▯▯▯▯ ▯▯  ▯",
+              "1450 DATA ▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯ ▯▯▯",
+              "▯▯▯▯  ▯ ▯ ▯  ▯ ▯ ▯▯▯▯   ▯ ▯ ▯ ▯ ",
+              "▯    ▯ ▯ ▯  ▯ ▯ ▯▯   ▯   ▯ ▯    ",
+              " ▯ ▯ ▯▯        ▯▯ ▯▯",
+              "1460 DATA ▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯  ▯    ",
+              "   ▯  ▯ ▯ ▯  ▯      ▯ ▯ ▯▯▯ ▯ ▯ ",
+              "▯▯▯▯▯▯ ▯ ▯  ▯ ▯  ▯▯▯▯▯▯  ▯      ",
+              " ▯ ▯ ▯▯▯▯▯▯ ▯▯▯▯  ▯▯",
+              "1470 DATA ▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯▯   ▯  ",
+              "   ▯  ▯   ▯  ▯ ▯▯▯  ▯ ▯     ▯ ▯ ",
+              "       ▯    ▯    ▯       ▯ ▯▯▯▯▯",
+              "▯▯        ▯   ▯    ▯",
+              "1480 DATA▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "1490 DATA▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+              "▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+            ],
+            "joins": [
+              {
+                "match": "1330 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯▯▯▯▯ ▯ ▯\n ▯ ▯ ▯ ▯            ▯ ▯ ▯ ▯ ▯ ▯▯",
+                "replacement": "1330 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯            ▯ ▯ ▯ ▯ ▯ ▯▯"
+              },
+              {
+                "match": "1330 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯            ▯ ▯ ▯ ▯ ▯ ▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯  ▯▯   ▯ ▯ ▯   ▯   ▯",
+                "replacement": "1330 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯            ▯ ▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯  ▯▯   ▯ ▯ ▯   ▯   ▯"
+              },
+              {
+                "match": "1330 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯            ▯ ▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯  ▯▯   ▯ ▯ ▯   ▯   ▯\n ▯ ▯ ▯▯        ▯   ▯",
+                "replacement": "1330 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯            ▯ ▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯  ▯▯   ▯ ▯ ▯   ▯   ▯ ▯ ▯ ▯▯        ▯   ▯"
+              },
+              {
+                "match": "1340 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯     ▯ ▯\n ▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯ ▯   ▯ ▯ ▯   ",
+                "replacement": "1340 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯     ▯ ▯ ▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯ ▯   ▯ ▯ ▯   "
+              },
+              {
+                "match": "1340 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯     ▯ ▯ ▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯ ▯   ▯ ▯ ▯   \n        ▯   ▯  ▯▯  ▯ ▯ ▯▯▯▯▯▯▯ ▯",
+                "replacement": "1340 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯     ▯ ▯ ▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯ ▯   ▯ ▯ ▯           ▯   ▯  ▯▯  ▯ ▯ ▯▯▯▯▯▯▯ ▯"
+              },
+              {
+                "match": "1340 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯     ▯ ▯ ▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯ ▯   ▯ ▯ ▯           ▯   ▯  ▯▯  ▯ ▯ ▯▯▯▯▯▯▯ ▯\n ▯ ▯ ▯▯ ▯ ▯▯▯▯ ▯ ▯▯▯",
+                "replacement": "1340 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯     ▯ ▯ ▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯ ▯   ▯ ▯ ▯           ▯   ▯  ▯▯  ▯ ▯ ▯▯▯▯▯▯▯ ▯ ▯ ▯ ▯▯ ▯ ▯▯▯▯ ▯ ▯▯▯"
+              },
+              {
+                "match": "1350 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯▯▯ ▯\n ▯ ▯ ▯ ▯ ▯        ▯ ▯ ▯ ▯ ▯ ▯ ▯▯",
+                "replacement": "1350 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯        ▯ ▯ ▯ ▯ ▯ ▯ ▯▯"
+              },
+              {
+                "match": "1350 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯        ▯ ▯ ▯ ▯ ▯ ▯ ▯▯\n▯▯▯▯ ▯▯▯▯▯▯ ▯▯     ▯ ▯     ▯   ▯",
+                "replacement": "1350 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯        ▯ ▯ ▯ ▯ ▯ ▯ ▯▯▯▯▯▯ ▯▯▯▯▯▯ ▯▯     ▯ ▯     ▯   ▯"
+              },
+              {
+                "match": "1350 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯        ▯ ▯ ▯ ▯ ▯ ▯ ▯▯▯▯▯▯ ▯▯▯▯▯▯ ▯▯     ▯ ▯     ▯   ▯\n ▯ ▯ ▯▯ ▯ ▯  ▯ ▯   ▯",
+                "replacement": "1350 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯        ▯ ▯ ▯ ▯ ▯ ▯ ▯▯▯▯▯▯ ▯▯▯▯▯▯ ▯▯     ▯ ▯     ▯   ▯ ▯ ▯ ▯▯ ▯ ▯  ▯ ▯   ▯"
+              },
+              {
+                "match": "1360 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯     ▯ ▯\n ▯ ▯ ▯ ▯ ▯     ▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯ ",
+                "replacement": "1360 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯     ▯ ▯ ▯ ▯ ▯ ▯ ▯     ▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯ "
+              },
+              {
+                "match": "1360 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯     ▯ ▯ ▯ ▯ ▯ ▯ ▯     ▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯ \n          ▯  ▯▯    ▯ ▯▯▯▯  ▯  ▯▯",
+                "replacement": "1360 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯     ▯ ▯ ▯ ▯ ▯ ▯ ▯     ▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯           ▯  ▯▯    ▯ ▯▯▯▯  ▯  ▯▯"
+              },
+              {
+                "match": "1360 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯     ▯ ▯ ▯ ▯ ▯ ▯ ▯     ▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯           ▯  ▯▯    ▯ ▯▯▯▯  ▯  ▯▯\n ▯ ▯ ▯▯ ▯ ▯  ▯ ▯ ▯ ▯",
+                "replacement": "1360 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯     ▯ ▯ ▯ ▯ ▯ ▯ ▯     ▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯           ▯  ▯▯    ▯ ▯▯▯▯  ▯  ▯▯ ▯ ▯ ▯▯ ▯ ▯  ▯ ▯ ▯ ▯"
+              },
+              {
+                "match": "1370 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯▯▯▯▯ ▯ ▯\n ▯ ▯ ▯ ▯ ▯▯▯▯     ▯ ▯ ▯ ▯ ▯ ▯ ▯ ",
+                "replacement": "1370 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯ ▯▯▯▯     ▯ ▯ ▯ ▯ ▯ ▯ ▯ "
+              },
+              {
+                "match": "1370 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯ ▯▯▯▯     ▯ ▯ ▯ ▯ ▯ ▯ ▯ \n▯▯▯▯▯▯▯▯▯ ▯   ▯▯ ▯ ▯ ▯  ▯▯   ▯▯ ",
+                "replacement": "1370 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯ ▯▯▯▯     ▯ ▯ ▯ ▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯ ▯   ▯▯ ▯ ▯ ▯  ▯▯   ▯▯ "
+              },
+              {
+                "match": "1370 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯ ▯▯▯▯     ▯ ▯ ▯ ▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯ ▯   ▯▯ ▯ ▯ ▯  ▯▯   ▯▯ \n   ▯ ▯▯ ▯ ▯  ▯ ▯   ▯",
+                "replacement": "1370 DATA ▯▯▯▯▯▯▯▯▯▯ ▯ ▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯ ▯▯▯▯     ▯ ▯ ▯ ▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯ ▯   ▯▯ ▯ ▯ ▯  ▯▯   ▯▯    ▯ ▯▯ ▯ ▯  ▯ ▯   ▯"
+              },
+              {
+                "match": "1380 DATA ▯▯▯▯▯▯▯▯▯▯   ▯     ▯ ▯\n ▯ ▯ ▯ ▯ ▯        ▯ ▯▯▯ ▯ ▯ ▯ ▯ ",
+                "replacement": "1380 DATA ▯▯▯▯▯▯▯▯▯▯   ▯     ▯ ▯ ▯ ▯ ▯ ▯ ▯        ▯ ▯▯▯ ▯ ▯ ▯ ▯ "
+              },
+              {
+                "match": "1380 DATA ▯▯▯▯▯▯▯▯▯▯   ▯     ▯ ▯ ▯ ▯ ▯ ▯ ▯        ▯ ▯▯▯ ▯ ▯ ▯ ▯ \n  ▯   ▯   ▯ ▯ ▯▯ ▯ ▯ ▯▯  ▯▯▯▯▯  ",
+                "replacement": "1380 DATA ▯▯▯▯▯▯▯▯▯▯   ▯     ▯ ▯ ▯ ▯ ▯ ▯ ▯        ▯ ▯▯▯ ▯ ▯ ▯ ▯   ▯   ▯   ▯ ▯ ▯▯ ▯ ▯ ▯▯  ▯▯▯▯▯  "
+              },
+              {
+                "match": "1380 DATA ▯▯▯▯▯▯▯▯▯▯   ▯     ▯ ▯ ▯ ▯ ▯ ▯ ▯        ▯ ▯▯▯ ▯ ▯ ▯ ▯   ▯   ▯   ▯ ▯ ▯▯ ▯ ▯ ▯▯  ▯▯▯▯▯  \n▯▯ ▯  ▯ ▯ ▯  ▯ ▯▯  ▯",
+                "replacement": "1380 DATA ▯▯▯▯▯▯▯▯▯▯   ▯     ▯ ▯ ▯ ▯ ▯ ▯ ▯        ▯ ▯▯▯ ▯ ▯ ▯ ▯   ▯   ▯   ▯ ▯ ▯▯ ▯ ▯ ▯▯  ▯▯▯▯▯  ▯▯ ▯  ▯ ▯ ▯  ▯ ▯▯  ▯"
+              },
+              {
+                "match": "1390 DATA ▯▯▯▯▯▯▯▯▯▯▯▯ ▯▯▯▯▯▯▯ ▯\n ▯   ▯   ▯ ▯▯▯▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯ ",
+                "replacement": "1390 DATA ▯▯▯▯▯▯▯▯▯▯▯▯ ▯▯▯▯▯▯▯ ▯ ▯   ▯   ▯ ▯▯▯▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯ "
+              },
+              {
+                "match": "1390 DATA ▯▯▯▯▯▯▯▯▯▯▯▯ ▯▯▯▯▯▯▯ ▯ ▯   ▯   ▯ ▯▯▯▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯ \n▯   ▯   ▯ ▯ ▯ ▯▯ ▯ ▯  ▯▯       ▯",
+                "replacement": "1390 DATA ▯▯▯▯▯▯▯▯▯▯▯▯ ▯▯▯▯▯▯▯ ▯ ▯   ▯   ▯ ▯▯▯▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯ ▯   ▯   ▯ ▯ ▯ ▯▯ ▯ ▯  ▯▯       ▯"
+              },
+              {
+                "match": "1390 DATA ▯▯▯▯▯▯▯▯▯▯▯▯ ▯▯▯▯▯▯▯ ▯ ▯   ▯   ▯ ▯▯▯▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯ ▯   ▯   ▯ ▯ ▯ ▯▯ ▯ ▯  ▯▯       ▯\n▯  ▯▯ ▯ ▯ ▯  ▯ ▯  ▯▯",
+                "replacement": "1390 DATA ▯▯▯▯▯▯▯▯▯▯▯▯ ▯▯▯▯▯▯▯ ▯ ▯   ▯   ▯ ▯▯▯▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ▯ ▯   ▯   ▯ ▯ ▯ ▯▯ ▯ ▯  ▯▯       ▯▯  ▯▯ ▯ ▯ ▯  ▯ ▯  ▯▯"
+              },
+              {
+                "match": "1400 DATA ▯▯▯▯▯▯▯▯▯▯    ▯      ▯\n ▯ ▯ ▯   ▯          ▯ ▯ ▯ ▯ ▯ ▯▯",
+                "replacement": "1400 DATA ▯▯▯▯▯▯▯▯▯▯    ▯      ▯ ▯ ▯ ▯   ▯          ▯ ▯ ▯ ▯ ▯ ▯▯"
+              },
+              {
+                "match": "1400 DATA ▯▯▯▯▯▯▯▯▯▯    ▯      ▯ ▯ ▯ ▯   ▯          ▯ ▯ ▯ ▯ ▯ ▯▯\n▯▯▯ ▯▯▯▯▯▯▯ ▯ ▯  ▯ ▯   ▯▯▯▯▯▯▯▯▯",
+                "replacement": "1400 DATA ▯▯▯▯▯▯▯▯▯▯    ▯      ▯ ▯ ▯ ▯   ▯          ▯ ▯ ▯ ▯ ▯ ▯▯▯▯▯ ▯▯▯▯▯▯▯ ▯ ▯  ▯ ▯   ▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "1400 DATA ▯▯▯▯▯▯▯▯▯▯    ▯      ▯ ▯ ▯ ▯   ▯          ▯ ▯ ▯ ▯ ▯ ▯▯▯▯▯ ▯▯▯▯▯▯▯ ▯ ▯  ▯ ▯   ▯▯▯▯▯▯▯▯▯\n  ▯▯▯ ▯ ▯ ▯  ▯ ▯   ▯",
+                "replacement": "1400 DATA ▯▯▯▯▯▯▯▯▯▯    ▯      ▯ ▯ ▯ ▯   ▯          ▯ ▯ ▯ ▯ ▯ ▯▯▯▯▯ ▯▯▯▯▯▯▯ ▯ ▯  ▯ ▯   ▯▯▯▯▯▯▯▯▯  ▯▯▯ ▯ ▯ ▯  ▯ ▯   ▯"
+              },
+              {
+                "match": "1410 DATA ▯▯▯▯▯▯▯▯▯▯    ▯ ▯▯▯▯▯▯\n ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ ",
+                "replacement": "1410 DATA ▯▯▯▯▯▯▯▯▯▯    ▯ ▯▯▯▯▯▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ "
+              },
+              {
+                "match": "1410 DATA ▯▯▯▯▯▯▯▯▯▯    ▯ ▯▯▯▯▯▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯ \n         ▯  ▯ ▯ ▯▯ ▯ ▯         ▯",
+                "replacement": "1410 DATA ▯▯▯▯▯▯▯▯▯▯    ▯ ▯▯▯▯▯▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯          ▯  ▯ ▯ ▯▯ ▯ ▯         ▯"
+              },
+              {
+                "match": "1410 DATA ▯▯▯▯▯▯▯▯▯▯    ▯ ▯▯▯▯▯▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯          ▯  ▯ ▯ ▯▯ ▯ ▯         ▯\n   ▯▯ ▯ ▯ ▯  ▯ ▯ ▯ ▯",
+                "replacement": "1410 DATA ▯▯▯▯▯▯▯▯▯▯    ▯ ▯▯▯▯▯▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯ ▯ ▯          ▯  ▯ ▯ ▯▯ ▯ ▯         ▯   ▯▯ ▯ ▯ ▯  ▯ ▯ ▯ ▯"
+              },
+              {
+                "match": "1420 DATA ▯▯▯▯▯▯▯▯▯▯    ▯    ▯  \n   ▯ ▯                  ▯ ▯ ▯ ▯ ",
+                "replacement": "1420 DATA ▯▯▯▯▯▯▯▯▯▯    ▯    ▯     ▯ ▯                  ▯ ▯ ▯ ▯ "
+              },
+              {
+                "match": "1420 DATA ▯▯▯▯▯▯▯▯▯▯    ▯    ▯     ▯ ▯                  ▯ ▯ ▯ ▯ \n▯▯▯▯▯▯▯▯ ▯  ▯ ▯  ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯",
+                "replacement": "1420 DATA ▯▯▯▯▯▯▯▯▯▯    ▯    ▯     ▯ ▯                  ▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯▯ ▯  ▯ ▯  ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "1420 DATA ▯▯▯▯▯▯▯▯▯▯    ▯    ▯     ▯ ▯                  ▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯▯ ▯  ▯ ▯  ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯\n▯▯ ▯  ▯ ▯ ▯▯ ▯ ▯ ▯ ▯",
+                "replacement": "1420 DATA ▯▯▯▯▯▯▯▯▯▯    ▯    ▯     ▯ ▯                  ▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯▯ ▯  ▯ ▯  ▯ ▯ ▯ ▯▯▯▯▯▯▯▯▯▯▯ ▯  ▯ ▯ ▯▯ ▯ ▯ ▯ ▯"
+              },
+              {
+                "match": "1430 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯▯▯▯▯  ▯  \n▯▯▯▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯ ",
+                "replacement": "1430 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯▯▯▯▯  ▯  ▯▯▯▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯ "
+              },
+              {
+                "match": "1430 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯▯▯▯▯  ▯  ▯▯▯▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯ \n▯      ▯ ▯  ▯ ▯▯ ▯ ▯ ▯ ▯        ",
+                "replacement": "1430 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯▯▯▯▯  ▯  ▯▯▯▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯ ▯      ▯ ▯  ▯ ▯▯ ▯ ▯ ▯ ▯        "
+              },
+              {
+                "match": "1430 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯▯▯▯▯  ▯  ▯▯▯▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯ ▯      ▯ ▯  ▯ ▯▯ ▯ ▯ ▯ ▯        \n   ▯ ▯▯ ▯    ▯   ▯ ▯",
+                "replacement": "1430 DATA ▯▯▯▯▯▯▯▯▯▯ ▯▯▯▯▯▯  ▯  ▯▯▯▯ ▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯ ▯      ▯ ▯  ▯ ▯▯ ▯ ▯ ▯ ▯           ▯ ▯▯ ▯    ▯   ▯ ▯"
+              },
+              {
+                "match": "1440 DATA ▯▯▯▯▯▯▯▯▯▯      ▯  ▯  \n      ▯ ▯      ▯      ▯   ▯ ▯ ▯ ",
+                "replacement": "1440 DATA ▯▯▯▯▯▯▯▯▯▯      ▯  ▯        ▯ ▯      ▯      ▯   ▯ ▯ ▯ "
+              },
+              {
+                "match": "1440 DATA ▯▯▯▯▯▯▯▯▯▯      ▯  ▯        ▯ ▯      ▯      ▯   ▯ ▯ ▯ \n▯ ▯▯▯▯ ▯ ▯  ▯ ▯  ▯ ▯ ▯ ▯ ▯ ▯▯▯▯▯",
+                "replacement": "1440 DATA ▯▯▯▯▯▯▯▯▯▯      ▯  ▯        ▯ ▯      ▯      ▯   ▯ ▯ ▯ ▯ ▯▯▯▯ ▯ ▯  ▯ ▯  ▯ ▯ ▯ ▯ ▯ ▯▯▯▯▯"
+              },
+              {
+                "match": "1440 DATA ▯▯▯▯▯▯▯▯▯▯      ▯  ▯        ▯ ▯      ▯      ▯   ▯ ▯ ▯ ▯ ▯▯▯▯ ▯ ▯  ▯ ▯  ▯ ▯ ▯ ▯ ▯ ▯▯▯▯▯\n▯▯ ▯ ▯▯ ▯▯▯▯▯▯ ▯▯  ▯",
+                "replacement": "1440 DATA ▯▯▯▯▯▯▯▯▯▯      ▯  ▯        ▯ ▯      ▯      ▯   ▯ ▯ ▯ ▯ ▯▯▯▯ ▯ ▯  ▯ ▯  ▯ ▯ ▯ ▯ ▯ ▯▯▯▯▯▯▯ ▯ ▯▯ ▯▯▯▯▯▯ ▯▯  ▯"
+              },
+              {
+                "match": "1450 DATA ▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯ ▯▯▯\n▯▯▯▯  ▯ ▯ ▯  ▯ ▯ ▯▯▯▯   ▯ ▯ ▯ ▯ ",
+                "replacement": "1450 DATA ▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯ ▯▯▯▯▯▯▯  ▯ ▯ ▯  ▯ ▯ ▯▯▯▯   ▯ ▯ ▯ ▯ "
+              },
+              {
+                "match": "1450 DATA ▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯ ▯▯▯▯▯▯▯  ▯ ▯ ▯  ▯ ▯ ▯▯▯▯   ▯ ▯ ▯ ▯ \n▯    ▯ ▯ ▯  ▯ ▯ ▯▯   ▯   ▯ ▯    ",
+                "replacement": "1450 DATA ▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯ ▯▯▯▯▯▯▯  ▯ ▯ ▯  ▯ ▯ ▯▯▯▯   ▯ ▯ ▯ ▯ ▯    ▯ ▯ ▯  ▯ ▯ ▯▯   ▯   ▯ ▯    "
+              },
+              {
+                "match": "1450 DATA ▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯ ▯▯▯▯▯▯▯  ▯ ▯ ▯  ▯ ▯ ▯▯▯▯   ▯ ▯ ▯ ▯ ▯    ▯ ▯ ▯  ▯ ▯ ▯▯   ▯   ▯ ▯    \n ▯ ▯ ▯▯        ▯▯ ▯▯",
+                "replacement": "1450 DATA ▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯ ▯▯ ▯▯▯▯▯▯▯  ▯ ▯ ▯  ▯ ▯ ▯▯▯▯   ▯ ▯ ▯ ▯ ▯    ▯ ▯ ▯  ▯ ▯ ▯▯   ▯   ▯ ▯     ▯ ▯ ▯▯        ▯▯ ▯▯"
+              },
+              {
+                "match": "1460 DATA ▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯  ▯    \n   ▯  ▯ ▯ ▯  ▯      ▯ ▯ ▯▯▯ ▯ ▯ ",
+                "replacement": "1460 DATA ▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯  ▯       ▯  ▯ ▯ ▯  ▯      ▯ ▯ ▯▯▯ ▯ ▯ "
+              },
+              {
+                "match": "1460 DATA ▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯  ▯       ▯  ▯ ▯ ▯  ▯      ▯ ▯ ▯▯▯ ▯ ▯ \n▯▯▯▯▯▯ ▯ ▯  ▯ ▯  ▯▯▯▯▯▯  ▯      ",
+                "replacement": "1460 DATA ▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯  ▯       ▯  ▯ ▯ ▯  ▯      ▯ ▯ ▯▯▯ ▯ ▯ ▯▯▯▯▯▯ ▯ ▯  ▯ ▯  ▯▯▯▯▯▯  ▯      "
+              },
+              {
+                "match": "1460 DATA ▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯  ▯       ▯  ▯ ▯ ▯  ▯      ▯ ▯ ▯▯▯ ▯ ▯ ▯▯▯▯▯▯ ▯ ▯  ▯ ▯  ▯▯▯▯▯▯  ▯      \n ▯ ▯ ▯▯▯▯▯▯ ▯▯▯▯  ▯▯",
+                "replacement": "1460 DATA ▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯  ▯       ▯  ▯ ▯ ▯  ▯      ▯ ▯ ▯▯▯ ▯ ▯ ▯▯▯▯▯▯ ▯ ▯  ▯ ▯  ▯▯▯▯▯▯  ▯       ▯ ▯ ▯▯▯▯▯▯ ▯▯▯▯  ▯▯"
+              },
+              {
+                "match": "1470 DATA ▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯▯   ▯  \n   ▯  ▯   ▯  ▯ ▯▯▯  ▯ ▯     ▯ ▯ ",
+                "replacement": "1470 DATA ▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯▯   ▯     ▯  ▯   ▯  ▯ ▯▯▯  ▯ ▯     ▯ ▯ "
+              },
+              {
+                "match": "1470 DATA ▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯▯   ▯     ▯  ▯   ▯  ▯ ▯▯▯  ▯ ▯     ▯ ▯ \n       ▯    ▯    ▯       ▯ ▯▯▯▯▯",
+                "replacement": "1470 DATA ▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯▯   ▯     ▯  ▯   ▯  ▯ ▯▯▯  ▯ ▯     ▯ ▯        ▯    ▯    ▯       ▯ ▯▯▯▯▯"
+              },
+              {
+                "match": "1470 DATA ▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯▯   ▯     ▯  ▯   ▯  ▯ ▯▯▯  ▯ ▯     ▯ ▯        ▯    ▯    ▯       ▯ ▯▯▯▯▯\n▯▯        ▯   ▯    ▯",
+                "replacement": "1470 DATA ▯▯▯▯▯▯▯▯▯▯▯ ▯ ▯▯   ▯     ▯  ▯   ▯  ▯ ▯▯▯  ▯ ▯     ▯ ▯        ▯    ▯    ▯       ▯ ▯▯▯▯▯▯▯        ▯   ▯    ▯"
+              },
+              {
+                "match": "1480 DATA▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "1480 DATA▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "1480 DATA▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "1480 DATA▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "1480 DATA▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "1480 DATA▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "1490 DATA▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "1490 DATA▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "1490 DATA▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "1490 DATA▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              },
+              {
+                "match": "1490 DATA▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯\n▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯",
+                "replacement": "1490 DATA▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯▯"
+              }
+            ]
+          }
+        ]
+      }
     }
   },
   "volume": "1984-09"
