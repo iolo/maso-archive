@@ -3140,7 +3140,8 @@
             "match": "        if ((comp = (char *)strstr(mptr->env[mptr->env_path], \\\\\nargv_del)) == NULL)",
             "reason": "The restored text has two trailing backslashes before the next argument. The intended spelling is unresolved."
           }
-        ]
+        ],
+        "boundary_review": "Keep 221 of the 222 surviving boundaries. Labels 130 and 131 each contain a backslash continuation. The break inside label 202 retains its Uncertain decision. All 220 labels match the export after grouping these three pairs."
       },
       "listing3": {
         "blocks": [
@@ -3192,7 +3193,8 @@
             "replacement": "strpbrk (mptr->env[mptr->env_path], \"=\")",
             "reason": "Listing 2 repeats the same two-argument search on a single row."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 212 surviving boundaries. Labels 28–29 and 34–35 each form one comment after the recorded joins. The resulting row sequence matches all 215 indexed labels."
       },
       "listing4": {
         "blocks": [
@@ -3209,7 +3211,8 @@
             "match": "#define PRINTFLOGO printf(\"\\nAUTO-PATH Version 1.0 \\\nCopyright (c) 1992.2-5 Sun Way System (Co) Jung hee tae\")",
             "reason": "The trailing backslash explicitly continues the C source line."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 75 boundaries. The 76 consecutive printed labels match the header rows, including the explicit backslash continuation."
       }
     },
     "0029": {

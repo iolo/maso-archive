@@ -8894,3 +8894,10 @@ three joins across label pairs and layout whitespace. Keep all 327
 surviving breaks. On PDF page 213 the loop body is an unnumbered wrap
 under 131 and the following break statement is numbered 132. All 237
 December reader entries matched after regeneration.
+
+December 1992 article 0026, Listings 2–4. Compared the 511 consecutive
+printed labels across the three listings with their exports. Two comment
+pairs in Listing 3 occupy one logical row each. In Listing 2 two help
+strings retain explicit continuations and the doubled backslash inside
+label 202 remains Uncertain. The three exports have 508 Keep boundaries
+and one Uncertain boundary. All 237 December reader entries matched.
