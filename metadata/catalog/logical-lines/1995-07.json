@@ -848,7 +848,14 @@
           "q1-imports-code"
         ],
         "format": "def",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "IMPORTS\n  Keybd_Event = USER.289",
+            "reason": "The IMPORTS heading introduces a separate entry mapping Keybd_Event to USER.289."
+          }
+        ]
       },
       "q3-question-code": {
         "blocks": [
@@ -1930,7 +1937,14 @@
           "b-def-code"
         ],
         "format": "def",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LIBRARY VBCTOOLS\nEXETYPE WINDOWS\nCODE  PRELOAD MOVEABLE DISCARDABLE\nDATA  PRELOAD MOVEABLE SINGLE\nHEAPSIZE 1024\nSEGMENTS 'WEP_TEXT' FIXED PRELOAD\n\nEXPORTS\n  WEP        @1 RESIDENTNAME\n  GetImeMode @2\n  SetImeMode @3",
+            "reason": "The directives precede a blank separator and the EXPORTS heading. The three named exports each carry their own ordinal, and RESIDENTNAME belongs to WEP."
+          }
+        ]
       },
       "b-implib-command": {
         "blocks": [

@@ -647,7 +647,14 @@
           "b-p280-def"
         ],
         "format": "def",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "NAME        Exam\nEXETYPE     WINDOWS\nSTUB        'WINSTUB.EXE'\nDESCRIPTION ' Example Program '\nCODE        PRELOAD    MOVEABLE    DISCARDABLE\nDATA        PRELOAD    MOVEABLE    MULTIPLE\nHEAPSIZE    512\nSTACKSIZE   5000\nEXPORTS\n            ExamWndProc",
+            "reason": "The directive names start separate rows. All attributes remain with CODE or DATA on their respective rows. ExamWndProc is the indented entry under EXPORTS."
+          }
+        ]
       },
       "b-p280-make": {
         "blocks": [

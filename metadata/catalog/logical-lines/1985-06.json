@@ -463,6 +463,13 @@
         "format": "def",
         "items": [
           "p89-interface-1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DEFINITION MODULE TableHandler;\n  FROM DataTypes IMPORT ObjPtr, ObjClass, StrPtr, StrForm;\n  EXPORT QUALIFIED Scope,\n    NewScope, CloseScope, NewObj, NewStr, Find, FindField,\n    InitTableHandler, EndTableHandler;\n\n  VAR Scope: ObjPtr; (*header of scope located by Find*)\n\n  PROCEDURE NewScope(kind: ObjClass): ObjPtr;\n  PROCEDURE CloseScope;\n  PROCEDURE NewObj(id: CARDINAL; class: ObjClass): ObjPtr;\n  PROCEDURE NewStr(form: StrForm): StrPtr;\n  PROCEDURE Find(id: CARDINAL): ObjPtr;\n  PROCEDURE FindField(id: CARDINAL; rec: StrPtr): ObjPtr;\n  PROCEDURE InitTableHandler;\n  PROCEDURE EndTableHandler;\nEND TableHandler.",
+            "reason": "The indented names continue the EXPORT QUALIFIED list through its semicolon. The variable declaration and the eight procedure signatures occupy separate rows, followed by END TableHandler."
+          }
         ]
       },
       "p89-client-1": {
@@ -515,6 +522,13 @@
         "item_rows": [
           1,
           4
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DEFINITION MODULE a;\n  EXPORT QUALIFIED p;\n  PROCEDURE p(x: INTEGER);\nEND a.",
+            "reason": "The module header, export of p, one-argument procedure declaration and named END each occupy their own row."
+          }
         ]
       },
       "module-b": {
@@ -525,6 +539,13 @@
         "item_rows": [
           5,
           8
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DEFINITION MODULE b;\n  EXPORT QUALIFIED q;\n  PROCEDURE q(x,y: INTEGER);\nEND b.",
+            "reason": "The module header, export of q, two-argument procedure declaration and named END each occupy their own row."
+          }
         ]
       },
       "implementation-a": {
@@ -551,6 +572,13 @@
         "format": "def",
         "items": [
           "p102-example-1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DEFINITION MODULE a;\n  EXPORT QUALIFIED p;\n  PROCEDURE p(x,y: INTEGER);\nEND a.",
+            "reason": "The export of p and its two-argument signature are separate declarations between the module header and END."
+          }
         ]
       },
       "p102-example-3": {
@@ -569,6 +597,13 @@
         "format": "def",
         "items": [
           "p102-example-7"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DEFINITION MODULE a;\n  EXPORT QUALIFIED p;\n  PROCEDURE p(x: INTEGER);\nEND a.",
+            "reason": "The export of p and its revised one-argument signature are separate declarations between the module header and END."
+          }
         ]
       },
       "p102-example-9": {

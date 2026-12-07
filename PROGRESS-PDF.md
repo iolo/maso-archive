@@ -5974,3 +5974,13 @@ ordinals, nine reproduce multiple command rows entered in COPY CON,
 and six are single commands. February 1987 article 0038 supplies the
 remaining file, whose two printed command columns read down in order.
 All nine affected volume projections regenerated against the reader.
+
+Definition-file review for June 1985 article 0031, September 1991
+article 0014 and July 1995 articles 0039 and 0053. All eight reader
+DEF downloads have exact passage decisions covering 48 internal
+breaks. In the June Modula-2 interface, the indented names continue
+the export list and each procedure signature occupies a separate row.
+The Windows examples keep directive and entry rows distinct. The
+VBCTOOLS exports retain ordinals 1, 2 and 3 with their respective
+names. Regeneration reproduced all 65 reader article projections in
+the three volumes.
