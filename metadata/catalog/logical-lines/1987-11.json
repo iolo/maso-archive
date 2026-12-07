@@ -224,7 +224,14 @@
         "items": [
           "assembly"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "        JSR $98FD   ;evalute N\n        BCS ERROR   ;reject floating pt.values\n        CMP #0      ;evaluate high-byte\n        BNE ERROR   ;don't accept anything>256\n        TXT\n        PHA         ;save N\n        JSR $98FD   ;evalute $5\n        PLA         ;restore N\n        TAX         ;use as counter\n        BEQ DONE    ;counter was 0\n        LDY #0\n        LDA ($F6),Y ;get length of string\n        BEQ DONE    ;null string\n        INY\n        LDA ($F6),Y ;get 1st character in string\n        ORA #$80    ;set MSB\nLOOP    JSR $FDED   ;print character\n        DEX\n        BNE LOOP    ;loop\nDONE    RTS         ;return to compiler\nERROR   LDX #53     ;\"ILLEGAL QUANTITY ERROR\"\n        JMP $98F1   ;handle error",
+            "reason": "The register operations have individual instruction rows. LOOP, DONE and ERROR each share a row with the target instruction."
+          }
+        ]
       },
       "patch": {
         "items": [
@@ -474,7 +481,14 @@
         "items": [
           "example2"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LD A,10100000B\nOUT (0FH),A\nLD A,3\nLD (4000H),A\nLD A,10010000B\nOUT (0FH),A\nLD HL,0A000H\nLD DE,4000H\nLD BC,2000H\nLDIR",
+            "reason": "The two output sequences have separate register loads and port writes. The final block transfer has its own row after the register setup."
+          }
+        ]
       },
       "listing-a": {
         "items": [

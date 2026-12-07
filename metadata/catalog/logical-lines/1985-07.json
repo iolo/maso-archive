@@ -86,7 +86,14 @@
         "items": [
           "recover-code-1"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "       LD HL,8004H\nLOOP1: INC HL\n       LD A,(HL)\n       OR A\n       JR NZ,LOOP1\n       INC HL\n       LD (8001H),HL\nLOOP2: INC HL\n       INC HL\n       LD (0F6C2),HL\n       LD (0F6C4),HL\n       LD (0F6C6),HL\n       DEC HL\n       LD A,(HL)\n       OR A\n       RET Z\n       DEC HL\n       LD L,(HL)\n       LD H,A\n       JR LOOP2",
+            "reason": "The two loop labels stay with their INC instructions. Each load, test and branch starts a separate row."
+          }
+        ]
       },
       "tab11-code-1": {
         "items": [

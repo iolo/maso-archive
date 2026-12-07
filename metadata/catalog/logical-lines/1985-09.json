@@ -27,7 +27,14 @@
         "items": [
           "fig08-code"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LD HL,(F00DH)\nLD A,01H\nCALL 000CH\nLD (F00FH),A\nRET\nLD HL,(F00DH)\nLD A,(F00FH)\nLD A,E\nLD A,02H\nCALL 0014H\nRET",
+            "reason": "The two call sequences each end with their own RET. Each register operation begins a row."
+          }
+        ]
       },
       "fig09": {
         "items": [

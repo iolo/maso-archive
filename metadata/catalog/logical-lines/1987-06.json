@@ -1825,7 +1825,14 @@
         "items": [
           "list2"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "        .Z80\nStart:  ld      hl,main\n        ld      (0f3d0h),hl\n        ld      hl,(0f3deh)\n        ld      (hl),a\n        ret\n        .6502\n        .phase  *+$1000\nmain:   lda     #<data\n        sta     $b8\n        lda     #>data\n        sta     $b9\n        jsr     $dd7b\n        lda     #$00\n        ldy     #$01\n        jsr     $ed34\n        rts\ndata:   db      '2000',$cd,'10',0\n        END",
+            "reason": "The two processor directives delimit the instruction sets. The phase directive, labeled data and END each occupy a row."
+          }
+        ]
       },
       "src1": {
         "items": [

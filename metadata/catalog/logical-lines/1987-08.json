@@ -613,7 +613,14 @@
         "items": [
           "f5"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "        .Z80\nPublic  ExtRam, EndRam\nExt     Install\nExt     CalcAddr, GotoXY, ChangeScreen\n\n        jp Install\n\nExtRam  aset $\n        .phase 0B000H\n\nStart:\n        사용자 프로그램\n\n        .dephase\nEndRam  aset $\n\n        End",
+            "reason": "The user-program placeholder follows the standalone Start label. The phase and dephase directives bound the example."
+          }
+        ]
       },
       "assemble": {
         "items": [
@@ -879,7 +886,14 @@
         "items": [
           "assembly"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "sub     aset    $                 ;Procedure Entry\n                                  ; Begin\nEntry:  ld      (0e08bh),a        ;  Select Bank2\n        call    start             ;  call Start\n        ld      (0e083h),a        ;  Select Bank1\n        ret                       ; End\n\nRead:   ld      a,(0e000h)        ;Procedure Read\n        sub     80h               ; Begin\n        jr      c,Read            ;  Input Keyboard\n        ld      (0e010h),a        ;  if no input\n        ret                       ;    then Read\n                                  ;  Reset Keyboard Strobe\n                                  ; End",
+            "reason": "The right-hand pseudocode column has separately marked comment rows even after the final RET."
+          }
+        ]
       },
       "DISKPREP": {
         "items": [

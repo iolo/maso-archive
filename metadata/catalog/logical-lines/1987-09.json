@@ -140,7 +140,14 @@
         "items": [
           "goodbranch"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "      PUSH DE\n         ⋮\n      JR   Z,EXIT\n         ⋮\n      POP  DE\n      JR   STOP\nEXIT: POP  DE\n         ⋮\nSTOP: RET",
+            "reason": "The omission markers occupy separate rows. EXIT and STOP remain attached to their instructions."
+          }
+        ]
       },
       "badloop": {
         "items": [
@@ -695,7 +702,14 @@
         "items": [
           "sample"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ";-------------------------------------\n;  List 1. Example for M80 Assembler\n;          By Cha Jae Choon\n;-------------------------------------\n        .Z80\n        ASEG\n        ORG     0A000H\n        ;\nCHPUT   EQU     00A2H\n        ;\n        LD      HL,DATA\nLOOP:   LD      A,(HL)\n        OR      A\n        RET     Z\n        CALL    CHPUT\n        INC     HL\n        JR      LOOP\n        ;\nDATA:   DB      'M80 Assembler can be used in this way !'\n        DB      0DH,0AH,0\n        ;\n        END",
+            "reason": "The string definition and the three terminator bytes have separate DB directives. Semicolon rows separate listing sections."
+          }
+        ]
       },
       "l2": {
         "items": [

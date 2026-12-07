@@ -6567,3 +6567,11 @@ table has five DW directives with five addresses each. In August
 article 0005 the Korean comment spans two instructions, each with its
 own opcode and comment marker. All 249 reader article projections
 regenerated exactly.
+
+July, September and December 1985 and March, June, August, September
+and November 1987, fourteen assembly excerpts. Keep 221 breaks.
+March's three display modes each use three DB rows of four values.
+The December SAMPLE program continues its warm-boot comment on a
+semicolon-prefixed row. August's parallel pseudocode includes comment
+rows after the final RET. All 162 reader article projections regenerated
+exactly.

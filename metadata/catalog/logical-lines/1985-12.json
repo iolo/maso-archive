@@ -646,7 +646,14 @@
         "items": [
           "sample-1"
         ],
-        "format": "mac"
+        "format": "mac",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ";SAMPLE (PROGRAM TO SHOW OF BDOS FCN #9)\n;\n        TITLE   SAMPLE\n        SUBTTL  STRING\n;\n        .Z80\n        ASEG\n;\n        ORG     0100H\nBDOS    EQU     5\nOUTSTR  EQU     9\n;\n        LD      C,OUTSTR ;PUT FCN # IN C REGISTER\n        LD      DE,MSG1  ;PUT POINTER TO STRING IN DE\n        CALL    BDOS     ;CALL BDOS FCN #9\n        JP      0        ;RETURN TO CP/M OR MSXDOS\n                         ;WITH WARM BOOT\nMSG1:   DEFB    'MY FIRST MACHINE LANGUAGE PROGRAM!$'\n;\n        END",
+            "reason": "The warm-boot comment continues below JP on its own semicolon-prefixed row. The message and END directive follow separately."
+          }
+        ]
       },
       "concat1": {
         "items": [
@@ -1000,7 +1007,14 @@
       "collision-table-address": {
         "block": "collision-c-3",
         "excerpt": "LD HL,1800H ; HL에 1800H를 기억시킨다.\nLD DE,32 ; 더해 나갈 32를 PE에 넣는다.\nLD A,(BY)\nSRL A\nSRL A\nSRL A\nLD B,A\nLOOP:\nADD HL DE\nDJNZ Loop\nLD A(BX)\nSRL A\nSRL A\nSRL A\nLD E,A\nADD HL,DE",
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LD HL,1800H ; HL에 1800H를 기억시킨다.\nLD DE,32 ; 더해 나갈 32를 PE에 넣는다.\nLD A,(BY)\nSRL A\nSRL A\nSRL A\nLD B,A\nLOOP:\nADD HL DE\nDJNZ Loop\nLD A(BX)\nSRL A\nSRL A\nSRL A\nLD E,A\nADD HL,DE",
+            "reason": "The standalone LOOP label precedes the addition. Both sequences of three shifts retain one SRL per row."
+          }
+        ]
       }
     },
     "0047": {
