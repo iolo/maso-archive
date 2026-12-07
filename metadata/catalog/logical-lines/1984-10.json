@@ -8785,7 +8785,7 @@
       }
     },
     "0011": {
-      "u-boat-lines-1000-1500": {
+      "u-boat-lines-1000-2000": {
         "anchor": "ub-control",
         "format": "bas",
         "panels": [
@@ -8852,6 +8852,86 @@
               "1480 Y = F(I)",
               "1490 V = X + G(I)",
               "1500 E(I) = V"
+            ]
+          },
+          {
+            "region": "ub-listing-p63-right",
+            "sha256": "b40f170636617b5534d9ee870006be0ced820768fd560cbddbb04ebf83eec7cf",
+            "lines": [
+              "1510 C = 2",
+              "1520 GOSUB 2480",
+              {
+                "rows": [
+                  "1530 IF V < 0 OR V > 32 THEN GOSUB 23",
+                  "50"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1540 C = I + 10",
+              "1550 X = E(I)",
+              "1560 Y = F(I)",
+              "1570 GOSUB 2480",
+              {
+                "rows": [
+                  "1580 IF INT ( RND (1) * (10 - I)) OR",
+                  "K(I) THEN 1640"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "1590 K(I) = X + 3",
+              "1600 L(I) = Y - 1",
+              "1610 COLOR= 1",
+              "1620 PLOT K(I),L(I)",
+              "1630 POKE M, PEEK (M)",
+              "1640 Y = B(I)",
+              "1650 IF NOT Y THEN 1990",
+              "1660 X = A(I)",
+              "1670 V = Y + 2",
+              "1680 COLOR= 2",
+              "1690 PLOT X,Y",
+              "1700 IF V > 39 THEN 1960",
+              "1710 D = SCRN( X,V)",
+              "1720 COLOR= 0",
+              "1730 PLOT X,V",
+              "1740 B(I) = V",
+              "1750 IF D < 10 THEN 1990",
+              "1760 D = D - 10",
+              "1770 X = E(D)",
+              "1780 Y = F(D)",
+              "1790 COLOR= 1",
+              "1800 FOR C = 1 TO 12",
+              {
+                "rows": [
+                  "1810 PLOT INT ( RND (1) * 7) + X, INT",
+                  "( RND (1) * 3) + Y"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "1820 GOSUB 2760",
+              "1830 NEXT C",
+              "1840 COLOR= 2",
+              "1850 FOR C = 0 TO 3",
+              "1860 HLIN X,X + 7 AT C + Y",
+              "1870 NEXT C",
+              "1880 C = I",
+              "1890 I = D",
+              "1900 GOSUB 2350",
+              "1910 I = C",
+              "1920 S = S + I * 10 + 10",
+              "1930 VTAB 21",
+              "1940 HTAB 27",
+              "1950 PRINT S",
+              "1960 B(I) = 0",
+              "1970 N = N + 2",
+              "1980 GOSUB 2400",
+              "1990 X = K(I)",
+              "2000 IF NOT X THEN 2150"
             ]
           }
         ]
