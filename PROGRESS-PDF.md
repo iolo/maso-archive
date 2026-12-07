@@ -7859,3 +7859,10 @@ the first one. Listings 1 and 2 have separately numbered command, source
 and session ranges. Listing 1 prints one sequence number per iteration,
 matching the ten output rows numbered 32 through 41 by the program.
 All 185 March exports matched the preceding build byte for byte.
+
+March 1993 article 0018, DOSINFO. Compared the four standalone procedures
+with their counterparts in listing 5. Each pair has the same row count
+(39, 43, 37 and 81) and instruction boundaries, including where spacing
+after a label differs. Verified the 516 numbered rows of listing 5 and
+recorded Keep for the two separate commands in each page 268 build
+example. All 185 March exports matched the previous reader byte for byte.

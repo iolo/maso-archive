@@ -1485,7 +1485,14 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 39
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "07:     push bx    ; 원래의 레지스터 값을 보관\n08:     push cx\n09:     push es",
+            "reason": "Consecutive numbered push instructions each save a different register at procedure entry."
+          }
+        ]
       },
       "listing2": {
         "blocks": [
@@ -1518,7 +1525,14 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 43
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "07:     push bx    ; 원래의 레지스터 값을 보관\n08:     push cx\n09:     push es",
+            "reason": "Consecutive numbered push instructions each save a different register at procedure entry."
+          }
+        ]
       },
       "listing3": {
         "blocks": [
@@ -1551,7 +1565,14 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 37
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "07:     push bx    ; 원래의 레지스터 값을 보관\n08:     push cx\n09:     push es",
+            "reason": "Consecutive numbered push instructions each save a different register at procedure entry."
+          }
+        ]
       },
       "listing4": {
         "blocks": [
@@ -1601,21 +1622,42 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 81
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "07:     push bx    ; 원래의 레지스터 값을 보관\n08:     push cx\n09:     push es",
+            "reason": "Consecutive numbered push instructions each save a different register at procedure entry."
+          }
+        ]
       },
       "b-p268-masm-build": {
         "blocks": [
           "b-p268-masm-build"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "C:\\MASM>masm dosinfo: ↵\nC:\\MASM>link dosinfo: ↵",
+            "reason": "Each DOS prompt starts a separate command, first the assembler and then its linker."
+          }
+        ]
       },
       "b-p268-tasm-build": {
         "blocks": [
           "b-p268-tasm-build"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "C:\\TASM>tasm dosinfo ↵\nC:\\TASM>tlink dosinfo ↵",
+            "reason": "Each DOS prompt starts a separate command, first the assembler and then its linker."
+          }
+        ]
       },
       "listing5": {
         "blocks": [
@@ -1636,7 +1678,14 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 516
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "002: ;     DOSINFO    MS-DOS Information Viewer\n003: ;                (c) Copyright 1993 by Cheolsoo Ahn\n004: ;",
+            "reason": "The title and copyright rows each carry their own comment delimiter and printed ordinal."
+          }
+        ]
       }
     },
     "0019": {
