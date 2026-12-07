@@ -1290,6 +1290,50 @@
           ]
         }
       }
+    },
+    "0014": {
+      "msx-loader-program": {
+        "format": "bas",
+        "boundaries": {
+          "msx-loader-program:printed:1120": [
+            ""
+          ],
+          "msx-loader-program:printed:3100": [
+            " ",
+            ""
+          ],
+          "msx-loader-program:printed:3110": [
+            ""
+          ],
+          "msx-loader-program:printed:3120": [
+            ""
+          ],
+          "msx-loader-program:printed:3150": [
+            ""
+          ],
+          "msx-loader-program:printed:4070": [
+            ""
+          ],
+          "msx-loader-program:printed:4090": [
+            " "
+          ],
+          "msx-loader-program:printed:7080": [
+            ""
+          ],
+          "msx-loader-program:printed:7090": [
+            " "
+          ],
+          "msx-loader-program:printed:7100": [
+            " "
+          ],
+          "msx-loader-program:printed:7110": [
+            ""
+          ],
+          "msx-loader-program:printed:8040": [
+            ""
+          ]
+        }
+      }
     }
   }
 }
