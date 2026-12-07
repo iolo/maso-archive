@@ -7461,3 +7461,10 @@ source rows, including the two blank rows and the loop-body BEGIN.
 In the menu the second display row for option B aligns under the
 description. All 206 regenerated January exports matched the prior
 reader byte for byte.
+
+January 1988 article 0002, figures 1–7. Joined two comment-only
+continuations in figure 5, after STA NOFL and JSR CLMEM1. Each
+continuation completes the Korean phrase in the preceding comment.
+Kept 265 boundaries, including cases where a continued explanation
+shares the next row with another instruction. Compared all 206 reader
+exports with the prior version after applying exactly those two joins.

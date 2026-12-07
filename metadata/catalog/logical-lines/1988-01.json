@@ -7,49 +7,110 @@
           "a-figure1-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "* 기존의 루틴\n\nMAIN2\n        LDA #0\n        STA CODEBU\n        LDA #$FF\n\n* 수정된 루틴\n\nMAIN2\n        LDA #$00\n        STA CODEBU\n        STA ESCSTAT    ⟦left-arrow⟧ 추가된 부분",
+            "reason": "Labels and instructions occupy distinct source rows. The routine headings and omission markers delimit the examples."
+          }
+        ]
       },
       "a-figure2-code": {
         "blocks": [
           "a-figure2-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "* 기존의 루틴\n\nCTRLQ\n        JSR ERCURS\nCTRLQ1\n        LDA LOCL\n        CMP #$01    ⟦bracket/right-arrow⟧ (1)\n        BEQ CTRLQ\n        LDA TPL\n        ⟦vertical source dots⟧\n        PLA\n        PLA\nCTRLQ2\n        LDX LOCX\n        CPX #$01    ⟦bracket/right-arrow⟧ (2)\n        BEQ CTRLQ1\n\n* 수정된 루틴\n\nCTRLQ\n        JSR ERCURS\nCTRLQ1\n        LDA LOCL\n        CMP #$01\n        ⟦vertical source dots⟧\n        LDY #$00\n        LDA (GPPBL),Y\n        BNE CTRLQ3\nCTRLQ2\n        LDX LOCX\n        CPX #$01    ⟦bracket/right-arrow⟧ 개선된 부분\n        BEQ CTRLQ3\n        JSR CUSRLFT\n        JMP CTRLQ2\nCTRLQ3\n        ⟦vertical source dots⟧",
+            "reason": "Labels and instructions occupy distinct source rows. The routine headings and omission markers delimit the examples."
+          }
+        ]
       },
       "a-figure3-code": {
         "blocks": [
           "a-figure3-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "* 수정된 루틴\n\nCTRLZ\n        JSR ERCURS\n        LDA NOFL    ⟦right-arrow⟧ 이 부분에서 검사. 값이\n        BEQ CTRLZ5                 0이면 분기가 일어난다.\n        LDY #60",
+            "reason": "The explanation continues alongside distinct assembly instructions or labels. Each retains its own source row."
+          }
+        ]
       },
       "a-figure4-code": {
         "blocks": [
           "a-figure4-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "* 기존의 루틴\n\nINCLOC\n        LDY LOCX\n        CPY #20\n        BNE INCLOC3\n        LDX LOCL\n        CPX #LIMIT\n        BEQ INCLOC5\n        LDX LOCY\n        CPX #10\n        BEQ INCLOC1\n        INC LOCY\n        INC LOCL\n        JMP INCLOC2\nINCLOC1\n        JSR SCRNUP         한 줄을 지우고 그냥\n        JSR ERLINE    ⟦right-arrow⟧ 빠져나가기 때문에\n        INC LOCL           화면이 스크롤된 후\nINCLOC2                    맨 아랫줄이 없어져\n        LDY #1             나타나지 않는다.\n        STY LOCX\n        ⟦vertical source dots⟧\n\n* 수정된 루틴\n\nINCLOC\n        LDY LOCX\n        CPY #20\n        BNE INCLOC3\n        LDX LOCL\n        CPX #LIMIT\n        BEQ INCLOC5\n        LDX LOCY\n        CPX #10\n        BEQ INCLOC1\n        INC LOCY\n        INC LOCL\n        JMP CURSRGT4\nINCLOC1\n        JSR SCRNUP\n        INC LOCL\n        LDA #>EDITENG\n        CMP EDIT2+2\n        BNE INCLOC2\n        JMP CURSRGT9    ;영문 입력시에 분기\nINCLOC2\n        JSR ERLINE      ;한글 입력시의 처리\n        JMP CURSRGT4\nINCLOC3\n        INC LOCX\nINCLOC4\n        JSR CALCCP\nINCLOC5\n        RTS",
+            "reason": "The explanation continues alongside distinct assembly instructions or labels. Each retains its own source row."
+          }
+        ]
       },
       "a-figure5-code": {
         "blocks": [
           "a-figure5-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "기존 데이터가 있을때의\n                        처리",
+            "replacement": "기존 데이터가 있을때의 처리",
+            "reason": "The following text aligns with the semicolon comment, completes its Korean phrase and has no instruction or label."
+          },
+          {
+            "decision": "Join",
+            "match": "데이터의 끝에서 나머지\n                        데이터영역 청소",
+            "replacement": "데이터의 끝에서 나머지 데이터영역 청소",
+            "reason": "The following text aligns with the semicolon comment, completes its Korean phrase and has no instruction or label."
+          },
+          {
+            "decision": "Keep",
+            "match": "* 수정된 루틴\n\nMAIN\n        JSR CLS         ;화면 청소\n        BIT HIRES\n        BIT MIXSET\n        BIT TXTCLR\n        LDA #0\n        STA INSFLG\n        LDA #$01        ;커서 위치 초기화\n        STA LOCX\n        STA LOCY\n        STA LOCL\n        LDA #$80        ;TP 초기화\n        STA TPL\n        LDA #$61\n        STA TPH\n        JSR CALCCP\n        JSR DRCURS\n        LDA DLINE\n        BEQ MAIN1\n        STA NOFL        ;기존 데이터가 있을때의 처리\n        LDA DEOFH       ;포인터 복사\n        STA EOFH\n        STA GPPBH\n        LDA DEOFL\n        STA EOFL\n        STA GPPBL\n        LDA DCOLM       ⟦bracket⟧ 추가된 부분\n        STA EOFX\n        JSR CLMEM1      ;데이터의 끝에서 나머지 데이터영역 청소\n        JSR CTRLK       ;한글 입력상태로\n        JSR CTRLR1      ;커서를 화일의 처음으로\n        JMP MAIN2\nMAIN1                   ;데이터가 없을때의 처리\n        LDA #0\n        STA NOFL\n        LDA #01\n        STA EOFX\n        LDA #$80        ;화일의 끝 초기화\n        STA EOFL\n        LDA #$61        ⟦bracket⟧ 추가된 부분\n        STA EOFH\n        JSR CLMEM       ;데이터 영역 청소\n        JSR CTRLK       ;한글 입력 상태로\nMAIN2                   ;공통 처리\n        LDA #0\n        STA ESCSTAT\n        STA CODEBU\n        LDA #$FF\n        STA BPFLG\n⟦decorative asterisk/dash band⟧\n        JSR EDIT        ;Edit subroutine\n⟦decorative asterisk/dash band⟧\n        ⟦vertical source dots⟧",
+            "reason": "Labels and instructions occupy distinct source rows. The routine headings and omission markers delimit the examples."
+          }
+        ]
       },
       "a-figure6-code": {
         "blocks": [
           "a-figure6-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "* 기존의 루틴\n\nINSBLNK2\n        LDY #$01\n        LDA (TPL),Y\n        CMP #$68\n        BEQ INSBLNK3\n        JSR INCTP4\n        JMP INSBLNK1\nINSBLNK3\n        JSR INCTP4      ⟦left-arrow⟧ 에러가 일어나는 부분\n        LDY #0                       ⟦boxed return glyph⟧와 EOF가 겹치는지를\n        LDA (TPL),Y                  검사하지 못한다.\n        BEQ INSBLNK12\n        LDA TPL\n        CMP EOFL\n        BNE INSBLNK6\n        LDA TPH\n        SBC EOFH\n        BNE INSBLNK6\nINSBLNK4\n        LDA NOFL\n        CLC\n        CMP #LIMIT-2\n        BCC INSBLNK5\n        JSR MFERR\nINSBLNK5\n        LDA EOFL\n        CLC\n\n* 수정된 루틴\n\nINSBNK1\n        LDY #$01\n        LDA (TPL),Y\n        CMP #$68        ;⟦boxed return glyph⟧를 발견하면 분기한다.\n        BEQ INSBLNK3\n        JSR INCTP4      ;줄의 끝이 ⟦boxed return glyph⟧로 끝나지 않을\n        JMP INSBLNK1    ;경우의 처리\nINSBNK2\n        JSR INCTP4      ;TP를 3 만큼 증가\n        LDA TPL         ;TP가 EOF이상인가 검사해서\n        CMP EOFL        ;조건을 만족하면 TP를\n        LDA TPH         ;60만큼 증가시킨다.\n        SBC EOFH\n        BMI INSBLKA\n        CLC\n        LDA EOFL\n        ADC #<60\n        STA EOFL\n        LDA EOFH\n        ADC #>60\n        STA EOFH\n        INC NOFL        ;라인 수도 하나 증가 시키고\n        JMP INSBLNK12   ;글자 삽입으로 간다.\nINSBNK3\n        LDY #0          ;⟦boxed return glyph⟧코드 뒤에 글자를 삽입할 수\n        LDA (TPL),Y     ;있는 여백이 있는지 검사한다.\n        BEQ INSBLNK12   ;여백이 있으면 한 글자만 삽입하\n        LDA TPL         ;그렇지 않으면 한 줄을 삽입한\n        CMP EOFL        ;글자 삽입루틴으로 간다.\n        LDA TPH\n        SBC EOFH\n        BMI INSBLNK6\nINSBNK4\n        LDA NOFL\n        CLC\n        CMP #LIMIT-2\n        BCC INSBLNK5\n        JSR MFERR\nINSBNK5\n        LDA EOFL\n        CLC",
+            "reason": "The explanation continues alongside distinct assembly instructions or labels. Each retains its own source row."
+          }
+        ]
       },
       "a-figure7-code": {
         "blocks": [
           "a-figure7-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "* 기존의 루틴\n\nCLCHAR1\n        LDA TPL         ;TP와 EOF가 같은지만 검사.\n        CMP EOFL        ;TP>=EOF면 분기해야 정상인데\n        BNE CLCHAR2     ;그렇지 못하여 문제가 된다.\n        LDA TPH\n        SBC EOFH        ;TP가 EOF보다 크면\n        BEQ CLCHAR7     ;무한루프에 빠지게 된다.\nCLCHAR2\n        LDY #$03\n        LDA (TPL),Y\n        LDY #0\n        STA (TPL),Y\n        LDY #$04\n        LDA (TPL),Y\n        CMP #$68\n        BEQ CLCHAR3\n        LDY #$01\n        STA (TPL),Y\n        LDY #$05\n        LDA (TPL),Y\n\n* 수정된 루틴\n\nCLCHAR2\n        LDA TPL         ;TP가 EOF보다 크면\n        CMP EOFL        ;분기하므로 무한루프에\n        LDA TPH         ;빠질염려는 없다.\n        SBC EOFH\n        BPL CLCHAR7\nCLCHAR3\n        ⟦vertical source dots⟧",
+            "reason": "The explanation continues alongside distinct assembly instructions or labels. Each retains its own source row."
+          }
+        ]
       },
       "list1": {
         "blocks": [
