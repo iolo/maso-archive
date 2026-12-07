@@ -659,7 +659,11 @@
           "gbasic-ending-149"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "indexed_label_groups": [
+          "gbasic-opening-144-148",
+          "gbasic-ending-149"
+        ]
       },
       "drawing-sequence": {
         "blocks": [
@@ -2408,6 +2412,10 @@
             "match": "380 PRINT \"64 COLUMN not Initialize !!\" : PRINT\"Please key in ’C\nALL &HE802’\" : BEEP : END",
             "replacement": "380 PRINT \"64 COLUMN not Initialize !!\" : PRINT\"Please key in ’CALL &HE802’\" : BEEP : END"
           }
+        ],
+        "indexed_label_groups": [
+          "column64-test2-opening",
+          "column64-test2-ending"
         ]
       },
       "column64-assembly-list1": {

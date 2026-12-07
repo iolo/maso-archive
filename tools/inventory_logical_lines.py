@@ -331,11 +331,20 @@ def indexed_basic_inventory(folder):
                 path = folder / volume / article / (basename + '.bas')
                 if spec.get('format', 'bas') != 'bas' or not path.is_file():
                     continue
+                groups = spec.get('indexed_label_groups', [group])
+                if group in groups and group != groups[0]:
+                    continue
+                if group not in groups:
+                    groups = [group]
                 for index in ('logical_listing_line_index', 'listing_line_index'):
-                    rows = [row for row in corrections.get(index, []) if row.get('listing_id') == group]
-                    if rows:
+                    parts = [[row for row in corrections.get(index, []) if row.get('listing_id') == part]
+                             for part in groups]
+                    if all(parts):
                         break
-                if not rows or any(type(row.get('printed_line')) is not int for row in rows):
+                if not all(parts):
+                    continue
+                rows = [row for part in parts for row in part]
+                if any(type(row.get('printed_line')) is not int for row in rows):
                     continue
                 expected = [row['printed_line'] for row in rows]
                 lines = path.read_text().splitlines()
@@ -359,7 +368,7 @@ def indexed_basic_inventory(folder):
                         kind = 'matching-labels-with-reviewed-blanks'
                     else:
                         kept_blanks = []
-                yield dict(volume=volume, article=article, medium='pdf', group=group, index=index,
+                yield dict(volume=volume, article=article, medium='pdf', group=group, indexed_groups=groups, index=index,
                            archive=str(archive.with_name('corrections.json').relative_to(ROOT)),
                            export=str(path.relative_to(ROOT)), indexed_rows=len(expected),
                            export_rows=len(actual), first_different_row=mismatch,

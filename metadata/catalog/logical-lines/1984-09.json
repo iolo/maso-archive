@@ -512,7 +512,11 @@
           "ending-p143r01-text"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "indexed_label_groups": [
+          "medical-calculator-basic",
+          "medical-calculator-basic-final"
+        ]
       }
     },
     "0027": {

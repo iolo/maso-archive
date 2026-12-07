@@ -1885,7 +1885,11 @@
           "ending-listing-ending"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "indexed_label_groups": [
+          "listing-a",
+          "listing-ending"
+        ]
       }
     },
     "0011": {

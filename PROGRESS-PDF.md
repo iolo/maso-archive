@@ -5408,3 +5408,10 @@ audit checks each empty row's position after its indexed statement and
 compares the full sequence. This accounts for the differences in
 numbers-english, visiprint, hangul-print, listing-one, listing-two
 and medical-list3. The remaining 79 comparisons still need review.
+
+March 1984 article 0010, September 1984 article 0024 and December
+1984 articles 0013 and 0024. Four BASIC programs each span two indexed
+groups. The archived opening and ending sequences together match all
+727 numbered rows, including the four transitions. The volume catalogs
+record the group order for the collection audit and a fresh-export
+regression compares the labels in each program independently.

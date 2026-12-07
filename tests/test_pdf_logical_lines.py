@@ -32,6 +32,36 @@ class PDFLogicalLines(unittest.TestCase):
                     for line, number in zip(lines, expected):
                         self.assertRegex(line, rf'^\s*{number}(?!\d)')
 
+    def test_basic_line_labels_across_indexed_groups(self):
+        programs = [
+            ('1984-03', '0010', 'program', ['listing-a', 'listing-ending']),
+            ('1984-09', '0024', 'medical-calculator-basic',
+             ['medical-calculator-basic', 'medical-calculator-basic-final']),
+            ('1984-12', '0013', 'perspective-gbasic', ['gbasic-opening-144-148', 'gbasic-ending-149']),
+            ('1984-12', '0024', 'display-and-music', ['column64-test2-opening', 'column64-test2-ending']),
+        ]
+        with TemporaryDirectory() as folder:
+            output = Path(folder)
+            for volume, article, filename, groups in programs:
+                with self.subTest(volume=volume, article=article, file=filename):
+                    plan = read(ROOT / f'metadata/catalog/logical-lines/{volume}.json')
+                    plan['articles'] = {article: {filename: plan['articles'][article][filename]}}
+                    export(plan, output)
+                    source = ROOT / 'archive/pdf' / volume / 'restoration/whole-issue/articles' / article
+                    corrections = read(source / 'corrections.json')
+                    expected = []
+                    for group in groups:
+                        for index in ('logical_listing_line_index', 'listing_line_index'):
+                            rows = [r for r in corrections.get(index, []) if r.get('listing_id') == group]
+                            if rows:
+                                break
+                        self.assertTrue(rows)
+                        expected.extend(row['printed_line'] for row in rows)
+                    lines = (output / article / f'{filename}.bas').read_text().splitlines()
+                    self.assertEqual(len(lines), len(expected))
+                    for line, number in zip(lines, expected):
+                        self.assertRegex(line, rf'^\s*{number}(?!\d)')
+
     def test_june_reviewed_groups(self):
         plan = read(ROOT / 'metadata/catalog/logical-lines/1984-06.json')
         with TemporaryDirectory() as folder:
