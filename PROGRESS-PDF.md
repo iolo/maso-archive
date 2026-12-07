@@ -8508,3 +8508,10 @@ July 1995 article 0055, seven editor and clipboard examples. Recorded
 bitmap operations and omission markers. In the substring loop the else
 row's line comment ends before the pointer increment. Rebuilt July and
 matched all 322 reader entries to the collection projection.
+
+July 1995 article 0045, animation script, sprite declarations and
+movement routines. Recorded 122 Keep boundaries in seven excerpts.
+The chase routine repeats one direction and two velocity assignments
+per branch. The constructor arrays group two directions on each value
+row, and each script asset or frame cue has its own annotated entry.
+Rebuilt all 322 July reader entries with exact collection agreement.

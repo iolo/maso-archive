@@ -1378,6 +1378,13 @@
             "match": "AllocMemory\n    (sizeof(struct enemyinfo))",
             "replacement": "AllocMemory(sizeof(struct enemyinfo))"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct General huge* ConstEnemy(int x, int y, int id,\n      int direction)\n[\n  static int enemyani[4][8] =\n      [[2,1,0,1,2,3,4,3], [2,1,0,1,2,3,4,3],\n      [2,1,0,1,2,3,4,3], [2,1,0,1,2,3,4,3]];\n  struct General huge *tempsprite;\n\n  enemy_count++;\n  tempsprite = AllocSprite();\n  tempsprite->id = id;\n  tempsprite->timer = ENEMY_TIME;\n  tempsprite->x = x;\n  tempsprite->y = y;\n  tempsprite->oldx = x;\n  tempsprite->oldy = y;\n  switch(direction)[\n    case S_UP : tempsprite->dx = 0;\n    tempsprite->dy = -4;\n    break;\n    case S_LEFT : tempsprite->dx = -4;\n    tempsprite->dy = 0;\n    break;\n    case S_DOWN : tempsprite->dx = 0;\n    tempsprite->dy = 4;\n    break;\n    case S_RIGHT : tempsprite->dx = 4;\n    tempsprite->dy = 0;\n    break;\n  ]\n  tempsprite->energy = 2;\n  tempsprite->image = sprite_image[tempsprite->id];\n  tempsprite->current_image = 0;\n  tempsprite->current_direction = direction;\n  tempsprite->max_image = 8;\n  tempsprite->aninum = 5;\n  tempsprite->ani = &enemyani[0][0];\n  tempsprite->process = ProcessEnemy;\n  tempsprite->destruct = DestEnemy;\n  tempsprite->other = (struct enemyinfo huge*)AllocMemory(sizeof(struct enemyinfo));\n  ((struct enemyinfo huge*)tempsprite->other)->count =\n      random(100);\n\n  return tempsprite;\n]",
+            "reason": "The final direction parameter has a hanging indent. The animation table is aligned in two pairs of rows of values. The four direction cases repeat separate velocity assignments and breaks. The final random call is indented under its assignment."
+          }
         ]
       },
       "a-enemy-code": {
@@ -1401,28 +1408,56 @@
           "a-script-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "FLI : 1.FLI → 화면에 나타날 FLI 파일 이름\nVOC : 1.VOC → 소리로 나타날 VOC 파일 이름\n10 : → VOC 파일이 시작해야 될 FLI의 프레임 번호\n\nPCX : 2.PCX → 화면에 나타날 PCX 파일의 이름\nIMS : 2.IMS → 소리로 나타날 IMS 파일의 이름\n...\n...\n...\nEND",
+            "reason": "Each annotated script entry names one asset or frame cue. The blank line separates the two groups. The omission rows and END marker follow the entries."
+          }
+        ]
       },
       "a-visual-code": {
         "blocks": [
           "a-visual-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "STRUCT visual [\n  char pcx_filename[256];\n  char fli_filename[256];\n  char voc_filename[256];\n  char ims_filename[256];\n  int start_num;\n]\n\nSTRUCT visual VISUAL[100];\n\nread from script file.\nwhile (!END) [\n  if (PCX) Display_PCX(VISUAL[i].pcx_filename);\n  if (FLI) DIsplay_FLI(VISUAL[i].fli_filename);\n  ...\n  i++;\n]",
+            "reason": "The four filename members and frame number occupy separate declarations. The array declaration, script-reading instruction and display loop follow in distinct groups."
+          }
+        ]
       },
       "a-general-code": {
         "blocks": [
           "a-general-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "typedef struct General [\n  int id;\n  int listnum;\n  int timer;\n  int x, y;\n  int oldx, oldy;\n  int dx, dy;\n  int energy;\n  struct ImageTable huge *image;\n  int current_image;\n  int current_direction;\n  int max_image;\n  int aninum;\n  int *ani;\n  void (*process)(struct General huge *target);\n  void (*destruct)(struct General huge *target);\n  void huge* other;\n];\n\nstruct General huge* character_list = 0;",
+            "reason": "Each structure row declares a complete member or member pair. The two callback declarations are independent, and a blank separates the global pointer from the structure."
+          }
+        ]
       },
       "a-destroy-code": {
         "blocks": [
           "a-destroy-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void DestEnemy(struct General huge *target)\n[\n  FreeSprite(target->listnum);\n]",
+            "reason": "The sprite destructor has one call, enclosed by the two delimiter rows after the function signature."
+          }
+        ]
       },
       "a-hero-code": {
         "blocks": [
@@ -1441,7 +1476,14 @@
           "a-process-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void ProcessSprite()\n  [\n  int i;\n    for (i = 0; i < MAX_SPRITE; i++) [\n      if (character_list[i].id != -1) [\n        character_list[i].process(&character_list[i]);\n      ]\n  ]\n]",
+            "reason": "The outer loop visits sprite slots. Its nested test guards a single callback statement. Each closing delimiter has its own row."
+          }
+        ]
       },
       "joined-display": {
         "blocks": [
@@ -1514,7 +1556,14 @@
           "b-chase-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "...\n\nif (Center_Sprite->x - target->x > 0)[\n  target->current_direction = S_RIGHT;\n  target->dx = 4;\n  target->dy = 0;\n]\nelse if (Center_Sprite->x - target->x < 0) [\n  target->current_direction = S_LEFT;\n  target->dx = -4;\n  target->dy = 0;\n  ]\n]\nelse [\n  if (Center_Sprite->y - target->y > 0)[\n  target->current_direction = S_DOWN;\n  target->dx = 0;\n  target->dy = 4;\n]\nelse if (Center_Sprite->y - target->y < 0)[\n  target->current_direction = S_UP;\n  target->dx = 0;\n  target->dy = -4;\n]",
+            "reason": "Each directional branch sets the direction and the two velocity components on separate rows. The horizontal and vertical comparisons repeat that pattern."
+          }
+        ]
       }
     },
     "0047": {
