@@ -19,6 +19,45 @@
             "decision": "Keep",
             "match": "    static int kernel[] = { -1, -1, -1,\n                           -1,  8, -1,\n                           -1, -1, -1,\n                          };",
             "reason": "The initializer lays out the three-by-three kernel in three aligned rows, with 8 in the center."
+          },
+          {
+            "decision": "Join",
+            "match": "/* Masking Kernel. 필요에 의해 커널을 바꿔 넣어야\n       하는 부분 */",
+            "replacement": "/* Masking Kernel. 필요에 의해 커널을 바꿔 넣어야 하는 부분 */",
+            "reason": "The indented continuation completes running Korean prose inside one comment."
+          },
+          {
+            "decision": "Join",
+            "match": "/* 경계 부분에서는 입력 영상에 해당하는 부분이 없을\n       수 있으므로 시작 위치를 증가시키고, 그림 크기는\n       감소시킨다. */",
+            "replacement": "/* 경계 부분에서는 입력 영상에 해당하는 부분이 없을 수 있으므로 시작 위치를 증가시키고, 그림 크기는 감소시킨다. */",
+            "reason": "The indented continuation completes running Korean prose inside one comment."
+          },
+          {
+            "decision": "Join",
+            "match": "/* 커널의 크기가 달라질 경우 수정이\n           필요하다 */",
+            "replacement": "/* 커널의 크기가 달라질 경우 수정이 필요하다 */",
+            "reason": "The indented continuation completes running Korean prose inside one comment."
+          },
+          {
+            "decision": "Join",
+            "match": "/* 256 그레이\n                                 레벨을 가정 */",
+            "replacement": "/* 256 그레이 레벨을 가정 */",
+            "reason": "The indented continuation completes running Korean prose inside one comment."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "                    sum = sum +\n                        hgetpixel( j+m,\n                        i+n ) * (*kernel_p++);",
+            "reason": "The three rows make one expression. Page 129 offsets the call left of the assignment and aligns the two call rows. The layout does not establish which breaks the author intended."
+          },
+          {
+            "decision": "Keep",
+            "match": "#include <float.h>\n\nvoid convolve( int x, int y, int dx, int dy, int x_out, int y_out )\n{\n    int i, j, m, n;\n    int xx, yy;\n    int *kernel_p;\n    int sum;\n\n    /* Masking Kernel. 필요에 의해 커널을 바꿔 넣어야 하는 부분 */\n    static int kernel[] = { -1, -1, -1,\n                           -1,  8, -1,\n                           -1, -1, -1,\n                          };\n\n    /* 경계 부분에서는 입력 영상에 해당하는 부분이 없을 수 있으므로 시작 위치를 증가시키고, 그림 크기는 감소시킨다. */\n    x++, y++, dx--, dy--;\n\n    /* 처리 영상이 출력될 좌표계의 초기화 */\n    xx = 0, yy = 0;\n\n    /* Area Processing routine */\n    for( i=y; i < y+dy; i++ )\n    {\n        xx = 0;\n        /* reset xx output index */\n        for( j=x; j < x+dx; j++ )\n        {\n            /* 합계값의 초기화 */\n            sum = 0;\n\n            kernel_p = kernel;\n\n        /* 커널의 크기가 달라질 경우 수정이 필요하다 */\n            for( n=-1; n <= 1; n++ )\n            {\n                for( m=-1; m <= 1; m++ )\n                    sum = sum +",
+            "reason": "The nested loops, statements and aligned kernel rows delimit the body. The last hputpixel argument aligns with the first argument."
+          },
+          {
+            "decision": "Keep",
+            "match": "                        i+n ) * (*kernel_p++);\n            }\n            /* 가중치 합계의 출력 */\n            if( sum < 0 )\n                sum = 0;\n\n            if( sum > 255 )    /* 256 그레이 레벨을 가정 */\n                sum = 255;\n\n            hputpixel( x_out + xx, y_out + yy,\n                       sum );\n            xx++;\n        }\n        yy++;\n}",
+            "reason": "The nested loops, statements and aligned kernel rows delimit the body. The last hputpixel argument aligns with the first argument."
           }
         ]
       },
@@ -40,6 +79,11 @@
             "match": "int pixel, int\n               value) )",
             "replacement": "int pixel, int value) )",
             "reason": "The typeset declaration wraps at the right margin between a parameter type and its name. The continuation returns to the parameter indentation."
+          },
+          {
+            "decision": "Keep",
+            "match": "int func( int color, int value )\n{\n    color += value;\n}\n\npoint_process( int x1, int y1, int dx, int dy, int x2, y2, int (*f⟦U140-pointer⟧c)(int pixel, int value) )\n{\n    int i, j;\n    int color;\n\n    for( j=0; j < dy; j++ )\n    {\n        for( i=0; i < dx; i++ )\n        {\n            color = get_color( i+x1,\n                               j+y1 );\n            color = func(color, 3);\n            put_color( i+x2, j+y2 );\n        }\n    }\n}\n\nvoid main( void )\n{\n    /* load image */\n    point_process( 0,0, 320,200, 321,0, func );\n    getch();\n}",
+            "reason": "The get_color arguments align beneath each other. The braces and indentation distinguish the two loop bodies from the subsequent main function."
           }
         ]
       },

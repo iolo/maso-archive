@@ -7509,3 +7509,10 @@ name in point_process and convolve. Kept the three aligned coefficient
 rows of the convolution kernel. The regenerated August reader differed
 only at the three declaration breaks. The function bodies still need
 boundary review.
+
+August 1991 article 0003, point_process and convolve bodies. Joined
+five prose breaks in four Korean comments. Kept the aligned get_color
+and hputpixel arguments. Page 129 shows the hgetpixel expression on
+three rows. Its offset from the assignment and the alignment within
+the call leave both breaks Uncertain. The regenerated August reader
+differed only in the four comments.
