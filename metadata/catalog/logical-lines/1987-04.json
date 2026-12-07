@@ -2265,7 +2265,114 @@
         "items": [
           "listing-226-0"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "If Copy(HH,1,1)=' ' Then HH:='0'+Copy(HH,2,1);\nIf Copy(MM,1,1)=' ' Then MM:='0'+Copy(MM,2,1);",
+            "reason": "The last source row of listing-226-0 and the first of listing-226-1 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "End;\n{======================== Procedere of Printing Menu =========================}",
+            "reason": "The last source row of listing-226-1 and the first of listing-227-0 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "            GotoXY(36,17);Write('2');GotoXY(36,16);Write(Chr(25));\nGotoXY(34,15);Write('4',Chr(27),' ',Chr(26),'6');",
+            "reason": "The last source row of listing-227-0 and the first of listing-227-1 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "If LowV>32767 Then LowI:=Round(LowV-32768.0)+32767+1\nElse LowI:=Round(LowV);",
+            "reason": "The last source row of listing-227-1 and the first of listing-228-0 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "                       GotoXY(Kx,Ky);Write(Chr(4));\nPan[K]:=10;Bk:=Bk-1;",
+            "reason": "The last source row of listing-228-0 and the first of listing-228-1 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": " End;\n{======================= Procedure of Pae Off ================================}",
+            "reason": "The last source row of listing-228-1 and the first of listing-229-0 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "End;\n{====================== Procedure of Checking Saseock ========================}",
+            "reason": "The last source row of listing-229-0 and the first of listing-229-1 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "End;\n{======================= Procedure of Checking Under =========================}",
+            "reason": "The last source row of listing-229-1 and the first of listing-230-0 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "End;\n{======================= Procedure of Putting WHITE ==========================}",
+            "reason": "The last source row of listing-230-0 and the first of listing-230-1 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "End;\n{====================== Procedure of Loading & Bockgi ========================}",
+            "reason": "The last source row of listing-230-1 and the first of listing-231-0 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "                      GotoXY(Cx,Cy);Write(Chr(4));\nK:=K+1",
+            "reason": "The last source row of listing-231-0 and the first of listing-231-1 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "                                End\nElse Begin",
+            "reason": "The last source row of listing-231-1 and the first of listing-232-0 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "              TextColor(Black+Blink);\nGotoXY(18,24);Write('Pae-On')",
+            "reason": "The last source row of listing-232-0 and the first of listing-232-1 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": " End;\n{================= Procedure of Popping Data for Again =======================}",
+            "reason": "The last source row of listing-232-1 and the first of listing-233-0 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "    K:=K+1\nUntil Zp[K]=9999;",
+            "reason": "The last source row of listing-233-0 and the first of listing-233-1 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "                                            End;\nGotoXY(Kx,Ky);Write(Chr(249))",
+            "reason": "The last source row of listing-233-1 and the first of listing-234-0 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "                    End;\nCursorOff;       {****** Start Putting ******}",
+            "reason": "The last source row of listing-234-0 and the first of listing-234-1 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "                                   End\nEnd",
+            "reason": "The last source row of listing-234-1 and the first of listing-235-0 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "                                                    End;\nSound(800);Delay(300);NoSound",
+            "reason": "The last source row of listing-235-0 and the first of listing-235-1 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "                       End;\nIf Upcase(Ch)='P' Then",
+            "reason": "The last source row of listing-235-1 and the first of listing-236-0 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "                        Else Goto 44\nEnd;",
+            "reason": "The last source row of listing-236-0 and the first of listing-236-1 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          }
+        ]
       }
     },
     "0031": {

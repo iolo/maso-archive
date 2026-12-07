@@ -1520,7 +1520,24 @@
         "items": [
           "g1"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "  end;  (* set_outcode *)\n\n  function in_window( code : outcode ) : boolean;",
+            "reason": "The last source row of g1 and the first of g2 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "              begin\n                y1 := y1 + (y2-y1) * (xmin-x1) / (x2-x1);",
+            "reason": "The last source row of g2 and the first of g3 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "  v_to_s_mapper(xv, yv, xmax, ymax);\n  draw( xmin, ymin, xmax, ymin, 1 );",
+            "reason": "The last source row of g3 and the first of g4 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          }
+        ]
       }
     },
     "0039": {
@@ -1534,7 +1551,44 @@
         "items": [
           "p221code1"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "      tdate,ttime:real;\n      key:char;\n  begin\n    wdclear;",
+            "reason": "The last source row of p221code1 and the first of p221code2 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "  label m0,m4;\n  var dval,tval:byte;",
+            "reason": "The last source row of p221code2 and the first of p222code1 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "  m4:\n    if fileon then display(timeptr) else emptymsg",
+            "reason": "The last source row of p222code1 and the first of p222code2 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "    assign(fmemo,'MEMO.DAT');\n    rewrite(fmemo);",
+            "reason": "The last source row of p222code2 and the first of p223code1 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "  var key:char;\n      dval:byte;",
+            "reason": "The last source row of p223code1 and the first of p223code2 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "      read(kbd,key);\n      case key of\n       ^N : goto q0;\n       ^Q : goto q1;",
+            "reason": "The last source row of p223code2 and the first of p224code1 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "                 timeptr:=timeptr^.before;\n                 if vpos=1 then display(timeptr)",
+            "reason": "The last source row of p224code1 and the first of p224code2 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          }
+        ]
       }
     },
     "0040": {

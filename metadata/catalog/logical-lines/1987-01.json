@@ -1922,7 +1922,44 @@
           "list5",
           "list6"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "  SubDirec    : Boolean;\n\nprocedure PointDTA(Var DTARec : DTAPointer);",
+            "reason": "The last source row of list1 and the first of list2 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "end;\n\nfunction SizeOfFile(HiWord, Loword : Integer) : Real;",
+            "reason": "The last source row of list2 and the first of list3 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "end;\n\nprocedure FindFirst(    Pattern : UserSpec;",
+            "reason": "The last source row of list3 and the first of list4 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "                   end;\nelse",
+            "reason": "The last source row of list4 and the first of list4end occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "end;\n\nprocedure FindNext(Var Found   : FileName;",
+            "reason": "The last source row of list4end and the first of list5 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "      Count := 0;\nWhile Found[Count] <> NUL do Count := Count + 1;",
+            "reason": "The last source row of list5 and the first of list5end occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "end;\n\nbegin  { main program }",
+            "reason": "The last source row of list5end and the first of list6 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          }
+        ]
       }
     },
     "0049": {
@@ -1930,7 +1967,29 @@
         "items": [
           "listing1"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "           $CD/$1C/$00/         { CALL CALSLT      }\n$21/$00/$08/         { LD   HL,PATTBL   }",
+            "reason": "The last source row of listing1 and the first of listing2 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "  hnum:array[0..15] of char='0123456789ABCDEF';\nprocedure bell;",
+            "reason": "The last source row of listing2 and the first of listing3 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "  end;\nprocedure vramread;",
+            "reason": "The last source row of listing3 and the first of listing4 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "  end;\nprocedure backspace;",
+            "reason": "The last source row of listing4 and the first of listing5 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          }
+        ]
       }
     }
   },

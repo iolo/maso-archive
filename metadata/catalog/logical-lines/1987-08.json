@@ -1081,7 +1081,54 @@
         "items": [
           "panel1"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "end;\n\nprocedure Msg(Col : Integer; AnyString : UserSpec);",
+            "reason": "The last source row of panel1 and the first of panel2 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "    if (Not NoMatch) then\n      with TransferRec^ do",
+            "reason": "The last source row of panel2 and the first of panel3 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "  GotoXY(1,21)\nend;",
+            "reason": "The last source row of panel3 and the first of panel4 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "var\n\n  EndStr,",
+            "reason": "The last source row of panel4 and the first of panel5 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "      LowVideo;\n      write('Sub-Dirs');",
+            "reason": "The last source row of panel5 and the first of panel6 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "  RecSize     = 128;\n  BufSize      = 200;",
+            "reason": "The last source row of panel6 and the first of panel7 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "                  NOCount := NOCount + 1\n                end;",
+            "reason": "The last source row of panel7 and the first of panel8 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "                end\n            end",
+            "reason": "The last source row of panel8 and the first of panel9 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "          case AX of\n            2 : Msg(1,'COMMAND.COM is Not Found');",
+            "reason": "The last source row of panel9 and the first of panel10 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          }
+        ]
       }
     },
     "0039": {

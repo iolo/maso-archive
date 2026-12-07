@@ -2617,7 +2617,59 @@
         "items": [
           "l5a"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "    Setdrv = 14; { Bdos Fn Number 14 }\n  Begin",
+            "reason": "The last source row of l5a and the first of l5b occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "    Bios( Setdma, Buf_Start );\n    If Bios( Readdsk )<>0",
+            "reason": "The last source row of l5b and the first of l5c occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "  End;\nProcedure Dir_UCSD( Drive : Char );",
+            "reason": "The last source row of l5c and the first of l5d occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "        Nl := Buf [ Start ];\n          If Nl in [1..254] Then { Not 0, Not $Ff }",
+            "reason": "The last source row of l5d and the first of l5e occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "    I, J, Ptr, Remain, Len : Integer;\n  Begin",
+            "reason": "The last source row of l5e and the first of l5f occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "  End;\nProcedure Process( Drive : Char );",
+            "reason": "The last source row of l5f and the first of l5g occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "        End;\n      If Copying Then",
+            "reason": "The last source row of l5g and the first of l5h occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "                                  Dline := Dline + ' ';\n                        End;",
+            "reason": "The last source row of l5h and the first of l5i occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "    Case Upcase( Dummy ) Of\n        'S' : Copying := False ;",
+            "reason": "The last source row of l5i and the first of l5j occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "    Dir_UCSD(Sdrv);\n    Repeat",
+            "reason": "The last source row of l5j and the first of l5k occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          }
+        ]
       }
     },
     "0023": {
@@ -2705,7 +2757,49 @@
         "items": [
           "prog1"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "  end;\nfunction hex2(x:integer):str2;",
+            "reason": "The last source row of prog1 and the first of prog2 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "    for i:=9 to 11 do\n  begin",
+            "reason": "The last source row of prog2 and the first of prog4 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "    FCB[12]:=0;\n    files_screen;",
+            "reason": "The last source row of prog4 and the first of prog3 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "  var i,j:byte;\n{>} start:",
+            "reason": "The last source row of prog3 and the first of prog5 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "                  xx:=7;\n                end;\n              end;\n        #30 : begin",
+            "reason": "The last source row of prog5 and the first of prog6 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "       end;\n    until key in [#26,#13];",
+            "reason": "The last source row of prog6 and the first of prog7 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "                    if (linstr='END') or (linstr='end') then halt;\n                    val(linstr,sector,err);",
+            "reason": "The last source row of prog7 and the first of prog8 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          },
+          {
+            "decision": "Keep",
+            "match": "    cdrive:=BDOS_19;\n    BDOS_1B(cdrive);",
+            "reason": "The last source row of prog8 and the first of prog9 occupy distinct positions in the restored Pascal listing. Preserve their order across the printed panels."
+          }
+        ]
       },
       "MTSE-erratum": {
         "format": "pas",

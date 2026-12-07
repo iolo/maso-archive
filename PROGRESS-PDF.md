@@ -6488,3 +6488,13 @@ with a delay loop whose empty body is terminated by a semicolon.
 The second starts with the separate port assignment restoring the
 original value. Each banner row has its own writeln call. All 20
 June reader article projections regenerated exactly.
+
+January, March, April, July and August 1987, panel transitions in
+eight Pascal downloads. Keep all 69 transitions after matching
+both sides against the archived region text in reading order.
+BADUCK's 22 panels include a repeat body ending with K:=K+1 before
+the next panel's Until. The font editor continues its inline byte
+groups with a distinct annotated instruction. MTSE follows prog2
+with prog4, preserving the FOR header before its BEGIN. All 101
+reader article projections regenerated exactly. Internal boundaries
+within the panels remain a separate review step for these programs.
