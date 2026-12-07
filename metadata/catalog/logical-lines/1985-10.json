@@ -1344,6 +1344,50 @@
         "joins": []
       }
     },
+    "0035": {
+      "auto-command": {
+        "blocks": [
+          "auto252"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "save-command": {
+        "blocks": [
+          "save252"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "listing1": {
+        "blocks": [
+          "listing255",
+          "listing256",
+          "listing253",
+          "listing254",
+          "listing257"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "1030 X = X + ( ( ST = 7 AND X <> 32 ) - ( ST = 3 A\nND X <> 144 ) ) * 16",
+            "replacement": "1030 X = X + ( ( ST = 7 AND X <> 32 ) - ( ST = 3 AND X <> 144 ) ) * 16"
+          },
+          {
+            "match": "1040 Y = Y + ( ( ST = 1 AND Y <> 40 ) - ( ST = 5 A\nND Y <> 152 ) ) * 16",
+            "replacement": "1040 Y = Y + ( ( ST = 1 AND Y <> 40 ) - ( ST = 5 AND Y <> 152 ) ) * 16"
+          },
+          {
+            "match": "1260 IF POINT ( X1, Y1 ) = 12 OR X1 < 32 OR X1 >\n144 OR Y1 < 40 OR Y1 > 152 THEN 1300",
+            "replacement": "1260 IF POINT ( X1, Y1 ) = 12 OR X1 < 32 OR X1 > 144 OR Y1 < 40 OR Y1 > 152 THEN 1300"
+          },
+          {
+            "match": "1270 IF POINT ( X1, Y1 ) = V THEN IF S = 0 THEN 1\n300 ELSE GOSUB 1380",
+            "replacement": "1270 IF POINT ( X1, Y1 ) = V THEN IF S = 0 THEN 1300 ELSE GOSUB 1380"
+          }
+        ]
+      }
+    },
     "0039": {
       "replace-example": {
         "blocks": [
