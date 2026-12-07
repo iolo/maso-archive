@@ -1072,7 +1072,14 @@
         "items": [
           "colour"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LD A, 15\nLD (F3E9H), A   ;흰 글자\nLD A, 1\nLD (F3EAH), A   ;검은 바탕\nLD (F3EBH), A   ;검은 테두리\nCALL 0062H",
+            "reason": "Each row contains a separate instruction. Any label, operand and inline comment belong to that instruction."
+          }
+        ]
       },
       "call9f": {
         "items": [
@@ -2046,7 +2053,14 @@
         "items": [
           "l5p155a"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ";Cursor의 수직 Address 값.\n\ncsr_adr_map     dw      0000,0320,0640,0960,1280\n                dw      1600,1920,2240,2560,2880\n                dw      3200,3520,3840,4160,4480\n                dw      4800,5120,5440,5760,6080\n                dw      6400,6720,7040,7360,7680",
+            "reason": "The cursor address table has a heading and five DW directives with five addresses each."
+          }
+        ]
       },
       "listing-6": {
         "items": [

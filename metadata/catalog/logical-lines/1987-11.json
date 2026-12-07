@@ -461,7 +461,14 @@
         "items": [
           "example1"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LD A,10100000B\nOUT (0FH),A\nLD A,5\nLD (4000H),A",
+            "reason": "Each row contains a separate instruction. Any label, operand and inline comment belong to that instruction."
+          }
+        ]
       },
       "example2": {
         "items": [

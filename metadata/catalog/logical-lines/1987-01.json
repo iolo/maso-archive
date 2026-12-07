@@ -1093,43 +1093,92 @@
         "items": [
           "load-low"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LDA $FE\nADC #$02\nSTA $AF",
+            "reason": "Each row contains a separate instruction. Any label, operand and inline comment belong to that instruction."
+          }
+        ]
       },
       "load-imm": {
         "items": [
           "load-imm"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LDA #$02\nADC $FE\nSTA $AF",
+            "reason": "Each row contains a separate instruction. Any label, operand and inline comment belong to that instruction."
+          }
+        ]
       },
       "copy-high": {
         "items": [
           "copy-high"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LDA $FF\nSTA $B0",
+            "reason": "Each row contains a separate instruction. Any label, operand and inline comment belong to that instruction."
+          }
+        ]
       },
       "low-example": {
         "items": [
           "low-example"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LDA $FE\nADC #$20",
+            "reason": "Each row contains a separate instruction. Any label, operand and inline comment belong to that instruction."
+          }
+        ]
       },
       "store-example": {
         "items": [
           "store-example"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LDA $FE\nADC #$20\nSTA $AF",
+            "reason": "Each row contains a separate instruction. Any label, operand and inline comment belong to that instruction."
+          }
+        ]
       },
       "high-example": {
         "items": [
           "high-example"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LDA $FF\nADC #$00\nSTA $B0",
+            "reason": "Each row contains a separate instruction. Any label, operand and inline comment belong to that instruction."
+          }
+        ]
       },
       "initial-example": {
         "items": [
           "initial-example"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LDA $FE\nADC #$20\nSTA $AF",
+            "reason": "Each row contains a separate instruction. Any label, operand and inline comment belong to that instruction."
+          }
+        ]
       },
       "first-x": {
         "items": [
@@ -1191,7 +1240,14 @@
         "items": [
           "hook"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "RST  30H\nDB   슬롯번호\nDW   번지\nRET",
+            "reason": "The restart instruction precedes separate byte and word directives and a return."
+          }
+        ]
       },
       "changes": {
         "items": [

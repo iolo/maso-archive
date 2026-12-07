@@ -6560,3 +6560,10 @@ commands. The ten workstation panels account for all 563 breaks.
 The print routine aligns its four integer counters on successive
 rows with the type following the last counter. All 40 reader article
 projections regenerated exactly.
+
+January and July 1985 and ten 1987 volumes, short assembly excerpts.
+Keep 103 breaks in 47 listings. In March 1987 article 0014 the cursor
+table has five DW directives with five addresses each. In August
+article 0005 the Korean comment spans two instructions, each with its
+own opcode and comment marker. All 249 reader article projections
+regenerated exactly.

@@ -136,7 +136,14 @@
         "items": [
           "bitcode"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "RES 6, E\nSET 7, E",
+            "reason": "Each row contains a separate instruction. Any label, operand and inline comment belong to that instruction."
+          }
+        ]
       },
       "inc": {
         "items": [
@@ -1283,7 +1290,14 @@
         "items": [
           "add"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "SET  LDA  #$8A\n     BNE  OUT",
+            "reason": "Each row contains a separate instruction. Any label, operand and inline comment belong to that instruction."
+          }
+        ]
       },
       "replacecode": {
         "items": [
@@ -2200,7 +2214,14 @@
         "items": [
           "keycode"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "     STA $C010\nJ1   LDA $C000\n     BPL J1\n     STA $C010\n     AND #$7F",
+            "reason": "Each row contains a separate instruction. Any label, operand and inline comment belong to that instruction."
+          }
+        ]
       },
       "spk": {
         "items": [

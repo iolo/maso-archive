@@ -1333,7 +1333,14 @@
         "items": [
           "ex1-1"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "MVI C, F\nLXI D, 5C\nCALL 5\nRST 7",
+            "reason": "Each row contains a separate instruction. Any label, operand and inline comment belong to that instruction."
+          }
+        ]
       },
       "fig2-1": {
         "items": [

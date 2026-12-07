@@ -618,7 +618,14 @@
         "items": [
           "cpm-string-code-text"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "       MVI   C,9\n       LXI   D,DATA\n       CALL  BDOS\n\nDATA:  DB 'MICRO SOFTWARE'",
+            "reason": "The register setup and BDOS call are separate instructions. A blank row separates them from the labeled string declaration."
+          }
+        ]
       },
       "cpm-delete-ddt": {
         "items": [
@@ -972,7 +979,14 @@
         "items": [
           "ap-fire-code-text"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "      LDA $C061; 패들의 버튼 0를 검사\n      BMI FIRE ; 음수이면 버튼이 눌렸음\nNOT   JMP CONTINUE; 버튼이 눌리지 않았음\nFIRE  JSR LASER ; 레이저 발사",
+            "reason": "Each row contains a separate instruction. Any label, operand and inline comment belong to that instruction."
+          }
+        ]
       },
       "l1": {
         "items": [

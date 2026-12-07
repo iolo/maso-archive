@@ -114,13 +114,27 @@
         "items": [
           "badstack"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "    PUSH HL\n    PUSH BC\n       ⋮\n    POP  BC\n    RET",
+            "reason": "The omission marker has its own row between complete instructions. A label stays with its instruction."
+          }
+        ]
       },
       "badbranch": {
         "items": [
           "badbranch"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "    PUSH DE\n       ⋮\n    JR   Z,EXIT\n    POP  DE\nEXIT: RET",
+            "reason": "The omission marker has its own row between complete instructions. A label stays with its instruction."
+          }
+        ]
       },
       "goodbranch": {
         "items": [
@@ -132,13 +146,27 @@
         "items": [
           "badloop"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "      LD   B,0\nLOOP: INC  B\n      JP   NC,LOOP\n      RET",
+            "reason": "Each row contains a separate instruction. Any label, operand and inline comment belong to that instruction."
+          }
+        ]
       },
       "goodloop": {
         "items": [
           "goodloop"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "      LD   B,0\nLOOP: INC  B\n      JP   NZ,LOOP\n      RET",
+            "reason": "Each row contains a separate instruction. Any label, operand and inline comment belong to that instruction."
+          }
+        ]
       }
     },
     "0006": {

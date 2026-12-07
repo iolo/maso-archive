@@ -211,7 +211,14 @@
         "items": [
           "example"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "XOR A\nLD HL,0D301H\nRRD\nDEC HL\nRRD",
+            "reason": "Each row contains a separate instruction. Any label, operand and inline comment belong to that instruction."
+          }
+        ]
       }
     },
     "0005": {

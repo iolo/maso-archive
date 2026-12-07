@@ -590,31 +590,66 @@
         "items": [
           "frag1"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DEC BC\nJR NZ,LOOP",
+            "reason": "Each row contains a separate instruction. Any label, operand and inline comment belong to that instruction."
+          }
+        ]
       },
       "frag2": {
         "items": [
           "frag2"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LD A,B\nOR C",
+            "reason": "Each row contains a separate instruction. Any label, operand and inline comment belong to that instruction."
+          }
+        ]
       },
       "frag3": {
         "items": [
           "frag3"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LD A,C\nOR B",
+            "reason": "Each row contains a separate instruction. Any label, operand and inline comment belong to that instruction."
+          }
+        ]
       },
       "frag4": {
         "items": [
           "frag4"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PUSH AF\nLD A,C\nOR B\nPOP AF\nJR NZ,LOOP",
+            "reason": "Each row contains a separate instruction. Any label, operand and inline comment belong to that instruction."
+          }
+        ]
       },
       "frag5": {
         "items": [
           "frag5"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PUSH AF\nLD A,C\nOR B\nJR NZ,LOOP\nPOP AF",
+            "reason": "Each row contains a separate instruction. Any label, operand and inline comment belong to that instruction."
+          }
+        ]
       },
       "list1": {
         "items": [
@@ -731,7 +766,14 @@
         "items": [
           "subsample"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "XOR A ;캐리를 지움\nEX DE, HL ;DE, HL교환\nSBC HL, DE\nEX DE, HL\nRET",
+            "reason": "Each row contains a separate instruction. Any label, operand and inline comment belong to that instruction."
+          }
+        ]
       },
       "l1": {
         "items": [
@@ -749,7 +791,14 @@
         "items": [
           "cos"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CALL 303AH\nCALL 2993H",
+            "reason": "Each row contains a separate instruction. Any label, operand and inline comment belong to that instruction."
+          }
+        ]
       },
       "l3": {
         "items": [

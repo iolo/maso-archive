@@ -479,7 +479,14 @@
         "items": [
           "one-char"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LD      A,'S'\nLD      A,53H",
+            "reason": "Each row is a complete assembler statement. The labels, quoted operands and expressions stay with their directives or instructions."
+          }
+        ]
       },
       "one-forth": {
         "items": [
@@ -538,7 +545,14 @@
         "items": [
           "equ"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ZERO    EQU    '0'\nCTR-Z   EQU    'Z' - 40H",
+            "reason": "Each row is a complete assembler statement. The labels, quoted operands and expressions stay with their directives or instructions."
+          }
+        ]
       },
       "chr1": {
         "items": [
@@ -560,25 +574,53 @@
         "items": [
           "string-example"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DB    'STRING'\nDW    'STRING'",
+            "reason": "Each row is a complete assembler statement. The labels, quoted operands and expressions stay with their directives or instructions."
+          }
+        ]
       },
       "mixed": {
         "items": [
           "mixed"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DB    'STRING',8\nDW    'STRING',8000",
+            "reason": "Each row is a complete assembler statement. The labels, quoted operands and expressions stay with their directives or instructions."
+          }
+        ]
       },
       "order": {
         "items": [
           "order"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DW    'ST'\nDW    ('ST')",
+            "reason": "Each row is a complete assembler statement. The labels, quoted operands and expressions stay with their directives or instructions."
+          }
+        ]
       },
       "order-s": {
         "items": [
           "order-s"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DW    'S'\nDW    ('S')",
+            "reason": "Each row is a complete assembler statement. The labels, quoted operands and expressions stay with their directives or instructions."
+          }
+        ]
       },
       "db-str": {
         "items": [
@@ -608,7 +650,14 @@
         "items": [
           "org"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ORG      100H\nORGDATA  4000H",
+            "reason": "Each row is a complete assembler statement. The labels, quoted operands and expressions stay with their directives or instructions."
+          }
+        ]
       },
       "ld-mul": {
         "items": [
@@ -632,7 +681,14 @@
         "items": [
           "op-label"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LABEL2  EQU    LABEL1 + 2\n        ORG    ($ + 255)   LAND 0FF00H",
+            "reason": "Each row is a complete assembler statement. The labels, quoted operands and expressions stay with their directives or instructions."
+          }
+        ]
       },
       "nospace": {
         "items": [
@@ -656,7 +712,14 @@
         "items": [
           "loc1"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LOC1    EQU    100H\n        ORG    LOC1",
+            "reason": "Each row is a complete assembler statement. The labels, quoted operands and expressions stay with their directives or instructions."
+          }
+        ]
       },
       "cc-block": {
         "items": [
@@ -674,7 +737,14 @@
         "items": [
           "org-box"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ORG    100H\nORG    $ + 10H",
+            "reason": "Each row is a complete assembler statement. The labels, quoted operands and expressions stay with their directives or instructions."
+          }
+        ]
       },
       "orgd-code": {
         "items": [
@@ -696,13 +766,27 @@
         "items": [
           "dbbox"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TABLE1: DB 2,10\nMSG1:   DB 'STRING',2,10\nMSG2:   DB 'STRING'",
+            "reason": "Each row is a complete assembler statement. The labels, quoted operands and expressions stay with their directives or instructions."
+          }
+        ]
       },
       "dwbox": {
         "items": [
           "dwbox"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TABLE: DW 2,100\nMSG1:  DW 'STRING',200,1000",
+            "reason": "Each row is a complete assembler statement. The labels, quoted operands and expressions stay with their directives or instructions."
+          }
+        ]
       }
     },
     "0007": {

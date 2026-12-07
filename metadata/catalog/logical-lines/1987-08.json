@@ -251,17 +251,38 @@
       "trace-on": {
         "block": "a38",
         "excerpt": "LD A, AFH       ;0이 아닌 활성화값을\nLD (F7C4H), A   ;넣어준다.\nRET",
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LD A, AFH       ;0이 아닌 활성화값을\nLD (F7C4H), A   ;넣어준다.\nRET",
+            "reason": "The explanatory comment continues across adjacent instructions. Each row has its own opcode and comment marker."
+          }
+        ]
       },
       "trace-off": {
         "block": "a38",
         "excerpt": "XOR A\nLD (F7C4H), A\nRET",
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "XOR A\nLD (F7C4H), A\nRET",
+            "reason": "Each row contains a separate instruction. Any label, operand and inline comment belong to that instruction."
+          }
+        ]
       },
       "token-entry": {
         "block": "a42",
         "excerpt": "LD C,(HL)\nINC HL\nLD B,(HL)",
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LD C,(HL)\nINC HL\nLD B,(HL)",
+            "reason": "Each row contains a separate instruction. Any label, operand and inline comment belong to that instruction."
+          }
+        ]
       }
     },
     "0006": {
@@ -843,7 +864,14 @@
       "bios-memory-example": {
         "block": "asm",
         "excerpt": "MOV AX, 40H;get BIOS data segment of hex 40…\nMOV ES, AX;…into ES segment register\nMOV WORD PTR ES : 19, 256; set memory to 256K\nINT 19H; reboot system",
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "MOV AX, 40H;get BIOS data segment of hex 40…\nMOV ES, AX;…into ES segment register\nMOV WORD PTR ES : 19, 256; set memory to 256K\nINT 19H; reboot system",
+            "reason": "The explanatory comment continues across adjacent instructions. Each row has its own opcode and comment marker."
+          }
+        ]
       }
     },
     "0023": {
