@@ -121,3 +121,9 @@ an explanation. The second BEGIN/UNTIL example inserts a literal zero
 before UNTIL to illustrate an unconditional loop. Keep the placeholders,
 ellipsis rows, indentation and closing words in each form. The exact
 excerpts in the January catalog anchor the exports to six restored blocks.
+
+January 1987 article 0013, 연산과 제어 워드. The comparison section
+pairs each of four expressions with its Korean gloss on the same row.
+The EXECUTE discussion explicitly identifies three equivalent examples
+and explains each beside its invocation. Keep the five internal breaks
+in these two annotated text exports.

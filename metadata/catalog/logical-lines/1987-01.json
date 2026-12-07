@@ -826,6 +826,16 @@
         "block": "repeat",
         "excerpt": "BEGIN\n  ⋮\n  반복처리 1\n⋮\n조건값 발생처리\n⋮\nIF 반복처리 2\nREPEAT",
         "format": "txt"
+      },
+      "execute-alternatives": {
+        "block": "exec-intro",
+        "excerpt": "XYZ ; XYZ은 포쓰 워드로 평가된다.\n(XYZ) EXECUTE ; XYZ은 값으로써 평가된다. 이때 XYZ워드의 주소가 스택에 놓이고, EXECUTE에 의해서 실행된다.\n1000H EXECUTE ; XYZ워드의 주소가 1000H라면 ‘(XYZ) EXECUTE’문과 같다.",
+        "format": "txt"
+      },
+      "comparison-forms": {
+        "block": "operators",
+        "excerpt": "5 > : 5보다 큰가\n5 < : 5보다 작은가\n5 = : 5와 같은가\n5 <> : 5와 다른가",
+        "format": "txt"
       }
     },
     "0014": {
