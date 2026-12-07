@@ -182,43 +182,79 @@
         "joins": []
       },
       "p169-example-1": {
-        "blocks": [
-          "p169-example-1"
+        "block": "p169-example-1",
+        "rows": [
+          1,
+          2
+        ],
+        "prompts": [
+          "그룹 1 : ",
+          "         "
         ],
         "format": "bas",
         "joins": []
       },
       "p169-example-2": {
-        "blocks": [
-          "p169-example-2"
+        "block": "p169-example-2",
+        "rows": [
+          1,
+          2
+        ],
+        "prompts": [
+          "그룹 2 : ",
+          "         "
         ],
         "format": "bas",
         "joins": []
       },
       "p169-example-3": {
-        "blocks": [
-          "p169-example-3"
+        "block": "p169-example-3",
+        "rows": [
+          1,
+          2
+        ],
+        "prompts": [
+          "그룹 3 : ",
+          "         "
         ],
         "format": "bas",
         "joins": []
       },
       "p169-example-4": {
-        "blocks": [
-          "p169-example-4"
+        "block": "p169-example-4",
+        "rows": [
+          1,
+          2
+        ],
+        "prompts": [
+          "그룹 4 : ",
+          "         "
         ],
         "format": "bas",
         "joins": []
       },
       "p169-example-5": {
-        "blocks": [
-          "p169-example-5"
+        "block": "p169-example-5",
+        "rows": [
+          1,
+          2
+        ],
+        "prompts": [
+          "그룹 5 : ",
+          "         "
         ],
         "format": "bas",
         "joins": []
       },
       "p169-example-6": {
-        "blocks": [
-          "p169-example-6"
+        "block": "p169-example-6",
+        "rows": [
+          1,
+          2
+        ],
+        "prompts": [
+          "그룹 6 : ",
+          "         "
         ],
         "format": "bas",
         "joins": []
@@ -229,6 +265,18 @@
         ],
         "format": "bas",
         "joins": []
+      },
+      "p170-code": {
+        "blocks": [
+          "p170-code"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "PEEK (110) -\n   1",
+            "replacement": "PEEK (110) - 1"
+          }
+        ]
       }
     },
     "0020": {
