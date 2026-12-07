@@ -3009,6 +3009,722 @@
         "joins": []
       }
     },
+    "0019": {
+      "example-x": {
+        "blocks": [
+          "example-x"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "example-shape": {
+        "blocks": [
+          "example-shape"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "10 PRINT CHR$(5);\"SET:1A:\n5555555555555555\"",
+            "replacement": "10 PRINT CHR$(5);\"SET:1A:5555555555555555\""
+          }
+        ]
+      },
+      "example-clear": {
+        "blocks": [
+          "example-clear"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "listing1-opening": {
+        "blocks": [
+          "listing1-opening"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "basic-demo": {
+        "blocks": [
+          "basic-demo"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "5 CA$ = CHR$(1):CE$ = CHR$(5):CI$ = CHR$(9\n):CN$ = CHR$(14):CP$ = CHR$(16):CQ$ = CHR$",
+            "replacement": "5 CA$ = CHR$(1):CE$ = CHR$(5):CI$ = CHR$(9):CN$ = CHR$(14):CP$ = CHR$(16):CQ$ = CHR$"
+          },
+          {
+            "match": "5 CA$ = CHR$(1):CE$ = CHR$(5):CI$ = CHR$(9):CN$ = CHR$(14):CP$ = CHR$(16):CQ$ = CHR$\n(17):CS$ = CHR$(19):CW$ = CHR$(23):CX$ =",
+            "replacement": "5 CA$ = CHR$(1):CE$ = CHR$(5):CI$ = CHR$(9):CN$ = CHR$(14):CP$ = CHR$(16):CQ$ = CHR$(17):CS$ = CHR$(19):CW$ = CHR$(23):CX$ ="
+          },
+          {
+            "match": "5 CA$ = CHR$(1):CE$ = CHR$(5):CI$ = CHR$(9):CN$ = CHR$(14):CP$ = CHR$(16):CQ$ = CHR$(17):CS$ = CHR$(19):CW$ = CHR$(23):CX$ =\nCHR$(24):CZ$ = CHR$(26)",
+            "replacement": "5 CA$ = CHR$(1):CE$ = CHR$(5):CI$ = CHR$(9):CN$ = CHR$(14):CP$ = CHR$(16):CQ$ = CHR$(17):CS$ = CHR$(19):CW$ = CHR$(23):CX$ = CHR$(24):CZ$ = CHR$(26)"
+          },
+          {
+            "match": "20 INVERSE : PRINT \"⟦blank band; width unknown⟧BEAUTIFUL TEXT⟦blank band; width unknown⟧MAID BY:\nKIM DUK HYUN\"",
+            "replacement": "20 INVERSE : PRINT \"⟦blank band; width unknown⟧BEAUTIFUL TEXT⟦blank band; width unknown⟧MAID BY: KIM DUK HYUN\""
+          },
+          {
+            "match": "90 PRINT : FOR I = 30 TO 127: PRINT CHR$(I);:\nNEXT",
+            "replacement": "90 PRINT : FOR I = 30 TO 127: PRINT CHR$(I);:NEXT"
+          },
+          {
+            "match": "110 PRINT CW$: FOR I = 30 TO 127: PRINT CHR$(\nI);: NEXT",
+            "replacement": "110 PRINT CW$: FOR I = 30 TO 127: PRINT CHR$(I);: NEXT"
+          },
+          {
+            "match": "130 PRINT CA$: FOR I = 30 TO 127: PRINT CHR$(\nI);: NEXT",
+            "replacement": "130 PRINT CA$: FOR I = 30 TO 127: PRINT CHR$(I);: NEXT"
+          },
+          {
+            "match": "150 PRINT CS$: FOR I = 30 TO 127: PRINT CHR$(\nI);: NEXT",
+            "replacement": "150 PRINT CS$: FOR I = 30 TO 127: PRINT CHR$(I);: NEXT"
+          },
+          {
+            "match": "180 HTAB 15: PRINT CQ$;\"H\";CW$;\"I\";CA$;\"T \";CQ$\n;\"A\";CW$;\"N\";CA$;\"Y \";CQ$;\"T\";CW$;\"O \";CS$;\"",
+            "replacement": "180 HTAB 15: PRINT CQ$;\"H\";CW$;\"I\";CA$;\"T \";CQ$;\"A\";CW$;\"N\";CA$;\"Y \";CQ$;\"T\";CW$;\"O \";CS$;\""
+          },
+          {
+            "match": "180 HTAB 15: PRINT CQ$;\"H\";CW$;\"I\";CA$;\"T \";CQ$;\"A\";CW$;\"N\";CA$;\"Y \";CQ$;\"T\";CW$;\"O \";CS$;\"\nC\";CQ$;\"O\";CW$;\"N\";CA$;\"T\";CS$;\"I\";CQ$;\"N\";C",
+            "replacement": "180 HTAB 15: PRINT CQ$;\"H\";CW$;\"I\";CA$;\"T \";CQ$;\"A\";CW$;\"N\";CA$;\"Y \";CQ$;\"T\";CW$;\"O \";CS$;\"C\";CQ$;\"O\";CW$;\"N\";CA$;\"T\";CS$;\"I\";CQ$;\"N\";C"
+          },
+          {
+            "match": "180 HTAB 15: PRINT CQ$;\"H\";CW$;\"I\";CA$;\"T \";CQ$;\"A\";CW$;\"N\";CA$;\"Y \";CQ$;\"T\";CW$;\"O \";CS$;\"C\";CQ$;\"O\";CW$;\"N\";CA$;\"T\";CS$;\"I\";CQ$;\"N\";C\nW$;\"U\";CQ$;\"E : \";CZ$;\";CZ$;",
+            "replacement": "180 HTAB 15: PRINT CQ$;\"H\";CW$;\"I\";CA$;\"T \";CQ$;\"A\";CW$;\"N\";CA$;\"Y \";CQ$;\"T\";CW$;\"O \";CS$;\"C\";CQ$;\"O\";CW$;\"N\";CA$;\"T\";CS$;\"I\";CQ$;\"N\";CW$;\"U\";CQ$;\"E : \";CZ$;\";CZ$;"
+          },
+          {
+            "match": "290 PRINT \"30 PRINT CHR$(5);\" CHR$(34)\"SET:2!:\n5555555555555555\" CHR$(34)",
+            "replacement": "290 PRINT \"30 PRINT CHR$(5);\" CHR$(34)\"SET:2!:5555555555555555\" CHR$(34)"
+          },
+          {
+            "match": "360 VTAB 24: HTAB 13: PRINT CS$\"HIT ANY KEY TO\nCONTINUE : \";CZ$;\";CZ$;CQ$;: GOSUB 1140",
+            "replacement": "360 VTAB 24: HTAB 13: PRINT CS$\"HIT ANY KEY TO CONTINUE : \";CZ$;\";CZ$;CQ$;: GOSUB 1140"
+          },
+          {
+            "match": "400 VTAB 3: PRINT \"CHARACTER DISPLAY SWITCHS :\n\"",
+            "replacement": "400 VTAB 3: PRINT \"CHARACTER DISPLAY SWITCHS :\""
+          },
+          {
+            "match": "450 PRINT \"PRINT CHR$(17);\" CHR$(34);\"@\"; CHR$\n(34)\";CHR$(17)\"",
+            "replacement": "450 PRINT \"PRINT CHR$(17);\" CHR$(34);\"@\"; CHR$(34)\";CHR$(17)\""
+          },
+          {
+            "match": "480 PRINT \"PRINT CHR$(23);\" CHR$(34);\"@\"; CHR$\n(34);\";CHR$(23)\"",
+            "replacement": "480 PRINT \"PRINT CHR$(23);\" CHR$(34);\"@\"; CHR$(34);\";CHR$(23)\""
+          },
+          {
+            "match": "510 PRINT \"PRINT CHR$(1);\" CHR$(34)\"@\" CHR$(3\n4);\";CHR$(1)\"",
+            "replacement": "510 PRINT \"PRINT CHR$(1);\" CHR$(34)\"@\" CHR$(34);\";CHR$(1)\""
+          },
+          {
+            "match": "540 PRINT \"PRINT CHR$(19);\" CHR$(34);\"@\" CHR$\n(34);\";CHR$(19)\"",
+            "replacement": "540 PRINT \"PRINT CHR$(19);\" CHR$(34);\"@\" CHR$(34);\";CHR$(19)\""
+          },
+          {
+            "match": "570 VTAB 24: HTAB 13: PRINT CW$;\"HIT ANY KEY TO\nCONTINUE : \";CZ$;\";CZ$;CQ$;: GOSUB 1140",
+            "replacement": "570 VTAB 24: HTAB 13: PRINT CW$;\"HIT ANY KEY TO CONTINUE : \";CZ$;\";CZ$;CQ$;: GOSUB 1140"
+          },
+          {
+            "match": "610 PRINT : FOR I = 30 TO 127: PRINT CHR$(I);\n: NEXT",
+            "replacement": "610 PRINT : FOR I = 30 TO 127: PRINT CHR$(I);: NEXT"
+          },
+          {
+            "match": "660 PRINT : PRINT \"TOGGLE MODE -> CONTROL-\";CI$\n;\"Z\";CI$",
+            "replacement": "660 PRINT : PRINT \"TOGGLE MODE -> CONTROL-\";CI$;\"Z\";CI$"
+          },
+          {
+            "match": "670 PRINT : PRINT \"INVERSE & NORMAL -> CONTROL-\n\";CI$;\"I\";CI$;\"⟦blank band; width unknown⟧(TOGGLE)\"",
+            "replacement": "670 PRINT : PRINT \"INVERSE & NORMAL -> CONTROL-\";CI$;\"I\";CI$;\"⟦blank band; width unknown⟧(TOGGLE)\""
+          },
+          {
+            "match": "700 VTAB 24: HTAB 13: PRINT \"HIT ANY KEY TO CON\nTINUE : \";CZ$;\";CZ$;: GOSUB 1140",
+            "replacement": "700 VTAB 24: HTAB 13: PRINT \"HIT ANY KEY TO CONTINUE : \";CZ$;\";CZ$;: GOSUB 1140"
+          },
+          {
+            "match": "740 VTAB 3: PRINT \"PAINT HI-RES SCREEN TO HCOLO\nR : \"",
+            "replacement": "740 VTAB 3: PRINT \"PAINT HI-RES SCREEN TO HCOLOR : \""
+          },
+          {
+            "match": "880 VTAB 24: HTAB 13: PRINT CA$;\"HIT ANY KEY TO\nCONTINUE : \";CZ$\";CZ$;CQ$;: GOSUB 1140",
+            "replacement": "880 VTAB 24: HTAB 13: PRINT CA$;\"HIT ANY KEY TO CONTINUE : \";CZ$\";CZ$;CQ$;: GOSUB 1140"
+          },
+          {
+            "match": "920 VTAB 3: PRINT \"CHARACTER DISPLAY DRAW AND X\nDRAW : \"",
+            "replacement": "920 VTAB 3: PRINT \"CHARACTER DISPLAY DRAW AND XDRAW : \""
+          },
+          {
+            "match": "950 PRINT : PRINT : PRINT \"CONTROL-\";CI$;\"X\";CI\n$",
+            "replacement": "950 PRINT : PRINT : PRINT \"CONTROL-\";CI$;\"X\";CI$"
+          },
+          {
+            "match": "960 PRINT : PRINT \"10 A$=\" CHR$(34)\"A\" CHR$(3\n4)\":B$=CHR$(24)\"",
+            "replacement": "960 PRINT : PRINT \"10 A$=\" CHR$(34)\"A\" CHR$(34)\":B$=CHR$(24)\""
+          },
+          {
+            "match": "1050 PRINT : PRINT \"A\": PRINT CX$;\"A\": PRINT CX\n$;\"A\": PRINT CX$",
+            "replacement": "1050 PRINT : PRINT \"A\": PRINT CX$;\"A\": PRINT CX$;\"A\": PRINT CX$"
+          },
+          {
+            "match": "1070 VTAB 24: HTAB 13: PRINT \"HIT ANY KET TO EX\nIT :\";: GOSUB 1140",
+            "replacement": "1070 VTAB 24: HTAB 13: PRINT \"HIT ANY KET TO EXIT :\";: GOSUB 1140"
+          },
+          {
+            "match": "1150 I = I + 1: HCOLOR= I: VTAB 5: PRINT CN$:HCOLOR=\nI: PRINT CN$: IF I > 6 THEN I = 0",
+            "replacement": "1150 I = I + 1: HCOLOR= I: VTAB 5: PRINT CN$:HCOLOR=I: PRINT CN$: IF I > 6 THEN I = 0"
+          }
+        ]
+      }
+    },
+    "0020": {
+      "hex-dump": {
+        "blocks": [
+          "hex-dump"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "basic-opening": {
+        "blocks": [
+          "basic-opening"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "10 LOCATE0,0:IFPEEK(&HF000)<>1CALL&H27:CALL&H2A:GO\nTO30",
+            "replacement": "10 LOCATE0,0:IFPEEK(&HF000)<>1CALL&H27:CALL&H2A:GOTO30"
+          },
+          {
+            "match": "30 KEY1,CHR$(17)+\"I\":KEY2,CHR$(17)+\"O\":KEY3,CHR$(1\n7)+CHR$(22):KEY4,CHR$(17)+\"C\":KEY5,CHR$(17)+\"T\"",
+            "replacement": "30 KEY1,CHR$(17)+\"I\":KEY2,CHR$(17)+\"O\":KEY3,CHR$(17)+CHR$(22):KEY4,CHR$(17)+\"C\":KEY5,CHR$(17)+\"T\""
+          },
+          {
+            "match": "190 POKE&HF148,&HF5,&HCD,&H1E,0,&HCA,&H62,&H14,&HF\n1,&HC3,&H74,0:POKE&H39,&H48,&HF1",
+            "replacement": "190 POKE&HF148,&HF5,&HCD,&H1E,0,&HCA,&H62,&H14,&HF1,&HC3,&H74,0:POKE&H39,&H48,&HF1"
+          },
+          {
+            "match": "200 DIMB$(8),H$(10):T=1:WW=14:C$=STRING$(3,8)+CHR$\n(119)+STRING$(3,8):PLAY\"V1506\":PLAY1500:CGINIT:PRI",
+            "replacement": "200 DIMB$(8),H$(10):T=1:WW=14:C$=STRING$(3,8)+CHR$(119)+STRING$(3,8):PLAY\"V1506\":PLAY1500:CGINIT:PRI"
+          },
+          {
+            "match": "200 DIMB$(8),H$(10):T=1:WW=14:C$=STRING$(3,8)+CHR$(119)+STRING$(3,8):PLAY\"V1506\":PLAY1500:CGINIT:PRI\nNTCHR$(22)",
+            "replacement": "200 DIMB$(8),H$(10):T=1:WW=14:C$=STRING$(3,8)+CHR$(119)+STRING$(3,8):PLAY\"V1506\":PLAY1500:CGINIT:PRINTCHR$(22)"
+          },
+          {
+            "match": "260 IFA$=CHR$(29)X=X-1ELSEIFA$=CHR$(28)X=X+1ELSEIF\nA$=CHR$(30)Y=Y-1ELSEIFA$=CHR$(31)Y=Y+1",
+            "replacement": "260 IFA$=CHR$(29)X=X-1ELSEIFA$=CHR$(28)X=X+1ELSEIFA$=CHR$(30)Y=Y-1ELSEIFA$=CHR$(31)Y=Y+1"
+          },
+          {
+            "match": "270 IFA$=CHR$(22)PSET(X,Y,0):BEEPELSEIFA$=CHR$(27)\nPSET(X,Y,1):XS=X:YS=Y:BEEPELSEIFA$=\"⟦blank string; width unverified⟧\"PATTERN(XX,Y",
+            "replacement": "270 IFA$=CHR$(22)PSET(X,Y,0):BEEPELSEIFA$=CHR$(27)PSET(X,Y,1):XS=X:YS=Y:BEEPELSEIFA$=\"⟦blank string; width unverified⟧\"PATTERN(XX,Y"
+          },
+          {
+            "match": "270 IFA$=CHR$(22)PSET(X,Y,0):BEEPELSEIFA$=CHR$(27)PSET(X,Y,1):XS=X:YS=Y:BEEPELSEIFA$=\"⟦blank string; width unverified⟧\"PATTERN(XX,Y\nY),-7,C$:LINE(XS,YS)-(X,Y),PSET,C0:BEEP:PATTERN(XX",
+            "replacement": "270 IFA$=CHR$(22)PSET(X,Y,0):BEEPELSEIFA$=CHR$(27)PSET(X,Y,1):XS=X:YS=Y:BEEPELSEIFA$=\"⟦blank string; width unverified⟧\"PATTERN(XX,YY),-7,C$:LINE(XS,YS)-(X,Y),PSET,C0:BEEP:PATTERN(XX"
+          },
+          {
+            "match": "270 IFA$=CHR$(22)PSET(X,Y,0):BEEPELSEIFA$=CHR$(27)PSET(X,Y,1):XS=X:YS=Y:BEEPELSEIFA$=\"⟦blank string; width unverified⟧\"PATTERN(XX,YY),-7,C$:LINE(XS,YS)-(X,Y),PSET,C0:BEEP:PATTERN(XX\n,YY),-7,C$:XS=X:YS=Y",
+            "replacement": "270 IFA$=CHR$(22)PSET(X,Y,0):BEEPELSEIFA$=CHR$(27)PSET(X,Y,1):XS=X:YS=Y:BEEPELSEIFA$=\"⟦blank string; width unverified⟧\"PATTERN(XX,YY),-7,C$:LINE(XS,YS)-(X,Y),PSET,C0:BEEP:PATTERN(XX,YY),-7,C$:XS=X:YS=Y"
+          },
+          {
+            "match": "280 IFA$=CHR$(13)PATTERN(XX,YY),-7,C$:LINE(XS,YS)-\n(X,Y),PSET,C0,B:XS=X:YS=Y:BEEP:PATTERN(XX,YY),-7,C",
+            "replacement": "280 IFA$=CHR$(13)PATTERN(XX,YY),-7,C$:LINE(XS,YS)-(X,Y),PSET,C0,B:XS=X:YS=Y:BEEP:PATTERN(XX,YY),-7,C"
+          },
+          {
+            "match": "280 IFA$=CHR$(13)PATTERN(XX,YY),-7,C$:LINE(XS,YS)-(X,Y),PSET,C0,B:XS=X:YS=Y:BEEP:PATTERN(XX,YY),-7,C\n$ELSEIFA$=CHR$(8)PATTERN(XX,YY),-7,C$:LINE(XS,YS)-",
+            "replacement": "280 IFA$=CHR$(13)PATTERN(XX,YY),-7,C$:LINE(XS,YS)-(X,Y),PSET,C0,B:XS=X:YS=Y:BEEP:PATTERN(XX,YY),-7,C$ELSEIFA$=CHR$(8)PATTERN(XX,YY),-7,C$:LINE(XS,YS)-"
+          },
+          {
+            "match": "280 IFA$=CHR$(13)PATTERN(XX,YY),-7,C$:LINE(XS,YS)-(X,Y),PSET,C0,B:XS=X:YS=Y:BEEP:PATTERN(XX,YY),-7,C$ELSEIFA$=CHR$(8)PATTERN(XX,YY),-7,C$:LINE(XS,YS)-\n(X,Y),PSET,C0,BF:XS=X:YS=Y:BEEP:PATTERN(XX,YY),-7,",
+            "replacement": "280 IFA$=CHR$(13)PATTERN(XX,YY),-7,C$:LINE(XS,YS)-(X,Y),PSET,C0,B:XS=X:YS=Y:BEEP:PATTERN(XX,YY),-7,C$ELSEIFA$=CHR$(8)PATTERN(XX,YY),-7,C$:LINE(XS,YS)-(X,Y),PSET,C0,BF:XS=X:YS=Y:BEEP:PATTERN(XX,YY),-7,"
+          },
+          {
+            "match": "280 IFA$=CHR$(13)PATTERN(XX,YY),-7,C$:LINE(XS,YS)-(X,Y),PSET,C0,B:XS=X:YS=Y:BEEP:PATTERN(XX,YY),-7,C$ELSEIFA$=CHR$(8)PATTERN(XX,YY),-7,C$:LINE(XS,YS)-(X,Y),PSET,C0,BF:XS=X:YS=Y:BEEP:PATTERN(XX,YY),-7,\nC$",
+            "replacement": "280 IFA$=CHR$(13)PATTERN(XX,YY),-7,C$:LINE(XS,YS)-(X,Y),PSET,C0,B:XS=X:YS=Y:BEEP:PATTERN(XX,YY),-7,C$ELSEIFA$=CHR$(8)PATTERN(XX,YY),-7,C$:LINE(XS,YS)-(X,Y),PSET,C0,BF:XS=X:YS=Y:BEEP:PATTERN(XX,YY),-7,C$"
+          },
+          {
+            "match": "290 IFA$=CHR$(17)PATTERN(XX,YY),-7,C$:GOTO\"CTRL\"EL\nSEIFA$=CHR$(16)PATTERN(XX,YY),-7,C$:GOTO\"PAINT\"",
+            "replacement": "290 IFA$=CHR$(17)PATTERN(XX,YY),-7,C$:GOTO\"CTRL\"ELSEIFA$=CHR$(16)PATTERN(XX,YY),-7,C$:GOTO\"PAINT\""
+          },
+          {
+            "match": "300 IFT=1LOCATE0,0:PRINTUSING\"X:### Y:### COLOR:#\"\n;X,Y,C0",
+            "replacement": "300 IFT=1LOCATE0,0:PRINTUSING\"X:### Y:### COLOR:#\";X,Y,C0"
+          },
+          {
+            "match": "320 PATTERN(XX,YY),-7,C$:PATTERN(X1,Y1),-7,C$:X1=X\nX:Y1=YY:GOTO240",
+            "replacement": "320 PATTERN(XX,YY),-7,C$:PATTERN(X1,Y1),-7,C$:X1=XX:Y1=YY:GOTO240"
+          },
+          {
+            "match": "330 IFA$=CHR$(29)X=X-8:PLAY\"C1\"ELSEIFA$=CHR$(28)X=\nX+8:PLAY\"D1\"ELSEIFA$=CHR$(30)Y=Y-12:PLAY\"E1\"ELSEIF",
+            "replacement": "330 IFA$=CHR$(29)X=X-8:PLAY\"C1\"ELSEIFA$=CHR$(28)X=X+8:PLAY\"D1\"ELSEIFA$=CHR$(30)Y=Y-12:PLAY\"E1\"ELSEIF"
+          },
+          {
+            "match": "330 IFA$=CHR$(29)X=X-8:PLAY\"C1\"ELSEIFA$=CHR$(28)X=X+8:PLAY\"D1\"ELSEIFA$=CHR$(30)Y=Y-12:PLAY\"E1\"ELSEIF\nA$=CHR$(31)Y=Y+12:PLAY\"F1\"",
+            "replacement": "330 IFA$=CHR$(29)X=X-8:PLAY\"C1\"ELSEIFA$=CHR$(28)X=X+8:PLAY\"D1\"ELSEIFA$=CHR$(30)Y=Y-12:PLAY\"E1\"ELSEIFA$=CHR$(31)Y=Y+12:PLAY\"F1\""
+          },
+          {
+            "match": "400 IFK$=\"E\"BEEP:IFT=1T=0:LOCATE0,0:PRINTSPC(30)EL\nSET=1",
+            "replacement": "400 IFK$=\"E\"BEEP:IFT=1T=0:LOCATE0,0:PRINTSPC(30)ELSET=1"
+          },
+          {
+            "match": "640 IF WW=14 WW=10 ELSE IF WW=138 WW=14 ELSE IF WW\n=10 WW=138",
+            "replacement": "640 IF WW=14 WW=10 ELSE IF WW=138 WW=14 ELSE IF WW=10 WW=138"
+          },
+          {
+            "match": "660 LABEL\"MEMORY\":XA=XS:XB=X:YA=YS:YB=Y:PSET(XS,YS\n,0)",
+            "replacement": "660 LABEL\"MEMORY\":XA=XS:XB=X:YA=YS:YB=Y:PSET(XS,YS,0)"
+          },
+          {
+            "match": "710 FORI=YATOYB:FORJ=XPTOXQ:W=INP(I*32+J):POKEMD,W\n:MD=MD+1:NEXTJ,I:MD=MD+1",
+            "replacement": "710 FORI=YATOYB:FORJ=XPTOXQ:W=INP(I*32+J):POKEMD,W:MD=MD+1:NEXTJ,I:MD=MD+1"
+          },
+          {
+            "match": "740 XA=PEEK(&H13B0):XB=PEEK(&H13B1):YA=PEEK(&H13B2\n):YB=PEEK(&H13B3):XP=XB-XA:YP=YB-YA",
+            "replacement": "740 XA=PEEK(&H13B0):XB=PEEK(&H13B1):YA=PEEK(&H13B2):YB=PEEK(&H13B3):XP=XB-XA:YP=YB-YA"
+          },
+          {
+            "match": "750 FORI=YQTOYQ+YP:FORJ=XQTOXQ+XP:W=PEEK(OD):Z=INP\n(I*32+J):V=ZORW:OUT(I*32+J),V:OD=OD+1:NEXTJ,I",
+            "replacement": "750 FORI=YQTOYQ+YP:FORJ=XQTOXQ+XP:W=PEEK(OD):Z=INP(I*32+J):V=ZORW:OUT(I*32+J),V:OD=OD+1:NEXTJ,I"
+          },
+          {
+            "match": "770 LABEL\"PAINT\":PLAY\"C4E4G4\":CALL&HF018:LOCATE0,1\n5:PRINTSPC(30);:LOCATE0,15:PRINT\"P:PAINT  1,2,3:C0",
+            "replacement": "770 LABEL\"PAINT\":PLAY\"C4E4G4\":CALL&HF018:LOCATE0,15:PRINTSPC(30);:LOCATE0,15:PRINT\"P:PAINT  1,2,3:C0"
+          },
+          {
+            "match": "770 LABEL\"PAINT\":PLAY\"C4E4G4\":CALL&HF018:LOCATE0,15:PRINTSPC(30);:LOCATE0,15:PRINT\"P:PAINT  1,2,3:C0\nLOR PAINT\";",
+            "replacement": "770 LABEL\"PAINT\":PLAY\"C4E4G4\":CALL&HF018:LOCATE0,15:PRINTSPC(30);:LOCATE0,15:PRINT\"P:PAINT  1,2,3:C0LOR PAINT\";"
+          },
+          {
+            "match": "800 SCREEN0,0,2:IFK$=\"1\"PAINT(X/2,Y),1,2,3ELSEIFK$\n=\"2\"PAINT(X/2,Y),2,3,1ELSEIFK$=\"3\"PAINT(X/2,Y),3,2",
+            "replacement": "800 SCREEN0,0,2:IFK$=\"1\"PAINT(X/2,Y),1,2,3ELSEIFK$=\"2\"PAINT(X/2,Y),2,3,1ELSEIFK$=\"3\"PAINT(X/2,Y),3,2"
+          },
+          {
+            "match": "800 SCREEN0,0,2:IFK$=\"1\"PAINT(X/2,Y),1,2,3ELSEIFK$=\"2\"PAINT(X/2,Y),2,3,1ELSEIFK$=\"3\"PAINT(X/2,Y),3,2\n,1",
+            "replacement": "800 SCREEN0,0,2:IFK$=\"1\"PAINT(X/2,Y),1,2,3ELSEIFK$=\"2\"PAINT(X/2,Y),2,3,1ELSEIFK$=\"3\"PAINT(X/2,Y),3,2,1"
+          },
+          {
+            "match": "810 SCREEN0,0,5:OUT&H2000,WW:BEEP:PATTERN(XX,YY),-\n7,C$:GOTO240",
+            "replacement": "810 SCREEN0,0,5:OUT&H2000,WW:BEEP:PATTERN(XX,YY),-7,C$:GOTO240"
+          },
+          {
+            "match": "860 FORI=YATOYB:FORJ=XATOXB:PATTERN(J,I),-1,CHR$(1\n28):NEXTJ,I",
+            "replacement": "860 FORI=YATOYB:FORJ=XATOXB:PATTERN(J,I),-1,CHR$(128):NEXTJ,I"
+          },
+          {
+            "match": "890 LOCATE0,14:PRINTUSING\"[### ###]### # ### ###\";\nXQ,YQ,D,CC,SA,EA;",
+            "replacement": "890 LOCATE0,14:PRINTUSING\"[### ###]### # ### ###\";XQ,YQ,D,CC,SA,EA;"
+          },
+          {
+            "match": "980 IFA$=\"1\"D=1ELSEIFA$=\"2\"D=90:SA=45:EA=405ELSEIF\nA$=\"3\"D=120:SA=90:EA=450ELSEIFA$=\"4\"D=144:SA=18:EA",
+            "replacement": "980 IFA$=\"1\"D=1ELSEIFA$=\"2\"D=90:SA=45:EA=405ELSEIFA$=\"3\"D=120:SA=90:EA=450ELSEIFA$=\"4\"D=144:SA=18:EA"
+          },
+          {
+            "match": "980 IFA$=\"1\"D=1ELSEIFA$=\"2\"D=90:SA=45:EA=405ELSEIFA$=\"3\"D=120:SA=90:EA=450ELSEIFA$=\"4\"D=144:SA=18:EA\n=768",
+            "replacement": "980 IFA$=\"1\"D=1ELSEIFA$=\"2\"D=90:SA=45:EA=405ELSEIFA$=\"3\"D=120:SA=90:EA=450ELSEIFA$=\"4\"D=144:SA=18:EA=768"
+          },
+          {
+            "match": "990 IFA$=\"⟦blank string; width unverified⟧\"PLAY\"G4G3B4B1\":CALL&HF000:CIRCLE(X,Y),\n[XQ,YQ],D,1,SA,EA:GOTO620",
+            "replacement": "990 IFA$=\"⟦blank string; width unverified⟧\"PLAY\"G4G3B4B1\":CALL&HF000:CIRCLE(X,Y),[XQ,YQ],D,1,SA,EA:GOTO620"
+          },
+          {
+            "match": "1080 LABEL\"WRITE\":B$=\"\":LOCATE0,14:PRINT\"WRITE FIL\nE:\";",
+            "replacement": "1080 LABEL\"WRITE\":B$=\"\":LOCATE0,14:PRINT\"WRITE FILE:\";"
+          },
+          {
+            "match": "1100 IFA$=CHR$(8)ANDLEN(B$)<>0THENB$=LEFT$(B$,LEN(\nB$)-1):LOCATE11,14:PRINTSPC(20);:LOCATE11,14:PRINT",
+            "replacement": "1100 IFA$=CHR$(8)ANDLEN(B$)<>0THENB$=LEFT$(B$,LEN(B$)-1):LOCATE11,14:PRINTSPC(20);:LOCATE11,14:PRINT"
+          },
+          {
+            "match": "1100 IFA$=CHR$(8)ANDLEN(B$)<>0THENB$=LEFT$(B$,LEN(B$)-1):LOCATE11,14:PRINTSPC(20);:LOCATE11,14:PRINT\nB$:GOTO1090",
+            "replacement": "1100 IFA$=CHR$(8)ANDLEN(B$)<>0THENB$=LEFT$(B$,LEN(B$)-1):LOCATE11,14:PRINTSPC(20);:LOCATE11,14:PRINTB$:GOTO1090"
+          },
+          {
+            "match": "1120 IFASC(A$)<32ORASC(A$)>93PLAY\"C1B1D1A1\":GOTO10\n90",
+            "replacement": "1120 IFASC(A$)<32ORASC(A$)>93PLAY\"C1B1D1A1\":GOTO1090"
+          },
+          {
+            "match": "1140 IFB$=\"\"CALL&HF000:FORI=1TO1000:NEXT:BEEPELSEM\nEM$(&H1397,16)=STRING$(16,0):LOCATE0,14:PRINTSPC(3",
+            "replacement": "1140 IFB$=\"\"CALL&HF000:FORI=1TO1000:NEXT:BEEPELSEMEM$(&H1397,16)=STRING$(16,0):LOCATE0,14:PRINTSPC(3"
+          },
+          {
+            "match": "1140 IFB$=\"\"CALL&HF000:FORI=1TO1000:NEXT:BEEPELSEMEM$(&H1397,16)=STRING$(16,0):LOCATE0,14:PRINTSPC(3\n0):LOCATE0,13:SAVEMB$,&HD000,&HE7FF:PLAY\"G4R1G4\":C",
+            "replacement": "1140 IFB$=\"\"CALL&HF000:FORI=1TO1000:NEXT:BEEPELSEMEM$(&H1397,16)=STRING$(16,0):LOCATE0,14:PRINTSPC(30):LOCATE0,13:SAVEMB$,&HD000,&HE7FF:PLAY\"G4R1G4\":C"
+          },
+          {
+            "match": "1140 IFB$=\"\"CALL&HF000:FORI=1TO1000:NEXT:BEEPELSEMEM$(&H1397,16)=STRING$(16,0):LOCATE0,14:PRINTSPC(30):LOCATE0,13:SAVEMB$,&HD000,&HE7FF:PLAY\"G4R1G4\":C\nALL&HF000:PLAY\"C1E6+C\"",
+            "replacement": "1140 IFB$=\"\"CALL&HF000:FORI=1TO1000:NEXT:BEEPELSEMEM$(&H1397,16)=STRING$(16,0):LOCATE0,14:PRINTSPC(30):LOCATE0,13:SAVEMB$,&HD000,&HE7FF:PLAY\"G4R1G4\":CALL&HF000:PLAY\"C1E6+C\""
+          },
+          {
+            "match": "1160 LABEL\"READ\":B$=\"\":LOCATE0,14:PRINT\"READ FILE:\n\";",
+            "replacement": "1160 LABEL\"READ\":B$=\"\":LOCATE0,14:PRINT\"READ FILE:\";"
+          },
+          {
+            "match": "1180 IFA$=CHR$(8)ANDLEN(B$)<>0THENB$=LEFT$(B$,LEN(\nB$)-1):LOCATE10,14:PRINTSPC(20);:LOCATE10,2:PRINTB",
+            "replacement": "1180 IFA$=CHR$(8)ANDLEN(B$)<>0THENB$=LEFT$(B$,LEN(B$)-1):LOCATE10,14:PRINTSPC(20);:LOCATE10,2:PRINTB"
+          },
+          {
+            "match": "1180 IFA$=CHR$(8)ANDLEN(B$)<>0THENB$=LEFT$(B$,LEN(B$)-1):LOCATE10,14:PRINTSPC(20);:LOCATE10,2:PRINTB\n$;:GOTO1170",
+            "replacement": "1180 IFA$=CHR$(8)ANDLEN(B$)<>0THENB$=LEFT$(B$,LEN(B$)-1):LOCATE10,14:PRINTSPC(20);:LOCATE10,2:PRINTB$;:GOTO1170"
+          },
+          {
+            "match": "1210 LOCATE0,14:CALL&H27:LOCATE0,14:PRINTSPC(30):F\n$=MEM$(&H1397,16):QQ=PEEK(&H1396):LOCATE0,14:PRINT",
+            "replacement": "1210 LOCATE0,14:CALL&H27:LOCATE0,14:PRINTSPC(30):F$=MEM$(&H1397,16):QQ=PEEK(&H1396):LOCATE0,14:PRINT"
+          },
+          {
+            "match": "1210 LOCATE0,14:CALL&H27:LOCATE0,14:PRINTSPC(30):F$=MEM$(&H1397,16):QQ=PEEK(&H1396):LOCATE0,14:PRINT\n\"FOUND FILE:\";F$;:IFQQ=1PRINT\".OBJ\":PLAY\"G4B4\"ELSE",
+            "replacement": "1210 LOCATE0,14:CALL&H27:LOCATE0,14:PRINTSPC(30):F$=MEM$(&H1397,16):QQ=PEEK(&H1396):LOCATE0,14:PRINT\"FOUND FILE:\";F$;:IFQQ=1PRINT\".OBJ\":PLAY\"G4B4\"ELSE"
+          },
+          {
+            "match": "1210 LOCATE0,14:CALL&H27:LOCATE0,14:PRINTSPC(30):F$=MEM$(&H1397,16):QQ=PEEK(&H1396):LOCATE0,14:PRINT\"FOUND FILE:\";F$;:IFQQ=1PRINT\".OBJ\":PLAY\"G4B4\"ELSE\nPRINT\".SKP\":PLAY\"G1R9G1R9\"",
+            "replacement": "1210 LOCATE0,14:CALL&H27:LOCATE0,14:PRINTSPC(30):F$=MEM$(&H1397,16):QQ=PEEK(&H1396):LOCATE0,14:PRINT\"FOUND FILE:\";F$;:IFQQ=1PRINT\".OBJ\":PLAY\"G4B4\"ELSEPRINT\".SKP\":PLAY\"G1R9G1R9\""
+          },
+          {
+            "match": "1230 A$=INKEY$(1):IFA$=\"Y\"LOCATE0,15:PRINTSPC(20);\n:LOCATE0,15:PRINT\"READING FILE:\";F$;:CALL&H2A:CALL",
+            "replacement": "1230 A$=INKEY$(1):IFA$=\"Y\"LOCATE0,15:PRINTSPC(20);:LOCATE0,15:PRINT\"READING FILE:\";F$;:CALL&H2A:CALL"
+          },
+          {
+            "match": "1230 A$=INKEY$(1):IFA$=\"Y\"LOCATE0,15:PRINTSPC(20);:LOCATE0,15:PRINT\"READING FILE:\";F$;:CALL&H2A:CALL\n&HF000:PLAY\"B1\":GOTO620",
+            "replacement": "1230 A$=INKEY$(1):IFA$=\"Y\"LOCATE0,15:PRINTSPC(20);:LOCATE0,15:PRINT\"READING FILE:\";F$;:CALL&H2A:CALL&HF000:PLAY\"B1\":GOTO620"
+          },
+          {
+            "match": "1300 IFA$=CHR$(30)AY=AY-7ELSEIFA$=CHR$(31)AY=AY+7E\nLSEIFA$=CHR$(29)AX=AX-4ELSEIFA$=CHR$(28)AX=AX+4",
+            "replacement": "1300 IFA$=CHR$(30)AY=AY-7ELSEIFA$=CHR$(31)AY=AY+7ELSEIFA$=CHR$(29)AX=AX-4ELSEIFA$=CHR$(28)AX=AX+4"
+          },
+          {
+            "match": "1310 IFA$=CHR$(13)PATTERN(AX,AY),-7,Z$:AX=0:AY=AY+\n7:BX=0:BY=BY+7:PATTERN(AX,AY),-7,Z$",
+            "replacement": "1310 IFA$=CHR$(13)PATTERN(AX,AY),-7,Z$:AX=0:AY=AY+7:BX=0:BY=BY+7:PATTERN(AX,AY),-7,Z$"
+          },
+          {
+            "match": "1330 IFA$=\"⟦blank string; width unverified⟧\"LINE(AX,AY)-(AX+3,AY+6),PSET,0,BF:AX=\nAX+4:BX=AX:PATTERN(AX,AY),-7,Z$",
+            "replacement": "1330 IFA$=\"⟦blank string; width unverified⟧\"LINE(AX,AY)-(AX+3,AY+6),PSET,0,BF:AX=AX+4:BX=AX:PATTERN(AX,AY),-7,Z$"
+          },
+          {
+            "match": "1340 IFA$=CHR$(8)AX=AX-4:LINE(AX,AY)-(AX+3,AY+6),P\nSET,0,BF",
+            "replacement": "1340 IFA$=CHR$(8)AX=AX-4:LINE(AX,AY)-(AX+3,AY+6),PSET,0,BF"
+          },
+          {
+            "match": "1350 IFA$=CHR$(23)PLAY\"D1D1\":PATTERN(AX,AY),-7,Z$:\nGOTO\"PRINT2\"",
+            "replacement": "1350 IFA$=CHR$(23)PLAY\"D1D1\":PATTERN(AX,AY),-7,Z$:GOTO\"PRINT2\""
+          },
+          {
+            "match": "1370 PATTERN(AX,AY),-7,Z$:PATTERN(BX,BY),-7,Z$:BX=\nAX:BY=AY",
+            "replacement": "1370 PATTERN(AX,AY),-7,Z$:PATTERN(BX,BY),-7,Z$:BX=AX:BY=AY"
+          },
+          {
+            "match": "1380 IFT=1LOCATE0,0:PRINTUSING\"X:### Y:###\";AX/4,A\nY/6",
+            "replacement": "1380 IFT=1LOCATE0,0:PRINTUSING\"X:### Y:###\";AX/4,AY/6"
+          },
+          {
+            "match": "1400 LINE(AX,AY)-(AX+3,AY+6),PSET,0,BF:FORI=32TOAS\nC(A$):AD=AD+12:NEXT:PATTERN(AX,AY),-6,MEM$(AD,6):A",
+            "replacement": "1400 LINE(AX,AY)-(AX+3,AY+6),PSET,0,BF:FORI=32TOASC(A$):AD=AD+12:NEXT:PATTERN(AX,AY),-6,MEM$(AD,6):A"
+          },
+          {
+            "match": "1400 LINE(AX,AY)-(AX+3,AY+6),PSET,0,BF:FORI=32TOASC(A$):AD=AD+12:NEXT:PATTERN(AX,AY),-6,MEM$(AD,6):A\nX=AX+4:BX=BX+4:IFAX>255THENAX=0:AY=AY+7:BX=AX:BY=A",
+            "replacement": "1400 LINE(AX,AY)-(AX+3,AY+6),PSET,0,BF:FORI=32TOASC(A$):AD=AD+12:NEXT:PATTERN(AX,AY),-6,MEM$(AD,6):AX=AX+4:BX=BX+4:IFAX>255THENAX=0:AY=AY+7:BX=AX:BY=A"
+          },
+          {
+            "match": "1400 LINE(AX,AY)-(AX+3,AY+6),PSET,0,BF:FORI=32TOASC(A$):AD=AD+12:NEXT:PATTERN(AX,AY),-6,MEM$(AD,6):AX=AX+4:BX=BX+4:IFAX>255THENAX=0:AY=AY+7:BX=AX:BY=A\nY",
+            "replacement": "1400 LINE(AX,AY)-(AX+3,AY+6),PSET,0,BF:FORI=32TOASC(A$):AD=AD+12:NEXT:PATTERN(AX,AY),-6,MEM$(AD,6):AX=AX+4:BX=BX+4:IFAX>255THENAX=0:AY=AY+7:BX=AX:BY=AY"
+          },
+          {
+            "match": "1410 AD=&H524A-12:A$=CHR$(0):PATTERN(AX,AY),-7,Z$:\nGOTO1370",
+            "replacement": "1410 AD=&H524A-12:A$=CHR$(0):PATTERN(AX,AY),-7,Z$:GOTO1370"
+          },
+          {
+            "match": "1430 A$=INKEY$(0):IFA$=CHR$(3)SCREEN0,0,5:OUT&H200\n0,WW:PLAY\"C4A4G4\":GOTO620",
+            "replacement": "1430 A$=INKEY$(0):IFA$=CHR$(3)SCREEN0,0,5:OUT&H2000,WW:PLAY\"C4A4G4\":GOTO620"
+          },
+          {
+            "match": "1440 FORI=1TO3:OUT&H2000,10:OUT&H2000,138:OUT&H200\n0,14:NEXT",
+            "replacement": "1440 FORI=1TO3:OUT&H2000,10:OUT&H2000,138:OUT&H2000,14:NEXT"
+          },
+          {
+            "match": "1500 IFA$=CHR$(3)PLAY\"C1D1E1F1G1A1B1\":GOSUB1600:IF\nT=1LOCATE0,0:PRINTSPC(30):GOTO230ELSEGOTO230",
+            "replacement": "1500 IFA$=CHR$(3)PLAY\"C1D1E1F1G1A1B1\":GOSUB1600:IFT=1LOCATE0,0:PRINTSPC(30):GOTO230ELSEGOTO230"
+          },
+          {
+            "match": "1510 IFA$=CHR$(29)PX=PX-TAELSEIFA$=CHR$(28)PX=PX+T\nAELSEIFA$=CHR$(30)PY=PY-TAELSEIFA$=CHR$(31)PY=PY+T",
+            "replacement": "1510 IFA$=CHR$(29)PX=PX-TAELSEIFA$=CHR$(28)PX=PX+TAELSEIFA$=CHR$(30)PY=PY-TAELSEIFA$=CHR$(31)PY=PY+T"
+          },
+          {
+            "match": "1510 IFA$=CHR$(29)PX=PX-TAELSEIFA$=CHR$(28)PX=PX+TAELSEIFA$=CHR$(30)PY=PY-TAELSEIFA$=CHR$(31)PY=PY+T\nA",
+            "replacement": "1510 IFA$=CHR$(29)PX=PX-TAELSEIFA$=CHR$(28)PX=PX+TAELSEIFA$=CHR$(30)PY=PY-TAELSEIFA$=CHR$(31)PY=PY+TA"
+          },
+          {
+            "match": "1520 IFA$=\"Q\"TA=TA-1:PLAY\"C4\"ELSEIFA$=\"W\"TA=TA+1:P\nLAY\"D4\"",
+            "replacement": "1520 IFA$=\"Q\"TA=TA-1:PLAY\"C4\"ELSEIFA$=\"W\"TA=TA+1:PLAY\"D4\""
+          },
+          {
+            "match": "1530 IFA$=\"C\"IFC0=1C0=0:PLAY\"+C4A6\"ELSEC0=1:PLAY\"G\n5+G5\"",
+            "replacement": "1530 IFA$=\"C\"IFC0=1C0=0:PLAY\"+C4A6\"ELSEC0=1:PLAY\"G5+G5\""
+          },
+          {
+            "match": "1540 IFA$=\"T\"IFT=1T=0:LOCATE0,0:PRINTSPC(30):PLAY\"\nB4B4\"ELSET=1:PLAY\"G4G4\"",
+            "replacement": "1540 IFA$=\"T\"IFT=1T=0:LOCATE0,0:PRINTSPC(30):PLAY\"B4B4\"ELSET=1:PLAY\"G4G4\""
+          },
+          {
+            "match": "1550 IFTA<1PLAY\"C1B1D1A1E1G1\":TA=1ELSEIFTA>9PLAY\"C\n1B1D1A1E1G1\":TA=9",
+            "replacement": "1550 IFTA<1PLAY\"C1B1D1A1E1G1\":TA=1ELSEIFTA>9PLAY\"C1B1D1A1E1G1\":TA=9"
+          },
+          {
+            "match": "1560 IFT=1LOCATE0,0:PRINTUSING\"X:### Y:### COLR:#\nTAB:#\";PX,PY,C0,TA",
+            "replacement": "1560 IFT=1LOCATE0,0:PRINTUSING\"X:### Y:### COLR:# TAB:#\";PX,PY,C0,TA"
+          },
+          {
+            "match": "1570 QX=PX-4:QY=PY-3:PATTERN(QX,QY),-7,C$:PATTERN(\nEX,EY),-7,C$:EX=QX:EY=QY:PSET(PX,PY,C0):GOTO1480",
+            "replacement": "1570 QX=PX-4:QY=PY-3:PATTERN(QX,QY),-7,C$:PATTERN(EX,EY),-7,C$:EX=QX:EY=QY:PSET(PX,PY,C0):GOTO1480"
+          },
+          {
+            "match": "1580 IFA$=CHR$(29)PX=PX-8:PLAY\"C1\"ELSEIFA$=CHR$(28\n)PX=PX+8:PLAY\"E1\"ELSEIFA$=CHR$(30)PY=PY-12:PLAY\"G1",
+            "replacement": "1580 IFA$=CHR$(29)PX=PX-8:PLAY\"C1\"ELSEIFA$=CHR$(28)PX=PX+8:PLAY\"E1\"ELSEIFA$=CHR$(30)PY=PY-12:PLAY\"G1"
+          },
+          {
+            "match": "1580 IFA$=CHR$(29)PX=PX-8:PLAY\"C1\"ELSEIFA$=CHR$(28)PX=PX+8:PLAY\"E1\"ELSEIFA$=CHR$(30)PY=PY-12:PLAY\"G1\n\"ELSEIFA$=CHR$(31)PY=PY+12:PLAY\"+C1\"",
+            "replacement": "1580 IFA$=CHR$(29)PX=PX-8:PLAY\"C1\"ELSEIFA$=CHR$(28)PX=PX+8:PLAY\"E1\"ELSEIFA$=CHR$(30)PY=PY-12:PLAY\"G1\"ELSEIFA$=CHR$(31)PY=PY+12:PLAY\"+C1\""
+          },
+          {
+            "match": "1650 Z=EY-SY:Z$=STRING$(Z,255):FORI=SXTOEXSTEP8:PA\nTTERN(I,SY),-Z,Z$:NEXT",
+            "replacement": "1650 Z=EY-SY:Z$=STRING$(Z,255):FORI=SXTOEXSTEP8:PATTERN(I,SY),-Z,Z$:NEXT"
+          },
+          {
+            "match": "1710 IFA$=CHR$(27)PATTERN(IX,IY),-7,C$:BEEP:GOSUB\"\nSELECT\"",
+            "replacement": "1710 IFA$=CHR$(27)PATTERN(IX,IY),-7,C$:BEEP:GOSUB\"SELECT\""
+          },
+          {
+            "match": "1740 IFA$=\"T\"IFT=1T=0:PLAY\"C1\"LOCATE0,0:PRINTSPC(3\n0)ELSET=1:PLAY\"D1\"",
+            "replacement": "1740 IFA$=\"T\"IFT=1T=0:PLAY\"C1\"LOCATE0,0:PRINTSPC(30)ELSET=1:PLAY\"D1\""
+          },
+          {
+            "match": "1750 IFA$=CHR$(29)PX=PX-HTELSEIFA$=CHR$(28)PX=PX+H\nTELSEIFA$=CHR$(30)PY=PY-VTELSEIFA$=CHR$(31)PY=PY+V",
+            "replacement": "1750 IFA$=CHR$(29)PX=PX-HTELSEIFA$=CHR$(28)PX=PX+HTELSEIFA$=CHR$(30)PY=PY-VTELSEIFA$=CHR$(31)PY=PY+V"
+          },
+          {
+            "match": "1750 IFA$=CHR$(29)PX=PX-HTELSEIFA$=CHR$(28)PX=PX+HTELSEIFA$=CHR$(30)PY=PY-VTELSEIFA$=CHR$(31)PY=PY+V\nT",
+            "replacement": "1750 IFA$=CHR$(29)PX=PX-HTELSEIFA$=CHR$(28)PX=PX+HTELSEIFA$=CHR$(30)PY=PY-VTELSEIFA$=CHR$(31)PY=PY+VT"
+          },
+          {
+            "match": "1770 IFCL=1PSET(PX,PY,1)ELSEIFCL=2PSET(PX,PY,1):PS\nET(PX+1,PY+1,1)ELSEIFCL=3PSET(PX+1,PY,0):PSET(PX,P",
+            "replacement": "1770 IFCL=1PSET(PX,PY,1)ELSEIFCL=2PSET(PX,PY,1):PSET(PX+1,PY+1,1)ELSEIFCL=3PSET(PX+1,PY,0):PSET(PX,P"
+          },
+          {
+            "match": "1770 IFCL=1PSET(PX,PY,1)ELSEIFCL=2PSET(PX,PY,1):PSET(PX+1,PY+1,1)ELSEIFCL=3PSET(PX+1,PY,0):PSET(PX,P\nY+1,0)",
+            "replacement": "1770 IFCL=1PSET(PX,PY,1)ELSEIFCL=2PSET(PX,PY,1):PSET(PX+1,PY+1,1)ELSEIFCL=3PSET(PX+1,PY,0):PSET(PX,PY+1,0)"
+          },
+          {
+            "match": "1780 IFCL=4THENPSET(PX,PY,1):PSET(PX+1,PY,0):PSET(\nPX+1,PY+1,1):GOTO1690ELSEIFCL=5THENPSET(PX,PY,1):P",
+            "replacement": "1780 IFCL=4THENPSET(PX,PY,1):PSET(PX+1,PY,0):PSET(PX+1,PY+1,1):GOTO1690ELSEIFCL=5THENPSET(PX,PY,1):P"
+          },
+          {
+            "match": "1780 IFCL=4THENPSET(PX,PY,1):PSET(PX+1,PY,0):PSET(PX+1,PY+1,1):GOTO1690ELSEIFCL=5THENPSET(PX,PY,1):P\nSET(PX,PY+1,0):PSET(PX+1,PY,0):PSET(PX+1,PY+1,1):G",
+            "replacement": "1780 IFCL=4THENPSET(PX,PY,1):PSET(PX+1,PY,0):PSET(PX+1,PY+1,1):GOTO1690ELSEIFCL=5THENPSET(PX,PY,1):PSET(PX,PY+1,0):PSET(PX+1,PY,0):PSET(PX+1,PY+1,1):G"
+          },
+          {
+            "match": "1780 IFCL=4THENPSET(PX,PY,1):PSET(PX+1,PY,0):PSET(PX+1,PY+1,1):GOTO1690ELSEIFCL=5THENPSET(PX,PY,1):PSET(PX,PY+1,0):PSET(PX+1,PY,0):PSET(PX+1,PY+1,1):G\nOTO1690",
+            "replacement": "1780 IFCL=4THENPSET(PX,PY,1):PSET(PX+1,PY,0):PSET(PX+1,PY+1,1):GOTO1690ELSEIFCL=5THENPSET(PX,PY,1):PSET(PX,PY+1,0):PSET(PX+1,PY,0):PSET(PX+1,PY+1,1):GOTO1690"
+          },
+          {
+            "match": "1790 IFCL=6THENPSET(PX+1,PY,0):PSET(PX,PY+1,0):PSE\nT(PX+2,PY+1,1):GOTO1690ELSEIFCL=7THENPSET(PX,PY,1)",
+            "replacement": "1790 IFCL=6THENPSET(PX+1,PY,0):PSET(PX,PY+1,0):PSET(PX+2,PY+1,1):GOTO1690ELSEIFCL=7THENPSET(PX,PY,1)"
+          },
+          {
+            "match": "1790 IFCL=6THENPSET(PX+1,PY,0):PSET(PX,PY+1,0):PSET(PX+2,PY+1,1):GOTO1690ELSEIFCL=7THENPSET(PX,PY,1)\n:PSET(PX+1,PY+1,1):PSET(PX+2,PY,0):GOTO1690",
+            "replacement": "1790 IFCL=6THENPSET(PX+1,PY,0):PSET(PX,PY+1,0):PSET(PX+2,PY+1,1):GOTO1690ELSEIFCL=7THENPSET(PX,PY,1):PSET(PX+1,PY+1,1):PSET(PX+2,PY,0):GOTO1690"
+          },
+          {
+            "match": "1800 IFCL=8THENPSET(PX,PY,1):PSET(PX,PY+2,0):PSET(\nPX+1,PY+1,1):PSET(PX+2,PY,0):PSET(PX+2,PY+2,1):GOT",
+            "replacement": "1800 IFCL=8THENPSET(PX,PY,1):PSET(PX,PY+2,0):PSET(PX+1,PY+1,1):PSET(PX+2,PY,0):PSET(PX+2,PY+2,1):GOT"
+          },
+          {
+            "match": "1800 IFCL=8THENPSET(PX,PY,1):PSET(PX,PY+2,0):PSET(PX+1,PY+1,1):PSET(PX+2,PY,0):PSET(PX+2,PY+2,1):GOT\nO1690ELSEIFCL=9THENPSET(PX+1,PY,0):PSET(PX,PY+1,0)",
+            "replacement": "1800 IFCL=8THENPSET(PX,PY,1):PSET(PX,PY+2,0):PSET(PX+1,PY+1,1):PSET(PX+2,PY,0):PSET(PX+2,PY+2,1):GOTO1690ELSEIFCL=9THENPSET(PX+1,PY,0):PSET(PX,PY+1,0)"
+          },
+          {
+            "match": "1800 IFCL=8THENPSET(PX,PY,1):PSET(PX,PY+2,0):PSET(PX+1,PY+1,1):PSET(PX+2,PY,0):PSET(PX+2,PY+2,1):GOTO1690ELSEIFCL=9THENPSET(PX+1,PY,0):PSET(PX,PY+1,0)\n:PSET(PX+1,PY+2,1):PSET(PX+2,PY+1,1):GOTO1690",
+            "replacement": "1800 IFCL=8THENPSET(PX,PY,1):PSET(PX,PY+2,0):PSET(PX+1,PY+1,1):PSET(PX+2,PY,0):PSET(PX+2,PY+2,1):GOTO1690ELSEIFCL=9THENPSET(PX+1,PY,0):PSET(PX,PY+1,0):PSET(PX+1,PY+2,1):PSET(PX+2,PY+1,1):GOTO1690"
+          },
+          {
+            "match": "1810 IFCL=10THENPSET(PX,PY,1):PSET(PX,PY+1,0):PSET\n(PX,PY+2,0):PSET(PX+1,PY,0):PSET(PX+1,PY+2,1):PSET",
+            "replacement": "1810 IFCL=10THENPSET(PX,PY,1):PSET(PX,PY+1,0):PSET(PX,PY+2,0):PSET(PX+1,PY,0):PSET(PX+1,PY+2,1):PSET"
+          },
+          {
+            "match": "1810 IFCL=10THENPSET(PX,PY,1):PSET(PX,PY+1,0):PSET(PX,PY+2,0):PSET(PX+1,PY,0):PSET(PX+1,PY+2,1):PSET\n(PX+2,PY,0):PSET(PX+2,PY+1,1):PSET(PX+2,PY+2,1):GO",
+            "replacement": "1810 IFCL=10THENPSET(PX,PY,1):PSET(PX,PY+1,0):PSET(PX,PY+2,0):PSET(PX+1,PY,0):PSET(PX+1,PY+2,1):PSET(PX+2,PY,0):PSET(PX+2,PY+1,1):PSET(PX+2,PY+2,1):GO"
+          },
+          {
+            "match": "1810 IFCL=10THENPSET(PX,PY,1):PSET(PX,PY+1,0):PSET(PX,PY+2,0):PSET(PX+1,PY,0):PSET(PX+1,PY+2,1):PSET(PX+2,PY,0):PSET(PX+2,PY+1,1):PSET(PX+2,PY+2,1):GO\nTO1690",
+            "replacement": "1810 IFCL=10THENPSET(PX,PY,1):PSET(PX,PY+1,0):PSET(PX,PY+2,0):PSET(PX+1,PY,0):PSET(PX+1,PY+2,1):PSET(PX+2,PY,0):PSET(PX+2,PY+1,1):PSET(PX+2,PY+2,1):GOTO1690"
+          },
+          {
+            "match": "1820 IFT=1LOCATE0,0:PRINTUSING\"X:### Y:### COLOR:#\n#\";PX,PY,CL",
+            "replacement": "1820 IFT=1LOCATE0,0:PRINTUSING\"X:### Y:### COLOR:##\";PX,PY,CL"
+          },
+          {
+            "match": "1970 PATTERN(IX,IY),-7,C$:PLAY\"G1G1G1G1:\"IFT=1LOCA\nTE0,0:PRINTSPC(30)",
+            "replacement": "1970 PATTERN(IX,IY),-7,C$:PLAY\"G1G1G1G1:\"IFT=1LOCATE0,0:PRINTSPC(30)"
+          },
+          {
+            "match": "1990 IX=PX-4:IY=PY-3:PATTERN(IX,IY),-7,C$:PATTERN(\nTX,TY),-7,C$:TX=IX:TY=IY:RETURN",
+            "replacement": "1990 IX=PX-4:IY=PY-3:PATTERN(IX,IY),-7,C$:PATTERN(TX,TY),-7,C$:TX=IX:TY=IY:RETURN"
+          },
+          {
+            "match": "2020 IFA$=\"1\"LOCATE29,15:PRINTCHR$(&HD0);CHR$(&HD1\n);",
+            "replacement": "2020 IFA$=\"1\"LOCATE29,15:PRINTCHR$(&HD0);CHR$(&HD1);"
+          },
+          {
+            "match": "2030 IFA$=\"2\"LOCATE27,15:FORI=&HD0TO&HD3:PRINTCHR$\n(I);:NEXT",
+            "replacement": "2030 IFA$=\"2\"LOCATE27,15:FORI=&HD0TO&HD3:PRINTCHR$(I);:NEXT"
+          },
+          {
+            "match": "2040 IFA$=\"3\"LOCATE26,15:FORI=&HD4TO&HD8:PRINTCHR$\n(I);:NEXT",
+            "replacement": "2040 IFA$=\"3\"LOCATE26,15:FORI=&HD4TO&HD8:PRINTCHR$(I);:NEXT"
+          },
+          {
+            "match": "2050 IFA$=\"4\"LOCATE26,15:FORI=&HD9TO&HDD:PRINTCHR$\n(I);:NEXT",
+            "replacement": "2050 IFA$=\"4\"LOCATE26,15:FORI=&HD9TO&HDD:PRINTCHR$(I);:NEXT"
+          },
+          {
+            "match": "2060 IFA$=\"5\"LOCATE22,15:FORI=&HD0TO&HDB:PRINTCHR$\n(I);:NEXT",
+            "replacement": "2060 IFA$=\"5\"LOCATE22,15:FORI=&HD0TO&HDB:PRINTCHR$(I);:NEXT"
+          },
+          {
+            "match": "2070 IFA$=\"6\"LOCATE17,15:FORI=&HD0TO&HDD:PRINTCHR$\n(I);:NEXT",
+            "replacement": "2070 IFA$=\"6\"LOCATE17,15:FORI=&HD0TO&HDD:PRINTCHR$(I);:NEXT"
+          },
+          {
+            "match": "2090 IFA$=CHR$(29)PX=PX-8:PLAY\"C1\"ELSEIFA$=CHR$(28\n)PX=PX+8:PLAY\"E1\"ELSEIFA$=CHR$(30)PY=PY-12:PLAY\"G1",
+            "replacement": "2090 IFA$=CHR$(29)PX=PX-8:PLAY\"C1\"ELSEIFA$=CHR$(28)PX=PX+8:PLAY\"E1\"ELSEIFA$=CHR$(30)PY=PY-12:PLAY\"G1"
+          },
+          {
+            "match": "2090 IFA$=CHR$(29)PX=PX-8:PLAY\"C1\"ELSEIFA$=CHR$(28)PX=PX+8:PLAY\"E1\"ELSEIFA$=CHR$(30)PY=PY-12:PLAY\"G1\n\"ELSEIFA$=CHR$(31)PY=PY+12:PLAY\"+C1\"",
+            "replacement": "2090 IFA$=CHR$(29)PX=PX-8:PLAY\"C1\"ELSEIFA$=CHR$(28)PX=PX+8:PLAY\"E1\"ELSEIFA$=CHR$(30)PY=PY-12:PLAY\"G1\"ELSEIFA$=CHR$(31)PY=PY+12:PLAY\"+C1\""
+          },
+          {
+            "match": "2150 FORI=SYTOEY:FORJ=SXTOEX:A=INP(I*32+J):A=AORB:\nOUTI*32+J,A:NEXTJ,I:GOTO620",
+            "replacement": "2150 FORI=SYTOEY:FORJ=SXTOEX:A=INP(I*32+J):A=AORB:OUTI*32+J,A:NEXTJ,I:GOTO620"
+          },
+          {
+            "match": "2370 LOCATE0,14:PRINT\"1.BLACK 2.BLUE 3.GREEN 4.RED\n\"",
+            "replacement": "2370 LOCATE0,14:PRINT\"1.BLACK 2.BLUE 3.GREEN 4.RED\""
+          },
+          {
+            "match": "2440 A=INP(X+Y*32):IF((A=0)OR(A=255))AND (SGN(A)=S\n) THEN 2490",
+            "replacement": "2440 A=INP(X+Y*32):IF((A=0)OR(A=255))AND (SGN(A)=S) THEN 2490"
+          },
+          {
+            "match": "2460 A=A!2:IF S=0 THEN PRINT #1,CHR$(27);\"M\";(X*8+\nI)/2.5;\",\";-Y/2.5:S=1:NEXT:NEXT",
+            "replacement": "2460 A=A!2:IF S=0 THEN PRINT #1,CHR$(27);\"M\";(X*8+I)/2.5;\",\";-Y/2.5:S=1:NEXT:NEXT"
+          },
+          {
+            "match": "2470 PRINT #1,CHR$(27);\"D,\";(X*8+I)/2.5;\",\";-Y/2.5\n:S=0:NEXT:NEXT:NEXT:PLAY\"G1G1\":PRINT#1,CHR$(27);\"H",
+            "replacement": "2470 PRINT #1,CHR$(27);\"D,\";(X*8+I)/2.5;\",\";-Y/2.5:S=0:NEXT:NEXT:NEXT:PLAY\"G1G1\":PRINT#1,CHR$(27);\"H"
+          },
+          {
+            "match": "2470 PRINT #1,CHR$(27);\"D,\";(X*8+I)/2.5;\",\";-Y/2.5:S=0:NEXT:NEXT:NEXT:PLAY\"G1G1\":PRINT#1,CHR$(27);\"H\n10\":GOTO620",
+            "replacement": "2470 PRINT #1,CHR$(27);\"D,\";(X*8+I)/2.5;\",\";-Y/2.5:S=0:NEXT:NEXT:NEXT:PLAY\"G1G1\":PRINT#1,CHR$(27);\"H10\":GOTO620"
+          },
+          {
+            "match": "2490 NEXT:IF S=1 THEN PRINT #1,CHR$(27);\"D,0,\";-Y/\n2.5:S=0",
+            "replacement": "2490 NEXT:IF S=1 THEN PRINT #1,CHR$(27);\"D,0,\";-Y/2.5:S=0"
+          },
+          {
+            "match": "2500 NEXT:PLAY\"G1G1\":PRINT#1,CHR$(27);\"H10\": GOTO6\n20",
+            "replacement": "2500 NEXT:PLAY\"G1G1\":PRINT#1,CHR$(27);\"H10\": GOTO620"
+          },
+          {
+            "match": "2530 IFK$=\"1\"CR=0:RETURNELSEIFK$=\"2\"CR=1:RETURNELS\nEIFK$=\"3\"CR=2:RETURNELSEIFK$=\"4\"CR=3:RETURN",
+            "replacement": "2530 IFK$=\"1\"CR=0:RETURNELSEIFK$=\"2\"CR=1:RETURNELSEIFK$=\"3\"CR=2:RETURNELSEIFK$=\"4\"CR=3:RETURN"
+          },
+          {
+            "match": "2570 FORI=0TO192:PATTERN(0,I),-1,STRING$(32,B):NEX\nT:PLAY\"B1E1\":POKE&H50C5,&HAA:GOTO620",
+            "replacement": "2570 FORI=0TO192:PATTERN(0,I),-1,STRING$(32,B):NEXT:PLAY\"B1E1\":POKE&H50C5,&HAA:GOTO620"
+          },
+          {
+            "match": "2620 IFA$=CHR$(30)HY=HY-9ELSEIFA$=CHR$(31)HY=HY+9E\nLSEIFA$=CHR$(29)HX=HX-7ELSEIFA$=CHR$(28)HX=HX+7",
+            "replacement": "2620 IFA$=CHR$(30)HY=HY-9ELSEIFA$=CHR$(31)HY=HY+9ELSEIFA$=CHR$(29)HX=HX-7ELSEIFA$=CHR$(28)HX=HX+7"
+          },
+          {
+            "match": "2630 IFA$=CHR$(13)PATTERN(HX,HY),-9,Z$:HX=0:HY=HY+\n9:PX=0:PY=PY+9:PATTERN(HX,HY),-9,Z$",
+            "replacement": "2630 IFA$=CHR$(13)PATTERN(HX,HY),-9,Z$:HX=0:HY=HY+9:PX=0:PY=PY+9:PATTERN(HX,HY),-9,Z$"
+          },
+          {
+            "match": "2640 IFA$=CHR$(3)PRINTCHR$(22):PATTERN(HX,HY),-9,Z\n$:BEEP:GOTO620",
+            "replacement": "2640 IFA$=CHR$(3)PRINTCHR$(22):PATTERN(HX,HY),-9,Z$:BEEP:GOTO620"
+          },
+          {
+            "match": "2650 IFA$=\"⟦blank string; width unverified⟧\"LINE(HX,HY)-(HX+6,HY+8),PSET,0,BF:HX=\nHX+7:PX=HX:PATTERN(HX,HY),-9,Z$",
+            "replacement": "2650 IFA$=\"⟦blank string; width unverified⟧\"LINE(HX,HY)-(HX+6,HY+8),PSET,0,BF:HX=HX+7:PX=HX:PATTERN(HX,HY),-9,Z$"
+          },
+          {
+            "match": "2660 IFA$=CHR$(8)HX=HX-7:LINE(HX,HY)-(HX+5,HY+8),P\nSET,0,BF:IFHX<0HX=255:HY=HY-1:PX=HX:PY=HY",
+            "replacement": "2660 IFA$=CHR$(8)HX=HX-7:LINE(HX,HY)-(HX+5,HY+8),PSET,0,BF:IFHX<0HX=255:HY=HY-1:PX=HX:PY=HY"
+          },
+          {
+            "match": "2680 IFA$=CHR$(22)PLAY\"F1F1\":PATTERN(HX,HY),-9,Z$:\nGOTO\"PRINT1\"",
+            "replacement": "2680 IFA$=CHR$(22)PLAY\"F1F1\":PATTERN(HX,HY),-9,Z$:GOTO\"PRINT1\""
+          },
+          {
+            "match": "2690 PATTERN(HX,HY),-9,Z$:PATTERN(PX,PY),-9,Z$:PX=\nHX:PY=HY",
+            "replacement": "2690 PATTERN(HX,HY),-9,Z$:PATTERN(PX,PY),-9,Z$:PX=HX:PY=HY"
+          },
+          {
+            "match": "2700 IFT=1LOCATE0,0:PRINTUSING\"X:### Y:###\";HX/6,H\nY/8",
+            "replacement": "2700 IFT=1LOCATE0,0:PRINTUSING\"X:### Y:###\";HX/6,HY/8"
+          },
+          {
+            "match": "2720 LINE(HX,HY)-(HX+6,HY+8),PSET,0,BF:FORI=33TOAS\nC(A$):AD=AD+12:NEXT:PATTERN(HX,HY),-8,MEM$(AD,8):H",
+            "replacement": "2720 LINE(HX,HY)-(HX+6,HY+8),PSET,0,BF:FORI=33TOASC(A$):AD=AD+12:NEXT:PATTERN(HX,HY),-8,MEM$(AD,8):H"
+          },
+          {
+            "match": "2720 LINE(HX,HY)-(HX+6,HY+8),PSET,0,BF:FORI=33TOASC(A$):AD=AD+12:NEXT:PATTERN(HX,HY),-8,MEM$(AD,8):H\nX=HX+7:PX=PX+7:IFHX>255HX=0:HY=HY+9:PX=HX:PY=HY",
+            "replacement": "2720 LINE(HX,HY)-(HX+6,HY+8),PSET,0,BF:FORI=33TOASC(A$):AD=AD+12:NEXT:PATTERN(HX,HY),-8,MEM$(AD,8):HX=HX+7:PX=PX+7:IFHX>255HX=0:HY=HY+9:PX=HX:PY=HY"
+          },
+          {
+            "match": "2740 LABEL\"APT\":POKE&H50C5,&HB2:UK=0:DK=0:GOSUB345\n0:GOSUB3280",
+            "replacement": "2740 LABEL\"APT\":POKE&H50C5,&HB2:UK=0:DK=0:GOSUB3450:GOSUB3280"
+          },
+          {
+            "match": "2780 FORI=LX   TORX-XT STEPXT:PATTERN(I-XT,EY),-6,\nH$:NEXT:EY=EY-YT-1",
+            "replacement": "2780 FORI=LX   TORX-XT STEPXT:PATTERN(I-XT,EY),-6,H$:NEXT:EY=EY-YT-1"
+          },
+          {
+            "match": "2850 FORI=LX   TORX-XT STEPXT:PATTERN(I-XT,EY),-6,\nH$:NEXT:EY=EY+YT+1",
+            "replacement": "2850 FORI=LX   TORX-XT STEPXT:PATTERN(I-XT,EY),-6,H$:NEXT:EY=EY+YT+1"
+          },
+          {
+            "match": "3050 FORI=1TO8:IFA/2=INT(A/2)B$(I)=\"0\"ELSEB$(I)=\"1\n\"",
+            "replacement": "3050 FORI=1TO8:IFA/2=INT(A/2)B$(I)=\"0\"ELSEB$(I)=\"1\""
+          },
+          {
+            "match": "3280 H$(1)=CHR$(8):H$(2)=CHR$(8)+CHR$(4):H$(3)=CHR\n$(2)+CHR$(4):H$(4)=CHR$(12)+CHR$(4):H$(5)=STRING$(",
+            "replacement": "3280 H$(1)=CHR$(8):H$(2)=CHR$(8)+CHR$(4):H$(3)=CHR$(2)+CHR$(4):H$(4)=CHR$(12)+CHR$(4):H$(5)=STRING$("
+          },
+          {
+            "match": "3280 H$(1)=CHR$(8):H$(2)=CHR$(8)+CHR$(4):H$(3)=CHR$(2)+CHR$(4):H$(4)=CHR$(12)+CHR$(4):H$(5)=STRING$(\n2,12):H$(6)=CHR$(10)+CHR$(4):H$(7)=CHR$(4)+CHR$(10",
+            "replacement": "3280 H$(1)=CHR$(8):H$(2)=CHR$(8)+CHR$(4):H$(3)=CHR$(2)+CHR$(4):H$(4)=CHR$(12)+CHR$(4):H$(5)=STRING$(2,12):H$(6)=CHR$(10)+CHR$(4):H$(7)=CHR$(4)+CHR$(10"
+          },
+          {
+            "match": "3280 H$(1)=CHR$(8):H$(2)=CHR$(8)+CHR$(4):H$(3)=CHR$(2)+CHR$(4):H$(4)=CHR$(12)+CHR$(4):H$(5)=STRING$(2,12):H$(6)=CHR$(10)+CHR$(4):H$(7)=CHR$(4)+CHR$(10\n):H$(8)=CHR$(10)+CHR$(4)+CHR$(10)",
+            "replacement": "3280 H$(1)=CHR$(8):H$(2)=CHR$(8)+CHR$(4):H$(3)=CHR$(2)+CHR$(4):H$(4)=CHR$(12)+CHR$(4):H$(5)=STRING$(2,12):H$(6)=CHR$(10)+CHR$(4):H$(7)=CHR$(4)+CHR$(10):H$(8)=CHR$(10)+CHR$(4)+CHR$(10)"
+          },
+          {
+            "match": "3290 H$(9)=CHR$(4)+CHR$(10)+CHR$(4):H$(10)=CHR$(14\n)+CHR$(10)+CHR$(14)",
+            "replacement": "3290 H$(9)=CHR$(4)+CHR$(10)+CHR$(4):H$(10)=CHR$(14)+CHR$(10)+CHR$(14)"
+          },
+          {
+            "match": "3430 LOCATE0,15:FORI=&H60TO&H73STEP2:PRINTCHR$(I);\nCHR$(I+1);\"⟦blank string; width unverified⟧\";:NEXT",
+            "replacement": "3430 LOCATE0,15:FORI=&H60TO&H73STEP2:PRINTCHR$(I);CHR$(I+1);\"⟦blank string; width unverified⟧\";:NEXT"
+          },
+          {
+            "match": "3460 LOCATE0,15:FORI=&H74TO&H7FSTEP2:PRINTCHR$(I);\nCHR$(I+1);\"⟦blank string; width unverified⟧\";:NEXT:FORI=&HC0TO&HC7STEP2:PRINTCHR$",
+            "replacement": "3460 LOCATE0,15:FORI=&H74TO&H7FSTEP2:PRINTCHR$(I);CHR$(I+1);\"⟦blank string; width unverified⟧\";:NEXT:FORI=&HC0TO&HC7STEP2:PRINTCHR$"
+          },
+          {
+            "match": "3460 LOCATE0,15:FORI=&H74TO&H7FSTEP2:PRINTCHR$(I);CHR$(I+1);\"⟦blank string; width unverified⟧\";:NEXT:FORI=&HC0TO&HC7STEP2:PRINTCHR$\n(I);CHR$(I+1);\"⟦blank string; width unverified⟧\";:NEXT",
+            "replacement": "3460 LOCATE0,15:FORI=&H74TO&H7FSTEP2:PRINTCHR$(I);CHR$(I+1);\"⟦blank string; width unverified⟧\";:NEXT:FORI=&HC0TO&HC7STEP2:PRINTCHR$(I);CHR$(I+1);\"⟦blank string; width unverified⟧\";:NEXT"
+          }
+        ]
+      }
+    },
     "0023": {
       "l3-code": {
         "blocks": [
