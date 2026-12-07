@@ -6733,3 +6733,10 @@ choices and their separately numbered BASIC statements. In high-school
 question 4, vertical ellipses occupy their own rows between statements.
 Middle-school question 16 ends with a row of four candidate operators.
 All 29 April reader article projections matched.
+
+April 1985 articles 0014, 0028, 0029 and 0037, seven listings.
+Keep the separate commands, disassembly, register snapshots and grade
+report rows. The trace at PC=804B lacks a step numeral but contains
+a full register snapshot. The repeated 3FE7 address belongs first to
+an empty comment and then to a CP instruction. All 29 April reader
+article projections matched.

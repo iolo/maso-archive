@@ -360,13 +360,27 @@
         "items": [
           "examples-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LIST10:\nLIST555O\nLIST1000↑",
+            "reason": "Each row starts a separate LIST command."
+          }
+        ]
       },
       "disassembly": {
         "items": [
           "disassembly-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "3FC7 110000   L3FC7: LD DE,0\n3FCA 01FFFF          LD BC,0FFFFH\n3FCD CD8729          CALL 2987H\n3FD0 B7              OR A\n3FD1 C8              RET Z\n3FD2 FE3A            CP 3AH;:\n3FD4 C8              RET Z\n3FD5 FE2D            CP 2DH;-\n3FD7 282C            JR Z,L4005\n3FD9 FE2C            CP 2CH;,\n3FDB 2828            JR Z,L4005\n3FDD FE2E            CP 2EH;.\n3FDF 2006            JR NZ,L3FE7\n3FE1 ED5B2A37        LD DE,(372AH)\n3FE5 1809            JR L3FF0\n3FE7                 ;\n3FE7 FE0B     L3FE7: CP 0BH\n3FE9 C23A17   L3FE9: JP NZ,173AH\n3FEC 23              INC HL\n3FED 5E              LD E,(HL)\n3FEE 23              INC HL\n3FEF 56              LD D,(HL)\n3FF0 23       L3FF0: INC HL\n3FF1 CD8729          CALL 2987H\n3FF4 FE2D            CP 2DH;-\n3FF6 280D            JR Z,L4005\n3FF8 FE2C            CP 2CH;,\n3FFA 2809            JR Z,L4005\n3FFC 4B              LD C,E\n3FFD 42              LD B,D\n3FFE B7              OR A\n3FFF C8              RET Z\n4000 FE3A            CP 3AH;:\n4002 C8              RET Z\n4003 18E4            JR L3FE9",
+            "reason": "Each instruction has an address and object bytes. The first 3FE7 row is a semicolon comment with no bytes, so the following CP instruction retains the same address."
+          }
+        ]
       },
       "poke": {
         "items": [
@@ -1396,7 +1410,14 @@
         "items": [
           "standard-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "AD 00 16   LDA $1600 ;LOAD TO A register\nAA         TAX       ;LOAD TO X register",
+            "reason": "The three-byte LDA and one-byte TAX each have a separate mnemonic and register comment."
+          }
+        ]
       },
       "combined": {
         "items": [
@@ -1422,7 +1443,14 @@
         "items": [
           "trace-one-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1 → C0Z0M0E1 A=00 BC=0000 DE=0000 HL=0000 IX=0000 IY=0000 SP=0000 PC=8016\n2 → C0Z0M0E1 A=01 BC=1234 DE=5678 HL=9ABC IX=0DEF IY=1234 SP=FFF0 PC=802F\n3 → C0Z0M0E1 A=9A BC=1234 DE=5678 HL=9ABC IX=0DEF IY=1234 SP=FFF0 PC=8033\n4 → C1Z0M0E1 A=56 BC=1234 DE=5678 HL=9ABC IX=0DEF IY=1234 SP=FFF0 PC=8037\n5 → C0Z0M1E0 A=56 BC=1234 DE=5678 HL=F135 IX=0DEF IY=1234 SP=FFF0 PC=803C",
+            "reason": "Each arrow introduces a register snapshot with flags, accumulator, register pairs, stack pointer and program counter."
+          }
+        ]
       },
       "listing-two": {
         "items": [
@@ -1440,7 +1468,14 @@
         "items": [
           "trace-two-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "① → C0Z0M0E1 A=00 BC=0000 DE=0000 HL=0000 IX=0000 IY=0000 SP=FFF8 PC=8013\n② → C0Z0M0E1 A=00 BC=0000 DE=0000 HL=0000 IX=1234 IY=5678 SP=FFF8 PC=801E\n③ → C0Z0M0E1 A=00 BC=0000 DE=1200 HL=0000 IX=1234 IY=5678 SP=FFF8 PC=8023\n④ → C0Z0M0E1 A=00 BC=0000 DE=1234 HL=0000 IX=1234 IY=5678 SP=FFF8 PC=8028\n⑤ → C0Z0M0E1 A=00 BC=5600 DE=1234 HL=0000 IX=1234 IY=5678 SP=FFF8 PC=802D\n⑥ → C0Z0M0E1 A=00 BC=5678 DE=1234 HL=0000 IX=1234 IY=5678 SP=FFF8 PC=8032\n⑦ → C0Z0M0E0 A=34 BC=5678 DE=1234 HL=0000 IX=1234 IY=5678 SP=FFF8 PC=8037\n⑧ → C0Z0M0E0 A=22 BC=5678 DE=1234 HL=0000 IX=1234 IY=5678 SP=FFF8 PC=803C\n⑨ → C0Z0M0E1 A=74 BC=5678 DE=1234 HL=0000 IX=1234 IY=5678 SP=FFF8 PC=8041\n⑩ → C0Z0M0E0 A=70 BC=5678 DE=1234 HL=0000 IX=1234 IY=5678 SP=FFF8 PC=8046\n→ C0Z0M0E0 A=70 BC=5678 DE=1234 HL=0000 IX=1334 IY=5678 SP=FFF8 PC=804B\n⑫ → C0Z0M0E0 A=70 BC=5678 DE=1234 HL=0000 IX=1333 IY=5678 SP=FFF8 PC=8050",
+            "reason": "Each arrow introduces a complete register snapshot, including the row at PC=804B where the step numeral is absent."
+          }
+        ]
       }
     },
     "0031": {
@@ -1637,14 +1672,28 @@
           "class-report-1",
           "class-report-end-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "SUNG-JUK    JUN-PYO\nNUMBER NAME KOR MAT ENG SCI K-H W-H MAN MUS PAI PHY SAN TEC CHA TOT AVE GR\n1  0 00 73 99 97 79 31 57 83 58 47 53 48 44 86 855 65.76 34\n2  0 00 52 81 49 90 52 51 83 32 73 53 64 80 96 856 65.84 33\n3  0 00 72 75 36 42 78 58 33 78 76 89 81 85 86 889 68.38 21\n4  0 00 69 60 40 77 36 86 51 49 41 97 53 53 30 742 57.07 63\n5  0 00 94 87 62 40 84 74 71 88 36 82 39 44 73 874 67.23 26\n6  0 00 99 77 47 51 58 73 75 34 63 39 96 53 84 849 65.3 37\n7  0 00 79 70 97 82 91 89 80 54 95 74 98 49 89 1047 80.53 1\n8  0 00 63 73 34 68 95 87 34 30 89 37 35 95 81 821 63.15 47\n9  0 00 66 59 83 53 81 40 55 81 94 44 88 84 43 871 67 28\n10 0 00 94 94 98 39 97 53 51 94 52 64 64 91 85 976 75.07 5\n11 0 00 71 43 44 79 35 68 68 56 30 57 88 32 76 747 57.46 61\n12 0 00 74 78 72 52 41 43 67 85 81 92 81 73 33 872 67.07 27\n13 0 00 50 43 35 88 34 44 62 46 33 45 55 93 87 715 55 69\n14 0 00 53 58 94 85 80 74 55 89 80 86 40 69 89 952 73.23 9\n15 0 00 42 87 64 47 70 32 32 86 31 35 94 74 46 740 56.92 64\n16 0 00 90 36 31 31 46 87 51 80 87 91 72 47 59 808 62.15 51\n17 0 00 92 34 59 62 80 38 38 44 39 89 38 65 87 765 58.84 59\n18 0 00 63 76 48 99 92 93 79 35 60 55 36 56 72 864 66.46 31\n19 0 00 39 39 67 94 92 87 92 53 55 40 38 82 89 867 66.69 30\n20 0 00 43 61 82 44 63 42 39 56 93 49 84 82 59 797 61.3 53\n21 0 00 44 70 90 69 45 34 43 87 40 58 63 58 39 740 56.92 64\n22 0 00 81 71 47 56 34 60 38 91 37 55 52 58 58 738 56.76 66\n23 0 00 52 61 42 33 49 90 47 89 71 65 93 48 58 798 61.38 52\n24 0 00 83 63 56 40 48 52 48 67 87 44 66 99 42 795 61.15 54\n25 0 00 90 59 34 81 94 94 37 61 64 40 41 51 84 830 63.84 45\n26 0 00 49 31 65 89 65 41 43 72 93 78 91 61 90 868 66.76 29\n27 0 00 47 72 64 53 89 82 91 80 61 47 51 98 58 893 68.69 19\n28 0 00 71 76 93 96 92 83 77 55 51 47 95 58 92 986 75.84 2\n29 0 00 70 68 81 78 41 63 71 49 54 87 62 59 49 832 64 43\n30 0 00 33 75 34 83 80 85 32 94 34 94 71 32 99 846 65.07 40\n31 0 00 65 90 81 37 49 46 39 63 42 67 50 56 35 720 55.38 68\n32 0 00 56 91 99 48 98 68 74 45 81 53 31 61 45 850 65.38 35\n33 0 00 35 86 49 66 83 35 54 65 33 80 49 99 52 786 60.46 55\n34 0 00 73 68 44 98 35 96 96 49 61 68 87 77 41 893 68.69 19\n35 0 00 69 77 81 85 44 54 89 33 45 61 75 57 39 809 62.23 50\n36 0 00 43 86 88 57 30 54 70 76 98 35 79 30 31 777 59.76 57\n37 0 00 31 30 40 35 32 60 35 76 47 53 96 80 70 685 52.69 70\n38 0 00 59 31 49 88 79 82 67 49 51 47 62 88 98 850 65.38 35\n39 0 00 43 49 85 98 90 98 83 71 80 49 62 85 87 980 75.38 3\n40 0 00 35 48 79 77 32 77 79 65 30 42 44 93 61 762 58.61 60\n41 0 00 53 81 74 32 79 62 62 97 93 79 58 93 83 946 72.76 10\n42 0 00 36 47 74 89 30 80 51 97 94 40 73 78 32 821 63.15 47\n43 0 00 66 89 69 39 50 31 84 57 57 63 47 92 95 839 64.53 42\n44 0 00 80 36 69 61 60 65 63 74 40 98 66 98 79 889 68.38 21\n45 0 00 36 63 72 98 33 63 62 86 59 93 39 67 60 831 63.92 44\n46 0 00 49 80 76 95 52 97 33 75 32 82 95 87 62 915 70.38 15\n47 0 00 82 78 70 31 42 67 39 82 75 60 96 79 39 840 64.61 41\n48 0 00 34 89 82 92 90 84 46 41 53 91 64 75 60 901 69.3 16\n49 0 00 34 54 56 95 64 63 46 44 56 32 87 72 33 736 56.61 67\n50 0 00 91 84 99 31 79 53 32 91 43 34 85 65 96 883 67.92 25\n51 0 00 62 45 88 55 80 67 65 88 60 80 81 70 91 932 71.69 11\n52 0 00 94 53 68 62 50 61 65 52 92 84 66 50 51 848 65.23 39\n53 0 00 99 54 66 80 62 31 71 64 64 48 70 59 58 826 63.53 46\n54 0 00 83 95 77 50 72 35 88 82 45 87 55 63 68 900 69.23 17\n55 0 00 78 85 56 90 83 54 64 79 62 58 45 61 34 849 65.3 37\n56 0 00 72 42 60 69 91 87 79 53 54 91 94 81 84 957 73.61 8\n57 0 00 38 63 70 49 68 55 86 99 41 93 85 73 65 885 68.07 24\n58 0 00 50 63 30 74 40 94 85 41 41 94 42 40 76 770 59.23 58\n59 0 00 87 72 46 39 92 79 74 98 36 81 95 92 76 967 74.38 7\n60 0 00 60 99 49 49 60 41 93 68 82 96 77 98 52 924 71.07 12\n61 0 00 50 86 82 30 60 96 79 77 82 90 94 68 79 973 74.84 6\n62 0 00 83 80 60 74 82 69 98 85 41 88 86 42 92 980 75.38 3\n63 0 00 86 71 39 53 76 49 73 94 66 82 75 46 48 858 66 32\n64 0 00 50 61 46 71 60 61 79 84 66 59 36 93 55 821 63.15 47\n66 0 00 50 97 60 85 53 46 41 99 95 80 80 85 46 917 70.53 14\n67 0 00 59 85 37 60 73 70 51 37 57 64 82 37 35 747 57.46 61\n68 0 00 51 86 74 67 38 55 84 55 68 81 44 43 35 781 60.07 56\n69 0 00 82 74 55 51 93 94 40 68 99 70 41 69 51 887 68.23 23\n70 0 00 97 72 87 82 48 92 98 51 58 52 73 60 49 919 70.69 13\nPROGRAM BY W.C.YANG\n                          TOTAL    AVERAGE\n* KOR = KOREAN LANGUAGE    4476     63.94\n* MAT = MATHMATICS         4785     68.35\n* ENG = ENGLISH            4475     63.92\n* SCI = SCIENCE            4607     65.81\n* K-H = KOREAN HISTORY     4474     63.91\n* W-H = WORLD HISTORY      4597     65.67\n* MAN = MANNER             4411     63.01\n* MUS = MUSIC              4748     67.82\n* PAI = PAINTING ART       4309     61.55\n* PHY = PHYSICAL ART       4675     66.78\n* SAN = SANG-MUL           4689     66.98\n* TEC = TECHNICAL          4822     68.88\n* CHA = CHAINA LANGUAGE    4516     64.51",
+            "reason": "Separate title and column headers precede numbered student records. The summary gives one subject, total and average per row."
+          }
+        ]
       },
       "personal-report": {
         "items": [
           "personal-reports-1",
           "personal-report-end-1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "SUNG-JUK PYO\nNUMBER : 7       DATE : 01/23/1985\n                  KOR MAT ENG SCI K-H W-H MAN MUS PAI PHY SAN TEC CHA TOTAL AVERAGE GRADE\nGAE-IN SUNG-JUK : 81 63 37 45 86 94 50 77 53 36 65 34 41 762 58.61 10\nBI-KYO SUNG-JUK : 65 61 62 63 59 58 64 66 69 74 61 66 55\n\nSUNG-JUK PYO\nNUMBER : 8       DATE : 01/23/1985\n                  KOR MAT ENG SCI K-H W-H MAN MUS PAI PHY SAN TEC CHA TOTAL AVERAGE GRADE\nGAE-IN SUNG-JUK : 54 45 50 32 72 31 37 80 82 98 48 94 76 799 61.46 7\nBI-KYO SUNG-JUK : 65 61 62 63 59 58 64 66 69 74 61 66 55\n\nSUNG-JUK PYO\nNUMBER : 9       DATE : 01/23/1985\n                  KOR MAT ENG SCI K-H W-H MAN MUS PAI PHY SAN TEC CHA TOTAL AVERAGE GRADE\nGAE-IN SUNG-JUK : 71 52 72 84 61 43 71 72 73 99 97 79 31 905 69.61 1\nBI-KYO SUNG-JUK : 65 61 62 63 59 58 64 66 69 74 61 66 55\nSUNG-JUK PYO\nNUMBER : 10      DATE : 01/23/1985\n                  KOR MAT ENG SCI K-H W-H MAN MUS PAI PHY SAN TEC CHA TOTAL AVERAGE GRADE\nGAE-IN SUNG-JUK : 57 83 58 47 53 48 44 86 52 81 49 90 52 800 61.53 6\nBI-KYO SUNG-JUK : 65 61 62 63 59 58 64 66 69 74 61 66 55",
+            "reason": "Each student report repeats its title, number and date row, column header, individual scores and comparison scores."
+          }
+        ]
       },
       "dump": {
         "items": [
