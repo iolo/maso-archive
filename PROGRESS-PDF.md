@@ -9509,3 +9509,10 @@ within statements and 167 remain Uncertain. One uncertain continuation
 starts with a digit: the fragment beginning with 1:PRINT in MSX Lander
 line 4200. Its parent statement identifies the break. All 299 August
 reader entries matched the preceding build.
+
+August 1984 articles 0014 and 0016, pages 96 and 107. The shape-command
+table aligns ROT under DRAW and SHLOAD under SCALE. Kept the row break.
+The Pascal startup message is one instruction printed across two rows
+in a box. The scan does not establish whether the terminal or the page
+introduced the break after SYSTEM.PASCAL. Recorded Uncertain and kept
+the two visible rows. All 299 August exports matched the prior build.

@@ -3075,7 +3075,14 @@
       "cpm-96-two-file-example": {},
       "cpm-96-unsupported-shape-commands": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "match": "DRAW     SCALE     XDRAW\nROT      SHLOAD",
+            "decision": "Keep",
+            "reason": "Page 96 sets ROT directly under DRAW and SHLOAD under SCALE in a two-row command table."
+          }
+        ]
       },
       "cpm-97-close-example": {},
       "cpm-97-lprint-example": {},
@@ -3588,7 +3595,14 @@
       },
       "fortran-107-startup-prompt": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "match": "INSERT BOOT DISK WITH SYSTEM.PASCAL\nON II, THEN PRESS RESET",
+            "decision": "Uncertain",
+            "reason": "Page 107 shows a single boot prompt on two lines inside the example box. The break could belong to the terminal display or to the printed column. The scan establishes the visible rows but does not distinguish the two causes."
+          }
+        ]
       },
       "fortran-107-welcome-command": {
         "format": "txt",
