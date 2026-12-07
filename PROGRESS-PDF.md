@@ -9756,3 +9756,9 @@ Reviewed 1,661 boundaries across 31 blocks. Instructions and directives
 start separate rows throughout. Several comments continue a sentence
 on a fresh semicolon-marked assembler row. Recorded Keep for those
 breaks as well. All 174 December exports matched the preceding build.
+
+January 1985 numbered BASIC pass. Recorded Keep for 1,901 boundaries
+across 33 restored listings and examples. Every row in each selected
+export starts with a strictly increasing statement number. These
+decisions cover breaks surviving the existing paper-row joins. The
+January reader export matched the preceding build byte for byte.
