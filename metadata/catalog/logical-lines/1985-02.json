@@ -665,7 +665,14 @@
           "list1-part3"
         ],
         "format": "occ",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "-- This program is excerpted and adapted from a sample program provided\n-- on the Occam Evaluation Kit diskette.\n\nPROC Controller (CHAN button, speaker, brewer, brewing, started, stop) =\n-- This declares the procedure and its parameters, which are channels.\n\nVAR request, brewing, running, hours, minutes, seconds,\n    start.brewing.time :\n-- This declares the variables.\n\nCHAN start.timing, finished.timing, timer.stop :\n-- This declares 3 more channels internal to the Controller procedure.\n  PROC Tea.timer (CHAN input, output, stop) =\n  -- Tea.timer is an internal procedure, with 3 formal parameters.\n    VAR finish.brewing.time, running :\n    -- These are variables internal to Tea.timer.\n    SEQ\n      running := TRUE -- Set a flag to remember timer is running.\n      WHILE running\n        ALT -- Wait for any input on either input or stop channels.\n          input ? ANY\n          -- Wait for anything on the input channel;\n            finish.brewing.time:= NOW + (15 * ticks.per.sec)\n            -- Calculate the stop time from Occam's clock + brew time.\n          stop ? ANY\n          -- Wait for anything on the stop channel.\n            running:= FALSE\n          WAIT NOW AFTER finish.brewing.time\n            IF\n              running AND brewing\n                SEQ\n                  output ! ANY : -- Indicate brewing is done.\n  SEQ\n    running:= TRUE\n    PAR -- Do the following in parallel:\n      Tea.timer (start.timing, finished.timing, timer.stop)\n      -- This line invokes the Tea.timer procedure defined earlier.",
+            "reason": "Each opening comment has its own comment marker. The VAR list continues with an indented final name and colon. The nested timer declaration, guards, actions and outer PAR retain their source indentation."
+          }
+        ]
       },
       "list2": {
         "blocks": [
@@ -674,14 +681,28 @@
           "list2-end"
         ],
         "format": "occ",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "       SEQ -- Do the following in sequence:\n         brewing:= FALSE\n         WHILE running\n           ALT -- Do only 1 of these:\n             button ? request  -- Make tea, stop making tea, or alarm:\n               IF\n                 NOT brewing\n                   PAR\n                     start.timing ! ANY\n                     brewer ! make.tea\n                     brewing.started ? ANY\n                     brewing := TRUE\n             finished.timing ? ANY -- tea.timer\n               SEQ\n                 brewing := FALSE\n                 speaker ! tea.made\n                 finished.speaking ? ANY\n                 brewer ! pour.tea\n                 brewing.started ? ANY\n             alarm ? ANY\n               SEQ\n                 speaker ! good.morning\n                 finished.speaking ? ANY\n                 IF\n                   NOT brewing\n                     SEQ\n                       start.timing ! ANY\n                       brewer ! make.tea\n                       brewing.started ? ANY\n                       brewing := TRUE\n             stop ? ANY\n             SEQ\n               timer.stop ! ANY\n               running:= FALSE :\n-- End of Controller ⟦하이픈 띠: 원문 개수 미확정⟧",
+            "reason": "Channel guards introduce distinct branches. The final stop guard, SEQ and its two actions occupy separate rows. The Controller end comment follows the final assignment."
+          }
+        ]
       },
       "operator-table": {
         "blocks": [
           "operator-table"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "AND  /\\\nOR   \\/\nEOR  > <\nNOT  NOT",
+            "reason": "Each row pairs one named operator with its notation. The backslashes in the AND and OR entries are part of the displayed operators."
+          }
+        ]
       },
       "sequential-example": {
         "blocks": [
@@ -704,6 +725,13 @@
           {
             "match": "  c2 !x*x      --c2로 x²을\n                 출력",
             "replacement": "  c2 !x*x      --c2로 x²을 출력"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CHAN c1, c2 :  --채널의 선언\n VAR x :       --x의 지역변수 선언\n SER Q         --순차 프로세스\n  c1 ?x        --c1로 부터 x를 읽음\n  c2 !x*x      --c2로 x²을 출력",
+            "reason": "After joining the four wrapped comments, the channel declaration, variable declaration, process heading, input and output each occupy a separate row."
           }
         ]
       },
@@ -729,6 +757,13 @@
             "match": "  c2 ?x    --c2로 부터 메시\n             지 읽음",
             "replacement": "  c2 ?x    --c2로 부터 메시지 읽음"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "WHILE TRUE --영구적인 반복\n VAR x :   --x의 지역변수 선언\n ALT       --아래의 둘중 하나만 선택\n  c1 ?x    --c1으로 부터 메시지 읽음\n   c3 !x   --c3로 출력\n  c2 ?x    --c2로 부터 메시지 읽음\n   c3 !x   --c3로 출력",
+            "reason": "The loop and ALT introduce two input guards. Each guard precedes its own indented output. The four comment continuations belong to their respective code rows."
+          }
         ]
       },
       "parallel-example": {
@@ -736,7 +771,14 @@
           "parallel-example"
         ],
         "format": "occ",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "VAR array[1000] :  --배열 선언\nPAR i=[0 FOR 1000]--동시 수행\n array[i] : = 0    --배정",
+            "reason": "The array declaration precedes the replicated PAR. Its indented assignment is the replicated process."
+          }
+        ]
       },
       "if-example": {
         "blocks": [
@@ -755,6 +797,13 @@
           {
             "match": " i=3 --“참”이면 아래 문장만 실\n       행",
             "replacement": " i=3 --“참”이면 아래 문장만 실행"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "IF\n i=1 --“참이면” 아래 문장만 실행\n  out1 !x\n i=2 --“참”이면 아래 문장만 실행\n  out2 !x\n i=3 --“참”이면 아래 문장만 실행\n  out3 !x",
+            "reason": "Each condition precedes its own indented output. The three explanatory comments stay with their conditions."
           }
         ]
       }

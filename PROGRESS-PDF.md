@@ -6004,3 +6004,12 @@ macro invocations correspond to three pairs of instructions. The
 restored pointer declaration in prog1 ends without a semicolon before
 the allocation statement. The break is intentional. Regeneration
 reproduced all 41 reader article projections across the two volumes.
+
+February 1985 article 0032, 오캄의 칼날, pages 44–49. The two Controller
+listings, four process examples and operator table retain 91 internal
+breaks. Eleven previously reviewed joins reunite Korean comments with
+their code in the sequential, alternate and IF examples. The indented
+channel guards and their actions remain on separate rows. The two
+alarm examples each occupy one row. The article describes the
+published program as an excerpt. All nine exports are accounted for,
+and regeneration reproduced all 31 February reader article projections.
