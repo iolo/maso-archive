@@ -396,7 +396,8 @@
             "replacement": "1210 DATA No Nobelium   102(253),Pu Plutonium  94 (242),PrPraseodymium59 11824 9,Pm Promethium 61 (145),PaProtactinium91 (231),Sm Samarium   62 150.35",
             "reason": "Page 108 shows the numeric material following PrPraseodymium59 at the left margin on the continuation row. The comma resumes the same element list, followed by Pm, Pa and Sm. Preserve the numeric transcription as printed."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 93 breaks between numbered statements. The restored continuation stays within DATA line 1210, between the distinct DATA statements at 1200 and 1220."
       }
     },
     "0024": {
@@ -601,7 +602,13 @@
           {
             "decision": "Join",
             "match": "BLUE,\n           CYANIC",
-            "replacement": "BLUE, CYANIC"
+            "replacement": "BLUE, CYANIC",
+            "reason": "CYANIC follows BLUE in the same parenthesized enumeration. The following VAR starts a separate declaration section."
+          },
+          {
+            "decision": "Keep",
+            "match": "TYPE\nRAINBOW = (RED, ORANGE, YELLOW, GREEN, BLUE, CYANIC, VIOLET);\nVAR\nCOLOR, HUE : RAINBOW;",
+            "reason": "TYPE introduces the enumeration and VAR introduces the declaration of COLOR and HUE. Each keyword and its declaration occupy separate rows."
           }
         ]
       },
@@ -1159,7 +1166,8 @@
           "sin28 = .4694715142250061"
         ],
         "from_figure_caption": true,
-        "format": "txt"
+        "format": "txt",
+        "boundary_review": "Keep all 18 breaks. The English and Korean listing commands each display five numbered statements followed by 준비끝. The execution command, input, numeric result and subsequent screen rows remain separate."
       }
     },
     "0053": {

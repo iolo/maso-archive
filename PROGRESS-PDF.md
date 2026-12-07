@@ -9228,3 +9228,11 @@ verified 1,613 breaks before numbered statements and checked the other
 27 against their individual Keep or Uncertain records. Nineteen exports
 have no internal break. Compared every rebuilt download and reader entry
 with the previous projection, accounting for the single removed row.
+
+December 1983 articles 0023, 0034 and 0049. Checked all 93 numbered
+statement boundaries around the element program's DATA line 1210.
+Recorded the three breaks between the Pascal TYPE and VAR headings and
+their declarations after joining the wrapped enumeration. In the bilingual
+screen session each language displays five numbered statements; the run
+command and its result appear on separate rows. Kept its 18 breaks.
+All 91 rebuilt downloads matched their collection reader entries.
