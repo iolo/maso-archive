@@ -1,0 +1,566 @@
+{
+  "volume": "1987-02",
+  "source": "scans",
+  "layout": "reading-items",
+  "articles": {
+    "0003": {
+      "pc": {
+        "items": [
+          "pc"
+        ],
+        "format": "bas"
+      },
+      "msx": {
+        "items": [
+          "msx"
+        ],
+        "format": "bas"
+      },
+      "apple": {
+        "items": [
+          "apple"
+        ],
+        "format": "bas"
+      }
+    },
+    "0004": {
+      "example": {
+        "items": [
+          "example"
+        ],
+        "format": "asm"
+      }
+    },
+    "0005": {
+      "listing": {
+        "items": [
+          "listing"
+        ],
+        "format": "txt"
+      }
+    },
+    "0006": {
+      "integers": {
+        "items": [
+          "integers"
+        ],
+        "format": "txt"
+      },
+      "sum": {
+        "items": [
+          "sum"
+        ],
+        "format": "txt"
+      },
+      "strings": {
+        "items": [
+          "strings"
+        ],
+        "format": "txt"
+      },
+      "convert": {
+        "items": [
+          "convert"
+        ],
+        "format": "txt"
+      },
+      "cat": {
+        "items": [
+          "cat"
+        ],
+        "format": "txt"
+      },
+      "point": {
+        "items": [
+          "point"
+        ],
+        "format": "txt"
+      },
+      "match": {
+        "items": [
+          "match"
+        ],
+        "format": "txt"
+      },
+      "replaceex": {
+        "items": [
+          "replaceex"
+        ],
+        "format": "sno"
+      },
+      "program": {
+        "items": [
+          "program"
+        ],
+        "format": "sno"
+      },
+      "assign": {
+        "items": [
+          "assign"
+        ],
+        "format": "txt"
+      },
+      "plus": {
+        "items": [
+          "plus"
+        ],
+        "format": "txt"
+      },
+      "seven": {
+        "items": [
+          "seven"
+        ],
+        "format": "txt"
+      },
+      "assignv": {
+        "items": [
+          "assignv"
+        ],
+        "format": "txt"
+      },
+      "vectors": {
+        "items": [
+          "vectors"
+        ],
+        "format": "txt"
+      },
+      "expand": {
+        "items": [
+          "expand"
+        ],
+        "format": "txt"
+      },
+      "resultv": {
+        "items": [
+          "resultv"
+        ],
+        "format": "txt"
+      },
+      "mismatch": {
+        "items": [
+          "mismatch"
+        ],
+        "format": "txt"
+      },
+      "triangle": {
+        "items": [
+          "triangle"
+        ],
+        "format": "txt"
+      },
+      "session": {
+        "items": [
+          "session"
+        ],
+        "format": "txt"
+      }
+    },
+    "0007": {
+      "program1": {
+        "items": [
+          "program1"
+        ],
+        "format": "pro"
+      },
+      "triangle": {
+        "items": [
+          "triangle"
+        ],
+        "format": "pro"
+      },
+      "domain": {
+        "items": [
+          "domain"
+        ],
+        "format": "pro"
+      },
+      "sample": {
+        "items": [
+          "sample"
+        ],
+        "format": "pro"
+      },
+      "printcode": {
+        "items": [
+          "printcode"
+        ],
+        "format": "pro"
+      },
+      "program2": {
+        "items": [
+          "program2"
+        ],
+        "format": "pro"
+      },
+      "seekcode": {
+        "items": [
+          "seekcode"
+        ],
+        "format": "pro"
+      },
+      "program3": {
+        "items": [
+          "program3"
+        ],
+        "format": "pro"
+      },
+      "existcode": {
+        "items": [
+          "existcode"
+        ],
+        "format": "pro"
+      },
+      "program4": {
+        "items": [
+          "program4"
+        ],
+        "format": "pro"
+      },
+      "program5": {
+        "items": [
+          "program5"
+        ],
+        "format": "pro"
+      },
+      "facts": {
+        "items": [
+          "facts"
+        ],
+        "format": "txt"
+      },
+      "parents": {
+        "items": [
+          "parents"
+        ],
+        "format": "txt"
+      },
+      "tree": {
+        "items": [
+          "tree"
+        ],
+        "format": "txt"
+      },
+      "program6": {
+        "items": [
+          "program6"
+        ],
+        "format": "pro"
+      }
+    },
+    "0008": {
+      "constants": {
+        "items": [
+          "constants"
+        ],
+        "format": "txt"
+      },
+      "setters": {
+        "items": [
+          "setters"
+        ],
+        "format": "fth"
+      },
+      "list1": {
+        "items": [
+          "list1"
+        ],
+        "format": "fth"
+      },
+      "list2": {
+        "items": [
+          "list2"
+        ],
+        "format": "fth"
+      },
+      "list3": {
+        "items": [
+          "list3"
+        ],
+        "format": "fth"
+      },
+      "factorial": {
+        "items": [
+          "factorial"
+        ],
+        "format": "fth",
+        "forth_definition": true,
+        "omit_rows": [
+          ""
+        ]
+      }
+    },
+    "0009": {
+      "upheap": {
+        "items": [
+          "upheap"
+        ],
+        "format": "pas"
+      },
+      "downheap": {
+        "items": [
+          "downheap"
+        ],
+        "format": "pas"
+      },
+      "remove": {
+        "items": [
+          "remove"
+        ],
+        "format": "pas"
+      },
+      "heapsort": {
+        "items": [
+          "heapsort"
+        ],
+        "format": "pas"
+      },
+      "indcode": {
+        "items": [
+          "indcode"
+        ],
+        "format": "pas"
+      },
+      "basic": {
+        "items": [
+          "basic"
+        ],
+        "format": "bas"
+      },
+      "fortranA": {
+        "items": [
+          "fortranA"
+        ],
+        "format": "f"
+      },
+      "pascalA": {
+        "items": [
+          "pascalA"
+        ],
+        "format": "pas"
+      }
+    },
+    "0012": {
+      "startup": {
+        "items": [
+          "startup"
+        ],
+        "format": "pas",
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "variable_step": true,
+          "keep_blank_rows": true,
+          "rows": 39
+        }
+      },
+      "table": {
+        "items": [
+          "table98",
+          "table99a",
+          "table99b"
+        ],
+        "format": "pas",
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "variable_step": true,
+          "keep_blank_rows": true,
+          "rows": 184
+        }
+      },
+      "sched": {
+        "items": [
+          "sched100a",
+          "sched100b"
+        ],
+        "format": "pas",
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "variable_step": true,
+          "keep_blank_rows": true,
+          "rows": 117
+        }
+      },
+      "msched": {
+        "items": [
+          "ms101a",
+          "ms101b",
+          "ms102a",
+          "ms102b",
+          "ms103a",
+          "ms103b"
+        ],
+        "format": "pas",
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+)(?: |$)",
+          "first": 1,
+          "variable_step": true,
+          "keep_blank_rows": true,
+          "rows": 426
+        }
+      }
+    },
+    "0021": {
+      "test": {
+        "items": [
+          "test"
+        ],
+        "format": "bas"
+      },
+      "dump": {
+        "items": [
+          "dump"
+        ],
+        "format": "txt"
+      },
+      "fixed": {
+        "items": [
+          "fixed"
+        ],
+        "format": "bas"
+      }
+    },
+    "0026": {
+      "apple": {
+        "items": [
+          "apple"
+        ],
+        "format": "bas"
+      },
+      "msx": {
+        "items": [
+          "msx"
+        ],
+        "format": "bas"
+      },
+      "ibm": {
+        "items": [
+          "ibm"
+        ],
+        "format": "bas"
+      }
+    },
+    "0027": {
+      "vpokes": {
+        "items": [
+          "vpokes"
+        ],
+        "format": "txt"
+      },
+      "basic1": {
+        "items": [
+          "basic1"
+        ],
+        "format": "bas"
+      },
+      "basic2": {
+        "items": [
+          "basic2"
+        ],
+        "format": "bas"
+      }
+    },
+    "0028": {
+      "student1": {
+        "items": [
+          "student1"
+        ],
+        "format": "bas"
+      },
+      "teacher1": {
+        "items": [
+          "teacher1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0031": {
+      "steps1": {
+        "items": [
+          "steps1"
+        ],
+        "format": "txt"
+      },
+      "steps4": {
+        "items": [
+          "steps4"
+        ],
+        "format": "txt"
+      },
+      "steps7": {
+        "items": [
+          "steps7"
+        ],
+        "format": "txt"
+      },
+      "steps8": {
+        "items": [
+          "steps8"
+        ],
+        "format": "txt"
+      },
+      "steps9": {
+        "items": [
+          "steps9"
+        ],
+        "format": "txt"
+      },
+      "steps10": {
+        "items": [
+          "steps10"
+        ],
+        "format": "txt"
+      }
+    },
+    "0032": {
+      "use": {
+        "items": [
+          "use"
+        ],
+        "format": "txt"
+      },
+      "reindex": {
+        "items": [
+          "reindex"
+        ],
+        "format": "txt"
+      },
+      "commands": {
+        "items": [
+          "commands"
+        ],
+        "format": "txt"
+      },
+      "order": {
+        "items": [
+          "order"
+        ],
+        "format": "txt"
+      },
+      "dbref": {
+        "items": [
+          "dbref"
+        ],
+        "format": "txt"
+      },
+      "rbref": {
+        "items": [
+          "rbref"
+        ],
+        "format": "txt"
+      },
+      "ifxref": {
+        "items": [
+          "ifxref"
+        ],
+        "format": "txt"
+      }
+    }
+  },
+  "mixed_prose_regions": {
+    "0032": [
+      "rbref2"
+    ]
+  }
+}

@@ -63,3 +63,17 @@ python3 -m tools.scan_cleanup --verify archive/scans/1987-02
 ```
 
 See [progress](../PROGRESS-SCANS.md) and the [plan](../PLAN-SCANS.md).
+
+### February 1987 logical-line pass
+
+The first 14 articles provide 81 exports. The scheduler article yields
+four Pascal files. The program on page 100 ends with an include for
+msched.pas, and the six panels on pages 101–103 supply that file.
+Extraction checks that the printed row numbers increase within each
+file and keeps the indentation following those numbers. The heap
+article has separate BASIC, fixed-form FORTRAN and Pascal downloads.
+The Forth factorial definition retains its recursive call and control
+structure across three lines, with interpreter prompts removed.
+
+All 81 files matched their generated reader entries byte for byte.
+Seven articles and the browser clipboard check remain.
