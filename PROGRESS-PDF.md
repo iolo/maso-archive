@@ -7271,3 +7271,10 @@ checksum panels in article 0016. The other two dumps cover the ranges
 in their DS commands, including the final single-byte D4D0 row in
 article 0019. The regenerated October reader matched the prior export
 byte for byte.
+
+October 1987 articles 0002, 0012 and 0014, six numbered BASIC examples.
+Keep 18 boundaries. READ and DATA have separate interpreter prompts.
+The loop diagram names four numbered lines, including both GOTO targets.
+Each of the four numbered steps in article 0014 repeats the source rows
+of its corresponding addition example. The regenerated October reader
+matched the previous export byte for byte.

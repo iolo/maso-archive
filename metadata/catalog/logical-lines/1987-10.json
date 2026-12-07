@@ -60,7 +60,14 @@
         "scan_assembly_columns": {
           "prefix": "(?:[①②③] |  )\\]",
           "rows": 2
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "③ ]10 READ A, B, C\n  ]20 DATA 1, 2, 3",
+            "reason": "The interpreter prompt precedes both numbered statements. Line 10 reads the values supplied by DATA on line 20."
+          }
+        ]
       },
       "monitor": {
         "items": [
@@ -867,7 +874,14 @@
           "280 GOTO 200"
         ],
         "from_figure_caption": true,
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "160 FOR I=1 TO 20\n190 GOTO 280\n200 NEXT I\n280 GOTO 200",
+            "reason": "The figure identifies four distinct BASIC lines, numbered 160, 190, 200 and 280. Both GOTO targets refer to numbered rows in the figure."
+          }
+        ]
       }
     },
     "0013": {
@@ -983,6 +997,13 @@
         "format": "bas",
         "omit_rows": [
           "1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SU = 5\n20 SU = SU + 2\n30 PRINT SU",
+            "reason": "After the step label, each statement begins with its own BASIC line number. The same numbered rows appear in the corresponding addition example."
+          }
         ]
       },
       "step2": {
@@ -992,6 +1013,13 @@
         "format": "bas",
         "omit_rows": [
           "2"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SU = 5\n20 SU = SU + 2\n30 PRINT SU\n40 GOTO 20",
+            "reason": "After the step label, each statement begins with its own BASIC line number. The same numbered rows appear in the corresponding addition example."
+          }
         ]
       },
       "step3": {
@@ -1001,6 +1029,13 @@
         "format": "bas",
         "omit_rows": [
           "3"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SU = 5\n20 SU = SU + 2\n30 PRINT SU\n35 H = H + SU\n40 GOTO 20",
+            "reason": "After the step label, each statement begins with its own BASIC line number. The same numbered rows appear in the corresponding addition example."
+          }
         ]
       },
       "step4": {
@@ -1010,6 +1045,13 @@
         "format": "bas",
         "omit_rows": [
           "4"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SU = 5\n20 SU = SU + 2\n30 PRINT SU\n35 H = H + SU\n40 IF S < = 76 THEN 20\n50 PRINT H",
+            "reason": "After the step label, each statement begins with its own BASIC line number. The same numbered rows appear in the corresponding addition example."
+          }
         ]
       },
       "ex3": {
