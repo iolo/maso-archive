@@ -6909,9 +6909,10 @@
         ],
         "boundaries": [
           {
-            "decision": "Uncertain",
+            "decision": "Join",
             "match": "2220 IF MID$ (L$(LIN),C7,1) = \"\n\" THEN C7 = 1",
-            "reason": "This scan transcription does not establish the width of the quoted field."
+            "reason": "The corresponding PDF correction in word-correction-a preserves one space before the closing quote. MID$ extracts one character for this comparison.",
+            "replacement": "2220 IF MID$ (L$(LIN),C7,1) = \" \" THEN C7 = 1"
           }
         ]
       },

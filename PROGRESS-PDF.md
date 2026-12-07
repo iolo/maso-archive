@@ -5730,3 +5730,17 @@ is labeled 99 in the PDF and 98 in the scan. Keep both boundaries in
 each witness. The recipes check the exact passage and preserve each
 reading. Regenerating both witnesses reproduced all 53 March article
 projections. This comparison covers statement starts only.
+
+March 1984 article 0041, Microtext correction. The scan recipe now
+joins line 2220 with one space between the quotes. The archived PDF
+block word-correction-a preserves that space at the beginning of
+the continuation, and the comparison extracts one character with
+MID$. All five corrected statements now match across the witnesses.
+Only the scan Microtext export changed. The reader audit verified
+7,704 exports.
+
+The March statement-start comparison also matched the five same-name
+platform listings in article 0004, four BASIC exports in 0009 and
+thirteen in 0015. Their ordered labels and unnumbered row positions
+agree across the witnesses. The quoted display continuation in
+0015's conversion listing remains Uncertain.
