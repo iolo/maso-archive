@@ -2171,7 +2171,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 48
+          "rows": 48,
+          "boundary_review": "Keep all 47 boundaries between numbered source rows. The include comment continues with its own // prefix."
         },
         "boundaries": [
           {
@@ -2191,7 +2192,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 76
+          "rows": 76,
+          "boundary_review": "Keep all 75 boundaries between numbered source rows. Both the method declaration and the call explicitly continue their arguments after trailing semicolons. The export retains 2 rows ending in a continuation semicolon."
         },
         "boundaries": [
           {
@@ -2210,7 +2212,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 44
+          "rows": 44,
+          "boundary_review": "Keep all 43 boundaries between numbered source rows. Separate draw commands have distinct comments. The final comment row repeats the // delimiter."
         },
         "boundaries": [
           {
@@ -2229,7 +2232,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 68
+          "rows": 68,
+          "boundary_review": "Keep all 67 boundaries between numbered source rows. A trailing semicolon continues the window constructor arguments. The export retains 1 row ending in a continuation semicolon."
         },
         "boundaries": [
           {
@@ -2248,7 +2252,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 45
+          "rows": 45,
+          "boundary_review": "Keep all 44 boundaries between numbered source rows. Both constructor explanation rows carry their own // delimiter."
         },
         "boundaries": [
           {
@@ -2272,7 +2277,8 @@
           "rows": 65,
           "missing_ordinals": [
             42
-          ]
+          ],
+          "boundary_review": "Keep all 64 boundaries between numbered source rows. Trailing semicolons explicitly continue the menu initializer through both action blocks. The export retains 14 rows ending in a continuation semicolon. The panel ending at 41 and the panel starting with blank row 43 meet without an inferred row 42."
         },
         "boundaries": [
           {

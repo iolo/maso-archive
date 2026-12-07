@@ -8796,3 +8796,10 @@ the seven downloads. Recorded 368 Keep boundaries. The curve editor
 repeats the coordinate groupings in parallel drawing calls, including
 both four-pair argument lists in Listing 3. All 185 March reader
 entries matched after regeneration.
+
+March 1993 article 0022, Clipper menu Listings 1–6 on pages 325–328.
+Matched all 346 archived rows to their downloads and recorded 340 Keep
+boundaries. Seventeen rows end in explicit continuation semicolons.
+Listing 6 crosses from row 41 to the blank row numbered 43 at the
+panel boundary. Preserved that blank row and the gap in the numbering.
+All 185 March reader entries matched the preceding verified build.
