@@ -10867,3 +10867,10 @@ rows at 170, 190 and 207 remain part of the output row numbering.
 The join at export row 269 removes two indentation spaces before
 appending the second fragment without a separator. All 478 indexed
 BASIC comparisons passed.
+
+May, June and August 1984 indexed BASIC verification. Replayed 16
+additional complete exports containing a leading prompt or reviewed
+layout rows. The replay checks the prompt text and the recorded blank
+or title rows before tracing the program joins. This locates 183 joins
+in May, 555 in June and 862 in August by physical row pair, export
+row and separator. All 478 indexed comparisons passed.

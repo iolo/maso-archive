@@ -1013,7 +1013,7 @@ def reader_inventory(data, projection):
         raise ValueError(f'Missing reader articles: {sorted(set(entries) - seen_articles)}')
 
 
-def indexed_join_locations(archive, corrections, groups, rows, decisions, exported):
+def indexed_join_locations(archive, corrections, groups, rows, decisions, exported, spec, recipes):
     """Replay indexed BASIC groups in export order and locate each physical join."""
     if not rows or not all(row.get('listing_id') in groups and 'line_id' in row for row in rows):
         return []
@@ -1031,10 +1031,21 @@ def indexed_join_locations(archive, corrections, groups, rows, decisions, export
     for group in groups:
         logical_ids = [row['line_id'] for row in rows if row['listing_id'] == group]
         physical = [r['line_id'] for r in corrections['listing_line_index'] if r['listing_id'] == group]
+        companion = None
+        if 'leading_companion' in spec:
+            prompt = recipes[spec['leading_companion']]
+            first, last = prompt['rows']
+            block, = (b for b in article['blocks'] if b['id'] == prompt['block'])
+            if first != 1 or last < first:
+                raise ValueError(f'{archive}/{group}: invalid leading companion range')
+            companion = block['text'].splitlines(keepends=True)[:last]
+            physical = physical[len(companion):]
+        annotations = spec.get('layout_rows', {})
+        physical = [part for part in physical if part not in annotations]
         if physical != [part for line in logical_ids for part in reviewed[line]]:
             return []
         separators = {line: decisions[line] for line in logical_ids if line in decisions}
-        parts.append(project(source, corrections, group, separators))
+        parts.append(project(source, corrections, group, separators, companion, annotations))
     if ''.join(parts) != exported:
         return []
     locations = []
@@ -1291,7 +1302,7 @@ def indexed_basic_inventory(folder):
                         kind = 'matching-labels-with-reviewed-continuations'
                 joins = []
                 if index == 'logical_listing_line_index' and isinstance(boundaries, dict):
-                    joins = indexed_join_locations(archive, corrections, groups, rows, boundaries, path.read_text())
+                    joins = indexed_join_locations(archive, corrections, groups, rows, boundaries, path.read_text(), spec, recipes)
                 yield dict(volume=volume, article=article, medium='pdf', group=group, indexed_groups=groups, index=index,
                            indexed_joins=joins,
                            archive=str(archive.with_name('corrections.json').relative_to(ROOT)),
