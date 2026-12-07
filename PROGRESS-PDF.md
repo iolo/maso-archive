@@ -8919,3 +8919,10 @@ A clean December build matched every catalog download and reader entry.
 Verified coverage of all surviving newlines using exact text matches or
 whole-listing reviews. Only shell-fragment.c changed in the collection
 reader and the inventory audit ran across 7,742 exports.
+
+September 1991 article 0008, 24 C++ excerpts. Matched each trailing
+blank to its archived block. The article's corrections record specifies
+two line feeds as a transcription separator and leaves original spacing
+unverified. Recorded the final blank in each export as Uncertain and
+preserved it. All 129 regenerated September reader entries matched the
+collection projection.
