@@ -7468,3 +7468,10 @@ continuation completes the Korean phrase in the preceding comment.
 Kept 265 boundaries, including cases where a continued explanation
 shares the next row with another instruction. Compared all 206 reader
 exports with the prior version after applying exactly those two joins.
+
+January 1988 article 0013, page 113 REMOVE console example. Joined
+the trailing word abort to the removal prompt. The text2 declaration
+in the article's assembly listing places carriage return and line
+feed around the whole prompt. The console transcription's period
+before abort is preserved. All 206 reader exports matched the prior
+version after applying this one join.

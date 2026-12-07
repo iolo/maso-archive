@@ -1095,7 +1095,20 @@
           "a-p113-console"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "Press ENTER to remove, ESC to .\nabort",
+            "replacement": "Press ENTER to remove, ESC to . abort",
+            "reason": "In REMOVE.ASM the text2 message places carriage return and line feed only before and after the entire prompt. Preserve the punctuation of the console transcription."
+          },
+          {
+            "decision": "Keep",
+            "match": "Number of installations: 3\nSUPERKEY\nSIDEKICK\nTIMER HGKEY\n\nPress ENTER to remove, ESC to . abort",
+            "reason": "The count precedes three installation records. A blank separates the records from the removal prompt."
+          }
+        ]
       },
       "install-bas": {
         "blocks": [
