@@ -509,3 +509,13 @@ copied it with Ctrl+C. All 108 clipboard strings, rendered texts and decoded
 download payloads matched the corresponding UTF-8 export files. This check
 covers the native code-block inventory. Examples embedded in prose and
 other page regions still need screening.
+
+### November 1984 prose screen · music, sound keyboard and Q&A
+
+Eleven additional text exports recover displayed examples from prose blocks.
+On page 47 the organ save command wraps between 8H and 9000. The join keeps
+the transcription's 8H prefix and quotation marks. Six sound-keyboard
+examples retain the printed prompt, return and omission marks where present.
+The SPC-1000 question and answer keep CALL 0 and CALL 0000 as separate
+readings. All eleven files matched the reader projection. Their clipboard
+checks and screening of further embedded examples are pending.

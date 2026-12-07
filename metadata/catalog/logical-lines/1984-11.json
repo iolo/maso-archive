@@ -647,6 +647,60 @@
       "sound-4": {
         "projection": "reviewed-row-text",
         "format": "txt"
+      },
+      "monitor-input-example": {
+        "block": "usage",
+        "rows": [
+          4,
+          4
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "tape-save": {
+        "block": "usage",
+        "rows": [
+          7,
+          7
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "tape-load": {
+        "block": "usage",
+        "rows": [
+          11,
+          11
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "monitor-run": {
+        "block": "usage",
+        "rows": [
+          13,
+          13
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "disk-save": {
+        "block": "usage",
+        "rows": [
+          21,
+          21
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "disk-run": {
+        "block": "usage",
+        "rows": [
+          24,
+          24
+        ],
+        "format": "txt",
+        "joins": []
       }
     },
     "0036": {
@@ -1285,6 +1339,38 @@
         ],
         "format": "txt",
         "joins": []
+      },
+      "music-call": {
+        "block": "a-usage-explanation",
+        "rows": [
+          3,
+          3
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "mint-organ-savem": {
+        "block": "b-text-p047-usage",
+        "rows": [
+          2,
+          3
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "8H\n9000",
+            "replacement": "8H9000"
+          }
+        ]
+      },
+      "savem-form": {
+        "block": "b-text-p047-usage",
+        "rows": [
+          5,
+          5
+        ],
+        "format": "txt",
+        "joins": []
       }
     },
     "0018": {
@@ -1324,6 +1410,26 @@
         "reason": "The author printed the program in LISZT format. Preserve statement and remark layout. Original BASIC separators and control bytes are uncertain.",
         "logical_index": "logical_listing_line_index",
         "physical_index": "listing_line_index"
+      }
+    },
+    "0039": {
+      "question-call": {
+        "block": "q3-question",
+        "rows": [
+          5,
+          5
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "answer-call": {
+        "block": "q3-answer",
+        "rows": [
+          7,
+          7
+        ],
+        "format": "txt",
+        "joins": []
       }
     }
   }
