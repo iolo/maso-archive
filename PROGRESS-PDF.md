@@ -8553,3 +8553,10 @@ second 185 separates it from the next call. Recorded 245 Keep and
 six Uncertain boundaries where the printed break falls between a
 function name and its opening parenthesis. Verified exact agreement
 with the listing download and all 322 July reader entries.
+
+July 1995 article 0017, GNU directory on pages 305–310 and five
+companion examples. Replayed all 24 source columns in order and
+verified exactly two populated fields in each of 904 directory rows.
+Keep all 903 boundaries, including the 23 column transitions. Recorded
+19 additional Keep decisions in two C examples, the download sites and
+two build sessions. All 322 regenerated July reader entries matched.

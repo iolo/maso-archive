@@ -30,7 +30,8 @@
           "c-dir-310-c4-rows"
         ],
         "format": "tsv",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 903 boundaries. Each of the 904 rows has a command and its package. The 24 ordered source columns on pages 305–310 preserve complete pairs, including repeated command names with different packages."
       },
       "c-step1-command": {
         "blocks": [
@@ -44,7 +45,14 @@
           "c-step1-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <stdio.h>\nmain()\n{\nprintf(\"\"Hello,World. \\n\");\n}",
+            "reason": "The include, main signature, opening brace, printf statement and closing brace occupy separate lines."
+          }
+        ]
       },
       "d-bison-run": {
         "blocks": [
@@ -214,7 +222,14 @@
           "e-gmp-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "{\n  MP_INT integ;\n  mpz_init_set_str(&integ,\n    \"3141592653589793238462643383279502884\", 10);\n  mpz_add(&integ, ...);\n  ...\n  mpz_sub(&integ, ...);\n  mpz_clear(&integ):\n}",
+            "reason": "The initialization call indents the long decimal string after its first argument. The addition, omission marker, subtraction and cleanup occupy separate rows."
+          }
+        ]
       },
       "e-gawk-code": {
         "blocks": [
@@ -270,7 +285,14 @@
           "e-download-sites"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "cair-archive.kaist.ac.kr /pub/gnu\nftp.nuri.net            /pub/gnu\nftp.kornet.co.kr        /pub/gnu",
+            "reason": "Each row pairs a distinct host with its complete directory path."
+          }
+        ]
       },
       "f-cc-syntax": {
         "blocks": [
@@ -356,14 +378,28 @@
           "f-make-repeat-session"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "$ make\neditor is up to date",
+            "reason": "The shell command is followed by its up-to-date status output."
+          }
+        ]
       },
       "f-make-build-code": {
         "blocks": [
           "f-make-build-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "$cc -c main.c\n$cc -c sample1.c\n$cc -c sample2.c\n$cc -o samasm.o samasm.s\n$cc -o test main.o sample1.o sample2.o samasm.o \\ /usr/yim/lib/samlib.o",
+            "reason": "Each row begins a new shell command. Four compiler invocations precede the final linking command."
+          }
+        ]
       },
       "f-gcc-syntax": {
         "blocks": [
