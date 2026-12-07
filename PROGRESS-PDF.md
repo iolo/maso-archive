@@ -10023,3 +10023,9 @@ the Applesoft Global Editor and two checksum routines. The monitor
 routine places three entry labels on separate rows. The Apple routine
 ends with two labeled address prompts, each followed by its own DFB 0
 terminator. The May reader export matched its preceding build.
+
+June 1985 article 0039. Reviewed twelve assembler editor examples.
+Compared six versions of the sixteen-row source across tab settings
+and editing commands. The inserted BEQ LOOP occupies row 14, and the
+post-deletion listing restores the original row sequence. The June
+reader export matched the preceding build.

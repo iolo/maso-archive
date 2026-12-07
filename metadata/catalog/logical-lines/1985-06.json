@@ -1701,7 +1701,8 @@
           "prefix": " *(?P<ordinal>\\d+) ",
           "first": 1,
           "rows": 16
-        }
+        },
+        "boundary_review": "Keep all fifteen breaks. The add, list, post-deletion and tab-setting examples repeat the same sixteen source rows in order, including the separate ASC string and DFB terminator."
       },
       "list-example-1-commands-1": {
         "format": "txt",
@@ -1726,7 +1727,8 @@
           "prefix": " *(?P<ordinal>\\d+) ",
           "first": 1,
           "rows": 16
-        }
+        },
+        "boundary_review": "Keep all fifteen breaks. The add, list, post-deletion and tab-setting examples repeat the same sixteen source rows in order, including the separate ASC string and DFB terminator."
       },
       "insert-example-1-commands-1": {
         "format": "txt",
@@ -1736,7 +1738,8 @@
         "item_rows": [
           1,
           4
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The insert command precedes the entered instruction at 14, the bare prompt at 15 and the list command."
       },
       "insert-example-1-source-5": {
         "format": "asm",
@@ -1751,7 +1754,8 @@
           "prefix": " *(?P<ordinal>\\d+) ",
           "first": 1,
           "rows": 17
-        }
+        },
+        "boundary_review": "Keep all sixteen breaks. Compared with the original listing, BEQ LOOP is inserted as row 14 before END JMP WARMSTART. Deleting row 14 restores the original sixteen-row layout."
       },
       "delete-example-1-commands-1": {
         "format": "txt",
@@ -1761,7 +1765,8 @@
         "item_rows": [
           1,
           2
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The delete and list commands each start with their own colon prompt."
       },
       "delete-example-1-source-3": {
         "format": "asm",
@@ -1776,7 +1781,8 @@
           "prefix": " *(?P<ordinal>\\d+) ",
           "first": 1,
           "rows": 16
-        }
+        },
+        "boundary_review": "Keep all fifteen breaks. The add, list, post-deletion and tab-setting examples repeat the same sixteen source rows in order, including the separate ASC string and DFB terminator."
       },
       "find-example-1": {
         "format": "txt",
@@ -1825,7 +1831,8 @@
         "item_rows": [
           1,
           2
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The tab command and list command each start at a new prompt."
       },
       "tabs-example-b-1-source-3": {
         "format": "asm",
@@ -1840,7 +1847,8 @@
           "prefix": " *(?P<ordinal>\\d+) ",
           "first": 1,
           "rows": 16
-        }
+        },
+        "boundary_review": "Keep all fifteen breaks. The add, list, post-deletion and tab-setting examples repeat the same sixteen source rows in order, including the separate ASC string and DFB terminator."
       },
       "tabs-example-b-1-commands-19": {
         "format": "txt",
@@ -1850,7 +1858,8 @@
         "item_rows": [
           19,
           20
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The tab settings appear together after T. The following L command has its own prompt."
       },
       "tabs-example-b-1-source-21": {
         "format": "asm",
@@ -1865,7 +1874,8 @@
           "prefix": " *(?P<ordinal>\\d+) ",
           "first": 1,
           "rows": 16
-        }
+        },
+        "boundary_review": "Keep all fifteen breaks. The add, list, post-deletion and tab-setting examples repeat the same sixteen source rows in order, including the separate ASC string and DFB terminator."
       },
       "test": {
         "format": "asm",
@@ -1886,7 +1896,8 @@
           "rows": 16,
           "continuation_pattern": "[A-F0-9]{4}:[A-F0-9]{2}(?: [A-F0-9]{2}){0,2}",
           "object_continuations": 4
-        }
+        },
+        "boundary_review": "Keep all fifteen breaks. The add, list, post-deletion and tab-setting examples repeat the same sixteen source rows in order, including the separate ASC string and DFB terminator."
       },
       "assembly-report": {
         "format": "txt",
@@ -1896,7 +1907,8 @@
         "item_rows": [
           23,
           29
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The assembly status precedes two symbol tables separated by blank rows. Both contain the same seven address/name pairs, first ordered by name and then by address."
       }
     },
     "0041": {
