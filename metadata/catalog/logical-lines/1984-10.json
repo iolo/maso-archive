@@ -7635,6 +7635,47 @@
           "Listing 2 supplies the base for the two printed change listings. Line 47 reads WR$ five times; the union variant reads it four times. Spaces inside padded print strings are estimated from the character grid."
         ]
       }
+    },
+    "0008": {
+      "invader-84-lines-1000-1260": {
+        "anchor": "inv-desc-1000",
+        "format": "bas",
+        "panels": [
+          {
+            "region": "inv-listing-opening",
+            "sha256": "2b0a3108b9b73bf8812a66b883dbb92e27f55c6034b580b42d3eb7bd06129bc2",
+            "lines": [
+              "1000 CLEAR",
+              "1010 CONSOLE ,,,0",
+              "1020 SCREEN 3,2,2",
+              "1030 COLOR 2,3,1",
+              "1040 CLS",
+              "1050 COLOR 1",
+              "1060 PRINT",
+              "1070 PRINT \"ATTACK & INVADER\"",
+              "1080 COLOR 2",
+              "1090 COLOR 1",
+              "1100 LOCATE 2,5",
+              "1110 PRINT \"k\"",
+              "1120 LOCATE 2,5",
+              "1130 PRINT \"H\";",
+              "1140 COLOR 2",
+              "1150 PRINT \"....50 point\"",
+              "1160 COLOR 2",
+              "1170 LOCATE 2,7",
+              "1180 PRINT \"X\"",
+              "1190 LOCATE 2,7",
+              "1200 PRINT \"#\";",
+              "1210 COLOR 2",
+              "1220 PRINT \"....10 point\"",
+              "1230 LOCATE 2,11",
+              "1240 PRINT \"HIT ANY KEY\"",
+              "1250 IF INKEY$ = \"\" THEN 1250",
+              "1260 CLS"
+            ]
+          }
+        ]
+      }
     }
   },
   "volume": "1984-10"
