@@ -306,12 +306,59 @@ def reader_inventory(data, projection):
         raise ValueError(f'Missing reader articles: {sorted(set(entries) - seen_articles)}')
 
 
+def indexed_basic_inventory(folder):
+    """Compare linked PDF BASIC exports with ordered archival statement labels."""
+    import itertools
+
+    catalogs = {}
+    for record in map(json.loads, (folder / 'collection-inventory.jsonl').read_text().splitlines()):
+        if record['medium'] != 'pdf' or not record['pdf_groups']:
+            continue
+        volume, article = record['volume'], record['article']
+        if volume not in catalogs:
+            catalogs[volume] = read(ROOT / f'metadata/catalog/logical-lines/{volume}.json')['articles']
+        recipes = catalogs[volume].get(article, {})
+        archive = ROOT / record['map']
+        corrections = read(archive.with_name('corrections.json'))
+        for group in record['pdf_groups']:
+            names = set(record['pdf_group_block_exports'].get(group, {}))
+            names.update(record['pdf_group_region_exports'].get(group, {}))
+            if group in recipes:
+                names.add(group)
+            for name in sorted(names):
+                spec = recipes[name]
+                basename = spec.get('basename', name)
+                path = folder / volume / article / (basename + '.bas')
+                if spec.get('format', 'bas') != 'bas' or not path.is_file():
+                    continue
+                for index in ('logical_listing_line_index', 'listing_line_index'):
+                    rows = [row for row in corrections.get(index, []) if row.get('listing_id') == group]
+                    if rows:
+                        break
+                if not rows or any(type(row.get('printed_line')) is not int for row in rows):
+                    continue
+                expected = [row['printed_line'] for row in rows]
+                actual = [int(m[1]) if (m := re.match(r'^\s*([0-9]+)', line)) else None
+                          for line in path.read_text().splitlines()]
+                mismatch = next((i for i, pair in enumerate(itertools.zip_longest(expected, actual,
+                                      fillvalue=object()), 1) if pair[0] != pair[1]), None)
+                yield dict(volume=volume, article=article, medium='pdf', group=group, index=index,
+                           archive=str(archive.with_name('corrections.json').relative_to(ROOT)),
+                           export=str(path.relative_to(ROOT)), indexed_rows=len(expected),
+                           export_rows=len(actual), first_different_row=mismatch,
+                           kind='label-difference' if mismatch else 'matching-labels')
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--reader-audit', action='store_true', help='Check the volunteer reader and inventory its exports')
+    parser.add_argument('--indexed-basic-audit', action='store_true', help='Compare archived PDF labels to BASIC exports')
     args = parser.parse_args()
     folder = ROOT / 'work/logical-lines'
-    if args.reader_audit:
+    if args.indexed_basic_audit:
+        records = indexed_basic_inventory(folder)
+        output = folder / 'indexed-basic-inventory.jsonl'
+    elif args.reader_audit:
         records = reader_inventory(ROOT / 'dist/reading-room-volunteer/data', folder / 'reader.json')
         output = folder / 'reader-inventory.jsonl'
     else:

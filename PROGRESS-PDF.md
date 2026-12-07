@@ -5389,3 +5389,8 @@ line labels in their archived listing indexes. A fresh export checked
 895 numbered rows and the 889 boundaries between them. The regression
 compares each program separately so an inline example sharing a line
 number with the main program cannot substitute for that program's row.
+
+The indexed BASIC audit found exact ordered label matches in 380 PDF
+exports across 11 volumes, covering 10,894 internal boundaries. Another
+89 group-to-export comparisons differed. Their first differing rows are
+recorded in the generated inventory for follow-up.

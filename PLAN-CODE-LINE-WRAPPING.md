@@ -243,3 +243,12 @@ in the March 1984 scan of article 0042 (100DEFCHR$ followed by 200 PRINT),
 October 1985 article 0035 (the comment at 1050), and December 1985
 article 0025 (comments at 5 and 6). The October 1984 Invader 84 music
 fragment beginning 64f64 still has no recognized statement start.
+
+After generating the collection inventory and paper exports, run
+`python3 -m tools.inventory_logical_lines --indexed-basic-audit`.
+For PDF groups with integer labels on every indexed row, this compares
+the whole ordered label sequence against each linked BASIC export.
+The local indexed-basic-inventory.jsonl records the source index, export,
+row counts and first differing row. Differences can arise from an export
+spanning multiple groups or an intentional unnumbered row and require
+review before editing.
