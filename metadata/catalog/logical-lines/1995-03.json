@@ -1389,6 +1389,50 @@
           {
             "match": "Delivery Service,\n  Part II",
             "replacement": "Delivery Service, Part II"
+          },
+          {
+            "match": "VALUE=\"cash\"\n  CHECKED",
+            "replacement": "VALUE=\"cash\" CHECKED"
+          },
+          {
+            "match": "VALUE=\n  \"americanexpress\"",
+            "replacement": "VALUE=\"americanexpress\""
+          },
+          {
+            "match": "TYPE=\"submit\"\n  VALUE=\"Order Pizza\"",
+            "replacement": "TYPE=\"submit\" VALUE=\"Order Pizza\""
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "<LI> INPUT TYPE=\"checkbox\" NAME=\"topping\" VALUE=\"pepperoni\">\n  Pepperoni.",
+            "reason": "The field tag is complete and its label begins on an indented row. The column width and repeated label indentation support either a wrap or an intentional source break."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "<LI> INPUT TYPE=\"checkbox\" NAME=\"topping\" VALUE=\"sausage\">\n  Sausage.",
+            "reason": "The field tag is complete and its label begins on an indented row. The column width and repeated label indentation support either a wrap or an intentional source break."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "<LI> INPUT TYPE=\"checkbox\" NAME=\"topping\" VALUE=\"anchovies\">\n  Anchovies.",
+            "reason": "The field tag is complete and its label begins on an indented row. The column width and repeated label indentation support either a wrap or an intentional source break."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "<LI> INPUT TYPE=\"radio\" NAME=\"paymethod\" VALUE=\"check\">\n  Check.",
+            "reason": "The field tag is complete and its label begins on an indented row. The column width and repeated label indentation support either a wrap or an intentional source break."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "<LI> INPUT TYPE=\"radio\" NAME=\"paymethod\" VALUE=\"mastercard\">\n  Mastercard.",
+            "reason": "The field tag is complete and its label begins on an indented row. The column width and repeated label indentation support either a wrap or an intentional source break."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "<DD> INPUT TYPE=\"radio\" NAME=\"callfirst\" VALUE=\"yes\" CHECKED>\n  Yes.</I>",
+            "reason": "The field tag is complete and its label begins on an indented row. The column width and repeated label indentation support either a wrap or an intentional source break."
           }
         ]
       },
@@ -1397,7 +1441,16 @@
           "a-list2"
         ],
         "format": "html",
-        "joins": []
+        "joins": [
+          {
+            "match": "TYPE=\"submit\"\n  VALUE=\"Submit Choices\"",
+            "replacement": "TYPE=\"submit\" VALUE=\"Submit Choices\""
+          },
+          {
+            "match": "VALUE=\n  \"Reset\"",
+            "replacement": "VALUE=\"Reset\""
+          }
+        ]
       },
       "a-tables": {
         "blocks": [
@@ -1425,7 +1478,16 @@
           "a-input-tag"
         ],
         "format": "html",
-        "joins": []
+        "joins": [
+          {
+            "match": "name=\n\"input name\"",
+            "replacement": "name=\"input name\""
+          },
+          {
+            "match": "[size=number]\n[maxlength=number]",
+            "replacement": "[size=number] [maxlength=number]"
+          }
+        ]
       },
       "a-select-tag": {
         "blocks": [

@@ -6119,3 +6119,13 @@ paragraph tags remain Uncertain. Both begin at the left margin after
 complete controls near the column edge. The other logical breaks
 are Keep. Only the registration form changed in the March reader
 projection. The rebuilt reader audit verified 7,741 downloads.
+
+March 1995 article 0051, Listings 1 and 2 and the INPUT syntax example.
+Archived PDF pages 503 and 504 show seven further wraps inside input
+tags. Join the American Express and Reset values immediately after
+their equals signs. Preserve a space between adjacent attributes in
+the cash and submit controls. The INPUT syntax template spans three
+printed rows and exports as one. Six breaks before labels in Listing
+1 remain Uncertain because both the column width and repeated
+indentation explain their placement. Only these three HTML exports
+changed, and the rebuilt reader audit verified 7,741 downloads.
