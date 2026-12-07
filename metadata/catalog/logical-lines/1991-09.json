@@ -1661,6 +1661,38 @@
             "reason": "Only the final blank row is uncertain. PDF page 286 shows the end of the excerpt without a separately identified blank source row."
           }
         ]
+      },
+      "p283-schema1": {
+        "blocks": [
+          "p283-schema1"
+        ],
+        "block_kind": "prose",
+        "format": "txt",
+        "joins": [],
+        "boundary_review": "Keep each numbered field on a separate row under its database heading. The two schema reports contain seven and three fields respectively."
+      },
+      "p283-schema2": {
+        "blocks": [
+          "p283-schema2"
+        ],
+        "block_kind": "prose",
+        "format": "txt",
+        "joins": [],
+        "boundary_review": "Keep the two numbered field definitions, index command and total on separate rows."
+      },
+      "p283-function-catalog": {
+        "blocks": [
+          "p283-function-catalog"
+        ],
+        "block_kind": "prose",
+        "format": "txt",
+        "joins": [
+          {
+            "match": "chrtran(), strtran(),\nstuff()를",
+            "replacement": "chrtran(), strtran(), stuff()를"
+          }
+        ],
+        "boundary_review": "Keep each printed function group. Join the explanatory sentence where the list of replacement functions continues with stuff()."
       }
     },
     "0017": {

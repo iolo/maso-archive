@@ -10294,3 +10294,10 @@ boxes start at normalized y=0.764, just above the frame at 0.765, so a
 strict enclosure test misses them. The reader text matches the restored
 block. Its cataloged Keep decision preserves the solitary semicolon as
 the empty while body before the following outportb statement.
+
+September 1991 article 0015, page 283. Recovered three listing exports
+from existing prose transcriptions beside the archived figures. Listings
+1 and 2 keep each database field definition on its own row. Listing 3
+keeps the function groups and joins the two halves of the final
+explanatory sentence before stuff(). Verified all three texts against
+their source blocks and all preceding volume exports against the reader.
