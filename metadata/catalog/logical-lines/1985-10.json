@@ -507,6 +507,26 @@
             "decision": "Keep",
             "match": "49 6   FORMAT(//' Input equation #(1-7) for details or 0 for none,\n50     READ(*,'(I1)') K",
             "reason": "Compiler rows 49 and 50 separate the prompt FORMAT from the READ of K. The worked example shows a response after the prompt. The end of the FORMAT text remains unverified."
+          },
+          {
+            "decision": "Keep",
+            "match": "4      DIMENSION X(100),Y(100),XL(100),YL(100),ALPHA(7),BETA(7),\n5     &         SQERR(7)",
+            "reason": "Compiler row 5 continues the array declarations with SQERR(7) after the comma on row 4."
+          },
+          {
+            "decision": "Keep",
+            "match": "36 3   FORMAT(//78('-')/' CURVE TYPE',12X,'SQUARE ERROR',10X\n37    &         'PARAMETER A        ','PARAMETER B'/78('-'))",
+            "reason": "Compiler row 37 continues the table header with the two parameter labels."
+          },
+          {
+            "decision": "Keep",
+            "match": "45 5   FORMAT(78('-')//' Equation #',I1,':   ',A20,'has the best',\n46    &         ' linearized fit.')",
+            "reason": "The ampersand on row 46 continues the best-fit message. The worked output prints the complete phrase."
+          },
+          {
+            "decision": "Keep",
+            "match": "54 7       FORMAT(//' Details: YCALC is obtained using curve #',\n55    &             I1,':  ',A20//11X,'X-DATA',10X,'Y-DATA',\n56    &             10X,'Y-CALC',10X,'% DIFF.'/67('-'))",
+            "reason": "Rows 55 and 56 continue the same FORMAT, placing the equation identifier before the four data headings."
           }
         ]
       },

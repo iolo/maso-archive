@@ -8191,3 +8191,10 @@ table prints the third heading supplied by compiler row 20. In the
 integration example, rows 14 and 15 continue the same FORMAT for the
 Simpson and Romberg fields. Verified the November PDF exports against
 the combined reader.
+
+October 1985 article 0003, CURFIT compiler listing. Kept the five
+ampersand-marked continuation rows in the DIMENSION declaration and
+FORMAT statements 3, 5 and 7. The worked output confirms the best-fit
+message across compiler rows 45 and 46. Rows 55 and 56 continue one
+FORMAT through its four data headings. Verified all October PDF reader
+exports against the combined projection.
