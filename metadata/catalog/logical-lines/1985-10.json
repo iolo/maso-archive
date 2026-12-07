@@ -143,6 +143,335 @@
         "joins": []
       }
     },
+    "0010": {
+      "monitor-commands": {
+        "blocks": [
+          "monitor-commands"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "basic": {
+        "blocks": [
+          "basic"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "50 FI$ = \"\":NF$ = \"\":NI$ = \"\":NA$ = \"\":D$ = CHR$\n    (13) + CHR$ (4)",
+            "replacement": "50 FI$ = \"\":NF$ = \"\":NI$ = \"\":NA$ = \"\":D$ = CHR$ (13) + CHR$ (4)"
+          },
+          {
+            "match": "80 SP = 0:CH = 24: GOSUB 450:T2 = T + (T1 > T) *\n    218:S2 = S",
+            "replacement": "80 SP = 0:CH = 24: GOSUB 450:T2 = T + (T1 > T) * 218:S2 = S"
+          },
+          {
+            "match": "90 VTAB 24:A$ = \"RUN=LETTER OR <D1>=1,<D2>=2,LO\n    AD=3,LOCK=4,UNLOCK=5,DELETE=6,RENAME=7,EXIT=",
+            "replacement": "90 VTAB 24:A$ = \"RUN=LETTER OR <D1>=1,<D2>=2,LOAD=3,LOCK=4,UNLOCK=5,DELETE=6,RENAME=7,EXIT="
+          },
+          {
+            "match": "90 VTAB 24:A$ = \"RUN=LETTER OR <D1>=1,<D2>=2,LOAD=3,LOCK=4,UNLOCK=5,DELETE=6,RENAME=7,EXIT=\n    8,PRINT=9,SELETE=0\"",
+            "replacement": "90 VTAB 24:A$ = \"RUN=LETTER OR <D1>=1,<D2>=2,LOAD=3,LOCK=4,UNLOCK=5,DELETE=6,RENAME=7,EXIT=8,PRINT=9,SELETE=0\""
+          },
+          {
+            "match": "100 B$ = \"RUN\": HTAB 1: PRINT LEFT$ (A$,39);:A$\n    = MID$ (A$,2) + LEFT$ (A$,1):K = PEEK ( -",
+            "replacement": "100 B$ = \"RUN\": HTAB 1: PRINT LEFT$ (A$,39);:A$ = MID$ (A$,2) + LEFT$ (A$,1):K = PEEK ( -"
+          },
+          {
+            "match": "100 B$ = \"RUN\": HTAB 1: PRINT LEFT$ (A$,39);:A$ = MID$ (A$,2) + LEFT$ (A$,1):K = PEEK ( -\n    16384)",
+            "replacement": "100 B$ = \"RUN\": HTAB 1: PRINT LEFT$ (A$,39);:A$ = MID$ (A$,2) + LEFT$ (A$,1):K = PEEK ( - 16384)"
+          },
+          {
+            "match": "140 HTAB 1: CALL - 868: IF K = 8 THEN GOSUB 2\n    10: SPEED= 100: END",
+            "replacement": "140 HTAB 1: CALL - 868: IF K = 8 THEN GOSUB 210: SPEED= 100: END"
+          },
+          {
+            "match": "190 PE = PEEK (44578): IF PE < > 234 THEN GOSUB\n    220: GOTO 50",
+            "replacement": "190 PE = PEEK (44578): IF PE < > 234 THEN GOSUB 220: GOTO 50"
+          },
+          {
+            "match": "210 POKE 44578,32: POKE 44579,47: POKE 44580,17\n    4: POKE 44567,29:SW = 1: RETURN",
+            "replacement": "210 POKE 44578,32: POKE 44579,47: POKE 44580,174: POKE 44567,29:SW = 1: RETURN"
+          },
+          {
+            "match": "220 POKE 44578,234: POKE 44579,234: POKE 44580,\n    234: POKE 44567,12:SW = 0: RETURN",
+            "replacement": "220 POKE 44578,234: POKE 44579,234: POKE 44580,234: POKE 44567,12:SW = 0: RETURN"
+          },
+          {
+            "match": "230 PRINT \"PRESS'LETTER' YOU WISH TO \"; CHR$ (7\n    );: IF K = 3 THEN B$ = \"LOAD\"",
+            "replacement": "230 PRINT \"PRESS'LETTER' YOU WISH TO \"; CHR$ (7);: IF K = 3 THEN B$ = \"LOAD\""
+          },
+          {
+            "match": "260 IF K = 6 THEN B$ = \"DELETE\": PRINT CHR$ (7\n    ); CHR$ (7);",
+            "replacement": "260 IF K = 6 THEN B$ = \"DELETE\": PRINT CHR$ (7); CHR$ (7);"
+          },
+          {
+            "match": "310 IF K = < T1 + 16 THEN CH = 1:H1 = 6:H2 = 3\n    9:CV = K + S1 - T1 - 16: IF SW = 0 THEN H2 =",
+            "replacement": "310 IF K = < T1 + 16 THEN CH = 1:H1 = 6:H2 = 39:CV = K + S1 - T1 - 16: IF SW = 0 THEN H2 ="
+          },
+          {
+            "match": "310 IF K = < T1 + 16 THEN CH = 1:H1 = 6:H2 = 39:CV = K + S1 - T1 - 16: IF SW = 0 THEN H2 =\n    19",
+            "replacement": "310 IF K = < T1 + 16 THEN CH = 1:H1 = 6:H2 = 39:CV = K + S1 - T1 - 16: IF SW = 0 THEN H2 = 19"
+          },
+          {
+            "match": "320 IF K > T1 + 16 THEN CH = 21:H1 = 26:H2 = 39\n    :CV = K + S2 - T2 - 16",
+            "replacement": "320 IF K > T1 + 16 THEN CH = 21:H1 = 26:H2 = 39:CV = K + S2 - T2 - 16"
+          },
+          {
+            "match": "330 GOSUB 440: IF C = 194 AND (B$ = \"RUN\" OR B$\n    = \"LOAD\") THEN B$ = \"B\" + B$",
+            "replacement": "330 GOSUB 440: IF C = 194 AND (B$ = \"RUN\" OR B$ = \"LOAD\") THEN B$ = \"B\" + B$"
+          },
+          {
+            "match": "350 IF (B$ = \"RUN\" OR B$ = \"LOAD\") OR (B$ = \"BR\n    UN\" OR B$ = \"BLOAD\") THEN GOSUB 210",
+            "replacement": "350 IF (B$ = \"RUN\" OR B$ = \"LOAD\") OR (B$ = \"BRUN\" OR B$ = \"BLOAD\") THEN GOSUB 210"
+          },
+          {
+            "match": "360 FOR CH = H1 TO H2: GOSUB 440:FI$ = FI$ + CHR$\n    (C): NEXT CH",
+            "replacement": "360 FOR CH = H1 TO H2: GOSUB 440:FI$ = FI$ + CHR$ (C): NEXT CH"
+          },
+          {
+            "match": "370 IF B$ = \"RENAME\" THEN HTAB 1: CALL - 868:\n    INPUT \"NEW NAME: \";NF$:NI$ = \" \" + NF$ + \"<",
+            "replacement": "370 IF B$ = \"RENAME\" THEN HTAB 1: CALL - 868: INPUT \"NEW NAME: \";NF$:NI$ = \" \" + NF$ + \"<"
+          },
+          {
+            "match": "370 IF B$ = \"RENAME\" THEN HTAB 1: CALL - 868: INPUT \"NEW NAME: \";NF$:NI$ = \" \" + NF$ + \"<\n    -\":NA$ = \",\" + NF$: IF NF$ = \"\" THEN 370",
+            "replacement": "370 IF B$ = \"RENAME\" THEN HTAB 1: CALL - 868: INPUT \"NEW NAME: \";NF$:NI$ = \" \" + NF$ + \"<-\":NA$ = \",\" + NF$: IF NF$ = \"\" THEN 370"
+          },
+          {
+            "match": "400 IF B$ = \"DELETE\" OR B$ = \"RENAME\" THEN PRINT\n    D$;\"UNLOCK\";FI$;",
+            "replacement": "400 IF B$ = \"DELETE\" OR B$ = \"RENAME\" THEN PRINT D$;\"UNLOCK\";FI$;"
+          },
+          {
+            "match": "420 IF B$ = \"RENAME\" THEN VTAB 23: PRINT D$;\"L\n    OCK\";NF$: GOTO 50",
+            "replacement": "420 IF B$ = \"RENAME\" THEN VTAB 23: PRINT D$;\"LOCK\";NF$: GOTO 50"
+          },
+          {
+            "match": "440 C1 = INT (CV / 8):C2 = CV - C1 * 8:P = 1024\n    + 128 * C2 + 40 * C1 + CH:C = PEEK (P): RETURN",
+            "replacement": "440 C1 = INT (CV / 8):C2 = CV - C1 * 8:P = 1024 + 128 * C2 + 40 * C1 + CH:C = PEEK (P): RETURN"
+          },
+          {
+            "match": "450 FOR CV = 0 TO 23: GOSUB 440: IF C > 175 AND\n    C < 186 THEN POKE P - 1,219: POKE P,T + 193",
+            "replacement": "450 FOR CV = 0 TO 23: GOSUB 440: IF C > 175 AND C < 186 THEN POKE P - 1,219: POKE P,T + 193"
+          },
+          {
+            "match": "450 FOR CV = 0 TO 23: GOSUB 440: IF C > 175 AND C < 186 THEN POKE P - 1,219: POKE P,T + 193\n    : POKE P + 1,221:T = T + 1:S = CV: IF T = 26",
+            "replacement": "450 FOR CV = 0 TO 23: GOSUB 440: IF C > 175 AND C < 186 THEN POKE P - 1,219: POKE P,T + 193: POKE P + 1,221:T = T + 1:S = CV: IF T = 26"
+          },
+          {
+            "match": "450 FOR CV = 0 TO 23: GOSUB 440: IF C > 175 AND C < 186 THEN POKE P - 1,219: POKE P,T + 193: POKE P + 1,221:T = T + 1:S = CV: IF T = 26\n    THEN T = - 192",
+            "replacement": "450 FOR CV = 0 TO 23: GOSUB 440: IF C > 175 AND C < 186 THEN POKE P - 1,219: POKE P,T + 193: POKE P + 1,221:T = T + 1:S = CV: IF T = 26 THEN T = - 192"
+          },
+          {
+            "match": "500 PRINT \"--PRINTING--------------------------\"\n    : PRINT \"PRESS\";: INVERSE : PRINT \"RETURN\";:",
+            "replacement": "500 PRINT \"--PRINTING--------------------------\": PRINT \"PRESS\";: INVERSE : PRINT \"RETURN\";:"
+          },
+          {
+            "match": "500 PRINT \"--PRINTING--------------------------\": PRINT \"PRESS\";: INVERSE : PRINT \"RETURN\";:\n    NORMAL : PRINT \" TO CONTINUE\";: INVERSE : PRINT",
+            "replacement": "500 PRINT \"--PRINTING--------------------------\": PRINT \"PRESS\";: INVERSE : PRINT \"RETURN\";: NORMAL : PRINT \" TO CONTINUE\";: INVERSE : PRINT"
+          },
+          {
+            "match": "500 PRINT \"--PRINTING--------------------------\": PRINT \"PRESS\";: INVERSE : PRINT \"RETURN\";: NORMAL : PRINT \" TO CONTINUE\";: INVERSE : PRINT\n    \"ESC\";: NORMAL : PRINT \"TO MENU :\"",
+            "replacement": "500 PRINT \"--PRINTING--------------------------\": PRINT \"PRESS\";: INVERSE : PRINT \"RETURN\";: NORMAL : PRINT \" TO CONTINUE\";: INVERSE : PRINT \"ESC\";: NORMAL : PRINT \"TO MENU :\""
+          },
+          {
+            "match": "530 GET Y$: IF NOT (Y$ = CHR$ (13) OR Y$ = CHR$\n    (27)) THEN 530",
+            "replacement": "530 GET Y$: IF NOT (Y$ = CHR$ (13) OR Y$ = CHR$ (27)) THEN 530"
+          },
+          {
+            "match": "670 ER = PEEK (222):ER$ = \"ERROR# \" + STR$ (ER\n    )",
+            "replacement": "670 ER = PEEK (222):ER$ = \"ERROR# \" + STR$ (ER)"
+          },
+          {
+            "match": "680 IF ER = 1 THEN ER$ = \"LANGUAGE NOT AVAILABL\n    E\"",
+            "replacement": "680 IF ER = 1 THEN ER$ = \"LANGUAGE NOT AVAILABLE\""
+          },
+          {
+            "match": "720 IF ER = 8 THEN ER$ = \"I/O ERROR\": POKE 4362\n    4,1",
+            "replacement": "720 IF ER = 8 THEN ER$ = \"I/O ERROR\": POKE 43624,1"
+          }
+        ]
+      }
+    },
+    "0011": {
+      "scrn2": {
+        "blocks": [
+          "scrn2"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "10 D$ = CHR$ (4): TEXT : CALL - 936: PRINT D$;\n    \"CATALOG\"",
+            "replacement": "10 D$ = CHR$ (4): TEXT : CALL - 936: PRINT D$;\"CATALOG\""
+          },
+          {
+            "match": "30 VTAB P + Q: HTAB 1:Q = Q + 1:R = I + Q * 2 -\n    2",
+            "replacement": "30 VTAB P + Q: HTAB 1:Q = Q + 1:R = I + Q * 2 - 2"
+          },
+          {
+            "match": "40 A$ = CHR$ ( SCRN( 0,R - 2) + SCRN( 0,R - 1)\n    * 16 - 128) + CHR$ ( SCRN( 1,R - 2) + SCRN(",
+            "replacement": "40 A$ = CHR$ ( SCRN( 0,R - 2) + SCRN( 0,R - 1) * 16 - 128) + CHR$ ( SCRN( 1,R - 2) + SCRN("
+          },
+          {
+            "match": "40 A$ = CHR$ ( SCRN( 0,R - 2) + SCRN( 0,R - 1) * 16 - 128) + CHR$ ( SCRN( 1,R - 2) + SCRN(\n    1,R - 1) * 16 - 128)",
+            "replacement": "40 A$ = CHR$ ( SCRN( 0,R - 2) + SCRN( 0,R - 1) * 16 - 128) + CHR$ ( SCRN( 1,R - 2) + SCRN( 1,R - 1) * 16 - 128)"
+          },
+          {
+            "match": "50 PRINT \"    ...\";: COLOR= (Q + 128) / 16: PLOT\n    3,R - 1: COLOR= Q + 128 - INT ((Q + 128) /",
+            "replacement": "50 PRINT \"    ...\";: COLOR= (Q + 128) / 16: PLOT 3,R - 1: COLOR= Q + 128 - INT ((Q + 128) /"
+          },
+          {
+            "match": "50 PRINT \"    ...\";: COLOR= (Q + 128) / 16: PLOT 3,R - 1: COLOR= Q + 128 - INT ((Q + 128) /\n    16) * 16: PLOT 3,R - 2",
+            "replacement": "50 PRINT \"    ...\";: COLOR= (Q + 128) / 16: PLOT 3,R - 1: COLOR= Q + 128 - INT ((Q + 128) / 16) * 16: PLOT 3,R - 2"
+          },
+          {
+            "match": "60 HTAB 38: PRINT A$: IF MID$ (A$,2,2) = \"T\" THEN\n    VTAB P + Q - 1: HTAB 1: PRINT \"  TEXT \";",
+            "replacement": "60 HTAB 38: PRINT A$: IF MID$ (A$,2,2) = \"T\" THEN VTAB P + Q - 1: HTAB 1: PRINT \"  TEXT \";"
+          },
+          {
+            "match": "93 POKE - 16368,0: IF P < 193 OR P > 192 + Q THEN\n    END",
+            "replacement": "93 POKE - 16368,0: IF P < 193 OR P > 192 + Q THEN END"
+          },
+          {
+            "match": "105 A$ = \"\": FOR P = 7 TO 37:CH = SCRN( P,I) +\n    SCRN( P,I + 1) * 16 - 128: IF CH < 0 THEN C",
+            "replacement": "105 A$ = \"\": FOR P = 7 TO 37:CH = SCRN( P,I) + SCRN( P,I + 1) * 16 - 128: IF CH < 0 THEN C"
+          },
+          {
+            "match": "105 A$ = \"\": FOR P = 7 TO 37:CH = SCRN( P,I) + SCRN( P,I + 1) * 16 - 128: IF CH < 0 THEN C\n    H = CH + 128",
+            "replacement": "105 A$ = \"\": FOR P = 7 TO 37:CH = SCRN( P,I) + SCRN( P,I + 1) * 16 - 128: IF CH < 0 THEN CH = CH + 128"
+          },
+          {
+            "match": "300 POKE 44571,32: POKE 44572,193: POKE 44573,1\n    82: POKE 44601,76: POKE 44602,179: POKE 4460",
+            "replacement": "300 POKE 44571,32: POKE 44572,193: POKE 44573,182: POKE 44601,76: POKE 44602,179: POKE 4460"
+          },
+          {
+            "match": "300 POKE 44571,32: POKE 44572,193: POKE 44573,182: POKE 44601,76: POKE 44602,179: POKE 4460\n    3,182: POKE 44589,127: POKE 44590,179",
+            "replacement": "300 POKE 44571,32: POKE 44572,193: POKE 44573,182: POKE 44601,76: POKE 44602,179: POKE 44603,182: POKE 44589,127: POKE 44590,179"
+          },
+          {
+            "match": "340 DATA 32,12,253,201,133,240,3,76,60,174,76,\n    127,179,0,201,160,16,2,41,31,76,237,253,0",
+            "replacement": "340 DATA 32,12,253,201,133,240,3,76,60,174,76,127,179,0,201,160,16,2,41,31,76,237,253,0"
+          }
+        ]
+      },
+      "auto": {
+        "blocks": [
+          "auto"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "30 PRINT \"* TYPE A LETTER TO RUN\"; SPC( 10): POKE\n    P0,0",
+            "replacement": "30 PRINT \"* TYPE A LETTER TO RUN\"; SPC( 10): POKE P0,0"
+          },
+          {
+            "match": "50 IF KI > 192 THEN Y$ = CHR$ (KI - 128):Y = 0\n    : GOTO 110",
+            "replacement": "50 IF KI > 192 THEN Y$ = CHR$ (KI - 128):Y = 0: GOTO 110"
+          },
+          {
+            "match": "90 HTAB 1: PRINT \">> TYPE A LETTER TO \";: IF Y =\n    6 THEN FLASH",
+            "replacement": "90 HTAB 1: PRINT \">> TYPE A LETTER TO \";: IF Y = 6 THEN FLASH"
+          },
+          {
+            "match": "110 A = ASC (Y$) - 64: IF A > Q OR A < 0 THEN HTAB\n    1: GOTO 30",
+            "replacement": "110 A = ASC (Y$) - 64: IF A > Q OR A < 0 THEN HTAB 1: GOTO 30"
+          },
+          {
+            "match": "120 CV = S + A * 2 - 4:B$ = CHR$ ( SCRN( 1,CV) +\n    SCRN( 1,CV + 1) * 16): IF ( ASC (B$) - 194)",
+            "replacement": "120 CV = S + A * 2 - 4:B$ = CHR$ ( SCRN( 1,CV) + SCRN( 1,CV + 1) * 16): IF ( ASC (B$) - 194)"
+          },
+          {
+            "match": "120 CV = S + A * 2 - 4:B$ = CHR$ ( SCRN( 1,CV) + SCRN( 1,CV + 1) * 16): IF ( ASC (B$) - 194)\n    + (Y * (Y - 3)) THEN B$ = \"\"",
+            "replacement": "120 CV = S + A * 2 - 4:B$ = CHR$ ( SCRN( 1,CV) + SCRN( 1,CV + 1) * 16): IF ( ASC (B$) - 194) + (Y * (Y - 3)) THEN B$ = \"\""
+          },
+          {
+            "match": "130 N$ = \"\": FOR I = 7 TO 35:A = SCRN( I,CV) +\n    SCRN( I,CV + 1) * 16: IF A < 32 THEN A = A +",
+            "replacement": "130 N$ = \"\": FOR I = 7 TO 35:A = SCRN( I,CV) + SCRN( I,CV + 1) * 16: IF A < 32 THEN A = A +"
+          },
+          {
+            "match": "130 N$ = \"\": FOR I = 7 TO 35:A = SCRN( I,CV) + SCRN( I,CV + 1) * 16: IF A < 32 THEN A = A +\n    128",
+            "replacement": "130 N$ = \"\": FOR I = 7 TO 35:A = SCRN( I,CV) + SCRN( I,CV + 1) * 16: IF A < 32 THEN A = A + 128"
+          },
+          {
+            "match": "180 HOME : INVERSE : PRINT \"CTRL-E\";: NORMAL : PRINT\n    \"TO CATALOG STOP.\": POKE 34,1",
+            "replacement": "180 HOME : INVERSE : PRINT \"CTRL-E\";: NORMAL : PRINT \"TO CATALOG STOP.\": POKE 34,1"
+          },
+          {
+            "match": "190 DR = Y: PRINT D$;E$(Y): POKE 34,0:S = 0:Q =\n    0",
+            "replacement": "190 DR = Y: PRINT D$;E$(Y): POKE 34,0:S = 0:Q = 0"
+          },
+          {
+            "match": "200 S = S + 2:CH = SCRN( 4,S - 2) + SCRN( 4,S -\n    1) * 16: IF CH < 176 OR CH > 185 THEN 200",
+            "replacement": "200 S = S + 2:CH = SCRN( 4,S - 2) + SCRN( 4,S - 1) * 16: IF CH < 176 OR CH > 185 THEN 200"
+          },
+          {
+            "match": "210 VTAB S / 2 + Q: HTAB 4: PRINT CHR$ (91); CHR$\n    (65 + Q);\"]\"",
+            "replacement": "210 VTAB S / 2 + Q: HTAB 4: PRINT CHR$ (91); CHR$ (65 + Q);\"]\""
+          },
+          {
+            "match": "220 Q = Q + 1: IF SCRN( 4,S + Q * 2 - 1) < > 1\n    0 THEN 210",
+            "replacement": "220 Q = Q + 1: IF SCRN( 4,S + Q * 2 - 1) < > 10 THEN 210"
+          },
+          {
+            "match": "240 POKE 44571,32: POKE 44572,193: POKE 44573,1\n    82: POKE 44601,76: POKE 44602,179: POKE 4460",
+            "replacement": "240 POKE 44571,32: POKE 44572,193: POKE 44573,182: POKE 44601,76: POKE 44602,179: POKE 4460"
+          },
+          {
+            "match": "240 POKE 44571,32: POKE 44572,193: POKE 44573,182: POKE 44601,76: POKE 44602,179: POKE 4460\n    3,182: POKE 44589,127: POKE 44590,179",
+            "replacement": "240 POKE 44571,32: POKE 44572,193: POKE 44573,182: POKE 44601,76: POKE 44602,179: POKE 44603,182: POKE 44589,127: POKE 44590,179"
+          },
+          {
+            "match": "260 E$(0) = \"RUN\":E$(1) = \"CATALOG,D1\":E$(2) = \"\n    CATALOG,D2\":E$(3) = \"LOAD\":E$(4) = \"LOCK\":E$",
+            "replacement": "260 E$(0) = \"RUN\":E$(1) = \"CATALOG,D1\":E$(2) = \"CATALOG,D2\":E$(3) = \"LOAD\":E$(4) = \"LOCK\":E$"
+          },
+          {
+            "match": "260 E$(0) = \"RUN\":E$(1) = \"CATALOG,D1\":E$(2) = \"CATALOG,D2\":E$(3) = \"LOAD\":E$(4) = \"LOCK\":E$\n    (5) = \"UNLOCK\":E$(6) = \"DELETE\"",
+            "replacement": "260 E$(0) = \"RUN\":E$(1) = \"CATALOG,D1\":E$(2) = \"CATALOG,D2\":E$(3) = \"LOAD\":E$(4) = \"LOCK\":E$(5) = \"UNLOCK\":E$(6) = \"DELETE\""
+          },
+          {
+            "match": "270 D$ = CHR$ (4): PRINT D$;\"MON I,O,C\":P0 = -\n    16368",
+            "replacement": "270 D$ = CHR$ (4): PRINT D$;\"MON I,O,C\":P0 = - 16368"
+          },
+          {
+            "match": "280 TEXT : HOME : VTAB 22: FOR I = 1 TO 6 STEP\n    3: PRINT : FOR J = 0 TO 2: PRINT TAB( J * 1",
+            "replacement": "280 TEXT : HOME : VTAB 22: FOR I = 1 TO 6 STEP 3: PRINT : FOR J = 0 TO 2: PRINT TAB( J * 1"
+          },
+          {
+            "match": "280 TEXT : HOME : VTAB 22: FOR I = 1 TO 6 STEP 3: PRINT : FOR J = 0 TO 2: PRINT TAB( J * 1\n    3 + 1);I + J;\".\";E$(I + J);: NEXT J,I: VTAB",
+            "replacement": "280 TEXT : HOME : VTAB 22: FOR I = 1 TO 6 STEP 3: PRINT : FOR J = 0 TO 2: PRINT TAB( J * 13 + 1);I + J;\".\";E$(I + J);: NEXT J,I: VTAB"
+          },
+          {
+            "match": "280 TEXT : HOME : VTAB 22: FOR I = 1 TO 6 STEP 3: PRINT : FOR J = 0 TO 2: PRINT TAB( J * 13 + 1);I + J;\".\";E$(I + J);: NEXT J,I: VTAB\n    22: HTAB 1: PRINT \"*'0'--> END\"",
+            "replacement": "280 TEXT : HOME : VTAB 22: FOR I = 1 TO 6 STEP 3: PRINT : FOR J = 0 TO 2: PRINT TAB( J * 13 + 1);I + J;\".\";E$(I + J);: NEXT J,I: VTAB 22: HTAB 1: PRINT \"*'0'--> END\""
+          },
+          {
+            "match": "300 HOME : INPUT \"* DRIVE NUMBER ?\";Y: IF Y < 1\n    OR Y > 2 THEN 300",
+            "replacement": "300 HOME : INPUT \"* DRIVE NUMBER ?\";Y: IF Y < 1 OR Y > 2 THEN 300"
+          },
+          {
+            "match": "340 DATA 32,12,253,201,133,240,3,76,60,174,76,\n    127,179,0,201,160,16,2,41,31,76,237,253,0,16",
+            "replacement": "340 DATA 32,12,253,201,133,240,3,76,60,174,76,127,179,0,201,160,16,2,41,31,76,237,253,0,16"
+          },
+          {
+            "match": "340 DATA 32,12,253,201,133,240,3,76,60,174,76,127,179,0,201,160,16,2,41,31,76,237,253,0,16\n    6,224,16,16,6,32,2,167,32,12,253,96,0",
+            "replacement": "340 DATA 32,12,253,201,133,240,3,76,60,174,76,127,179,0,201,160,16,2,41,31,76,237,253,0,166,224,16,16,6,32,2,167,32,12,253,96,0"
+          }
+        ]
+      },
+      "list3-code": {
+        "blocks": [
+          "list3-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list4-code": {
+        "blocks": [
+          "list4-code"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
     "0014": {
       "like-baseball": {
         "blocks": [
