@@ -9236,3 +9236,10 @@ their declarations after joining the wrapped enumeration. In the bilingual
 screen session each language displays five numbered statements; the run
 command and its result appear on separate rows. Kept its 18 breaks.
 All 91 rebuilt downloads matched their collection reader entries.
+
+February 1984 articles 0015, 0016, 0028, 0031, 0036 and 0039.
+Recorded 73 Keep boundaries in 17 examples. The renumbering and
+cross-reference transcripts retain each command, response and variable
+row. The editor menu has one option per row. The disassembly addresses
+advance by each instruction's byte length from 0300 through the RTS at
+0312. All 126 rebuilt reader entries matched the collection projection.

@@ -3355,14 +3355,16 @@
           "renumber-all-result"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 9 internal breaks. The renumber command and LIST prompt precede seven numbered statements from 120 through 150."
       },
       "length-result": {
         "blocks": [
           "length-result"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 2 internal breaks. The length command and its byte-count response occupy separate transcript rows."
       },
       "compress-session": {
         "blocks": [
@@ -3384,7 +3386,8 @@
           "show-result"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 5 internal breaks. The show and LIST commands precede two numbered program rows."
       },
       "auto-command": {
         "blocks": [
@@ -3398,7 +3401,8 @@
           "auto-prompts"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 10 internal breaks. Each generated prompt starts with ] and its own number. Blank rows separate successive prompts."
       },
       "xref-original": {
         "blocks": [
@@ -3413,7 +3417,8 @@
           "xref-original-result"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 3 internal breaks. Each variable heads a separate cross-reference row after the command."
       },
       "xref-change": {
         "blocks": [
@@ -3427,7 +3432,8 @@
           "xref-change-result"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 4 internal breaks. A$, AS and I each introduce a separate cross-reference row after the command."
       }
     },
     "0016": {
@@ -3450,7 +3456,8 @@
           "demo-program"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 4 internal breaks. The five circled ordinals mark the five Pascal source rows."
       },
       "declaration-example": {
         "blocks": [
@@ -3485,7 +3492,8 @@
           "quit-prompt"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 5 internal breaks. Each initial letter selects a distinct menu option under QUIT."
       },
       "text-file-layout": {
         "blocks": [
@@ -3748,21 +3756,24 @@
           "segment-01-hires1-pokes"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 2 internal breaks. Each row deposits a value at its own address."
       },
       "hires2-pokes": {
         "blocks": [
           "segment-01-hires2-pokes"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 2 internal breaks. Each row deposits a value at its own address."
       },
       "variable-pokes": {
         "blocks": [
           "segment-01-variable-pokes"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 9 internal breaks. Each POKE supplies a separate address and value pair."
       },
       "program-loader": {
         "blocks": [
@@ -3910,7 +3921,8 @@
             "match": "(PEEK\n(176)",
             "replacement": "(PEEK(176)"
           }
-        ]
+        ],
+        "boundary_review": "Keep all 2 internal breaks. Each circled ordinal introduces a separate command."
       }
     },
     "0029": {
@@ -3958,7 +3970,8 @@
           "part1-jump-example"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 1 internal breaks. JP transfers control to START on the following labeled DJNZ instruction."
       }
     },
     "0034": {
@@ -4799,7 +4812,8 @@
           ";READ라는 화일 4를 개방한다.",
           "; A의 값을 입력시킨다.",
           " 화일 4를 닫는다는 것을 나타낸다. 데이터가 적당히 로드되지 않으면 ? BAD DATA ERROR. 와 같은 에러 메시지가 나타난다."
-        ]
+        ],
+        "boundary_review": "Keep all 2 internal breaks. The BASIC numbers 10, 20 and 30 introduce three separate statements."
       },
       "left-string": {
         "blocks": [
@@ -5084,7 +5098,8 @@
         "block_kind": "prose",
         "excerpt": "10A=3.7865\n20B=FIX(A)\n30PRINT B",
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 2 internal breaks. The BASIC numbers 10, 20 and 30 introduce three separate statements."
       },
       "fix-negative": {
         "blocks": [
@@ -5093,7 +5108,8 @@
         "block_kind": "prose",
         "excerpt": "10A=−3.7865\n20B=FIX(A)\n30PRINT B",
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 2 internal breaks. The BASIC numbers 10, 20 and 30 introduce three separate statements."
       }
     },
     "0039": {
@@ -5123,7 +5139,8 @@
           "assembly-example"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 9 internal breaks. Each monitor row starts at the address immediately following the preceding instruction bytes."
       }
     },
     "0040": {
