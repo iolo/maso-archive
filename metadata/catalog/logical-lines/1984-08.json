@@ -180,7 +180,8 @@
       },
       "hex-dump": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 41 internal breaks. Addresses advance by 8 bytes from F000 through F140. The initial monitor prompt occupies its own row."
       },
       "z80-main": {
         "format": "txt",
@@ -4224,7 +4225,8 @@
       },
       "z80-cpm-list1-hex-dump": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. Addresses advance by 16 bytes from 1000 through 1010. The hyphen separates the two halves of a row."
       },
       "z80-cpm-list2-assembly": {
         "format": "txt",
@@ -4233,7 +4235,8 @@
       },
       "z80-cpm-list2-hex-dump": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. Addresses advance by 16 bytes from 1500 through 1520. The hyphen separates the two halves of a row."
       },
       "z80-cpm-list3-assembly": {
         "format": "txt",
@@ -4242,7 +4245,8 @@
       },
       "z80-cpm-list3-hex-dump": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 3 internal breaks. Addresses advance by 16 bytes from 2000 through 2030. The hyphen separates the two halves of a row."
       },
       "z80-cpm-list4-assembly": {
         "format": "txt",
@@ -4251,7 +4255,8 @@
       },
       "z80-cpm-list4-hex-dump": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 17 internal breaks. Addresses advance by 16 bytes from 2500 through 2610. The hyphen separates the two halves of a row."
       },
       "z80-cpm-monitor": {
         "format": "txt",
@@ -4259,15 +4264,18 @@
       },
       "z80-cpm-support-dump-05": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. Addresses advance by 16 bytes from 0100 through 0110. The hyphen separates the two halves of a row."
       },
       "z80-cpm-support-dump-09": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. Addresses advance by 16 bytes from 0200 through 0210. The hyphen separates the two halves of a row."
       },
       "z80-cpm-support-dump-11": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. Addresses advance by 16 bytes from 0300 through 0310. The hyphen separates the two halves of a row."
       },
       "z80-cpm-support-list5": {
         "format": "txt",
@@ -4293,7 +4301,8 @@
       },
       "z80-spc-list1-hex-dump": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 3 internal breaks. Addresses advance by 8 bytes from 8000 through 8018."
       },
       "z80-spc-list2-assembly": {
         "format": "txt",
@@ -4302,7 +4311,8 @@
       },
       "z80-spc-list2-hex-dump": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 7 internal breaks. Addresses advance by 8 bytes from 8500 through 8538."
       },
       "z80-spc-list3-assembly": {
         "format": "txt",
@@ -4311,7 +4321,8 @@
       },
       "z80-spc-list3-hex-dump": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 6 internal breaks. Addresses advance by 8 bytes from 9000 through 9030."
       },
       "z80-spc-list4-assembly": {
         "format": "txt",
@@ -6560,7 +6571,8 @@
       },
       "echo-disassembler-dump": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 276 internal breaks. The ADRS heading defines eight data columns and a separate SUM. The transcribed address A2AB between A2A0 and A2B0 has its own data and checksum row."
       },
       "echo-keyboard-cat-patch": {
         "echo-keyboard-cat-patch:1170:1": [

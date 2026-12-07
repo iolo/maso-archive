@@ -9486,3 +9486,10 @@ after reversing the four recorded DEFM joins for comparison. In the
 two sorting listings, additional addressed rows carry object bytes only.
 The CP/M version also spreads four individual string directives over
 pairs of addressed rows. All 299 August exports matched the prior build.
+
+August 1984 articles 0008, 0018 and 0041, monitor dump review. Checked
+359 breaks in twelve dumps. CP/M addresses advance by sixteen and SPC
+addresses by eight. The echo disassembler prints eight data columns
+and a separate checksum column. Its transcribed A2AB row falls between
+A2A0 and A2B0 and retains its own boundary. All 299 August exports
+matched the prior reader build.
