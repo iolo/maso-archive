@@ -8215,3 +8215,11 @@ English BASIC programs. Compared numbered rows in the multiplication
 table and two games. The boundary audit now recognizes fifteen printed
 Korean commands, including 설명, 쓰기, 다녀오기 and 돌아감. Checked the
 command delimiter and reran the collection reader audit.
+
+September 1984 article 0034, function graph and baseball BASIC
+demonstrations. Added the printed screen, position, loop, clear,
+conditional, branch and music command names to the numbered-row audit.
+The drawing commands 선, 점 and 원 are followed by coordinate parentheses;
+the relative line form starts 선-(. Checked that an ordinary Korean
+word starting with 선 and the November 1983 mailing prompt fragment
+remain outside the rule. Reran the collection reader audit.

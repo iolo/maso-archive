@@ -201,7 +201,8 @@ NUMBERED_BASIC = re.compile(
     r'RETURN|READ|RESTORE|ON|CALL|DEF|GET|PUT|OPEN|CLOSE|CLEAR|LPRINT|'
     r'LOCATE|VTAB|HTAB|CLS|SCREEN|TEXT|NORMAL|INVERSE|COLOR|PLOT|HPLOT|HGR|'
     r'LINE|CIRCLE|PSET|PAINT|DRAW|XDRAW|HLIN|VLIN|PUTSPRITE|PLAY|SOUND|BEEP)\b|'
-    r'(?:설명|문장|화면지움|넣기|줄주기|입력|칸주기|쓰기|반복|다음|만일|끝|다녀오기|돌아감|배열)(?=[ \t:]|$)|'
+    r'(?:설명|문장|화면지움|넣기|줄주기|입력|칸주기|쓰기|반복|다음|만일|끝|다녀오기|돌아감|배열|화면|위치|변화|청소|조건|가기|연주)(?=[ \t:]|$)|'
+    r'(?:선|점|원)(?=\()|선(?=-\()|'
     r"['?]|(?:GOTO|GOSUB)(?=[0-9])|"
     r'(?:LET[ \t]+)?(?:[A-Z][A-Z0-9]*|[가-힣]+)[$%#!]?[ \t]*'
     r'(?:\([^():\r\n]+\)[ \t]*)?=[ \t]*[^ \t:])',
