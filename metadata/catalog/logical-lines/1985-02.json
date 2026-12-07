@@ -2698,6 +2698,672 @@
         ],
         "block_rows": true
       }
+    },
+    "0038": {
+      "program86-example": {
+        "blocks": [
+          "program86-example"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "label86-example": {
+        "blocks": [
+          "label86-example"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "const86-example": {
+        "blocks": [
+          "const86-example"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "type87-example": {
+        "blocks": [
+          "type87-example"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "var87-example": {
+        "blocks": [
+          "var87-example"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "writeln87-example": {
+        "blocks": [
+          "writeln87-example"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "compound87-example": {
+        "blocks": [
+          "compound87-example"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "repeat87-example": {
+        "blocks": [
+          "repeat87-example"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "while87-example": {
+        "blocks": [
+          "while87-example"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "for87-up": {
+        "blocks": [
+          "for87-up"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "for87-down": {
+        "blocks": [
+          "for87-down"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "if87-example": {
+        "blocks": [
+          "if87-example"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "case87-example": {
+        "blocks": [
+          "case87-example",
+          "case88-end"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "bits88-declarations": {
+        "blocks": [
+          "bits88-declarations"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "shift88-declarations": {
+        "blocks": [
+          "shift88-declarations"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "bytes88-declarations": {
+        "blocks": [
+          "bytes88-declarations"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "list1-code": {
+        "blocks": [
+          "list1-code"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "list1-output": {
+        "blocks": [
+          "list1-output"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "binary88-before": {
+        "blocks": [
+          "binary88-before"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "binary88-after": {
+        "blocks": [
+          "binary88-after"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "binary88-set": {
+        "blocks": [
+          "binary88-set"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "move88-declarations": {
+        "blocks": [
+          "move88-declarations"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "list2-code": {
+        "blocks": [
+          "list2-code"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "list2-output": {
+        "blocks": [
+          "list2-output"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "length89-declaration": {
+        "blocks": [
+          "length89-declaration"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "concat89-declaration": {
+        "blocks": [
+          "concat89-declaration"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "copy89-declaration": {
+        "blocks": [
+          "copy89-declaration"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "pos89-declaration": {
+        "blocks": [
+          "pos89-declaration"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "delete89-declaration": {
+        "blocks": [
+          "delete89-declaration"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "insert89-declaration": {
+        "blocks": [
+          "insert89-declaration"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "assign89-declaration": {
+        "blocks": [
+          "assign89-declaration"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "list3-code": {
+        "blocks": [
+          "list3-code"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "list3-output": {
+        "blocks": [
+          "list3-output"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "close89-declaration": {
+        "blocks": [
+          "close89-declaration"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "purge89-declaration": {
+        "blocks": [
+          "purge89-declaration"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "ioresult89-declaration": {
+        "blocks": [
+          "ioresult89-declaration"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "seekread89-declaration": {
+        "blocks": [
+          "seekread89-declaration"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "seekwrite89-declaration": {
+        "blocks": [
+          "seekwrite89-declaration"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "blockread89-declaration": {
+        "blocks": [
+          "blockread89-declaration"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "blockwrite89-declaration": {
+        "blocks": [
+          "blockwrite89-declaration"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "wait90-declaration": {
+        "blocks": [
+          "wait90-declaration"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "list4-code": {
+        "blocks": [
+          "list4-code"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "wait90-example": {
+        "blocks": [
+          "wait90-example"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "memavail90-declaration": {
+        "blocks": [
+          "memavail90-declaration"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "maxavail90-declaration": {
+        "blocks": [
+          "maxavail90-declaration"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "addr90-declaration": {
+        "blocks": [
+          "addr90-declaration"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "sizeof90-declaration": {
+        "blocks": [
+          "sizeof90-declaration"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "inline91-example": {
+        "blocks": [
+          "inline91-example"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "list5-code": {
+        "blocks": [
+          "list5-code"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "ports91-example": {
+        "blocks": [
+          "ports91-example"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "redirect91-example": {
+        "blocks": [
+          "redirect91-example"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "list6-program": {
+        "blocks": [
+          "list6-header",
+          "list6-putch",
+          "list6-getch",
+          "list6-main"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "list6-output": {
+        "blocks": [
+          "list6-output"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "bdos93-declaration": {
+        "blocks": [
+          "bdos93-declaration"
+        ],
+        "format": "pas",
+        "joins": [
+          {
+            "match": "EXTERNAL FUNCTION ⓐBDOS(FUNC : INTE\nGER; PARM : WORD) : INTEGER;",
+            "replacement": "EXTERNAL FUNCTION ⓐBDOS(FUNC : INTEGER; PARM : WORD) : INTEGER;"
+          }
+        ]
+      },
+      "list7-code": {
+        "blocks": [
+          "list7-code"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "directory93-code": {
+        "blocks": [
+          "directory93-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "directory94-code": {
+        "blocks": [
+          "directory94-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "compile94-command1": {
+        "blocks": [
+          "compile94-command1"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "compile94-command2": {
+        "blocks": [
+          "compile94-command2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list8-code": {
+        "blocks": [
+          "list8-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "toggles94-examples": {
+        "blocks": [
+          "toggles94-examples"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "options94-command": {
+        "blocks": [
+          "options94-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "source95-code": {
+        "blocks": [
+          "source95-code"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "compile95-command": {
+        "blocks": [
+          "compile95-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "link95-command1": {
+        "blocks": [
+          "link95-command1"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "A>LINKMT MAIN, MODULE1, …, MODULEn,\nPASLIB/S",
+            "replacement": "A>LINKMT MAIN, MODULE1, …, MODULEn, PASLIB/S"
+          }
+        ]
+      },
+      "link95-command2": {
+        "blocks": [
+          "link95-command2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "link95-command3": {
+        "blocks": [
+          "link95-command3"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "A>LINKMT PROG, TRANCEND, FPREALS,\nPASLIB/S",
+            "replacement": "A>LINKMT PROG, TRANCEND, FPREALS, PASLIB/S"
+          }
+        ]
+      },
+      "link95-display": {
+        "blocks": [
+          "link95-output1",
+          "link95-output2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "debugger-display": {
+        "blocks": [
+          "debug95-code",
+          "debug96-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "module-template": {
+        "blocks": [
+          "module96-opening",
+          "module96-ending"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "list9-main": {
+        "blocks": [
+          "list9-main-header",
+          "list9-function",
+          "list9-main-body"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "list9-module": {
+        "blocks": [
+          "list9-module"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "list9-output": {
+        "blocks": [
+          "list9-output"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "module97-command": {
+        "blocks": [
+          "module97-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "demo97-declaration": {
+        "blocks": [
+          "demo97-declaration"
+        ],
+        "format": "pas",
+        "joins": [
+          {
+            "match": "PROCEDURE DEMO(I : INTEGER ; VAR Q : ST\nRING ; C : CHAR) ;",
+            "replacement": "PROCEDURE DEMO(I : INTEGER ; VAR Q : STRING ; C : CHAR) ;"
+          }
+        ]
+      },
+      "assemble98-command": {
+        "blocks": [
+          "assemble98-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list10-pascal": {
+        "blocks": [
+          "list10-pascal"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "list10-assembly": {
+        "blocks": [
+          "list10-assembly"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "list10-output": {
+        "blocks": [
+          "list10-output"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list11-program": {
+        "blocks": [
+          "list11-header",
+          "list11-constants",
+          "list11-vars",
+          "list11-stack",
+          "list11-init1",
+          "list11-init2",
+          "list11-mult",
+          "list11-calc",
+          "list11-dch",
+          "list11-wrt",
+          "list11-wrtline",
+          "list11-ascii1",
+          "list11-ascii2",
+          "list11-main1",
+          "list11-main2",
+          "list11-main3"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "io102-example": {
+        "blocks": [
+          "io102-example"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "link102-command": {
+        "blocks": [
+          "link102-command"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "A>LINKMT /D : 1. 0/D : 6000/H : 100, ROM,\nPASLIB/S",
+            "replacement": "A>LINKMT /D : 1. 0/D : 6000/H : 100, ROM, PASLIB/S"
+          }
+        ]
+      },
+      "list12-init": {
+        "blocks": [
+          "list12-init"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "list12-read-module": {
+        "blocks": [
+          "list12-rnc1",
+          "list12-rnc2"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "list12-wnc": {
+        "blocks": [
+          "list12-wnc"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "test103-code": {
+        "blocks": [
+          "test103-code"
+        ],
+        "format": "pas",
+        "joins": []
+      },
+      "link103-command": {
+        "blocks": [
+          "link103-command"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "A>LINKMT TEST, MYINI, MYRNC, MYWNC,\nPASLIB/S",
+            "replacement": "A>LINKMT TEST, MYINI, MYRNC, MYWNC, PASLIB/S"
+          }
+        ]
+      }
     }
   }
 }
