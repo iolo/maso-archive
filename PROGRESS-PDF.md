@@ -10671,3 +10671,12 @@ continues as 28. Keep all 112 statement boundaries, including both
 panel transitions. The recipe retains the physical rows and three
 crop digests. Separator dash counts are approximate. Program execution
 is unverified.
+
+October 1984 article 0023, address book, page 157. The article supplies
+two alternative BASIC fragments for lines 673 and 677. Each now has a
+single-statement export and a reader entry linked to its own crop.
+The 673 fragment occupies one printed row. In the 677 fragment, Join
+the printed RE- and TUR N as RETURN. The surrounding Korean sentence
+supplies the target number and resumes immediately after the keyword.
+The exports use ASCII string delimiters. Compared both exports with
+their reader text after rebuilding the October volume.

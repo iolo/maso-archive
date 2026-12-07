@@ -15466,6 +15466,39 @@
           }
         ],
         "boundary_review": "Keep all 606 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 100 through 12660."
+      },
+      "line-673-replacement": {
+        "format": "bas",
+        "figure_panels": [
+          {
+            "region": "listings-ab157-replacement673",
+            "sha256": "27b4cd292833d42a2ed095f20178dca3361dd1139fabe8628d73f83918a632c9",
+            "transcript": [
+              "IF A$(C) = \";\" THEN C$(C) = \"S\" : RETURN"
+            ]
+          }
+        ],
+        "boundary_review": "One printed statement. The target line number is supplied by the article prose. The export gives the replacement fragment. String delimiters use ASCII quotes."
+      },
+      "line-677-replacement": {
+        "format": "bas",
+        "figure_panels": [
+          {
+            "region": "listings-ab157-replacement677",
+            "sha256": "b6190fb2d190fbb10a369f06a3780d15f9d6f2f5f6e4d523abc0fb23590e6fb3",
+            "transcript": [
+              "IF A$(C) = \"F\" THEN C$(C) = \"W\" : RE-",
+              "TUR N"
+            ],
+            "joins": [
+              {
+                "match": "RE-\nTUR N",
+                "replacement": "RETURN"
+              }
+            ]
+          }
+        ],
+        "boundary_review": "Join RE- and TUR N into the RETURN keyword. The number 677 in the introductory phrase and the Korean prose following RETURN are outside the code. The target line number is supplied by the article prose. The export gives the replacement fragment. String delimiters use ASCII quotes."
       }
     },
     "0032": {
