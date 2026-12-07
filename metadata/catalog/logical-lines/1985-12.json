@@ -238,6 +238,22 @@
           "move-1"
         ],
         "format": "bas"
+      },
+      "original-poke-routine": {
+        "block": "original-labels",
+        "prose_rows": [
+          1,
+          8
+        ],
+        "format": "txt"
+      },
+      "extended-poke-monitor": {
+        "block": "patched-labels",
+        "prose_rows": [
+          1,
+          14
+        ],
+        "format": "txt"
       }
     },
     "0017": {
@@ -807,6 +823,10 @@
     ],
     "0042": [
       "object"
+    ],
+    "0016": [
+      "original",
+      "patched"
     ]
   },
   "prose_example_items": {
@@ -815,6 +835,10 @@
     ],
     "0042": [
       "object-labels"
+    ],
+    "0016": [
+      "original-labels",
+      "patched-labels"
     ]
   }
 }

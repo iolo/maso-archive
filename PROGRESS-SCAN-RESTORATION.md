@@ -7680,3 +7680,12 @@ rows from 010B through 012B. Keep those rows in the assembler listing.
 The existing SAMPLE source export preserves the entire quoted string
 on its single DEFB line. See the [machine-code example](archive/scans/1985-12/restoration/whole-issue/articles/0022/reading.json)
 and [SAMPLE listing](archive/scans/1985-12/restoration/whole-issue/articles/0042/reading.json).
+
+December 1985 article 0016. The original POKE routine has eight
+instruction rows ending in RET. Keep each instruction with its inline
+annotation. In the extended routine the monitor command -LC912 precedes
+13 disassembly rows. Each next instruction address advances by the
+preceding instruction's byte count. The final JP at C922 occupies three
+bytes through C924, the endpoint in the article's BASIC loader. The
+explanations below the disassembly remain in the
+[restored figure descriptions](archive/scans/1985-12/restoration/whole-issue/articles/0016/reading.json).
