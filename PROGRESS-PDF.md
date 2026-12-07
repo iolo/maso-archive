@@ -9724,3 +9724,9 @@ the ten ED transcripts. The line numbers and repeated command responses
 support Keep, including the partial-line output DE in figure 34 and
 the numbered empty line 14 in the merged listing in figure 39.
 All 174 December reader entries matched the preceding export.
+
+December 1984 article 0012, figures 40–51, pages 123–128. Recorded Keep
+for fourteen entries. The assembler reports corroborate the source
+boundaries in figures 43, 48 and 49. Figure 51 independently reproduces
+the nine instruction starts in figure 50. All 174 December reader
+entries matched the preceding export.

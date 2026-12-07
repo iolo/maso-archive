@@ -4105,56 +4105,64 @@
           "p123-fig40"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The three ED commands precede lines numbered 18 through 30, including the copied pair at 28 and 29."
       },
       "p123-fig41": {
         "blocks": [
           "p123-fig41"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The editor displays the same five rows with numbering enabled, disabled and enabled again. Each prompt, memory count and inserted row is distinct."
       },
       "p124-fig42": {
         "blocks": [
           "p124-fig42"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The two TYPE outputs repeat the same six file rows, including INSRTED. The intervening ED session has numbered displays and separate quit confirmations."
       },
       "p124-fig43": {
         "blocks": [
           "p124-fig43"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The eight source statements correspond individually to the eight report records in figure 45."
       },
       "p124-fig44": {
         "blocks": [
           "p124-fig44"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The invocation, assembler banner, address, use factor and end message each occupy one terminal row."
       },
       "p125-fig45": {
         "blocks": [
           "p125-fig45"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The heading and eight report rows each have address, object and source fields. EQU and ORG retain separate rows before the first instruction."
       },
       "p125-fig46": {
         "blocks": [
           "p125-fig46"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. A blank row separates the invocation from four individually labeled loader statistics."
       },
       "p125-fig47": {
         "blocks": [
           "p125-fig47"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The TEST1 invocation produces the string declared in figure 43 on its own row."
       },
       "p126-p127-fig48-1": {
         "block": "p126-p127-fig48-1",
@@ -4163,21 +4171,24 @@
           39
         ],
         "joins": [],
-        "format": "asm"
+        "format": "asm",
+        "boundary_review": "Keep all breaks. All 38 source rows have corresponding report records in figure 48-2, including label-only rows, comment rows and both conditional branches."
       },
       "p127-fig48-2": {
         "blocks": [
           "p127-fig48-2"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The TYPE command and blank separators precede 38 three-field report records. Even the conditional source with empty address and object fields has a distinct record per statement."
       },
       "p127-fig48-3": {
         "blocks": [
           "p127-fig48-3"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The invocation and the resulting condition message occupy separate rows."
       },
       "p127-fig49": {
         "block": "p127-fig49",
@@ -4186,21 +4197,24 @@
           16
         ],
         "joins": [],
-        "format": "asm"
+        "format": "asm",
+        "boundary_review": "Keep all breaks. Four definitions, ORG, nine LHLD instructions and END correspond individually to the report records in figure 50."
       },
       "p128-fig50": {
         "blocks": [
           "p128-fig50"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. After TYPE and the blank separators, each definition or source instruction occupies its own report record. The nine LHLD addresses increase by three."
       },
       "p128-fig51": {
         "blocks": [
           "p128-fig51"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The nine disassembled LHLD addresses match the instruction starts in figure 50 from 0100 through 0118."
       }
     },
     "0018": {
