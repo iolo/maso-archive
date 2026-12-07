@@ -7854,3 +7854,13 @@ boundary, including comment rows and block transitions. Each of the
 677 exported rows matches the statement column of the corresponding
 archived printout. All three retain the printout's reader anchors.
 The collection reader audit verified 7,734 exports.
+
+September 1987 article 0023, WATFOR-77 review, page 195. In the GUESS
+example's ADMIT branch, the diagnostic string opens before INVALID
+CODE and closes after SEQUENCE: LINE = on the next printed row.
+Join with one space between CODE and SEQUENCE. The following
+QUIT:PRLOOP is a separate statement. The page-195 guessex region
+preserves the printed break. Only guessex.for changed in the volume
+projection. The debugger example separately retains its numbered
+trace, commands, three printed results and compiler statistics.
+The collection reader audit verified 7,740 exports.

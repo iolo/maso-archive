@@ -759,7 +759,15 @@
         "items": [
           "guessex"
         ],
-        "format": "for"
+        "format": "for",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "        PRINT*,'INVALID CODE\n        SEQUENCE: LINE =',LINE",
+            "replacement": "        PRINT*,'INVALID CODE SEQUENCE: LINE =',LINE",
+            "reason": "Page 195 wraps the open diagnostic string after CODE. SEQUENCE continues the message and its closing quote is followed by the LINE argument."
+          }
+        ]
       },
       "selectex": {
         "items": [
