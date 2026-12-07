@@ -770,7 +770,14 @@
         "items": [
           "procSyntax"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "_PROC : “프로시듀어 이름”\n          ⋮\n        수행문\n          ⋮\n_ENDPROC",
+            "reason": "The opening procedure declaration, omission marks, indented body and closing directive occupy separate rows."
+          }
+        ]
       },
       "l1": {
         "items": [
@@ -780,6 +787,13 @@
         "item_rows": [
           1,
           3
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 _PROC:\"TEST\"\n20   PRINT \"This is procedure test.\"\n30 _ENDPROC",
+            "reason": "Each row begins with a distinct increasing BASIC line number, including the procedure or control structure directives."
+          }
         ]
       },
       "l1-session": {
@@ -790,7 +804,14 @@
           4,
           9
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "run\nOk\n\"TEST\"\nThis is procedure test.\nOk",
+            "reason": "The RUN command precedes the session. Input, printed results and interpreter responses occupy their own display rows."
+          }
+        ]
       },
       "l2": {
         "items": [
@@ -800,6 +821,13 @@
         "item_rows": [
           1,
           8
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 _PROC:\"TEST\"(A,B)\n20   PRINT \"Local variable A,B is \";A;\",\";B\n25   A=1:B=2\n30 _ENDPROC\n40 A=100:B=200\n50 PRINT \"Global variable A,B is\";A;\",\";B\n60 \"TEST\"(10,20)\n70 PRINT \"Global variable A,B is\";A;\",\";B",
+            "reason": "Each row begins with a distinct increasing BASIC line number, including the procedure or control structure directives."
+          }
         ]
       },
       "l2-session": {
@@ -810,7 +838,14 @@
           9,
           14
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "run\nGlobal variable A,B is 100 , 200\nLocal variable A,B is 10 , 20\nGlobal variable A,B is 100 , 200\nOk",
+            "reason": "The RUN command precedes the session. Input, printed results and interpreter responses occupy their own display rows."
+          }
+        ]
       },
       "l3": {
         "items": [
@@ -820,6 +855,13 @@
         "item_rows": [
           1,
           12
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 SCREEN0:WIDTH40\n110 PI=3.1415926535898[unclear]\n120 '\n130 _PROC:\"CIRCLE\"(X%,Y%,R%,A$),I\n140   FOR I=0 TO PI*2 STEP 1/R%\n150     \"WRITE_VRAM\"(COS(I)*R%+X%+.5,SIN(I)*R%+Y%+.5,A$)\n160   NEXT\n170 _ENDPROC\n180 '\n190 _PROC:\"WRITE_VRAM\"(X%,Y%,A$)\n200   VPOKE BASE(0)+Y%*40+X%,ASC(A$)\n210 _ENDPROC",
+            "reason": "Each row begins with a distinct increasing BASIC line number, including the procedure or control structure directives."
+          }
         ]
       },
       "l3-session": {
@@ -830,7 +872,14 @@
           13,
           17
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "run\nOk\n\"CIRCLE\"(15,11,10,\"*\")\nOk",
+            "reason": "The RUN command precedes the session. Input, printed results and interpreter responses occupy their own display rows."
+          }
+        ]
       },
       "l4": {
         "items": [
@@ -840,6 +889,13 @@
         "item_rows": [
           1,
           7
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 INPUT A\n20 _SELECT\n30   _WHEN(A=1):PRINT \"A=1\"\n40   _WHEN(A=2):PRINT \"A=2\"\n50   _OTHER:    PRINT \"A=Other\"\n60 _ENDSEL\n70 GOTO 10",
+            "reason": "Each row begins with a distinct increasing BASIC line number, including the procedure or control structure directives."
+          }
         ]
       },
       "l4-session": {
@@ -850,7 +906,14 @@
           8,
           15
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "run\n? 1\nA=1\n? 2\nA=2\n? 3\nA=Other",
+            "reason": "The RUN command precedes the session. Input, printed results and interpreter responses occupy their own display rows."
+          }
+        ]
       },
       "l5": {
         "items": [
@@ -860,6 +923,13 @@
         "item_rows": [
           1,
           14
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "100 INPUT A,B\n110 _SELECT\n120   _WHEN(A=1)\n130     _SELECT\n140       _WHEN(B=1):PRINT \"A=1,B=1\"\n150       _OTHER:    PRINT \"A=1,B=Other\"\n160     _ENDSEL\n170   _OTHER\n180     _SELECT\n190       _WHEN(B=1):PRINT \"A=Other,B=1\"\n200       _OTHER:    PRINT \"A=Other,B=Other\"\n210     _ENDSEL\n220 _ENDSEL\n230 GOTO 100",
+            "reason": "Each row begins with a distinct increasing BASIC line number, including the procedure or control structure directives."
+          }
         ]
       },
       "l5-session": {
@@ -870,7 +940,14 @@
           15,
           24
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "run\n? 1,1\nA=1,B=1\n? 1,2\nA=1,B=Other\n? 2,1\nA=Other,B=1\n? 2,2\nA=Other,B=Other",
+            "reason": "The RUN command precedes the session. Input, printed results and interpreter responses occupy their own display rows."
+          }
+        ]
       },
       "l6": {
         "items": [
@@ -880,6 +957,13 @@
         "item_rows": [
           1,
           7
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 INPUT A\n20 _IF (A=1) THEN\n30   PRINT \"A=1\"\n40 _ELSE\n50   PRINT \"A=Other\"\n60 _ENDIF\n70 GOTO 10",
+            "reason": "Each row begins with a distinct increasing BASIC line number, including the procedure or control structure directives."
+          }
         ]
       },
       "l6-session": {
@@ -890,7 +974,14 @@
           8,
           13
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "run\n? 1\nA=1\n? 2\nA=Other",
+            "reason": "The RUN command precedes the session. Input, printed results and interpreter responses occupy their own display rows."
+          }
+        ]
       },
       "l7": {
         "items": [
@@ -900,6 +991,13 @@
         "item_rows": [
           1,
           4
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 _WHILE(A<100)\n20   A=A+1\n30 _ENDWH\n40 PRINT A",
+            "reason": "Each row begins with a distinct increasing BASIC line number, including the procedure or control structure directives."
+          }
         ]
       },
       "l7-session": {
@@ -910,7 +1008,14 @@
           5,
           8
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "run\n 100\nOk",
+            "reason": "The RUN command precedes the session. Input, printed results and interpreter responses occupy their own display rows."
+          }
+        ]
       },
       "l8": {
         "items": [
@@ -920,6 +1025,13 @@
         "item_rows": [
           1,
           4
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 _REPEAT\n20   A=A+1\n30 _UNTIL(A=100)\n40 PRINT A",
+            "reason": "Each row begins with a distinct increasing BASIC line number, including the procedure or control structure directives."
+          }
         ]
       },
       "l8-session": {
@@ -930,13 +1042,27 @@
           5,
           8
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "run\n 100\nOk",
+            "reason": "The RUN command precedes the session. Input, printed results and interpreter responses occupy their own display rows."
+          }
+        ]
       },
       "hex1": {
         "items": [
           "hex1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "-DS C000.CBA0\nC000 F3 3E 00 06 04 C5 CD 31 :FE\nC008 C1 C1 30 04 3C 10 F6 C9 :C1\nC010 26 40 CD 24 00 21 6B C1 :A4\nC018 11 00 40 01 17 0A ED B0 :10\nC020 CD F4 49 CB EE CD 10 40 :E0\nC028 CD 58 47 2A 2A 2A 2A 2A :3E\nC030 2A 2A 2A 2A 2A 2A 2A 2A :50\nC038 2A 2A 2A 2A 2A 2A 2A 2A :50\nC040 2A 2A 2A 2A 2A 0D 0A 2A :13\nC048 20 20 20 20 20 20 20 20 :00\nC050 20 20 20 20 20 20 20 20 :00\nC058 20 20 20 20 20 20 20 20 :00\nC060 2A 0D 0A 2A 20 20 53 74 :72\nC068 72 75 63 74 75 72 65 64 :6E\nC070 20 42 41 53 49 43 20 32 :D4\nC078 2E 30 20 20 2A 0D 0A 2A :09\nC080 20 20 20 20 20 20 20 20 :00\nC088 20 20 20 20 20 20 20 20 :00\nC090 20 20 20 20 20 20 20 20 :00\nC098 2A 0D 0A 2A 20 20 20 20 :EB\nC0A0 31 39 38 37 20 2E 20 37 :7E\nC0A8 20 2E 20 31 20 20 20 62 :61\nC0B0 79 20 20 20 2A 0D 0A 2A :44\nC0B8 20 20 20 20 20 20 20 20 :00\nC0C0 20 20 20 20 20 20 20 20 :00\nC0C8 20 20 20 20 20 20 20 20 :00\nC0D0 2A 0D 0A 2A 20 20 20 20 :EB\nC0D8 20 20 4A 75 6E 67 20 4E :42\nC0E0 61 65 20 4B 77 6F 6E 20 :A5\nC0E8 20 20 20 20 2A 0D 0A 2A :EB\nC0F0 20 20 20 20 20 20 20 20 :00\nC0F8 20 20 20 20 20 20 20 20 :00\nC100 20 20 20 20 20 20 20 20 :00\nC108 2A 0D 0A 2A 2A 2A 2A 2A :13\nC110 2A 2A 2A 2A 2A 2A 2A 2A :50\nC118 2A 2A 2A 2A 2A 2A 2A 2A :50\nC120 2A 2A 2A 2A 2A 0D 0A 00 :E9\nC128 3A C1 FC 26 40 CD 24 00 :4E\nC130 C9 21 C1 FC 4F 06 00 09 :05\nC138 B6 CB 7F CA 4E C1 06 04 :E3\nC140 C5 CD 4E C1 C1 D0 C6 04 :FC\nC148 10 F6 E6 03 37 C9 F5 21 :05\nC150 00 40 CD 0C 00 2F 5F F1 :98\nC158 57 F5 D5 CD 14 00 D1 F1 :C4\nC160 D5 CD 0C 00 D1 BB 37 7A :EB\nC168 C0 A7 C9 41 42 10 40 4E :51\nC170 40 00 00 00 00 00 00 00 :40\nC178 00 00 00 21 DB FD 11 6E :78\nC180 4A 01 05 00 ED B0 3E F7 :22\nC188 32 43 FF 32 D0 FE 32 02 :A8\nC190 FF CD C7 49 32 6D 4A 32 :F7\nC198 44 FF 32 D1 FE 32 03 FF :78\nC1A0 21 F4 42 22 45 FF 21 74 :52\nC1A8 47 22 D2 FE 21 1C 48 22 :E0\nC1B0 04 FF CD 74 47 CD 51 49 :F2\nC1B8 C9 E5 21 85 40 11 89 FD :2B\nC1C0 D5 7E A7 28 16 7E A7 28 :85\nC1C8 16 1A BE 20 04 23 13 18 :60\nC1D0 F4 7E A7 23 20 FB 23 23 :9D\nC1D8 D1 18 E5 D1 E1 37 C9 D1 :51\nC1E0 23 5E 23 56 E1 01 83 40 :9F\nC1E8 C5 D5 DD E1 DD E9 A7 C9 :8E\nC1F0 50 52 4F 43 00 35 41 45 :EF\nC1F8 4E 44 50 52 4F 43 00 9A :60\nC200 43 53 45 4C 45 43 54 00 :03\nC208 E2 43 57 48 45 4E 00 A3 :FA\nC210 44 4F 54 48 45 52 00 A3 :69\nC218 44 45 4E 44 53 45 4C 00 :FF\nC220 A3 44 49 46 00 72 45 45 :72\nC228 4C 53 45 00 0F 46 45 4E :CC\nC230 44 49 46 00 0F 46 57 48 :C7\nC238 49 4C 45 00 31 46 45 4E :E4\nC240 44 57 48 00 7F 46 52 45 :3F\nC248 50 45 41 54 00 A6 46 55 :6B\nC250 4E 54 49 4C 00 C7 46 44 :88\nC258 49 53 41 42 4C 45 00 1F :CF\nC260 41 57 48 49 43 48 00 ED :A1\nC268 46 49 4E 44 45 4E 54 4F :57\nC270 4E 00 51 49 49 4E 44 45 :08\nC278 4E 54 4F 46 46 00 66 49 :2C\nC280 52 45 56 49 56 45 00 75 :46\nC288 49 00 3E C9 32 D0 FE 32 :82\nC290 43 FF 32 02 FF E5 CD 66 :8D\nC298 49 CD F4 49 CB AE E1 C9 :76\nC2A0 3A 53 4A A7 C2 D5 47 3A :96\nC2A8 50 4A FE 64 D2 C5 47 E5 :BF\nC2B0 CD 0E 45 E1 7E FE 3A C2 :79\nC2B8 B1 47 23 7E FE 22 C2 B1 :2C\nC2C0 47 23 CD FC 41 E5 CD 30 :56\nC2C8 42 E1 D2 C1 47 EB 2A C4 :D6\nC2D0 F6 22 4C 4A EB AF 32 4A :C4\nC2D8 4A 7E FE 28 20 10 23 CD :0E\nC2E0 69 42 47 7E FE 29 C2 B1 :0A\nC2E8 47 23 78 32 4A 4A 3A 4A :2C\nC2F0 4A 32 4B 4A 7E FE 2C 20 :D9\nC2F8 0C 23 CD 69 42 47 3A 4A :72\nC300 4A 80 32 4B 4A 7E A7 C2 :78\nC308 B1 47 E5 23 23 23 23 23 :8C\nC310 CD BB 42 FE 3A 20 0D 23 :52\nC318 7E FE 8F 20 07 7E A7 23 :7A\nC320 20 FB 18 E8 22 4E 4A 3A :0F\nC328 4B 4A 2A 4C 4A CD C2 42 :26\nC330 3A 50 4A 3C 32 50 4A 21 :FD\nC338 17 4A ED 5B 51 4A 01 39 :7E\nC340 00 ED B0 ED 53 51 4A E1 :59\nC348 11 F4 41 06 08 CD 8D 42 :F0\nC350 DA CD 47 EB 23 23 4E 23 :90\nC358 46 ED 43 1C F4 EB C9 5F :99\nC360 45 4E 44 50 52 4F 43 7E :89\nC368 FE 22 CA B1 47 A7 CA B1 :04\nC370 47 06 00 11 18 4A 7E FE :3C\nC378 22 23 28 1A 2B A7 28 16 :97\nC380 78 FE 32 30 0E 7E FE 61 :C3\nC388 38 06 FE 7B 30 02 D6 20 :DF\nC390 12 04 13 23 18 E0 78 32 :EE\nC398 17 4A C9 3A 50 4A A7 37 :DC\nC3A0 C8 47 21 00 69 11 17 4A :0B\nC3A8 D5 E5 1A BE 20 1C 4F 23 :40\nC3B0 13 1A BE 20 15 23 13 0D :63\nC3B8 20 F7 E1 D1 11 33 00 19 :26\nC3C0 11 4A 4A 01 06 00 ED B0 :49\nC3C8 A7 C9 11 39 00 E1 19 D1 :85\nC3D0 10 D6 37 C9 06 00 C5 ED :9E\nC3D8 5B C4 F6 D5 DD 21 A4 5E :EA\nC3E0 CD 59 01 D1 E5 2A C4 F6 :C1\nC3E8 E7 CA BD 47 E1 C1 04 7E :D9\nC3F0 FE 2C 23 28 E1 2B 78 C9 :C2\nC3F8 23 D5 E5 C5 4E 23 46 78 :D1\nC400 A7 28 1E 23 23 23 F1 C5 :0C\nC408 47 CD BB 42 C5 1A BE 20 :CE\nC410 0A 23 13 10 F8 C1 D1 D1 :AB\nC418 C1 A7 C9 C1 E1 D1 D1 18 :8D\nC420 D8 C1 C1 D1 37 C9 7E FE :A7\nC428 20 C0 23 18 F9 A7 C8 47 :CA\nC430 5E 16 00 23 7E FE 41 38 :8C\nC438 07 FE 5B 30 03 C6 20 77 :F0\nC440 23 23 19 10 EB C9 A7 C8 :92\nC448 47 5E 16 00 23 7E FE 61 :BB\nC450 38 07 FE 7B 30 03 D6 20 :E1\nC458 77 23 23 19 10 EB C9 FE :98\nC460 22 C0 23 CD FC 41 E5 CD :C1\nC468 30 42 E1 DA B9 47 3A 53 :BA\nC470 4A FE FF D2 C5 47 3A 4A :A9\nC478 4A A7 28 3B 47 7E FE 28 :3F\nC480 20 35 23 ED 5B 4C 4A C5 :1B\nC488 1A 32 63 F6 4F 06 00 C5 :BF\nC490 13 13 13 7E FE 2C 28 09 :12\nC498 D5 DD 21 85 48 CD 59 01 :C7\nC4A0 D1 C1 EB 09 EB C1 7E FE :AE\nC4A8 29 23 28 0B FE 2C C2 B1 :1C\nC4B0 47 10 D4 2B C3 B1 47 F3 :04\nC4B8 3A 53 4A 3C 32 53 4A FE :E0\nC4C0 01 28 13 E5 ED 73 56 4A :21\nC4C8 ED 7B 54 4A E1 F1 ED 7B :40\nC4D0 56 4A CD C2 42 E1 E5 2A :61\nC4D8 4C 4A 3A 4B 4A CD DB 42 :4F\nC4E0 E1 ED 73 56 4A ED 7B 54 :9D\nC4E8 4A E5 2A 1C F4 E5 2A 4A :C2\nC4F0 4A E5 2A 4C 4A E5 ED 73 :34\nC4F8 54 4A ED 7B 56 4A 2A 4E :1E\nC500 4A 7E C3 F4 42 3A 53 4A :98\nC508 A7 CA D1 47 3D 32 53 4A :95\nC510 F3 ED 73 56 4A ED 7B 54 :AF\nC518 4A E1 F1 ED 73 54 4A ED :07\nC520 7B 56 4A CD C2 42 ED 7B :54\nC528 54 4A 3A 53 4A A7 28 0F :53\nC530 C1 C1 E1 F1 ED 7B 56 4A :5C\nC538 CD DB 42 ED 7B 54 4A E1 :D1\nC540 22 1C F4 E1 ED 73 54 4A :11\nC548 ED 7B 56 4A C9 CD 0E 45 :F1\nC550 3A 58 4A FE FF D2 C5 47 :B7\nC558 7E A7 C2 B1 47 23 E5 CD :B4\nC560 46 45 E1 C5 E5 3E 07 11 :6C\nC568 91 44 CD C5 44 DA D9 47 :A5\nC570 EB 23 23 4E 23 46 EB F3 :C6\nC578 ED 73 56 4A ED 7B 59 4A :0B\nC580 E5 C5 ED 73 59 4A ED 7B :15\nC588 56 4A 3A 58 4A 3C 32 58 :42\nC590 4A 22 5D 4A ED 43 5B 4A :E8\nC598 E1 C1 04 04 C5 E5 C5 3E :57\nC5A0 05 11 98 44 CD C5 44 C1 :89\nC5A8 38 21 C5 D5 ED 5B 5D 4A :E2\nC5B0 E7 D1 C1 30 16 C5 D5 CD :26\nC5B8 1A 45 D1 C1 C2 5B 44 EB :3D\nC5C0 5E 23 56 EB 18 D8 C1 C1 :34\nC5C8 C3 39 45 E1 C1 3E 06 11 :38\nC5D0 9D 44 CD C5 44 38 0A D5 :CE\nC5D8 ED 5B 5D 4A E7 D1 DA 39 :BA\nC5E0 45 2A 59 4A 11 04 00 19 :40\nC5E8 22 59 4A 3A 58 4A 3D 32 :10\nC5F0 58 4A 2A 5B 4A 22 1C F4 :A3\nC5F8 2A 5D 4A C9 5F 45 4E 44 :D0\nC600 53 45 4C 5F 57 48 45 4E :75\nC608 5F 4F 54 48 45 52 3A 58 :73\nC610 4A A7 CA F5 47 3D 32 58 :BE\nC618 4A F3 ED 73 56 4A ED 7B :A5\nC620 59 4A E1 22 1C F4 E1 ED :84\nC628 73 59 4A ED 7B 56 4A C9 :E7\nC630 D5 E5 F5 C5 D5 FD E1 F5 :1C\nC638 DD E1 4E 23 46 78 A7 28 :BC\nC640 32 23 23 23 F1 F5 C5 06 :4C\nC648 00 4F 7E FE 20 20 04 23 :32\nC650 04 18 F7 79 B8 20 15 DD :56\nC658 E5 C1 FD E5 D1 1A BE 20 :51\nC660 0B 23 13 10 F8 C1 C1 C1 :8C\nC668 D1 C1 A7 C9 E1 C1 F1 D1 :66\nC670 D1 18 BD C1 C1 C1 C1 37 :E1\nC678 C9 E5 2A 1C F4 23 7C B5 :3C\nC680 E1 CA C9 47 C9 DD 21 64 :E6\nC688 4C CD 59 01 3A 63 F6 FE :04\nC690 03 CA DD 47 FE 02 20 07 :18\nC698 ED 5B F8 F7 7A B3 C9 3A :67\nC6A0 F6 F7 A7 C9 E5 EB 23 23 :73\nC6A8 5E 23 56 EB 22 1C F4 E1 :D5\nC6B0 C9 2A 76 F6 ED 5B 1C F4 :B7\nC6B8 4E 23 46 78 A7 CA E1 47 :C8\nC6C0 C5 23 4E 23 46 23 EB A7 :54\nC6C8 E5 ED 42 E1 EB 28 03 E1 :EC\nC6D0 18 E6 C1 06 00 7E FE 20 :61\nC6D8 C0 04 23 18 F8 CD 0E 45 :17\nC6E0 3A 5F 4A FE FF D2 C5 47 :BE\nC6E8 E5 CD 1A 45 F5 CD BB 42 :D0\nC6F0 7E FE DA C2 B1 47 23 7E :B1\nC6F8 A7 C2 B1 47 23 F1 D1 F5 :3B\nC700 E5 CD 46 45 3E 06 11 04 :96\nC708 46 E1 E5 C5 CD C5 44 DA :81\nC710 E5 47 EB 23 23 4E 23 46 :14\nC718 EB 22 64 4A ED 43 62 4A :97\nC720 F3 ED 73 56 4A ED 7B 60 :BB\nC728 4A E5 C5 ED 73 60 4A ED :EB\nC730 7B 56 4A 3A 5F 4A 3C 32 :6C\nC738 5F 4A C1 E1 2B F1 C0 23 :4A\nC740 3E 05 11 0A 46 CD C5 44 :7A\nC748 38 0A D5 ED 5B 64 4A E7 :F4\nC750 D1 DA 39 45 2A 60 4A 11 :0E\nC758 04 00 19 22 60 4A 3A 5F :82\nC760 4A 3D 32 5F 4A 2A 62 4A :38\nC768 22 1C F4 2A 64 4A C9 5F :32\nC770 45 4E 44 49 46 5F 45 4C :56\nC778 53 45 3A 5F 4A A7 CA F9 :E5\nC780 47 3D 32 5F 4A F3 ED 73 :B2\nC788 56 4A ED 7B 60 4A E1 22 :B5\nC790 1C F4 E1 ED 73 60 4A ED :E8\nC798 7B 56 4A C9 CD 0E 45 E5 :E9\nC7A0 CD 46 45 E1 C5 E5 CD 1A :CA\nC7A8 45 F5 7E A7 C2 B1 47 F1 :0A\nC7B0 28 21 D1 C1 3A 66 4A FE :C3\nC7B8 FF D2 C5 47 3C 32 66 4A :FB\nC7C0 F3 ED 73 56 4A ED 7B 67 :C2\nC7C8 4A D5 ED 73 67 4A ED 7B :98\nC7D0 56 4A C9 D1 C1 3E 06 11 :50\nC7D8 79 46 23 CD C5 44 DA E9 :7B\nC7E0 47 C3 39 45 5F 45 4E 44 :BE\nC7E8 57 48 3A 66 4A A7 CA ED :E7\nC7F0 47 E5 2A 67 4A 4E 23 46 :BE\nC7F8 60 69 CD 1A 45 D1 C0 2A :B0\nC800 67 4A 23 23 22 67 4A 3A :04\nC808 66 4A 3D 32 66 4A 62 6B :9C\nC810 C9 CD 0E 45 7E A7 C2 B1 :81\nC818 47 3A 69 4A FE FF D2 C5 :C8\nC820 47 3C 32 69 4A EB 2A 6A :E7\nC828 4A 2B 72 2B 73 22 6A 4A :5B\nC830 EB C9 3A 69 4A A7 CA F1 :03\nC838 47 CD 1A 45 20 08 2A 6A :2F\nC840 4A 5E 23 56 EB C9 E5 3A :F4\nC848 69 4A 3D 32 69 4A 2A 6A :69\nC850 4A 23 23 22 6A 4A E1 C9 :10\nC858 3A 53 4A A7 20 29 E5 CD :79\nC860 65 47 CD 58 47 4E 6F 20 :F5\nC868 70 72 6F 63 65 64 75 72 :64\nC870 65 20 69 73 20 69 6E 20 :78\nC878 65 78 63 75 74 69 6F 6E :6F\nC880 2E 0D 0A 00 E1 A7 C9 E5 :7B\nC888 CD 65 47 CD 58 47 50 72 :A7\nC890 6F 63 65 64 75 72 65 20 :07\nC898 27 00 3A 17 4A 47 21 18 :42\nC8A0 4A 7E CD A2 00 23 10 F9 :63\nC8A8 CD 58 47 27 20 69 73 20 :AF\nC8B0 69 6E 20 65 78 63 75 74 :20\nC8B8 69 6F 6E 2E 0D 0A 0A 00 :95\nC8C0 E1 A7 C9 E1 7E A7 28 06 :85\nC8C8 23 CD A2 00 18 F6 23 E9 :AC\nC8D0 3A 61 F6 A7 C8 3E 0D CD :18\nC8D8 A2 00 3E 0A C3 A2 00 AF :FE\nC8E0 32 6C 4A 32 50 4A 32 53 :39\nC8E8 4A 32 58 4A 32 5F 4A 32 :2B\nC8F0 66 4A 32 69 4A E5 21 00 :9B\nC8F8 69 22 54 4A 21 00 69 22 :D5\nC900 51 4A 21 08 61 22 59 4A :EA\nC908 21 0C 5D 22 60 4A 21 10 :87\nC910 59 22 67 4A 21 12 57 22 :D8\nC918 6A 4A E1 C9 3E 02 18 46 :FC\nC920 3E 05 18 42 3E F3 18 3E :24\nC928 3E F4 18 3A 3E F5 18 36 :05\nC930 3E 07 18 32 3E 0C 18 2E :1F\nC938 3E F6 18 2A 3E F7 18 26 :E9\nC940 3E F8 18 22 3E F9 18 1E :DD\nC948 3E 0D 18 1A 3E 33 18 16 :1C\nC950 3E FB 18 12 3E FD 18 0E :C4\nC958 3E FE 18 0A 3E FF 18 06 :B9\nC960 3E FA 18 02 3E FC 32 19 :D7\nC968 48 32 6C 4A 21 16 48 11 :C0\nC970 5E F5 01 05 00 ED B0 21 :17\nC978 5E F5 DD 21 01 46 C3 59 :B4\nC980 01 3A A6 0F 00 00 00 3A :2A\nC988 53 4A A7 28 0B E5 CD D2 :FB\nC990 00 CD 65 47 CD 1C 47 E1 :8A\nC998 3A 6C 4A A7 C8 F5 AF 32 :35\nC9A0 6C 4A F1 FE F3 D8 D6 F2 :38\nC9A8 21 59 48 47 0E 00 7E 23 :B8\nC9B0 A7 20 FB 0C 78 B9 20 F6 :15\nC9B8 11 5E F5 01 32 00 ED B0 :34\nC9C0 21 5E F5 C9 00 55 6E 64 :64\nC9C8 65 66 69 6E 65 64 20 70 :FB\nC9D0 72 6F 63 65 64 75 72 65 :59\nC9D8 00 4C 6F 63 61 6C 20 76 :81\nC9E0 61 72 69 61 62 6C 65 20 :F0\nC9E8 65 72 72 6F 72 00 50 72 :EC\nC9F0 6F 63 65 64 75 72 65 20 :07\nC9F8 61 6C 72 65 61 64 79 20 :02\nCA00 64 65 66 69 6E 65 64 00 :CF\nCA08 4E 6F 20 45 4E 44 50 52 :56\nCA10 4F 43 00 45 4E 44 50 52 :0B\nCA18 4F 43 20 77 69 74 68 6F :DD\nCA20 75 74 20 63 61 6C 6C 00 :A5\nCA28 43 61 6E 27 74 20 64 65 :96\nCA30 66 69 6E 65 20 70 72 6F :13\nCA38 63 65 64 75 72 65 00 4E :C6\nCA40 6F 20 45 4E 44 53 45 4C :4A\nCA48 00 4E 6F 20 53 45 4C 45 :06\nCA50 43 54 00 4E 6F 20 45 4E :07\nCA58 44 49 46 00 4E 6F 20 49 :F9\nCA60 46 00 4E 6F 20 45 4E 44 :FA\nCA68 57 48 00 45 4E 44 57 48 :15\nCA70 20 77 69 74 68 6F 75 74 :34\nCA78 20 57 48 49 4C 45 00 55 :EE\nCA80 4E 54 49 4C 20 77 69 74 :AB\nCA88 68 6F 75 74 20 52 45 50 :C7\nCA90 45 41 54 00 CD 3C 49 21 :4D\nCA98 DF F8 36 00 78 A7 C8 36 :2A\nCAA0 20 23 10 FB 36 00 C9 21 :6E\nCAA8 5D F5 06 00 7E A7 C8 FE :43\nCAB0 20 23 20 F8 7E FE 20 C0 :B7\nCAB8 04 23 18 F8 3E F7 32 DB :79\nCAC0 FD 3A 6D 4A 32 DC FD E5 :DE\nCAC8 21 29 49 22 DD FD E1 A7 :17\nCAD0 C9 E5 21 6E 4A 11 DB FD :70\nCAD8 01 05 00 ED B0 E1 A7 C9 :F4\nCAE0 E5 2A 76 F6 01 04 00 09 :89\nCAE8 7E 23 A7 28 15 D6 0B 38 :9E\nCAF0 F7 FE 15 30 F3 E5 21 B2 :E5\nCAF8 49 4F 06 00 09 4E E1 09 :DF\nCB00 18 E6 EB 2A 76 F6 73 23 :15\nCB08 72 EB 5E 23 56 7A B3 20 :81\nCB10 F8 23 22 C2 F6 22 C4 F6 :D1\nCB18 22 C6 F6 E1 C9 02 02 02 :8E\nCB20 02 01 00 00 00 00 00 00 :03\nCB28 00 00 00 00 00 00 02 04 :06\nCB30 00 08 DB A8 0F 0F E6 03 :92\nCB38 4F 06 00 21 C1 FC 09 CB :07\nCB40 7E C8 F3 DB A8 F5 E6 3F :D6\nCB48 57 79 0F 0F B2 D3 A8 3A :55\nCB50 FF FF 2F 47 F1 D3 A8 78 :58\nCB58 E6 0C B1 CB FF FB C9 CD :FE\nCB60 C7 49 4F E6 03 6F 26 00 :DD\nCB68 79 0F 0F E6 03 29 29 29 :FB\nCB70 29 54 5D 6F 26 00 29 29 :C1\nCB78 19 01 01 00 09 11 C9 FC :FA\nCB80 19 C9 00 00 00 00 00 00 :E2\nCB88 00 00 FF FF 00 00 FF FF :FC\nCB90 00 00 FF FF 00 00 FF FF :FC\nCB98 00 00 FF FF 00 00 FF FF :FC\nCBA0 00 :00",
+            "reason": "The range command is followed by separately addressed rows advancing by eight from C000 through CBA0."
+          }
+        ]
       }
     },
     "0014": {

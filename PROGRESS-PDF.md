@@ -7169,3 +7169,10 @@ Each brace-enclosed group initializes one row of the integer array,
 and the two name-array examples put one string on each row. The
 function examples put parameter declarations below the heading.
 All 20 August reader outputs matched after regeneration.
+
+August 1987 article 0013, procedure syntax, eight numbered BASIC
+examples with execution transcripts, and the accompanying dump.
+Keep 461 boundaries. The unclear text on line 110 of the circle
+example is followed by a separately numbered comment at 120. The
+dump addresses advance by eight through CBA0. All 20 August reader
+outputs matched after regeneration.
