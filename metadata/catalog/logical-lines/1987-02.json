@@ -666,13 +666,27 @@
         "items": [
           "upheap"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PROCEDURE upheap(k: integer);\n    VAR w: integer;\n    BEGIN\n    w:=a[k]; a[0]:=maxint;\n        WHILE a[k DIV 2]<=v DO\n            BEGIN\n                a[k]:=a[k DIV 2]; k:=k DIV 2\n        END;\n    a[k]:=w;\n\nPROCEDURE insert(v: integer);\n    BEGIN\n        n:=n+1; a[n]:=v;\n        upheap(n)\n    end;",
+            "reason": "The heap movement and index update share a row. A blank row separates the insert procedure header from upheap."
+          }
+        ]
       },
       "downheap": {
         "items": [
           "downheap"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PROCEDUR downheap(k: integer);\n    LABEL 0;\n    VAR i,j,w: integer;\n    BEGIN\n        v:=a[k];\n    WHILE k<=n DIV 2 DO\n        BEGIN\n        j:=k+k;\n        IF j<n THEN IF a[j]<a[j+1] THEN j:=j+1;\n            IF w>=a[j] THEN GOTO 0;\n        a[k]:=a[j]; a[j]:=v; k:=j;\n        END;\n 0:a[k]:=w\n    END;",
+            "reason": "The inner tests and the three assignments sharing a row precede the loop end. The labeled assignment starts its own row."
+          }
+        ]
       },
       "remove": {
         "items": [
@@ -691,7 +705,14 @@
         "items": [
           "heapsort"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PROCEDURE heapsort;\n    VAR k,d: integer;\n    BEGIN\n        n:=m;\n    FOR k:=m DIV 2 DOWNTO 1 DO\n        downheap(k);\n    REPEAT\n        d:=a[1]; a[1]:=a[n]; a[n]:=d;\n        n:=n-1; downheap(1)\n    UNTIL n<=1;\n    END;",
+            "reason": "The element exchange shares one row in the repeat body. The decrement and downheap call share the following row."
+          }
+        ]
       },
       "indcode": {
         "items": [

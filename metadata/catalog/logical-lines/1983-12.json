@@ -627,7 +627,14 @@
         "items": [
           "calendar-32"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TYPE\n    calendar = RECORD\n        month : months;\n        date  : 1..31;\n        END;\n    Person = RECORD\n        mame : alphabet;\n        sex  : sexes;\n        birth : years;\n        END;\n        employee = ARRAY [1..1000] OF person;\n        VAR\n        member : employee;\n        xyz : calendar;",
+            "reason": "Calendar and Person have distinct record bodies. Each field and each variable declaration starts a row."
+          }
+        ]
       },
       "access-34": {
         "items": [
@@ -708,7 +715,14 @@
         "items": [
           "factorial-61"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PROGRAM test( );\nVAR\n    n : INTEGER;\nFUNCTION fact (n : INTEGER) : INTEGER;\nBEGIN\n    IF N = 1 THEN FACT := 1\n        ELSE FACT := N * FACT (N − 1)\nEND;\nBEGIN\n    N := 5;\n    WRITELN (FACT (N));\nEND",
+            "reason": "The recursive ELSE branch is indented below the base case. The function ends before the main block."
+          }
+        ]
       },
       "suittype-72": {
         "items": [

@@ -812,7 +812,14 @@
         "items": [
           "sample"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "type\n    pixel_type = array[1..100, 1..100] of integer;\n    stack_type = record\n                     x, y : integer;\n                 end;\n\nvar\n    pixel : pixel_type;\n    stack : array[1..200] of stack_type;",
+            "reason": "The record fields are indented beneath the type declaration. A blank row precedes the variable section."
+          }
+        ]
       },
       "listing-1": {
         "items": [

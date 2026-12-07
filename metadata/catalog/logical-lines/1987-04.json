@@ -2135,7 +2135,14 @@
         "items": [
           "p195x2"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "program p(output);\n   var i: integer;\n   procedure a(j: integer);\n      begin\n         j:=0;\n         j:=j+1;\n         i:=6;\n         writeln(j);\n      end;\n   begin\n      i:=0;\n      a(i);\n      writeln(i);\n   end.",
+            "reason": "The nested procedure ends before the main block. The assignments and output calls each occupy separate rows."
+          }
+        ]
       },
       "p195x5": {
         "items": [

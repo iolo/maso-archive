@@ -721,7 +721,14 @@
         "items": [
           "circle-1"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Program Circle Area\nconst\n  PI = 3.141592654;\nvar\n  Radius,\n  Area : real;\n  begin\n    write ('Input radius of circle. ');\n    readln (Radius);\n    Area := PI * (Radius * Radius);\n    writeln ('The area is: ', Area);\n  end.",
+            "reason": "Radius and Area share a type across two aligned declaration rows. Each input, calculation and output statement occupies a separate row."
+          }
+        ]
       },
       "fields": {
         "items": [
@@ -752,7 +759,14 @@
         "items": [
           "demo-a-1"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Program StringDemo;\nvar\n  TempStr,\n  OurString: String;\n  Temp,\n  Index : integer;\nbegin\n  Index:=1; Temp:=0; TempStr:=';\n  OurString:='Microsoftware is the best Apple computer magazine.';",
+            "reason": "Two consecutive declarations use the same layout: the first variable ends its row with a comma and the second supplies the type. The OurString assignment begins a new statement after the initializations."
+          }
+        ]
       },
       "copy": {
         "items": [

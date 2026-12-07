@@ -1540,7 +1540,14 @@
         "items": [
           "msbox1"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "{////////////////////////////////////////////////////////////////\n //                        MSBOX.PAS                           //\n //              Copyright 1987 by Wonjang Baek                //\n ///////////////////////////////////////////////////////////////}\nconst\n  MaxDataRecSize       =  140;\n  MaxKeyLen            =    6;\n  PageSize             =   20;\n  Order                =   10;\n  PageStackSize        =   20;\n  MaxHeight            =    6;",
+            "reason": "The framed comment occupies four rows. The six constants align by name, equals sign and value."
+          }
+        ]
       },
       "MSTYPE": {
         "items": [

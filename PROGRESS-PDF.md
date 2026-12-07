@@ -6427,3 +6427,11 @@ gives two versions of the same percentage calculation on distinct
 rows. In February 1987 article 0009 the array replacement and count
 decrement share a row before downheap. All 215 reader article
 projections regenerated exactly.
+
+December 1983, December 1985 and six 1987 volumes, thirteen Pascal
+excerpts. Keep 142 breaks. The December 1985 StringDemo repeats the
+same two-row declaration pattern for strings and integers. February
+1987 heapsort puts the exchange on one row and the decrement and
+downheap call together on the next. July's MSBOX header preserves
+its framed comment. All 182 reader article projections regenerated
+exactly.

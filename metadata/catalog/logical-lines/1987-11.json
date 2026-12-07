@@ -705,7 +705,14 @@
         "items": [
           "test"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Program Test;\n{$I turboio.tss}\nVar i:byte;\nbegin\n  for i:=65 to 90 do\n    begin\n      FillVRAM(0,960,i);\n      delay(500);\n    end;\nend.",
+            "reason": "The include occupies its own row. The fill and delay calls occupy separate rows in the loop body."
+          }
+        ]
       },
       "io1": {
         "items": [

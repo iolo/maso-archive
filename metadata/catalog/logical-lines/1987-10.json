@@ -678,7 +678,14 @@
         "items": [
           "example"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "var\n  f: Text;\nbegin\n  {Create an empty Text file}\n  Assign(f, 'APPEND.TST');\n  Rewrite(f);\n  Close(f);\n\n  {Attempt to append to the file}\n  Append(f);\n  Writeln(f, 'Testing, 1 2 3...');\n  Close(f)\nend.",
+            "reason": "A blank row separates the create and append sequences. Each starts with its own comment and ends with a close call."
+          }
+        ]
       },
       "old": {
         "items": [
@@ -2560,7 +2567,14 @@
         "items": [
           "example"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "{$I DB2TP.PAS}\nVAR\n  D : dbfRecord;  {dBASE 화일변수의 선언}\nBEGIN\n  D.FileName:='MyFile.DBF'  {화일의 이름을 대입}\n  OpenDbf(D)  {화일을 오픈}\n  IF NOT dbfOK THEN {dbfError를 검사하여 해당 에러를 처리}\n  {GetDbfRecord, PutDbfRecord, AppendDbf를 사용하여 프로그램을 작성한다.}\n  CloseDbf(D);  {화일을 닫음}\n  IF NOT dbfOK THEN {dbfError를 검사하여 해당 에러를 처리}\nEND.",
+            "reason": "Each file operation and error check starts its own row. A standalone comment marks where to insert record operations."
+          }
+        ]
       },
       "p1": {
         "items": [
