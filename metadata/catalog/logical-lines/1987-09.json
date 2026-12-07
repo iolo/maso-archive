@@ -77,6 +77,13 @@
         "omit_rows": [
           "리스트 3 : 명령어들을 처리하는 루틴들의 내용"
         ]
+      },
+      "FRMQNT": {
+        "region": "expr",
+        "figure_rows": [
+          "?B+10*2"
+        ],
+        "format": "txt"
       }
     },
     "0005": {
@@ -407,6 +414,79 @@
           "sum"
         ],
         "format": "fth"
+      },
+      "square": {
+        "region": "f1",
+        "figure_rows": [
+          "TO SQUARE :SIZE",
+          "  REPEAT 4 [FORWARD :SIZE RIGHTTURN 90]",
+          "END",
+          "SQUARE 50"
+        ],
+        "format": "logo"
+      },
+      "square-ko": {
+        "region": "f1",
+        "figure_rows": [
+          "에게 바른네모 :크기",
+          "  거듭해 4 [앞으로 :크기 바른쪽으로돌아 90]",
+          "끝",
+          "바른네모 50"
+        ],
+        "format": "logo"
+      },
+      "forth-square": {
+        "region": "f2",
+        "figure_rows": [
+          "VARIABLE LENGTH",
+          ": SQUARE LENGTH !",
+          "  4 0 DO",
+          "    LENGTH @ FORWARD",
+          "    90 RIGHTTURN",
+          "  LOOP",
+          ";",
+          "50 SQUARE"
+        ],
+        "format": "fth"
+      },
+      "forth-square-ko": {
+        "region": "f2",
+        "figure_rows": [
+          "무른수 길이",
+          ": 바른네모 길이 !",
+          "  4 0 맴",
+          "    길이 @ 앞으로가",
+          "    90 바른쪽으로 돌아",
+          "  돌아",
+          ";",
+          "50 바른네모"
+        ],
+        "format": "fth"
+      },
+      "six-times": {
+        "region": "f3",
+        "figure_rows": [
+          "3 6 + .",
+          ": 6* 6 * ;",
+          "5 6* ."
+        ],
+        "format": "fth"
+      },
+      "catalog": {
+        "region": "f7",
+        "figure_rows": [
+          "]CATALOG",
+          "",
+          "DISK VOLUME 254",
+          "",
+          " B 010 HAN-SMALL",
+          " T 039 FORTH.A",
+          " T 038 FORTH.B",
+          " T 043 FORTH.D",
+          " T 044 FORTH.C",
+          " B 062 FORTH.A.OBJ0"
+        ],
+        "format": "txt"
       }
     },
     "0023": {
@@ -787,6 +867,21 @@
         "block": "h",
         "excerpt": "(setq s (if(=i 0) \"Correct\" \"Error\"))",
         "format": "lsp"
+      }
+    },
+    "0028": {
+      "home-new": {
+        "region": "homefig",
+        "figure_rows": [
+          "]10 A=10",
+          "]HOME",
+          "]LIST",
+          "10 A = 10",
+          "]NEW",
+          "]LIST",
+          "]"
+        ],
+        "format": "txt"
       }
     },
     "0040": {

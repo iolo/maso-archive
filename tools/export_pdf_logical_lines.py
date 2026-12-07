@@ -518,7 +518,7 @@ def export_reading_items(plan, output, reader):
                 else:
                     if any(i['kind'] != 'code' for i in witnesses):
                         raise ValueError(f'{key}/{group}: expected replacement code')
-                    replacement = '\n'.join(i['text'].rstrip('\n') for i in witnesses)
+                    replacement = '\n'.join(logical_text([i], correction).rstrip('\n') for i in witnesses)
                     if 'replace_suffix' in spec:
                         row, = spec['replace_rows']
                         suffix = spec['replace_suffix']

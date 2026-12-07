@@ -111,3 +111,9 @@ The August catalog now covers all 20 articles with mapped code regions
 and generates 94 files.
 At a 320-pixel viewport, all 94 rendered listings, downloads and clipboard
 copies matched the generated files.
+
+October article 0030 corrects August p. 64 binary search lines 60 and
+70 and p. 104's hardcopy BSAVE length. The August reader offers the
+originals and separate erratum exports. The corrected save length is
+$2BB. All other binary search lines and save command characters matched
+the August text. August now has 96 logical-line exports.

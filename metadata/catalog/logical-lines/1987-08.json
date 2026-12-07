@@ -249,6 +249,19 @@
           "binary"
         ],
         "format": "bas"
+      },
+      "binary-erratum": {
+        "format": "bas",
+        "corrected_from": "binary.bas",
+        "correction": {
+          "volume": "1987-10",
+          "article": "0030",
+          "item": "lines"
+        },
+        "replace_rows": [
+          "60  MID = INT((LAST - FIRST)/2)",
+          "70  IF MID < 0 THEN GOTO 120"
+        ]
       }
     },
     "0011": {
@@ -340,6 +353,19 @@
             "three",
             "four",
             "five"
+          ]
+        },
+        "replace_entire_listing": true
+      },
+      "save-erratum": {
+        "format": "txt",
+        "corrected_from": "save.txt",
+        "correction": {
+          "volume": "1987-10",
+          "article": "0030",
+          "item": "save",
+          "annotation_suffixes": [
+            " 〈RETURN〉"
           ]
         },
         "replace_entire_listing": true

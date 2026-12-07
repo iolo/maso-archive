@@ -121,3 +121,13 @@ prose. The four-line drawing example preserves the printed spellings
 `setg` and `Error a point:`. This batch brings September to 115 exports.
 All 115 reader entries, downloads and browser clipboard copies matched the
 generated files. The remaining September figure and prose inventory is open.
+
+The September figure inventory also yielded parallel Logo and Forth
+examples in article 0022. Read each language column independently.
+The bracketed Logo body belongs to REPEAT 4 and the Korean equivalent.
+Figure 3's 9 and 30 are responses to the arithmetic commands. Figure 7
+is a disk catalog transcript. Article 0028's HOME/NEW demonstration
+continues from the left screen to the right. The MSX expression in
+article 0003 appears twice to illustrate movement of the interpreter
+pointer and is exported once. All 123 September entries matched their
+display, download and clipboard text in the narrow reader.

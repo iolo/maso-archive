@@ -64,3 +64,13 @@ python3 -m tools.scan_cleanup --verify archive/scans/1987-10
 ```
 
 See [progress](../PROGRESS-SCANS.md) and the [plan](../PLAN-SCANS.md).
+
+## Logical-line restoration
+
+The first October batch covers articles 0008, 0009, 0030, 0040, 0041
+and 0050. All 19 exports matched their generated reader entries. The
+Pascal printouts for IO.INC, DATE.INC, IODEMO and the database converter
+have continuous print ordinals. The exporter checks all 674, 394, 515
+and 729 rows respectively. October article 0030 supplies the corrections
+also linked to the original August binary search and hardcopy listings.
+The remaining October articles and volume-wide reader check are pending.

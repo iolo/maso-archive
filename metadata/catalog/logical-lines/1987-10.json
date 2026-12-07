@@ -1,0 +1,161 @@
+{
+  "volume": "1987-10",
+  "source": "scans",
+  "layout": "reading-items",
+  "articles": {
+    "0008": {
+      "prompt": {
+        "items": [
+          "prompt"
+        ],
+        "format": "txt",
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "listing": {
+        "items": [
+          "listing"
+        ],
+        "format": "bas"
+      }
+    },
+    "0009": {
+      "example": {
+        "items": [
+          "example"
+        ],
+        "format": "pas"
+      },
+      "old": {
+        "items": [
+          "old"
+        ],
+        "format": "pas"
+      },
+      "new": {
+        "items": [
+          "new"
+        ],
+        "format": "pas"
+      },
+      "proc": {
+        "items": [
+          "proc"
+        ],
+        "format": "pas"
+      },
+      "demo": {
+        "items": [
+          "demo"
+        ],
+        "format": "pas"
+      }
+    },
+    "0030": {
+      "save": {
+        "items": [
+          "save"
+        ],
+        "format": "txt",
+        "annotation_suffixes": [
+          " 〈RETURN〉"
+        ]
+      },
+      "lines": {
+        "items": [
+          "lines"
+        ],
+        "format": "bas"
+      }
+    },
+    "0040": {
+      "cv": {
+        "items": [
+          "cv"
+        ],
+        "format": "pas"
+      },
+      "types": {
+        "items": [
+          "types"
+        ],
+        "format": "pas"
+      },
+      "p207l": {
+        "items": [
+          "p207l"
+        ],
+        "format": "INC",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d{3})(?: |$)",
+          "rows": 674,
+          "first": 1
+        },
+        "basename": "IO"
+      },
+      "p212l": {
+        "items": [
+          "p212l"
+        ],
+        "format": "INC",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d{3})(?: |$)",
+          "rows": 394,
+          "first": 1
+        },
+        "basename": "DATE"
+      },
+      "p215l": {
+        "items": [
+          "p215l"
+        ],
+        "format": "pas",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d{3})(?: |$)",
+          "rows": 515,
+          "first": 1
+        }
+      }
+    },
+    "0041": {
+      "example": {
+        "items": [
+          "example"
+        ],
+        "format": "pas"
+      },
+      "p1": {
+        "items": [
+          "p1"
+        ],
+        "format": "pas",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d{3})(?: |$)",
+          "rows": 729,
+          "first": 1
+        }
+      }
+    },
+    "0050": {
+      "linecode": {
+        "items": [
+          "linecode"
+        ],
+        "format": "mf"
+      },
+      "heartcode": {
+        "items": [
+          "heartcode"
+        ],
+        "format": "mf"
+      },
+      "erasecode": {
+        "items": [
+          "erasecode"
+        ],
+        "format": "mf"
+      }
+    }
+  }
+}
