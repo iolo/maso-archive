@@ -1776,19 +1776,40 @@
         "items": [
           "p220x2"
         ],
-        "format": "h"
+        "format": "h",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <ascii.h>\ncls()\n          /* clear screen */\n{\n     bios(4, esc);\n     bios(4, '*');\n}\ncel()\n          /* clear to end of line */\n{\n     bios(4, esc);\n     bios(4, 'T');\n}\nces()\n          /* clear to end of screen */\n{\n     bios(4, esc);\n     bios(4, 'Y');\n}\ngotoxy(x, y)\nint x, y;\n{\n     bios(4, esc);\n     bios(4, '=');\n     bios(4, y + ' ');\n     bios(4, x + ' ');\n}\ninverse()\n{\n     bios(4, esc);\nbios(4, '(');\n}\nnormal()\n{\n     bios(4, esc);\n     bios(4, ')');\n}\nvputch(c)\nchar c;\n{\n     bios(4, esc);\n     bios(4, '(');\n     bios(4, c);\n     bios(4, esc);\n     bios(4, ')');\n}\nvputs(s)\nchar *s;\n{\n     bios(4, esc);\n     bios(4, '(');\n     puts(s);\n     bios(4, esc);\n     bios(4, ')');\n}\naputch(c)\nchar c;\n{\n      if(c < ' ') vputch(c+'@');\n      else if(c <= '~') putch(c);\n           else putch('.');\n}",
+            "reason": "Each function header is followed by its comment or parameter declaration and its braced body. Each BIOS call occupies a separate statement row."
+          }
+        ]
       },
       "ASCII": {
         "items": [
           "p221x2"
         ],
-        "format": "h"
+        "format": "h",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "/* some control characters */\n#define  NUL   '\\000'\n#define  SOH   '\\001'\n#define  STX   '\\002'\n#define  ETX   '\\003'\n#define  EOT   '\\004'\n#define  ENQ   '\\005'\n#define  ACK   '\\006'\n#define  BEL   '\\007'\n#define  BS    '\\010'\n#define  HT    '\\011'\n#define  LF    '\\012'\n#define  VT    '\\013'\n#define  FF    '\\014'\n#define  CR    '\\015'\n#define  SO    '\\016'\n#define  SI    '\\017'\n#define  DLE   '\\020'\n#define  DC1   '\\021'\n#define  DC2   '\\022'\n#define  DC3   '\\023'\n#define  DC4   '\\024'\n#define  NAK   '\\025'\n#define  SYN   '\\026'\n#define  ETB   '\\027'\n#define  CAN   '\\030'\n#define  EM    '\\031'\n#define  SUB   '\\032'\n#define  ESC   '\\033'\n#define  FS    '\\034'\n#define  GS    '\\035'\n#define  RS    '\\036'\n#define  US    '\\037'\n#define  DEL   '\\142'\n#define ctrl_@ 0x0\n#define ctrl_a 0x1\n#define ctrl_b 0x2\n#define ctrl_c 0x3\n#define ctrl_d 0x4\n#define ctrl_e 0x5\n#define ctrl_f 0x6\n#define ctrl_g 0x7\n#define ctrl_h 0x8\n#define ctrl_i 0x9\n#define ctrl_j 0xa\n#define ctrl_k 0xb\n#define ctrl_l 0xc\n#define ctrl_m 0xd\n#define ctrl_n 0xe\n#define ctrl_o 0xf\n#define ctrl_p 0x10\n#define ctrl_q 0x11\n#define ctrl_r 0x12\n#define ctrl_s 0x13\n#define ctrl_t 0x14\n#define ctrl_u 0x15\n#define ctrl_v 0x16\n#define ctrl_w 0x17\n#define ctrl_x 0x18\n#define ctrl_y 0x19\n#define ctrl_z 0x1a\n#define esc 0x1b",
+            "reason": "Each control-character macro begins its own preprocessor directive after the introductory comment."
+          }
+        ]
       },
       "HEX": {
         "items": [
           "p221x7"
         ],
-        "format": "h"
+        "format": "h",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ishex(ch)\nchar ch;\n{\n  return (ch>='0'&&ch<='9')||\n         (ch>='a'&&ch<='f')||\n         (ch>='A'&&ch<='F');\n}\n\natoh(n)\nchar *n;\n{\n  int val, add;\n  val=0;\n  while(!ishex(*n)) n++;\n  while(ishex(*n)){\n       val=val*16+(isdigit(*n)\n                  ?*n-'0'\n                  :(isupper(*n)\n                    ?*n-'A'+10\n                    :*n-'a'+10));\n       n++;\n  }\n  return val;\n}\n\nbtoh(s)\nchar *s;\n{\n   char *p,val;\n   p=s;\n   val=0;\n   while(*p!='1') p++;\n   while(*p!=0&&(*p=='0'||\n         *p=='1')){\n        val=val*2+*p-'0';\n        p++;\n   }\n   return val;\n}\n\nbitset(c,n)\nchar c,n;\n{\n  return ((c&1<<n)>0)? 1:0;\n}\n\nbputs(c)\nchar c;\n{\n   int i;\n   for(i=7;i>-1;i--)\n   putch('0'+bitset(c,i));\n}",
+            "reason": "The hexadecimal range checks align as alternatives. The nested conditional operators appear on indented rows in atoh. Blank rows separate the function definitions."
+          }
+        ]
       }
     },
     "0024": {

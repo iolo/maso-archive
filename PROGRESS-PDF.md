@@ -6355,3 +6355,11 @@ The September RITER program has an explicit column-six ampersand
 before the continued output argument. February's sort sets K to 1
 on a separate row before calling DOWNHEAP. April supplies 1 directly
 in the call. All 114 reader article projections regenerated exactly.
+
+April 1987 article 0023 and November 1987 article 0035, C headers.
+Keep all 197 breaks in ASCII.h, HEX.h, VIDEX.h and MIGHTY.h.
+Each control-character definition begins its own directive. The
+aligned hex tests and nested conditional operators in HEX.h retain
+their expression layout. The graphics string initializer in MIGHTY.h
+continues on three aligned rows. All 40 reader article projections
+regenerated exactly.

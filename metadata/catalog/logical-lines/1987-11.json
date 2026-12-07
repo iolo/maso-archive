@@ -690,7 +690,14 @@
         "items": [
           "header"
         ],
-        "format": "h"
+        "format": "h",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "/* some defination for Mighty-16 */\n\n#define MIGHTY  0\n\n/* definitions of block graphic chars */\n#define UL  \"\\x15\\x1D\"    /* upper  left   */\n#define UM  \"\\x1F\\x1D\"    /* upper  middle */\n#define UR  \"\\x19\\x20\"    /* upper  right  */\n#define ML  \"\\x01\\x1D\"    /* middle left   */\n#define MM  \"\\x05\\x1D\"    /* middle middle */\n#define MR  \"\\x02\\x20\"    /* middle right  */\n#define LL  \"\\x16\\x1D\"    /* lower  left   */\n#define LM  \"\\x1E\\x1D\"    /* lower  middle */\n#define LR  \"\\x17\\x20\"    /* lower  right  */\n#define VT  \"\\x1C\\x20\"    /* vertical bar  */\n#define HZ  \"\\x1D\\x1D\"    /* horizontal bar */\n\nchar gr_mty[] = { 21, 31, 25, 01, 05, 02, 22, 30, 23, 29, 28, 00 };\nchar blk_ch[] = { '+','+','+','+','+','+','+','+','+','-','|' };\n                /* ┌   ┬   ┐   ├   ┼   ┤   └   ┴   ┘   ─   │ */\nchar *gr_str[] = { \"**\", VT, MR, MR, MR, UR, UR, MR, VT, UR, LR,\n                         LR, LR, UR, LL, LM, UM, ML, HZ, MM, ML,\n                         ML, LL, UL, LM, UM, ML, HZ, MM, LM, LM,\n                         UM, UM, LL, LL, UL, UL, MM, MM, LR, UL };",
+            "reason": "Each graphic macro has its own directive. The aligned comment labels the glyph array, and the gr_str initializer continues on three aligned rows."
+          }
+        ]
       },
       "HTRANS-table": {
         "items": [
