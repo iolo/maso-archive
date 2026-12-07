@@ -339,6 +339,191 @@
         "format": "pas"
       }
     },
+    "0010": {
+      "printer-spooler": {
+        "items": [
+          "p82a",
+          "p82b",
+          "p83a",
+          "p83b",
+          "p84a",
+          "p84b",
+          "p85a",
+          "p85b",
+          "p86a"
+        ],
+        "format": "asm",
+        "omit_rows": [
+          " 47  0118   4C 45 52 20",
+          " 48  011C   56 65 72 20",
+          " 49  0120   31 2E 30 32",
+          " 50  0124   0D 0A",
+          " 52  012A   61 6E 73 66",
+          " 53  012E   65 72 20 73",
+          " 54  0132   75 63 63 65",
+          " 55  0136   73 73 66 75",
+          " 56  013A   6C",
+          " 58  013F   64 72 65 73",
+          " 59  0143   73 3A 20 39",
+          " 60  0147   38 30 30 2D",
+          " 61  014B   39 41 45 46",
+          "187  D8CF   E5           +           PUSH HL",
+          "188  D8D0   7C           +           LD   A,H",
+          "189  D8D1   07           +           RLCA",
+          "190  D8D2   07           +           RLCA",
+          "191  D8D3   E6 03        +           AND  00000011B  ;03H",
+          "192  D8D5   21 DAD2      +           LD   HL,EXPTBL0",
+          "193  D8D8   5F           +           LD   E,A",
+          "194  D8D9   16 00        +           LD   D,0",
+          "195  D8DB   19           +           ADD  HL,DE",
+          "196  D8DC   7E           +           LD   A,(HL)",
+          "197  D8DD   E1           +           POP  HL",
+          "232  D911   E5           +           PUSH HL",
+          "233  D912   7C           +           LD   A,H",
+          "234  D913   07           +           RLCA",
+          "235  D914   07           +           RLCA",
+          "236  D915   E6 03        +           AND  00000011B  ;03H",
+          "237  D917   21 DAD2      +           LD   HL,EXPTBL0",
+          "238  D91A   5F           +           LD   E,A",
+          "239  D91B   16 00        +           LD   D,0",
+          "240  D91D   19           +           ADD  HL,DE",
+          "241  D91E   7E           +           LD   A,(HL)",
+          "242  D91F   E1           +           POP  HL",
+          "437  DA62   45 52 20 31",
+          "438  DA66   36 4B 20 42",
+          "439  DA6A   59 54 45 D3",
+          "442  DA72   45 52 20 33",
+          "443  DA76   32 4B 20 42",
+          "444  DA7A   59 54 45 D3",
+          "447  DA82   20 4D 45 4D",
+          "448  DA86   4F 52 59 20",
+          "449  DA8A   54 4F 20 55",
+          "450  DA8E   53 45 20 53",
+          "451  DA92   50 4F 4F 4C",
+          "452  DA96   45 D2",
+          "455  DA9C   54 45 52 20",
+          "456  DAA0   53 50 4F 4F",
+          "457  DAA4   4C 45 52 20",
+          "458  DAA8   41 42 4F 52",
+          "459  DAAC   54 45 C4",
+          "462  DAB3   54 45 52 20",
+          "463  DAB7   53 50 4F 4F",
+          "464  DABB   4C 45 52 20",
+          "465  DABF   41 43 54 49",
+          "466  DAC3   56 C5"
+        ],
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+)(?:  [A-F0-9 ']{1,21})?",
+          "source_column": 29,
+          "first": 1,
+          "rows": 435,
+          "keep_blank_rows": true,
+          "missing_ordinals": [
+            47,
+            48,
+            49,
+            50,
+            52,
+            53,
+            54,
+            55,
+            56,
+            58,
+            59,
+            60,
+            61,
+            187,
+            188,
+            189,
+            190,
+            191,
+            192,
+            193,
+            194,
+            195,
+            196,
+            197,
+            232,
+            233,
+            234,
+            235,
+            236,
+            237,
+            238,
+            239,
+            240,
+            241,
+            242,
+            437,
+            438,
+            439,
+            442,
+            443,
+            444,
+            447,
+            448,
+            449,
+            450,
+            451,
+            452,
+            455,
+            456,
+            457,
+            458,
+            459,
+            462,
+            463,
+            464,
+            465,
+            466
+          ]
+        }
+      },
+      "symbols": {
+        "items": [
+          "symbols"
+        ],
+        "format": "txt"
+      },
+      "xref": {
+        "items": [
+          "xref"
+        ],
+        "format": "txt"
+      }
+    },
+    "0011": {
+      "small-key": {
+        "items": [
+          "list89",
+          "list90",
+          "list91",
+          "list92",
+          "list93"
+        ],
+        "format": "asm",
+        "boundaries": [
+          {
+            "match": "patch to\n                     the IOCB",
+            "replacement": "patch to the IOCB",
+            "decision": "Join",
+            "reason": "The following words complete the preceding comment about the IOCB patch."
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "(?:[0-9A-F]{4}'?[ 0-9A-F']{0,14})?",
+          "source_column": 20,
+          "rows": 236,
+          "keep_blank_rows": true
+        }
+      },
+      "dump": {
+        "items": [
+          "dump"
+        ],
+        "format": "txt"
+      }
+    },
     "0012": {
       "startup": {
         "items": [

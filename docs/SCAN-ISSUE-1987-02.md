@@ -91,3 +91,12 @@ example the printed wrap after $p is joined directly to $_, the DOS
 directive that puts the command prompt on a new display line.
 All 161 exports matched their generated reader entries. Articles 0001,
 0010 and 0011 and the browser copy check remain.
+
+Articles 0010 and 0011 bring February to 166 downloads across 20
+articles. The MSX printer spooler retains its RAM.SLECT macro definition
+and both calls. The assembler's plus-marked expansions and byte-only
+continuation rows remain in the print transcription. Symbols and cross
+references have separate downloads. In SMALL KEY 2, the words “the
+IOCB” on page 89 complete the preceding comment about installing a
+patch. The source export joins them with one space. All 166 files
+matched the generated reader text. NEWCLOCK and the browser check remain.
