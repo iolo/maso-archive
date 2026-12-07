@@ -898,7 +898,7 @@ def reader_inventory(data, projection):
                 kept = batch_label_boundaries(listing['text'])
                 if kept:
                     record['keep_before_batch_labels'] = kept
-            if target.suffix in ('.c', '.h', '.cpp', '.hpp'):
+            if target.suffix in ('.c', '.C', '.h', '.cpp', '.hpp'):
                 rows = listing['text'].splitlines()
                 directives = [bool(CPP_COMPLETE_DIRECTIVE.fullmatch(row)) for row in rows]
                 kept = [i for i, (left, right) in enumerate(zip(directives, directives[1:]), 2)
@@ -912,7 +912,7 @@ def reader_inventory(data, projection):
                 continued = fixed_form_continuations(listing['text'])
                 if continued:
                     record['keep_before_fixed_form_rows'] = continued
-            if target.suffix == '.bas':
+            if target.suffix.lower() == '.bas':
                 spans = numbered_basic_boundaries(listing['text'])
                 if spans:
                     record['keep_numbered_basic_rows'] = spans

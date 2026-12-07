@@ -8040,3 +8040,12 @@ before the terminating ^Z. The inventory records the session filename
 and inclusive input rows, including for the two April page 117 batch
 files entered during the same session. Rebuilt all three volumes and
 passed the collection reader comparison for all 7,756 paper exports.
+
+November 1987 article 0036, CODEMAKE.BAS, and December 1987 article
+0024, HTRANS.C. The reader audit now recognizes these original filename
+extensions. All 40 breaks in CODEMAKE separate consecutively ordered
+BASIC statements, including the DATA rows beginning at 1000. HTRANS
+has seven verified breaks between complete preprocessor directives,
+including the four include rows at 20–23. The December article 0028
+files with uppercase H extensions contain Pascal declarations and
+procedures. All 7,756 paper exports passed the reader comparison.
