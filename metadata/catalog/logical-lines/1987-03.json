@@ -501,6 +501,165 @@
         "format": "ads"
       }
     },
+    "0015": {
+      "l1": {
+        "items": [
+          "l1"
+        ],
+        "format": "txt"
+      },
+      "l2": {
+        "items": [
+          "l2"
+        ],
+        "format": "txt"
+      },
+      "l3": {
+        "items": [
+          "l3"
+        ],
+        "format": "txt"
+      },
+      "l31": {
+        "items": [
+          "l31"
+        ],
+        "format": "txt"
+      },
+      "l32": {
+        "items": [
+          "l32"
+        ],
+        "format": "txt"
+      },
+      "l33": {
+        "items": [
+          "l33"
+        ],
+        "format": "txt"
+      },
+      "l4": {
+        "items": [
+          "l4"
+        ],
+        "format": "txt"
+      },
+      "l41": {
+        "items": [
+          "l41"
+        ],
+        "format": "txt"
+      },
+      "l42": {
+        "items": [
+          "l42"
+        ],
+        "format": "txt"
+      },
+      "l43": {
+        "items": [
+          "l43"
+        ],
+        "format": "txt"
+      },
+      "l44": {
+        "items": [
+          "l44"
+        ],
+        "format": "txt"
+      },
+      "l45": {
+        "items": [
+          "l45"
+        ],
+        "format": "txt"
+      },
+      "l46": {
+        "items": [
+          "l46"
+        ],
+        "format": "txt"
+      },
+      "l47": {
+        "items": [
+          "l47"
+        ],
+        "format": "txt"
+      },
+      "l48": {
+        "items": [
+          "l48"
+        ],
+        "format": "txt"
+      },
+      "l49": {
+        "items": [
+          "l49"
+        ],
+        "format": "txt"
+      },
+      "cleanup": {
+        "items": [
+          "l5"
+        ],
+        "format": "asm"
+      },
+      "cleanup-example": {
+        "block": "a172",
+        "excerpt": "CLEANUP *.BAS〈RETURN〉",
+        "format": "txt",
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "delete-prompt": {
+        "block": "a172",
+        "excerpt": "Delete GRAPHIC BAS(Y/N) ?",
+        "format": "txt"
+      },
+      "one-file": {
+        "block": "d173",
+        "excerpt": "PROWORD STUDY.TXT〈RETURN〉",
+        "format": "txt",
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "two-files": {
+        "block": "d173",
+        "excerpt": "PROWORD STUDY.TXT SCHOOL.TXT〈RETURN〉",
+        "format": "txt",
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "debug": {
+        "block": "d174",
+        "excerpt": "DEBUG COMMAND.COM〈RETURN〉",
+        "format": "txt",
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      },
+      "command-tail": {
+        "block": "d174",
+        "excerpt": "PROWORD I LOVE EVERYBODY !",
+        "format": "txt"
+      },
+      "drive-example": {
+        "block": "d175",
+        "excerpt": "CLEANUP A:BASEBALL.BAT",
+        "format": "txt"
+      },
+      "clean-example": {
+        "block": "c179",
+        "excerpt": "CLEAN *.BAS〈RETURN〉",
+        "format": "txt",
+        "annotation_suffixes": [
+          "〈RETURN〉"
+        ]
+      }
+    },
     "0016": {
       "memoInput": {
         "items": [
@@ -621,6 +780,52 @@
         "format": "bas"
       }
     },
+    "0022": {
+      "bios-vectors": {
+        "items": [
+          "l1"
+        ],
+        "format": "txt"
+      },
+      "read-cpm-sector": {
+        "items": [
+          "l2"
+        ],
+        "format": "pas"
+      },
+      "display-command": {
+        "items": [
+          "l3a"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          1
+        ]
+      },
+      "read-disk": {
+        "items": [
+          "l3a"
+        ],
+        "format": "pas",
+        "item_rows": [
+          2,
+          145
+        ]
+      },
+      "dir": {
+        "items": [
+          "l4a"
+        ],
+        "format": "pas"
+      },
+      "UCSD": {
+        "items": [
+          "l5a"
+        ],
+        "format": "pas"
+      }
+    },
     "0023": {
       "main": {
         "items": [
@@ -640,6 +845,60 @@
         ],
         "format": "pas"
       }
+    },
+    "0024": {
+      "test1": {
+        "items": [
+          "test1"
+        ],
+        "format": "pas"
+      },
+      "test2": {
+        "items": [
+          "test2"
+        ],
+        "format": "pas"
+      },
+      "TBDOS": {
+        "items": [
+          "liba"
+        ],
+        "format": "pas"
+      },
+      "MTSE": {
+        "items": [
+          "prog1"
+        ],
+        "format": "pas"
+      }
     }
+  },
+  "prose_example_items": {
+    "0015": [
+      "a172",
+      "d173",
+      "d174",
+      "d175",
+      "c179"
+    ]
+  },
+  "mixed_prose_regions": {
+    "0015": [
+      "a172",
+      "b172",
+      "c172",
+      "d173",
+      "e173",
+      "a174",
+      "b174",
+      "c174",
+      "d174",
+      "a175",
+      "b175",
+      "c175",
+      "d175",
+      "c179",
+      "a180"
+    ]
   }
 }

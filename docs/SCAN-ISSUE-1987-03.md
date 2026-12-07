@@ -110,3 +110,19 @@ switches languages after the C function's closing brace. The C routine
 and the Prolog caller have separate downloads. Printed quotes, omissions
 and punctuation remain as transcribed. All 84 exports matched the
 generated reader text. Seven articles with mapped code items remain.
+
+The DOS assembly lesson (0015) has two DEBUG transcripts, annotated
+walkthroughs and a final CLEANUP source listing. The arrows, dotted paths
+and bracketed placeholders explain the walkthroughs. The final listing
+has its own assembly export. Eight examples drawn from the prose include
+the DOS command lines and the program's deletion prompt.
+
+In article 0022, the CP/M command that displays LIST4.TXT precedes the
+Pascal program on paper. Its own export leaves Read_Disk starting at
+its program declaration. The BIOS vector table retains both address
+columns. Article 0024 exports TBDOS.PAS and MTSE.PAS under the names
+in their captions. MTSE includes TBDOS and follows the reviewed sequence
+of nine scan regions. The two keyboard examples are separate programs.
+All 119 exports across twelve articles matched their generated reader
+entries. Articles 0004, 0005, 0012 and 0014 remain, along with the
+volume-wide figure and prose review and browser copy check.
