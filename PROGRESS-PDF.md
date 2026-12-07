@@ -7176,3 +7176,9 @@ Keep 461 boundaries. The unclear text on line 110 of the circle
 example is followed by a separately numbered comment at 120. The
 dump addresses advance by eight through CBA0. All 20 August reader
 outputs matched after regeneration.
+
+August 1987 articles 0003, 0005, 0006, 0011 and 0039, four assembly
+and two Pascal listings. Keep the statement rows. In article 0006
+unnumbered asterisk rules separate source sections. Two object-byte
+continuations there and 28 in article 0011 are already omitted from
+the source exports. All 20 August reader outputs matched.
