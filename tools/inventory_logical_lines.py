@@ -246,6 +246,7 @@ NUMBERED_BASIC = re.compile(
     r'IF[A-Z][A-Z0-9]*[$%]?[ \t]*(?:<>|<=|>=|[<>=])[^:\n]+?THEN[ \t]*[^ \t:]|'
     r'IF(?=(?:LEN|PEEK|SGN|VAL|INP|INT|ASC|PLAY|SCRN\$|MID\$)\()|'
     r'PRINT(?=(?:TAB|USR|(?:LEFT|MID|RIGHT|CHR|STRING|SPACE|HEX)\$)\()|'
+    r'DATA(?=[A-F][0-9A-F](?:[0-9A-F]{2})?,[ \t]*[0-9A-F]{2}(?=[ \t]*(?:,|:|$)))|'
     r'(?:LOCATE|DATA|SCREEN|COLOR|SOUND|CURSOR|RESTORE|POKE|PUTSPRITE|PLAY)(?=[0-9])|'
     r'(?:LOCATE|CURSOR)(?=[A-Z][A-Z0-9]*[%!]?[ \t]*,)|'
     r'(?:HIMEM|LOMEM)[ \t]*:|SET[ \t]*\(|'

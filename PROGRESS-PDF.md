@@ -10327,3 +10327,11 @@ character ends the statement or separates counters. Comparing individual
 boundary positions across all 7,745 exports confirmed 62 additional Keep
 decisions in nine listings and preserved every earlier numbered BASIC
 decision. The March PDF and scan witnesses were checked separately.
+
+July 1984 articles 0005 and 0032, July 1985 article 0040, and December
+1985 article 0016. The numbered BASIC rows include DATA immediately
+followed by a hexadecimal byte or address. For example, in Rebellion
+the row beginning 10010 DATAAF,20 follows 10000 DATAF2,F4. Requiring a
+comma and a second two-digit hex field identified 39 additional Keep
+boundaries across the four exports. Compared boundary positions across
+all 7,745 paper exports and verified every earlier BASIC Keep position.
