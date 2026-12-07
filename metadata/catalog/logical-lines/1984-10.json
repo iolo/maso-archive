@@ -4553,6 +4553,306 @@
           }
         ]
       }
+    },
+    "0024": {
+      "disease-differences": {
+        "anchor": "ending-disease-caption",
+        "format": "bas",
+        "panels": [
+          {
+            "segment": "ending",
+            "region": "mi174-disease-code",
+            "sha256": "ab18c38127beb65a4a0b72b8bd04c5a051cece7f5ff5c23b53a12bbaa3059b4e",
+            "lines": [
+              "0 REM ; AUTHOR D S LEE.",
+              "1 REM ** 1983/04/25 **",
+              "2 REM ** MES-4-2 **",
+              "3 CLEAR",
+              "10 SK$ = CHR$ (11) + CHR$ (1) + \" \"",
+              "38 L1 = 46:TL = 500:ED = 3:FF$ = \"BUNG-F\"",
+              "40 FL$ = FF$: FOR A = 1 TO LEN (FF$) + 2:FL$ = FL$ + CHR$ (8): NEXT A",
+              {
+                "rows": [
+                  "42 PRINT CHR$ (13); CHR$ (4);\"OPEN \";WF$: PRINT CHR$ (4);\"READ \";WF$: FOR",
+                  "A = 1 TO 5: INPUT WR$: NEXT A: PRINT CHR$ (4);\"CLOSE \";WF$"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "44 DIM HH$(20),PO$(20),DT$(20),TB$(20)",
+              "50 HD$ = \" 표준 질병 사인 분 류 표 \"",
+              "55 DATA \"번호\"",
+              "60 DATA \"병명 \",\"분류기호\",\"과목코드\"",
+              "70 FOR A = 0 TO ED: READ HH$(A): NEXT A",
+              "80 DATA 38,5,2",
+              "90 FOR A = 1 TO ED: READ PO(A): NEXT A",
+              "95 DATA \"T003\"",
+              "100 DATA \"T010\",\"T049\",\"T060\"",
+              "110 FOR A = 0 TO 3: READ TB$(A):TB$(A) = CHR$ (27) + TB$(A): NEXT A",
+              "150 GOSUB 7900",
+              {
+                "rows": [
+                  "282 CALL 3327: VTAB 5: HTAB 1: PRINT \"FULL/LIST OR SELECT/LIST : \": VTAB",
+                  "7: HTAB 10: PRINT \"F/S : ? \";: GET JP$(0): PRINT CHR$ (9);JP$(0); CHR$",
+                  "(14)"
+                ],
+                "separators": [
+                  " ",
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "284 IF JP$(0) < > \"F\" AND JP$(0) < > \"S\" THEN PRINT CHR$ (7);: GOTO",
+                  "282"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "285 IF JP$(0) = \"F\" THEN 300",
+              {
+                "rows": [
+                  "290 CALL 3327: POKE 34,5: VTAB 1: HTAB 5: PRINT \"과목별 수록 선택",
+                  "리스트\""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "291 VTAB 19: HTAB 1",
+              "292 FOR A = 1 TO KA",
+              {
+                "rows": [
+                  "293 PRINT KA$(A);: HTAB 20: PRINT \"Y/N : ? \";: GET JP$(A): PRINT CHR$ (",
+                  "9);JP$(A); CHR$ (14): IF JP$(A) < > \"Y\" AND JP$(A) < > \"N\" THEN PRINT",
+                  "CHR$ (7);: GOTO 293"
+                ],
+                "separators": [
+                  " ",
+                  " "
+                ]
+              },
+              "295 PRINT : PRINT : PRINT : NEXT A",
+              {
+                "rows": [
+                  "407 VTAB 5: HTAB 1: PRINT \"DATA/END RECORD IS \"; CHR$ (9);TL; CHR$ (14);",
+                  "\".\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "410 VTAB 8: HTAB 1: PRINT \"START PAGE  #\";: HTAB 28: PRINT \": \";: INPUT",
+                  "\"\";P"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "412 P = P - 1: IF P < 0 THEN P = 1",
+              {
+                "rows": [
+                  "426 VTAB 9: HTAB 1: PRINT \"START RECORD  #\";: HTAB 28: PRINT \": \";: INPUT",
+                  "\"\";S"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "428 IF S < 1 OR S > TL THEN PRINT CHR$ (7);: GOTO 426",
+              {
+                "rows": [
+                  "430 VTAB 10: HTAB 1: PRINT \"END   RECORD  #\";: HTAB 28: PRINT \": \";: INPUT",
+                  "\"\";E"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "580 PRINT CHR$ (4);\"CLOSE \";FL$",
+              "581 IF LEFT$ (OT$,4) = \"0   \" THEN 900",
+              {
+                "rows": [
+                  "590 C1 = 1: FOR A = 1 TO ED:DT$(A) = MID$ (OT$,C1,PO(A)):C1 = C1 + PO(A)",
+                  ": NEXT A"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "591 C = VAL (DT$(3)): IF (C < 1 OR C > KA) THEN C = KA"
+            ]
+          },
+          {
+            "segment": "ending",
+            "region": "mi175-disease-code",
+            "sha256": "3e3f7f87ece5aac7642aafbb5417758008d0b726580d0f898ae6cdf9f7cc5300",
+            "lines": [
+              "592 IF JP$(0) = \"F\" THEN 595",
+              "593 IF JP$(C) < > \"Y\" THEN 900",
+              "595 PR$ = \"      \" + STR$ (KY):PR$ = RIGHT$ (PR$,6):LP$ = \" \" + KA$(C)",
+              "598 LP$ = PR$ + TB$(1) + DT$(1) + TB$(2) + DT$(2) + TB$(3) + DT$(3) + LP$",
+              "7900 DIM KA$(15),JP$(15)",
+              "7910 KA = 15",
+              "8000 KA$(0) = \"진료과목\"",
+              "8010 KA$(1) = \"내과\":KA$(2) = \"소아과\"",
+              "8020 KA$(3) = \"외과\"",
+              {
+                "rows": [
+                  "8030 KA$(4) = \"정형외과\":KA$(5) = \"피부과\":KA$(6) = \"비뇨기과\":KA$(",
+                  "7) = \"성형외과\":KA$(8) = \"이비인후과\":KA$(9) = \"안과\":KA$(10)",
+                  "= \"치과\":KA$(11) = \"산부인과\""
+                ],
+                "separators": [
+                  "",
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "8040 KA$(12) = \"신경외과\":KA$(13) = \"흉부과\":KA$(14) = \"건강관",
+                  "리과\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "8045 KA$(15) = \"불 명\"",
+              "8050 RETURN",
+              "8900 PRINT CHR$ (13); CHR$ (4);\"PR#1\": POKE 1657,80",
+              {
+                "rows": [
+                  "9000 PRINT CHR$ (27);\"T005\"; CHR$ (27);\"L\";\"과 목 코 드 분 류 표\"; CHR$",
+                  "(27);\"N\""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "9010 PRINT : PRINT : PRINT LEFT$ (H3$,50): PRINT",
+              "9020 FOR A = 1 TO KA",
+              {
+                "rows": [
+                  "9030 A$ = \"  \" + STR$ (A):A$ = RIGHT$ (A$,2): PRINT CHR$ (27);\"T015\";A",
+                  "$;\"=\";KA$(A): PRINT"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "9040 NEXT A",
+              "9050 PRINT LEFT$ (H3$,50)",
+              "9100 RETURN"
+            ]
+          }
+        ],
+        "notes": [
+          "Printed changes to Listing 2. Missing numbers refer to the base listing. Spacing inside padded Korean output strings is estimated from the character grid.",
+          "8040 prints a partial Hangul glyph at the right edge before the final syllables on the next row. 건강관리과 is the contextual reading; the exact split glyph remains uncertain."
+        ]
+      },
+      "union-differences": {
+        "anchor": "ending-union-caption",
+        "format": "bas",
+        "panels": [
+          {
+            "segment": "ending",
+            "region": "mi175-union-code",
+            "sha256": "b6d68993cb08db550de267f9d0c438f16d64510d098838b74b1e21071ea3bf5c",
+            "lines": [
+              "0 REM ; AUTHOR D S LEE.",
+              "1 REM ** 1983/04/25 **",
+              "2 REM (MES-4-5)",
+              "3 CLEAR",
+              "6 P1$ = \"\": FOR A = 1 TO 80:P1$ = P1$ + \"-\": NEXT A",
+              "10 DIM PO(16),HH$(16),DT$(16),TB$(16)",
+              "20 DIM LP$(20)",
+              {
+                "rows": [
+                  "32 FF$ = \"FILE\":WF$ = FF$: FOR A = 1 TO LEN (FF$) + 2:WF$ = WF$ + CHR$",
+                  "(8): NEXT A"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "40 L1 = 71:TL = 1500:ED = 2:FF$ = \"JOHAP-F\"",
+              "45 FL$ = FF$: FOR A = 1 TO LEN (FF$) + 2:FL$ = FL$ + CHR$ (8): NEXT A",
+              {
+                "rows": [
+                  "47 PRINT CHR$ (13); CHR$ (4);\"OPEN \";WF$: PRINT CHR$ (4);\"READ \";WF$: INPUT",
+                  "WR$: INPUT WR$: INPUT WR$: INPUT WR$: PRINT CHR$ (4);\"CLO",
+                  "SE \";WF$"
+                ],
+                "separators": [
+                  " ",
+                  ""
+                ]
+              },
+              "50 HD$ = \"조 합 목 록 표\"",
+              "51 DATA \"조합기호\",\"조합명칭\"",
+              "70 FOR A = 1 TO ED: READ HH$(A): NEXT A",
+              "80 DATA 20,50",
+              "90 FOR A = 1 TO ED: READ PO(A): NEXT A",
+              "100 DATA \"T008\",\"T029\"",
+              "110 FOR A = 1 TO ED: READ TB$(A):TB$(A) = CHR$ (27) + TB$(A): NEXT A",
+              "407 VTAB 4: HTAB 5: PRINT \"시작번호   :  1\"",
+              "408 VTAB 6: HTAB 5: PRINT \"마지막번호 :  \";TL",
+              "470 H4$ = \"번호\": FOR A = 1 TO ED:H4$ = H4$ + TB$(A) + HH$(A): NEXT A",
+              "480 H3$ = \"\": FOR A = 1 TO 80:H3$ = H3$ + \"=\": NEXT A",
+              "510 GOSUB 610",
+              "550 FOR KY = S TO E",
+              "583 LP$ = \"    \" + STR$ (KY):LP$ = RIGHT$ (LP$,4)",
+              {
+                "rows": [
+                  "585 C1 = 1: FOR A = 1 TO ED:DT$(A) = MID$ (OT$,C1,PO(A)):C1 = C1 + PO(A)",
+                  ": NEXT A"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "588 FOR A = 1 TO ED:LP$ = LP$ + TB$(A) + DT$(A): NEXT A",
+              "600 PRINT LP$",
+              "606 GOTO 900"
+            ]
+          },
+          {
+            "segment": "ending",
+            "region": "mi176-union-code",
+            "sha256": "c8ad187645f2f9a2e6eea37059678ecf45fa28ffc380562a799a2d883acfe053",
+            "lines": [
+              "610 P = 1",
+              "615 P$ = \"****\" + STR$ (P):P$ = RIGHT$ (P$,4)",
+              "650 PRINT H1$: PRINT H2$;P$: PRINT H3$: PRINT H4$: PRINT H3$",
+              "800 RETURN",
+              "900 NEXT KY",
+              {
+                "rows": [
+                  "910 PRINT H3$: PRINT : PRINT \"(END OF REPORT) \": PRINT : PRINT \"    주식",
+                  "회사 컴퓨텍 이 대 성 (TEL:453-5363)  \": PRINT CHR$ (12)"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1000 CALL 3327: VTAB 10: HTAB 10: PRINT \"END/REPORTING\"",
+              "1010 VTAB 20: HTAB 10: PRINT \"PRESS SPACE BAR : \";: GET A$",
+              "1020 IF A$ < > \" \" THEN 1010",
+              "1200 PRINT CHR$ (13); CHR$ (4);\"RUN \";FR$;\",S6,D1\"",
+              "1300 END",
+              "3900 VTAB 24: HTAB 1: PRINT CHR$ (4);\"NOMON C,I,O\": CALL - 868: RETURN"
+            ]
+          }
+        ],
+        "notes": [
+          "Printed changes to Listing 2. Missing numbers refer to the base listing. Spacing inside padded Korean output strings is estimated from the character grid."
+        ]
+      }
     }
   },
   "volume": "1984-10"
