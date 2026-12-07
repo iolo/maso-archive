@@ -8157,3 +8157,9 @@ and 16 and 17 breaks in the two ending listings. Keep each. The second
 instruction at 191D has its own comment delimiter. Address and byte
 readings differ in some rows across versions, but both preserve the
 instruction boundaries. Rebuilt and compared all 53 March reader entries.
+
+March 1984, article 0001, PRINT assembly listing. Both paper exports
+have 161 Keep boundaries leading into numbered source rows, including
+the otherwise empty 2640. The break after statement 3250 remains
+Uncertain because the following annotation has no comment delimiter.
+Rebuilt both March sources and matched all 53 reader entries.
