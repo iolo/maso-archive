@@ -10159,3 +10159,10 @@ with their formatting calls. List 2 emits five integer fields together,
 while list 5 prints three fields before each carriage return. Reviewed
 the three-step relocation sequence and seven direct-command examples.
 Verified the October reader export against the preceding build.
+
+October 1985 article 0014. Reviewed twelve further Prolog transcripts,
+including the tracer, clause inspection and interrupt sessions. In the
+Hanoi and money examples the nl goals account for the individual move
+and denomination rows. The rebuilt reader export matched the preceding
+October build. The editor prompt and error-explanation transcripts still
+require separate review.

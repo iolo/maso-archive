@@ -2532,7 +2532,8 @@
           "get-session"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Each entered character, echoed character and numeric binding has its own row. The queries include nl calls."
       },
       "file-output-example": {
         "blocks": [
@@ -2563,21 +2564,24 @@
           "listing-move-session"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Each move clause head precedes indented goals. The cut and the recursive calls occupy their own rows."
       },
       "clause-session": {
         "blocks": [
           "clause-session"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The append listing separates its indented body from its head. The clause query displays its four variable bindings on separate rows for each solution."
       },
       "human-session": {
         "blocks": [
           "human-session"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The two listings give each human fact its own row. Separate prompts introduce the asserta and assertz calls."
       },
       "functor-session": {
         "blocks": [
@@ -2592,21 +2596,24 @@
           "arg-session"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Each arg query begins at a prompt. The A bindings and requests for more results follow separately."
       },
       "univ-session": {
         "blocks": [
           "univ-session"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Each query occupies a prompt row. Its resulting term or list is printed as a complete binding on one row."
       },
       "name-session": {
         "blocks": [
           "name-session"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The two name queries convert in opposite directions, each followed by one X binding and a continuation prompt."
       },
       "repeat-rules": {
         "blocks": [
@@ -2635,7 +2642,8 @@
           "trace-session"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Each Goal and Proved event begins a new row. Bindings and continuation prompts remain distinct after notrace."
       },
       "factorial-first": {
         "blocks": [
@@ -2670,7 +2678,8 @@
           "hanoi-session"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The clause bodies are indented below their heads. Each of the seven output rows contains a complete bracketed move, matching the write and nl goals."
       },
       "syllogism-session": {
         "blocks": [
@@ -2685,7 +2694,8 @@
           "money-session"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The bill facts each occupy a row. The prt clause ends with nl, establishing a separate output row for each denomination."
       },
       "copy-program": {
         "blocks": [
@@ -2706,7 +2716,8 @@
           "startup-session"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The banner fields occupy distinct rows. The multi-file consult prints a separate status for each named file."
       },
       "error-session": {
         "blocks": [
@@ -2727,7 +2738,8 @@
           "interrupt-session"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Each help key has its own description. Goal and Proved events, interrupt prompts and break responses occupy separate rows."
       },
       "grammar-rules": {
         "blocks": [
