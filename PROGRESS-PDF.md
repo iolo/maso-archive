@@ -5375,3 +5375,10 @@ a block or region. In August 1991 article 0013, CODE.C uses eight blocks
 across pages 221–224. Both segments cite the same source filename, and
 the inventory retains the block references from both. The remaining 22
 groups require additional evidence to identify their exports.
+
+All 449 differently named PDF listing groups now have an export reference.
+The last 22 resolve through the archived listing indexes for November
+1983, September 1984 and January 1988. In September 1984 article 0024,
+the two ending blocks belong to the same medical calculator export as
+the opening blocks. In January 1988 the unit IDs lead to indexed source
+blocks for each panel. These links establish identity for boundary review.

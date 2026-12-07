@@ -39,9 +39,23 @@ def inventory():
                             panels.append(dict(index=str(path.relative_to(mapping.parent)),
                                                region=panel['region_id'], sha256=panel['scan']['sha256']))
                     owners = set()
+                    indexed_blocks = {}
+                    unit_blocks = {}
+                    for entry in d.get('listing_index', []):
+                        if not isinstance(entry, dict):
+                            continue
+                        block = entry.get('block_id')
+                        if block and entry.get('listing_id'):
+                            indexed_blocks.setdefault(entry['listing_id'], set()).add(block)
+                        source = entry.get('source', {})
+                        if entry.get('unit_id') and isinstance(source, dict) and source.get('block_id'):
+                            unit_blocks.setdefault(entry['unit_id'], set()).add(source['block_id'])
                     for g in d.get('listing_groups', []):
                         name = g.get('listing_id') or g.get('id') or g['group_id']
                         source_blocks = set(g.get('block_ids', []))
+                        source_blocks.update(indexed_blocks.get(name, ()))
+                        for unit in g.get('unit_ids', []):
+                            source_blocks.update(unit_blocks.get(unit, ()))
                         if g.get('code', {}).get('block_id'):
                             source_blocks.add(g['code']['block_id'])
                         owners.update(source_blocks)
