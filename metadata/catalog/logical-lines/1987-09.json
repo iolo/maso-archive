@@ -1,0 +1,188 @@
+{
+  "volume": "1987-09",
+  "source": "scans",
+  "layout": "reading-items",
+  "articles": {
+    "0005": {
+      "badstack": {
+        "items": [
+          "badstack"
+        ],
+        "format": "asm"
+      },
+      "badbranch": {
+        "items": [
+          "badbranch"
+        ],
+        "format": "asm"
+      },
+      "goodbranch": {
+        "items": [
+          "goodbranch"
+        ],
+        "format": "asm"
+      },
+      "badloop": {
+        "items": [
+          "badloop"
+        ],
+        "format": "asm"
+      },
+      "goodloop": {
+        "items": [
+          "goodloop"
+        ],
+        "format": "asm"
+      }
+    },
+    "0006": {
+      "list1": {
+        "items": [
+          "list1"
+        ],
+        "format": "c"
+      },
+      "phone-header": {
+        "items": [
+          "list2"
+        ],
+        "format": "h",
+        "basename": "phone"
+      },
+      "phone": {
+        "items": [
+          "list3"
+        ],
+        "format": "c"
+      }
+    },
+    "0009": {
+      "fortran": {
+        "items": [
+          "fortran"
+        ],
+        "format": "for"
+      },
+      "basic": {
+        "items": [
+          "basic"
+        ],
+        "format": "bas"
+      }
+    },
+    "0011": {
+      "insert": {
+        "items": [
+          "insert"
+        ],
+        "format": "bas"
+      },
+      "change": {
+        "items": [
+          "change"
+        ],
+        "format": "bas"
+      },
+      "extra": {
+        "items": [
+          "extra"
+        ],
+        "format": "bas"
+      }
+    },
+    "0016": {
+      "tp": {
+        "items": [
+          "tp"
+        ],
+        "format": "bas"
+      },
+      "m80": {
+        "items": [
+          "m80"
+        ],
+        "format": "bas"
+      }
+    },
+    "0017": {
+      "listing": {
+        "items": [
+          "listing"
+        ],
+        "format": "bas"
+      }
+    },
+    "0018": {
+      "sample": {
+        "items": [
+          "sample"
+        ],
+        "format": "asm"
+      },
+      "l2": {
+        "items": [
+          "l2"
+        ],
+        "format": "txt"
+      },
+      "l3": {
+        "items": [
+          "l3"
+        ],
+        "format": "txt"
+      },
+      "l4": {
+        "items": [
+          "l4"
+        ],
+        "format": "txt"
+      },
+      "l5": {
+        "items": [
+          "l5"
+        ],
+        "format": "txt"
+      },
+      "l6": {
+        "items": [
+          "l6"
+        ],
+        "format": "bas"
+      }
+    },
+    "0022": {
+      "sum": {
+        "items": [
+          "sum"
+        ],
+        "format": "fth"
+      }
+    },
+    "0040": {
+      "list4": {
+        "items": [
+          "one",
+          "two",
+          "three",
+          "four",
+          "five"
+        ],
+        "format": "txt"
+      }
+    },
+    "0043": {
+      "lfcode": {
+        "items": [
+          "lfcode"
+        ],
+        "format": "bas"
+      },
+      "cprog": {
+        "items": [
+          "cprog"
+        ],
+        "format": "c"
+      }
+    }
+  }
+}

@@ -613,7 +613,7 @@ def export_reading_items(plan, output, reader):
                             raise ValueError(f'{key}/{group}: unexpected assembly wrapper on {number}')
                         statements.append(row[len(prefix):])
                     text = '\n'.join(statements) + '\n'
-            path = output / key / f"{group}.{spec['format']}"
+            path = output / key / f"{spec.get('basename', group)}.{spec['format']}"
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(text.encode())
             counts[f'{key}/{group}'] = len(text.splitlines())

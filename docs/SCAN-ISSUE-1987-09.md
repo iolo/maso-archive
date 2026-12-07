@@ -63,3 +63,16 @@ python3 -m tools.scan_cleanup --verify archive/scans/1987-09
 ```
 
 See [progress](../PROGRESS-SCANS.md) and the [plan](../PLAN-SCANS.md).
+
+## Logical-line restoration
+
+The first September pass covers articles 0005, 0006, 0009, 0011, 0016,
+0017, 0018, 0022, 0040 and 0043. All 26 exports matched the reader
+entries byte for byte. Article 0006 names its header phone.h in both
+the caption and the include directive. The C downloads use phone.c and
+phone.h, and List 1 remains a separate function example. Article 0017
+prints replacement lines for PSEUDO.BAS. The gaps in their line numbers
+are intentional. Article 0040 reproduces the August hardcopy correction
+as a single dump with the five panel headings intact.
+
+The remaining mapped articles and the volume-wide browser check are pending.
