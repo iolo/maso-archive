@@ -9843,3 +9843,9 @@ control structures, INLINE instruction rows, and source/output pairs.
 Each result in listings 1–3 matches a separate writeln call. The INLINE
 examples keep the individual assembly instructions on separate rows
 within the Pascal call. The February reader matched its preceding build.
+
+February 1985 article 0038, Pascal/MT+ examples. Reviewed eighteen
+additional entries, including the Hanoi compiler, linker and debugger
+transcripts. The two CAT displays account for the printed totals of
+22 and 11 files across their directory rows. The February reader export
+matched the preceding build.

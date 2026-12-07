@@ -3370,7 +3370,8 @@
           "list6-output"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The REDIO invocation precedes four individually labeled values and the returning shell prompt."
       },
       "bdos93-declaration": {
         "blocks": [
@@ -3389,21 +3390,24 @@
           "list7-code"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The heading and block delimiters frame separately written statements in the body."
       },
       "directory93-code": {
         "blocks": [
           "directory93-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The CAT invocation precedes aligned directory records. Counting entries across the rows reproduces the file count printed below."
       },
       "directory94-code": {
         "blocks": [
           "directory94-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The CAT invocation precedes aligned directory records. Counting entries across the rows reproduces the file count printed below."
       },
       "compile94-command1": {
         "blocks": [
@@ -3424,14 +3428,16 @@
           "list8-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The compiler displays separate phase messages, progress characters and symbol names, followed by four individually labeled statistics and a completion message."
       },
       "toggles94-examples": {
         "blocks": [
           "toggles94-examples"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each row contains one complete delimited compiler directive."
       },
       "options94-command": {
         "blocks": [
@@ -3445,7 +3451,8 @@
           "source95-code"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The heading, directive and variable declaration recur as separate rows. The recursive procedure places the two calls on separate rows around writeln inside its else block."
       },
       "compile95-command": {
         "blocks": [
@@ -3491,7 +3498,8 @@
           "link95-output2"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The linker reports each input file separately. The symbol report, record count and three memory totals have distinct labels and blank separators."
       },
       "debugger-display": {
         "blocks": [
@@ -3499,7 +3507,8 @@
           "debug96-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The H command lists one address and symbol per row. The L command begins a new block of addressed instructions, ending before the G command."
       },
       "module-template": {
         "blocks": [
@@ -3507,7 +3516,8 @@
           "module96-ending"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The MODULE and MODEND lines enclose separate placeholders for declarations and routine definitions."
       },
       "list9-main": {
         "blocks": [
@@ -3516,14 +3526,16 @@
           "list9-main-body"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The declarations, routine headings and indented loop statements occupy distinct rows. The end comments identify the loop and routine boundaries."
       },
       "list9-module": {
         "blocks": [
           "list9-module"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The declarations, routine headings and indented loop statements occupy distinct rows. The end comments identify the loop and routine boundaries."
       },
       "list9-output": {
         "blocks": [
@@ -3564,14 +3576,16 @@
           "list10-pascal"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The ADDINT declaration is separate from its invocation. Two assignments, the call and the writeln statement each occupy a row in the body."
       },
       "list10-assembly": {
         "blocks": [
           "list10-assembly"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each instruction or directive starts its own row. The blank separators delimit declarations, processor selection, routine bodies or the END directive."
       },
       "list10-output": {
         "blocks": [
@@ -3628,7 +3642,8 @@
           "list12-init"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each instruction or directive starts its own row. The blank separators delimit declarations, processor selection, routine bodies or the END directive."
       },
       "list12-read-module": {
         "blocks": [
@@ -3636,21 +3651,24 @@
           "list12-rnc2"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each instruction or directive starts its own row. The blank separators delimit declarations, processor selection, routine bodies or the END directive."
       },
       "list12-wnc": {
         "blocks": [
           "list12-wnc"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each instruction or directive starts its own row. The blank separators delimit declarations, processor selection, routine bodies or the END directive."
       },
       "test103-code": {
         "blocks": [
           "test103-code"
         ],
         "format": "pas",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The heading and block delimiters frame separately written statements in the body."
       },
       "link103-command": {
         "blocks": [
