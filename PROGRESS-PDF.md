@@ -7564,3 +7564,10 @@ Listing 3 repeats the DBVIEW test and its exit path. Listing 9 marks
 both rows of its explanation of the input fields with comment
 prefixes. The regenerated August reader matched the prior export
 byte for byte.
+
+August 1991 articles 0020 and 0030, the extended-memory structure,
+XMS C header and page 357 screen-copy listing. Keep 86 boundaries.
+The assembly and C structures give each of the same five fields its
+own row. Both screen-copy loops use separate assignments for adjacent
+destination bytes, including the two rows with missing terminators.
+The regenerated August reader matched the previous export byte for byte.

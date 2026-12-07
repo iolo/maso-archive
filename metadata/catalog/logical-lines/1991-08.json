@@ -1509,6 +1509,13 @@
             "match": "데이타의 길이,\n                      32비트 숫자",
             "replacement": "데이타의 길이, 32비트 숫자"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ExtMemMoveStruct struc\nLength          dd ? ; 전송될 데이타의 길이, 32비트 숫자\nSourceHandle    dw ? ; 전송될 소스 블럭의 핸들\nSourceOffset    dd· ? ; 전송될 곳의 32비트 주소\nDestHandle      dw ? ; 전송받는 블럭의 핸들\nDestOffset      dd ? ; 전송받는 곳의 32비트 주소\nExtMemMoveStruct ends",
+            "reason": "The structure delimiters surround five separately named fields. The C header repeats the same five fields in the same order."
+          }
         ]
       },
       "list1": {
@@ -1538,7 +1545,14 @@
           "himem-b-p294-list2-code-right"
         ],
         "format": "h",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "/*\n *    XMS Driver C Interface Routine Definitions\n *\n *    Copyright (c) 1988, Microsoft Corporation\n */\nunsigned        XMM_Installed();\nlong    XMM_Version();\nlong    XMM_RequestHMA();\nlong    XMM_ReleaseHMA();\nlong    XMM_GlobalEnableA20();\nlong    XMM_GlobalDisableA20();\nlong    XMM_EnableA20();\nlong    XMM_DisableA20();\nlong    XMM_QueryA20();\nlong    XMM_QueryLargestFree();\nlong    XMM_QueryTotalFree();\nlong    XMM_AllocateExtended();\nlong    XMM_FreeExtended();\nlong    XMM_MoveExtended();\nlong    XMM_LockExtended();\nlong    XMM_UnLockExtended();\nlong    XMM_GetHandleLength();\nlong    XMM_GetHandleInfo();\nlong    XMM_ReallocateExtended();\nlong    XMM_RequestUMB();\nlong    XMM_ReleaseUMB();\nstruct XMM_Move {\n    unsigned long   Length;\n    unsigned short  SourceHandle;\n    unsigned long   SourceOffset;\n    unsigned short  DestHandle;\n    unsigned long   DestOffset;\n};\n#define XMSERROR(x)    (char)((x)>>24)′",
+            "reason": "Each XMS function declaration ends on its own row. The five XMM_Move fields match the separately defined assembly fields. The trailing macro has its own preprocessor row."
+          }
+        ]
       },
       "list3": {
         "blocks": [
@@ -1625,7 +1639,14 @@
           "p357-list1-code-right"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <dos. h>\n#include <stdlib.h>\nmain()\n{\n    register int i, j, k, l, m, n, o, p;\n    union REGS regs;\n    unsigned char buffer1[4000], far *buffer2;\n    buffer2 = MK_FP(0x0040, 0x0049);\n    if (*buffer2 == 7)\n        buffer2 = MK_FP(0xb000, 0x0000);\n    else\n        buffer2 = MK_FP(0xb800, 0x0000);\n    for (i = 0; i < 4000; i++)\n        buffer1[i] = *(buffer2 + i);\nfor (k = 0; k < 40; k++) {\n    for (i = 0; i < 25; i++) {\n        l = i * 160;\n        for (j = 0; j < 39 - k; j++) {\n            m = j * 2;\n            *(buffer2 + l + m) = *(buffer2 + l + m + 2);\n            *(buffer2 + l + m + 1) = *(buffer2 + l + m + 3);\n            *(buffer2 + l + 158 - m) = *(buffer2 + l + 156 - m);\n            *(buffer2 + l + 159 - m) = *(buffer2 + l + 157 - m);\n        }\n        m = j * 2;\n        *(buffer2 + l + m) = 0x20;\n        *(buffer2 + l + m + 1) = 0x00;\n        *(buffer2 + l + 158 - m) = 0x20;\n        *(buffer2 + l + 159 - m) = 0x00;\n    }\n}\nfor (k = 0; k < 40; k++) {\n    for (i = 0; i < 25; i++) {\n        l = i * 160;\n        for (j = k; j > 0; j--) {\n            m = j * 2;\n            *(buffer2 + l + m) = *(buffer2 + l + m - 2);\n            *(buffer2 + l + m + 1) = *(buffer2 + l + m - 1);\n            *(buffer2 + l + 158 - m) = *(buffer2 + l + 160 - m)\n            *(buffer2 + l + 159 - m) = *(buffer2 + l + 161 - m)\n        }\n        *(buffer2 + l) = buffer1[l + (39 - k) * 2];\n        *(buffer2 + l + 1) = buffer1[l + (39 - k) * 2 + 1];\n        *(buffer2 + l + 158) = buffer1[l + (40 + k) * 2];\n        *(buffer2 + l + 159) = buffer1[l + (40 + k) * 2 + 1];\n    }\n}\n}",
+            "reason": "The two screen-copy loops repeat four assignments with distinct destination offsets. In the reverse loop the last two assignments each start with a new destination, even where the semicolons are absent."
+          }
+        ]
       }
     }
   },
