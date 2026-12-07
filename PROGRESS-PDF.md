@@ -10128,3 +10128,9 @@ addressed dump rows advance by eight within their respective listings,
 including across checksum group headings. Reviewed the 370 addressed
 rows in the hardcopy disassembly separately. The November reader export
 matched its preceding build.
+
+November 1985 article 0008, listings 2 and 4. Compared the unnumbered
+guessing-game source with listing 3. Each standalone label maps to its
+own numbered REM before the branch destination. In listing 4, the
+decrease from 792 to 783 still separates two numbered statements.
+The November reader export matched the preceding build.

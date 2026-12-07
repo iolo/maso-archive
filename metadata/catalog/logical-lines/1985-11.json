@@ -1078,7 +1078,8 @@
           "p185-list2-body"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the source rows. Consecutive comment lines each start with !. The standalone *CORECT and *ENDJOB labels correspond to numbered REM lines 38 and 53 in listing 3. The following IF and END statements occupy lines 39 and 54. ELSE* and ENDIF* are separate generator directives."
       },
       "listing-3": {
         "blocks": [
@@ -1685,7 +1686,8 @@
             "match": "811 MSG$ = \"?? \" + MSG$: IF RIGHT$ (MSG$,5) < >\n    \"ERROR\" THEN MSG$ = MSG$ + \" ERROR\"",
             "replacement": "811 MSG$ = \"?? \" + MSG$: IF RIGHT$ (MSG$,5) < > \"ERROR\" THEN MSG$ = MSG$ + \" ERROR\""
           }
-        ]
+        ],
+        "boundary_review": "Keep the boundaries between the 225 numbered source rows after applying the recorded joins. The row beginning 783 POKE follows a row numbered 792. Both start distinct statements. Preserve the printed sequence and the three blank rows."
       },
       "listing-5": {
         "blocks": [
