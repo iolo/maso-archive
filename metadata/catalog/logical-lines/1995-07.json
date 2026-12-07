@@ -1735,7 +1735,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 141
+          "rows": 141,
+          "boundary_review": "Keep the breaks after archived rows 1–98 and 100–140. Rows 99 and 100 split the socket error string and replay the recorded one-space join. The client prints the same string intact."
         },
         "logical_joins": [
           {
@@ -1756,7 +1757,8 @@
           "rows": 143,
           "printed_ordinals": {
             "69": 67
-          }
+          },
+          "boundary_review": "Keep all 142 breaks between the 143 archived rows. At physical row 69 the repeated printed ordinal 067 introduces the address assignment between separate family and port assignments."
         }
       },
       "b-datagram-client-code": {

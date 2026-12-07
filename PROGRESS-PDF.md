@@ -8494,3 +8494,11 @@ exports. The prototype list starts each declaration with a bullet and
 indents the remaining arguments. The client and server excerpts repeat
 the bind comparison layout, and both echo calls indent their address
 arguments. Rebuilt July and matched all 322 collection reader entries.
+
+July 1995 article 0047, UDP server and client listings. Independently
+replayed all 284 archived rows. Listing 1 has 139 Keep boundaries and
+one Join between rows 99 and 100 inside the socket error string. Listing
+2 has 142 Keep boundaries, including both sides of physical row 69 with
+the repeated printed ordinal 067. The client supplies the same complete
+error string. Both replays matched their downloads exactly and all 322
+July reader entries matched the combined projection.
