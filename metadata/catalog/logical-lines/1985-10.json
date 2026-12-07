@@ -143,6 +143,369 @@
         "joins": []
       }
     },
+    "0008": {
+      "monitor-entry": {
+        "blocks": [
+          "monitor-entry"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "tape-commands": {
+        "blocks": [
+          "tape-commands"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "disk-command-a": {
+        "blocks": [
+          "disk-command-a"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "disk-command-b": {
+        "blocks": [
+          "disk-command-b"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "and-command": {
+        "blocks": [
+          "and-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "basic": {
+        "blocks": [
+          "basic"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "30 Q$ = CHR$ (224) + CHR$ (225):W$ = CHR$ (22\n    6) + CHR$ (227):E$ = CHR$ (228):R$ = CHR$",
+            "replacement": "30 Q$ = CHR$ (224) + CHR$ (225):W$ = CHR$ (226) + CHR$ (227):E$ = CHR$ (228):R$ = CHR$"
+          },
+          {
+            "match": "30 Q$ = CHR$ (224) + CHR$ (225):W$ = CHR$ (226) + CHR$ (227):E$ = CHR$ (228):R$ = CHR$\n    (229):T$ = CHR$ (230):Y$ = CHR$ (231) + CHR$",
+            "replacement": "30 Q$ = CHR$ (224) + CHR$ (225):W$ = CHR$ (226) + CHR$ (227):E$ = CHR$ (228):R$ = CHR$ (229):T$ = CHR$ (230):Y$ = CHR$ (231) + CHR$"
+          },
+          {
+            "match": "30 Q$ = CHR$ (224) + CHR$ (225):W$ = CHR$ (226) + CHR$ (227):E$ = CHR$ (228):R$ = CHR$ (229):T$ = CHR$ (230):Y$ = CHR$ (231) + CHR$\n    (232)::U$ = CHR$ (233) + CHR$ (234):I$ = CHR$",
+            "replacement": "30 Q$ = CHR$ (224) + CHR$ (225):W$ = CHR$ (226) + CHR$ (227):E$ = CHR$ (228):R$ = CHR$ (229):T$ = CHR$ (230):Y$ = CHR$ (231) + CHR$ (232)::U$ = CHR$ (233) + CHR$ (234):I$ = CHR$"
+          },
+          {
+            "match": "30 Q$ = CHR$ (224) + CHR$ (225):W$ = CHR$ (226) + CHR$ (227):E$ = CHR$ (228):R$ = CHR$ (229):T$ = CHR$ (230):Y$ = CHR$ (231) + CHR$ (232)::U$ = CHR$ (233) + CHR$ (234):I$ = CHR$\n    (235):O$ = CHR$ (236):P$ = CHR$ (237):QQ$ =",
+            "replacement": "30 Q$ = CHR$ (224) + CHR$ (225):W$ = CHR$ (226) + CHR$ (227):E$ = CHR$ (228):R$ = CHR$ (229):T$ = CHR$ (230):Y$ = CHR$ (231) + CHR$ (232)::U$ = CHR$ (233) + CHR$ (234):I$ = CHR$ (235):O$ = CHR$ (236):P$ = CHR$ (237):QQ$ ="
+          },
+          {
+            "match": "30 Q$ = CHR$ (224) + CHR$ (225):W$ = CHR$ (226) + CHR$ (227):E$ = CHR$ (228):R$ = CHR$ (229):T$ = CHR$ (230):Y$ = CHR$ (231) + CHR$ (232)::U$ = CHR$ (233) + CHR$ (234):I$ = CHR$ (235):O$ = CHR$ (236):P$ = CHR$ (237):QQ$ =\n    CHR$ (238):WW$ = CHR$ (239):EE$ = CHR$ (2",
+            "replacement": "30 Q$ = CHR$ (224) + CHR$ (225):W$ = CHR$ (226) + CHR$ (227):E$ = CHR$ (228):R$ = CHR$ (229):T$ = CHR$ (230):Y$ = CHR$ (231) + CHR$ (232)::U$ = CHR$ (233) + CHR$ (234):I$ = CHR$ (235):O$ = CHR$ (236):P$ = CHR$ (237):QQ$ = CHR$ (238):WW$ = CHR$ (239):EE$ = CHR$ (2"
+          },
+          {
+            "match": "30 Q$ = CHR$ (224) + CHR$ (225):W$ = CHR$ (226) + CHR$ (227):E$ = CHR$ (228):R$ = CHR$ (229):T$ = CHR$ (230):Y$ = CHR$ (231) + CHR$ (232)::U$ = CHR$ (233) + CHR$ (234):I$ = CHR$ (235):O$ = CHR$ (236):P$ = CHR$ (237):QQ$ = CHR$ (238):WW$ = CHR$ (239):EE$ = CHR$ (2\n    40):RR$ = CHR$ (241) + CHR$ (242)",
+            "replacement": "30 Q$ = CHR$ (224) + CHR$ (225):W$ = CHR$ (226) + CHR$ (227):E$ = CHR$ (228):R$ = CHR$ (229):T$ = CHR$ (230):Y$ = CHR$ (231) + CHR$ (232)::U$ = CHR$ (233) + CHR$ (234):I$ = CHR$ (235):O$ = CHR$ (236):P$ = CHR$ (237):QQ$ = CHR$ (238):WW$ = CHR$ (239):EE$ = CHR$ (240):RR$ = CHR$ (241) + CHR$ (242)"
+          },
+          {
+            "match": "40 TT$ = CHR$ (243) + CHR$ (244):YY$ = CHR$ (\n    245) + CHR$ (246):UU$ = CHR$ (247)",
+            "replacement": "40 TT$ = CHR$ (243) + CHR$ (244):YY$ = CHR$ (245) + CHR$ (246):UU$ = CHR$ (247)"
+          },
+          {
+            "match": "140 INVERSE : VTAB 24: HTAB 12: PRINT \"HIT ANY\n    KEY !\";: NORMAL",
+            "replacement": "140 INVERSE : VTAB 24: HTAB 12: PRINT \"HIT ANY KEY !\";: NORMAL"
+          },
+          {
+            "match": "150 FOR T = 2 TO 31: HTAB T: VTAB 22: PRINT \" \"\n",
+            "replacement": "150 FOR T = 2 TO 31: HTAB T: VTAB 22: PRINT \" \""
+          },
+          {
+            "match": "150 FOR T = 2 TO 31: HTAB T: VTAB 22: PRINT \" \"\n    ;Q$;: HTAB T: VTAB 23: PRINT \" \";W$;: IF PEEK",
+            "replacement": "150 FOR T = 2 TO 31: HTAB T: VTAB 22: PRINT \" \";Q$;: HTAB T: VTAB 23: PRINT \" \";W$;: IF PEEK"
+          },
+          {
+            "match": "150 FOR T = 2 TO 31: HTAB T: VTAB 22: PRINT \" \";Q$;: HTAB T: VTAB 23: PRINT \" \";W$;: IF PEEK\n    ( - 16384) > 128 THEN 1000",
+            "replacement": "150 FOR T = 2 TO 31: HTAB T: VTAB 22: PRINT \" \";Q$;: HTAB T: VTAB 23: PRINT \" \";W$;: IF PEEK ( - 16384) > 128 THEN 1000"
+          },
+          {
+            "match": "170 FOR T = 25 TO 1 STEP - 1: IF T / 2 = INT\n    (T / 2) THEN INVERSE : GOTO 190",
+            "replacement": "170 FOR T = 25 TO 1 STEP - 1: IF T / 2 = INT (T / 2) THEN INVERSE : GOTO 190"
+          },
+          {
+            "match": "190 HTAB 36: VTAB 22: PRINT TT$: VTAB 23: HTAB\n    36: PRINT YY$",
+            "replacement": "190 HTAB 36: VTAB 22: PRINT TT$: VTAB 23: HTAB 36: PRINT YY$"
+          },
+          {
+            "match": "191 FOR G = 1 TO T:S = PEEK (SS) + PEEK (SS):\n    NEXT : NEXT",
+            "replacement": "191 FOR G = 1 TO T:S = PEEK (SS) + PEEK (SS): NEXT : NEXT"
+          },
+          {
+            "match": "210 FOR T = 31 TO 2 STEP - 1: HTAB T: VTAB 22:\n    PRINT Q$;\" \";: HTAB T: VTAB 23: PRINT W$;\"",
+            "replacement": "210 FOR T = 31 TO 2 STEP - 1: HTAB T: VTAB 22: PRINT Q$;\" \";: HTAB T: VTAB 23: PRINT W$;\""
+          },
+          {
+            "match": "    \": HTAB 14: VTAB T + 1: PRINT \"POO YAN\"\n    : FOR S = 1 TO 70: NEXT S,T",
+            "replacement": "    \": HTAB 14: VTAB T + 1: PRINT \"POO YAN\": FOR S = 1 TO 70: NEXT S,T"
+          },
+          {
+            "match": "250 FOR T = 7 TO 13: HTAB 31: VTAB T - 2: PRINT\n    \" \";I$: HTAB 31: VTAB T - 1: PRINT Y$: HTAB",
+            "replacement": "250 FOR T = 7 TO 13: HTAB 31: VTAB T - 2: PRINT \" \";I$: HTAB 31: VTAB T - 1: PRINT Y$: HTAB"
+          },
+          {
+            "match": "250 FOR T = 7 TO 13: HTAB 31: VTAB T - 2: PRINT \" \";I$: HTAB 31: VTAB T - 1: PRINT Y$: HTAB\n    31: VTAB T: PRINT U$: FOR S = 1 TO 30:G = PEEK",
+            "replacement": "250 FOR T = 7 TO 13: HTAB 31: VTAB T - 2: PRINT \" \";I$: HTAB 31: VTAB T - 1: PRINT Y$: HTAB 31: VTAB T: PRINT U$: FOR S = 1 TO 30:G = PEEK"
+          },
+          {
+            "match": "250 FOR T = 7 TO 13: HTAB 31: VTAB T - 2: PRINT \" \";I$: HTAB 31: VTAB T - 1: PRINT Y$: HTAB 31: VTAB T: PRINT U$: FOR S = 1 TO 30:G = PEEK\n    (SS) + PEEK (SS): ON PEEK ( - 16384) > 128",
+            "replacement": "250 FOR T = 7 TO 13: HTAB 31: VTAB T - 2: PRINT \" \";I$: HTAB 31: VTAB T - 1: PRINT Y$: HTAB 31: VTAB T: PRINT U$: FOR S = 1 TO 30:G = PEEK (SS) + PEEK (SS): ON PEEK ( - 16384) > 128"
+          },
+          {
+            "match": "250 FOR T = 7 TO 13: HTAB 31: VTAB T - 2: PRINT \" \";I$: HTAB 31: VTAB T - 1: PRINT Y$: HTAB 31: VTAB T: PRINT U$: FOR S = 1 TO 30:G = PEEK (SS) + PEEK (SS): ON PEEK ( - 16384) > 128\n    GOTO 1000: NEXT S,T",
+            "replacement": "250 FOR T = 7 TO 13: HTAB 31: VTAB T - 2: PRINT \" \";I$: HTAB 31: VTAB T - 1: PRINT Y$: HTAB 31: VTAB T: PRINT U$: FOR S = 1 TO 30:G = PEEK (SS) + PEEK (SS): ON PEEK ( - 16384) > 128 GOTO 1000: NEXT S,T"
+          },
+          {
+            "match": "260 FOR T = 28 TO 6 STEP - 1: HTAB T: VTAB 13:\n    PRINT RR$\" \";: FOR S = 1 TO 30: NEXT : NEXT",
+            "replacement": "260 FOR T = 28 TO 6 STEP - 1: HTAB T: VTAB 13: PRINT RR$\" \";: FOR S = 1 TO 30: NEXT : NEXT"
+          },
+          {
+            "match": "270 VTAB 13: HTAB 6: PRINT \"MAKE --> LEE EUI YO\n    UNG\"",
+            "replacement": "270 VTAB 13: HTAB 6: PRINT \"MAKE --> LEE EUI YOUNG\""
+          },
+          {
+            "match": "330 FOR T = 1 TO 3000: ON PEEK ( - 16384) > 12\n    8 GOTO 1000: NEXT : GOTO 100",
+            "replacement": "330 FOR T = 1 TO 3000: ON PEEK ( - 16384) > 128 GOTO 1000: NEXT : GOTO 100"
+          },
+          {
+            "match": "1000 REM\n",
+            "replacement": "1000 REM"
+          },
+          {
+            "match": "1000 REM\nGAME",
+            "replacement": "1000 REM GAME"
+          },
+          {
+            "match": "2010 LA = 0:ST = (RO * 5) + 30:L = 0:P = 0:Q = 0\n    :C$ = UU$ + UU$ + \" \":D$ = RR$ + \" \":XX = 0",
+            "replacement": "2010 LA = 0:ST = (RO * 5) + 30:L = 0:P = 0:Q = 0:C$ = UU$ + UU$ + \" \":D$ = RR$ + \" \":XX = 0"
+          },
+          {
+            "match": "2021 VTAB 8: HTAB 34: PRINT \"SCORE\": VTAB 13: HTAB\n    34: PRINT \"STAGE\": HTAB 36: PRINT RO: VTAB 1",
+            "replacement": "2021 VTAB 8: HTAB 34: PRINT \"SCORE\": VTAB 13: HTAB 34: PRINT \"STAGE\": HTAB 36: PRINT RO: VTAB 1"
+          },
+          {
+            "match": "2021 VTAB 8: HTAB 34: PRINT \"SCORE\": VTAB 13: HTAB 34: PRINT \"STAGE\": HTAB 36: PRINT RO: VTAB 1\n    8: HTAB 34: PRINT \"MA--MA\": HTAB 36: PRINT M",
+            "replacement": "2021 VTAB 8: HTAB 34: PRINT \"SCORE\": VTAB 13: HTAB 34: PRINT \"STAGE\": HTAB 36: PRINT RO: VTAB 18: HTAB 34: PRINT \"MA--MA\": HTAB 36: PRINT M"
+          },
+          {
+            "match": "2021 VTAB 8: HTAB 34: PRINT \"SCORE\": VTAB 13: HTAB 34: PRINT \"STAGE\": HTAB 36: PRINT RO: VTAB 18: HTAB 34: PRINT \"MA--MA\": HTAB 36: PRINT M\n    A",
+            "replacement": "2021 VTAB 8: HTAB 34: PRINT \"SCORE\": VTAB 13: HTAB 34: PRINT \"STAGE\": HTAB 36: PRINT RO: VTAB 18: HTAB 34: PRINT \"MA--MA\": HTAB 36: PRINT MA"
+          },
+          {
+            "match": "2025 FOR T = 1 TO 10: HTAB 14: VTAB 10: PRINT \"\n    READY\": FOR S = 1 TO 100: NEXT : HTAB 14: VTAB",
+            "replacement": "2025 FOR T = 1 TO 10: HTAB 14: VTAB 10: PRINT \"READY\": FOR S = 1 TO 100: NEXT : HTAB 14: VTAB"
+          },
+          {
+            "match": "2025 FOR T = 1 TO 10: HTAB 14: VTAB 10: PRINT \"READY\": FOR S = 1 TO 100: NEXT : HTAB 14: VTAB\n    10: PRINT \" \": FOR S = 1 TO 100: NEXT S,",
+            "replacement": "2025 FOR T = 1 TO 10: HTAB 14: VTAB 10: PRINT \"READY\": FOR S = 1 TO 100: NEXT : HTAB 14: VTAB 10: PRINT \" \": FOR S = 1 TO 100: NEXT S,"
+          },
+          {
+            "match": "2025 FOR T = 1 TO 10: HTAB 14: VTAB 10: PRINT \"READY\": FOR S = 1 TO 100: NEXT : HTAB 14: VTAB 10: PRINT \" \": FOR S = 1 TO 100: NEXT S,\n    T",
+            "replacement": "2025 FOR T = 1 TO 10: HTAB 14: VTAB 10: PRINT \"READY\": FOR S = 1 TO 100: NEXT : HTAB 14: VTAB 10: PRINT \" \": FOR S = 1 TO 100: NEXT S,T"
+          },
+          {
+            "match": "2030 Y(1) = 10:Y(2) = 9:Y(3) = 8:Y(4) = 7:X(1) =\n    24:X(2) = 20:X(3) = 15:X(4) = 11",
+            "replacement": "2030 Y(1) = 10:Y(2) = 9:Y(3) = 8:Y(4) = 7:X(1) = 24:X(2) = 20:X(3) = 15:X(4) = 11"
+          },
+          {
+            "match": "2125 IF V = 7 AND Q = 1 AND L = 0 THEN Q = 0: HTAB\n    36: VTAB 4: PRINT \" \":P = 1:D$ = C$",
+            "replacement": "2125 IF V = 7 AND Q = 1 AND L = 0 THEN Q = 0: HTAB 36: VTAB 4: PRINT \" \":P = 1:D$ = C$"
+          },
+          {
+            "match": "2130 HTAB H: VTAB V - 2: PRINT \" \"I$: HTAB H: VTAB\n    V - 1: PRINT Y$: HTAB H: VTAB V: PRINT U$: VTAB",
+            "replacement": "2130 HTAB H: VTAB V - 2: PRINT \" \"I$: HTAB H: VTAB V - 1: PRINT Y$: HTAB H: VTAB V: PRINT U$: VTAB"
+          },
+          {
+            "match": "2130 HTAB H: VTAB V - 2: PRINT \" \"I$: HTAB H: VTAB V - 1: PRINT Y$: HTAB H: VTAB V: PRINT U$: VTAB\n    V + 1: HTAB H: PRINT \" \"",
+            "replacement": "2130 HTAB H: VTAB V - 2: PRINT \" \"I$: HTAB H: VTAB V - 1: PRINT Y$: HTAB H: VTAB V: PRINT U$: VTAB V + 1: HTAB H: PRINT \" \""
+          },
+          {
+            "match": "2140 IF L = 0 AND A = 160 THEN L = 1:HH = H - 2\n    :VV = V: POKE - 16368,0",
+            "replacement": "2140 IF L = 0 AND A = 160 THEN L = 1:HH = H - 2:VV = V: POKE - 16368,0"
+          },
+          {
+            "match": "2155 IF Q = 0 AND RND (1) < .05 AND L < > 0 THEN\n    GOSUB 2950",
+            "replacement": "2155 IF Q = 0 AND RND (1) < .05 AND L < > 0 THEN GOSUB 2950"
+          },
+          {
+            "match": "2185 HTAB X(T): VTAB Y(T) - 1: PRINT Q$: HTAB X\n    (T): VTAB Y(T): PRINT W$: HTAB X(T): VTAB Y(",
+            "replacement": "2185 HTAB X(T): VTAB Y(T) - 1: PRINT Q$: HTAB X(T): VTAB Y(T): PRINT W$: HTAB X(T): VTAB Y("
+          },
+          {
+            "match": "2185 HTAB X(T): VTAB Y(T) - 1: PRINT Q$: HTAB X(T): VTAB Y(T): PRINT W$: HTAB X(T): VTAB Y(\n    T) - 2: PRINT \" \"",
+            "replacement": "2185 HTAB X(T): VTAB Y(T) - 1: PRINT Q$: HTAB X(T): VTAB Y(T): PRINT W$: HTAB X(T): VTAB Y(T) - 2: PRINT \" \""
+          },
+          {
+            "match": "2190 IF Y(T) > 21 THEN Y(T) = 7:LA = LA + 1: ON\n    LA > 14 GOTO 9000:ST = ST - 1: GOSUB 6000",
+            "replacement": "2190 IF Y(T) > 21 THEN Y(T) = 7:LA = LA + 1: ON LA > 14 GOTO 9000:ST = ST - 1: GOSUB 6000"
+          },
+          {
+            "match": "2800 HH = HH - 1: IF HH < 5 THEN D$ = RR$ + \" \":\n    L = 0: HTAB HH: VTAB VV: PRINT \" \":P = 0",
+            "replacement": "2800 HH = HH - 1: IF HH < 5 THEN D$ = RR$ + \" \": L = 0: HTAB HH: VTAB VV: PRINT \" \":P = 0"
+          },
+          {
+            "match": "2800 HH = HH - 1: IF HH < 5 THEN D$ = RR$ + \" \": L = 0: HTAB HH: VTAB VV: PRINT \" \":P = 0\n    : RETURN",
+            "replacement": "2800 HH = HH - 1: IF HH < 5 THEN D$ = RR$ + \" \": L = 0: HTAB HH: VTAB VV: PRINT \" \":P = 0: RETURN"
+          },
+          {
+            "match": "2820 FOR T = 1 TO 4: IF HH = X(T) AND (VV = Y(T\n    ) - 1 OR VV = Y(T)) THEN 2900",
+            "replacement": "2820 FOR T = 1 TO 4: IF HH = X(T) AND (VV = Y(T) - 1 OR VV = Y(T)) THEN 2900"
+          },
+          {
+            "match": "2900 SC = SC + 5: VTAB 9: HTAB 35: PRINT SC: HTAB\n    X(T): VTAB Y(T) - 1: PRINT \" \": HTAB X(T): VTAB",
+            "replacement": "2900 SC = SC + 5: VTAB 9: HTAB 35: PRINT SC: HTAB X(T): VTAB Y(T) - 1: PRINT \" \": HTAB X(T): VTAB"
+          },
+          {
+            "match": "2900 SC = SC + 5: VTAB 9: HTAB 35: PRINT SC: HTAB X(T): VTAB Y(T) - 1: PRINT \" \": HTAB X(T): VTAB\n    Y(T): PRINT \" \": FOR Z = 1 TO 50:S = PEEK",
+            "replacement": "2900 SC = SC + 5: VTAB 9: HTAB 35: PRINT SC: HTAB X(T): VTAB Y(T) - 1: PRINT \" \": HTAB X(T): VTAB Y(T): PRINT \" \": FOR Z = 1 TO 50:S = PEEK"
+          },
+          {
+            "match": "2900 SC = SC + 5: VTAB 9: HTAB 35: PRINT SC: HTAB X(T): VTAB Y(T) - 1: PRINT \" \": HTAB X(T): VTAB Y(T): PRINT \" \": FOR Z = 1 TO 50:S = PEEK\n    (SS) + PEEK (SS): NEXT :Y(T) = 7:ST = ST -",
+            "replacement": "2900 SC = SC + 5: VTAB 9: HTAB 35: PRINT SC: HTAB X(T): VTAB Y(T) - 1: PRINT \" \": HTAB X(T): VTAB Y(T): PRINT \" \": FOR Z = 1 TO 50:S = PEEK (SS) + PEEK (SS): NEXT :Y(T) = 7:ST = ST -"
+          },
+          {
+            "match": "2900 SC = SC + 5: VTAB 9: HTAB 35: PRINT SC: HTAB X(T): VTAB Y(T) - 1: PRINT \" \": HTAB X(T): VTAB Y(T): PRINT \" \": FOR Z = 1 TO 50:S = PEEK (SS) + PEEK (SS): NEXT :Y(T) = 7:ST = ST -\n    1",
+            "replacement": "2900 SC = SC + 5: VTAB 9: HTAB 35: PRINT SC: HTAB X(T): VTAB Y(T) - 1: PRINT \" \": HTAB X(T): VTAB Y(T): PRINT \" \": FOR Z = 1 TO 50:S = PEEK (SS) + PEEK (SS): NEXT :Y(T) = 7:ST = ST - 1"
+          },
+          {
+            "match": "5000 FOR T = 1 TO 30: HTAB T: VTAB 4: PRINT E$;\n    : NEXT : PRINT : FOR T = 1 TO 7: VTAB 5: PRINT",
+            "replacement": "5000 FOR T = 1 TO 30: HTAB T: VTAB 4: PRINT E$;: NEXT : PRINT : FOR T = 1 TO 7: VTAB 5: PRINT"
+          },
+          {
+            "match": "5000 FOR T = 1 TO 30: HTAB T: VTAB 4: PRINT E$;: NEXT : PRINT : FOR T = 1 TO 7: VTAB 5: PRINT\n    E$;: NEXT : PRINT : PRINT E$;E$;E$: FOR T =",
+            "replacement": "5000 FOR T = 1 TO 30: HTAB T: VTAB 4: PRINT E$;: NEXT : PRINT : FOR T = 1 TO 7: VTAB 5: PRINT E$;: NEXT : PRINT : PRINT E$;E$;E$: FOR T ="
+          },
+          {
+            "match": "5000 FOR T = 1 TO 30: HTAB T: VTAB 4: PRINT E$;: NEXT : PRINT : FOR T = 1 TO 7: VTAB 5: PRINT E$;: NEXT : PRINT : PRINT E$;E$;E$: FOR T =\n    7 TO 23: VTAB T: HTAB 1: PRINT T$;: NEXT",
+            "replacement": "5000 FOR T = 1 TO 30: HTAB T: VTAB 4: PRINT E$;: NEXT : PRINT : FOR T = 1 TO 7: VTAB 5: PRINT E$;: NEXT : PRINT : PRINT E$;E$;E$: FOR T = 7 TO 23: VTAB T: HTAB 1: PRINT T$;: NEXT"
+          },
+          {
+            "match": "5100 FOR T = 5 TO 23: FOR TT = 33 TO 39: HTAB T\n    T: VTAB T: PRINT EE$;: NEXT TT,T: VTAB 22: HTAB",
+            "replacement": "5100 FOR T = 5 TO 23: FOR TT = 33 TO 39: HTAB TT: VTAB T: PRINT EE$;: NEXT TT,T: VTAB 22: HTAB"
+          },
+          {
+            "match": "5100 FOR T = 5 TO 23: FOR TT = 33 TO 39: HTAB TT: VTAB T: PRINT EE$;: NEXT TT,T: VTAB 22: HTAB\n    36: PRINT TT$;: VTAB 23: HTAB 36: PRINT YY$;",
+            "replacement": "5100 FOR T = 5 TO 23: FOR TT = 33 TO 39: HTAB TT: VTAB T: PRINT EE$;: NEXT TT,T: VTAB 22: HTAB 36: PRINT TT$;: VTAB 23: HTAB 36: PRINT YY$;"
+          },
+          {
+            "match": "5100 FOR T = 5 TO 23: FOR TT = 33 TO 39: HTAB TT: VTAB T: PRINT EE$;: NEXT TT,T: VTAB 22: HTAB 36: PRINT TT$;: VTAB 23: HTAB 36: PRINT YY$;\n    : FOR T = 1 TO 3: HTAB 33: VTAB T + 5: PRINT",
+            "replacement": "5100 FOR T = 5 TO 23: FOR TT = 33 TO 39: HTAB TT: VTAB T: PRINT EE$;: NEXT TT,T: VTAB 22: HTAB 36: PRINT TT$;: VTAB 23: HTAB 36: PRINT YY$;: FOR T = 1 TO 3: HTAB 33: VTAB T + 5: PRINT"
+          },
+          {
+            "match": "5100 FOR T = 5 TO 23: FOR TT = 33 TO 39: HTAB TT: VTAB T: PRINT EE$;: NEXT TT,T: VTAB 22: HTAB 36: PRINT TT$;: VTAB 23: HTAB 36: PRINT YY$;: FOR T = 1 TO 3: HTAB 33: VTAB T + 5: PRINT\n    II$;: HTAB 33: VTAB T + 10: PRINT II$;: HTAB",
+            "replacement": "5100 FOR T = 5 TO 23: FOR TT = 33 TO 39: HTAB TT: VTAB T: PRINT EE$;: NEXT TT,T: VTAB 22: HTAB 36: PRINT TT$;: VTAB 23: HTAB 36: PRINT YY$;: FOR T = 1 TO 3: HTAB 33: VTAB T + 5: PRINT II$;: HTAB 33: VTAB T + 10: PRINT II$;: HTAB"
+          },
+          {
+            "match": "5100 FOR T = 5 TO 23: FOR TT = 33 TO 39: HTAB TT: VTAB T: PRINT EE$;: NEXT TT,T: VTAB 22: HTAB 36: PRINT TT$;: VTAB 23: HTAB 36: PRINT YY$;: FOR T = 1 TO 3: HTAB 33: VTAB T + 5: PRINT II$;: HTAB 33: VTAB T + 10: PRINT II$;: HTAB\n    33: VTAB 15 + I: PRINT II$;: NEXT",
+            "replacement": "5100 FOR T = 5 TO 23: FOR TT = 33 TO 39: HTAB TT: VTAB T: PRINT EE$;: NEXT TT,T: VTAB 22: HTAB 36: PRINT TT$;: VTAB 23: HTAB 36: PRINT YY$;: FOR T = 1 TO 3: HTAB 33: VTAB T + 5: PRINT II$;: HTAB 33: VTAB T + 10: PRINT II$;: HTAB 33: VTAB 15 + I: PRINT II$;: NEXT"
+          },
+          {
+            "match": "6000 HTAB XX: VTAB 3: PRINT \" \":XX = XX + 2: HTAB\n    XX: VTAB 3: PRINT WW$: RETURN",
+            "replacement": "6000 HTAB XX: VTAB 3: PRINT \" \":XX = XX + 2: HTAB XX: VTAB 3: PRINT WW$: RETURN"
+          },
+          {
+            "match": "8000 RO = RO + 1: IF RO = 3 OR RO = 5 OR RO = 10\n    THEN MA = MA + 1",
+            "replacement": "8000 RO = RO + 1: IF RO = 3 OR RO = 5 OR RO = 10 THEN MA = MA + 1"
+          },
+          {
+            "match": "8003 FOR T = 1 TO 10: HTAB 12: VTAB 10: PRINT \"\n    BONUS:100\": FOR S = 1 TO 100: NEXT : HTAB 12",
+            "replacement": "8003 FOR T = 1 TO 10: HTAB 12: VTAB 10: PRINT \"BONUS:100\": FOR S = 1 TO 100: NEXT : HTAB 12"
+          },
+          {
+            "match": "8003 FOR T = 1 TO 10: HTAB 12: VTAB 10: PRINT \"BONUS:100\": FOR S = 1 TO 100: NEXT : HTAB 12\n    : VTAB 10: PRINT \" \": FOR S = 1 TO 1",
+            "replacement": "8003 FOR T = 1 TO 10: HTAB 12: VTAB 10: PRINT \"BONUS:100\": FOR S = 1 TO 100: NEXT : HTAB 12: VTAB 10: PRINT \" \": FOR S = 1 TO 1"
+          },
+          {
+            "match": "8003 FOR T = 1 TO 10: HTAB 12: VTAB 10: PRINT \"BONUS:100\": FOR S = 1 TO 100: NEXT : HTAB 12: VTAB 10: PRINT \" \": FOR S = 1 TO 1\n    00: NEXT S,T",
+            "replacement": "8003 FOR T = 1 TO 10: HTAB 12: VTAB 10: PRINT \"BONUS:100\": FOR S = 1 TO 100: NEXT : HTAB 12: VTAB 10: PRINT \" \": FOR S = 1 TO 100: NEXT S,T"
+          },
+          {
+            "match": "9000 HTAB XX: VTAB 3: PRINT \" \": FOR T = 4 TO 2\n    1: HTAB 31: VTAB T: PRINT \" \": HTAB 31: VTAB",
+            "replacement": "9000 HTAB XX: VTAB 3: PRINT \" \": FOR T = 4 TO 21: HTAB 31: VTAB T: PRINT \" \": HTAB 31: VTAB"
+          },
+          {
+            "match": "9000 HTAB XX: VTAB 3: PRINT \" \": FOR T = 4 TO 21: HTAB 31: VTAB T: PRINT \" \": HTAB 31: VTAB\n    T + 1: PRINT \" \";WW$: FOR S = 1 TO 20: NEXT",
+            "replacement": "9000 HTAB XX: VTAB 3: PRINT \" \": FOR T = 4 TO 21: HTAB 31: VTAB T: PRINT \" \": HTAB 31: VTAB T + 1: PRINT \" \";WW$: FOR S = 1 TO 20: NEXT"
+          },
+          {
+            "match": "9000 HTAB XX: VTAB 3: PRINT \" \": FOR T = 4 TO 21: HTAB 31: VTAB T: PRINT \" \": HTAB 31: VTAB T + 1: PRINT \" \";WW$: FOR S = 1 TO 20: NEXT\n    S,T: FOR T = 1 TO 100:S = PEEK (SS) + PEEK",
+            "replacement": "9000 HTAB XX: VTAB 3: PRINT \" \": FOR T = 4 TO 21: HTAB 31: VTAB T: PRINT \" \": HTAB 31: VTAB T + 1: PRINT \" \";WW$: FOR S = 1 TO 20: NEXT S,T: FOR T = 1 TO 100:S = PEEK (SS) + PEEK"
+          },
+          {
+            "match": "9000 HTAB XX: VTAB 3: PRINT \" \": FOR T = 4 TO 21: HTAB 31: VTAB T: PRINT \" \": HTAB 31: VTAB T + 1: PRINT \" \";WW$: FOR S = 1 TO 20: NEXT S,T: FOR T = 1 TO 100:S = PEEK (SS) + PEEK\n    (SS) + PEEK (SS): NEXT",
+            "replacement": "9000 HTAB XX: VTAB 3: PRINT \" \": FOR T = 4 TO 21: HTAB 31: VTAB T: PRINT \" \": HTAB 31: VTAB T + 1: PRINT \" \";WW$: FOR S = 1 TO 20: NEXT S,T: FOR T = 1 TO 100:S = PEEK (SS) + PEEK (SS) + PEEK (SS): NEXT"
+          },
+          {
+            "match": "9045 HTAB 12 + T: VTAB G + 1: PRINT \" \": HTAB 1\n    2 + T: VTAB G: PRINT MID$ (A$,T,1)",
+            "replacement": "9045 HTAB 12 + T: VTAB G + 1: PRINT \" \": HTAB 12 + T: VTAB G: PRINT MID$ (A$,T,1)"
+          },
+          {
+            "match": "10080 DATA 24,37,70,81,73,103,34,28,0,0,60,70,5\n    ,4,4,4: REM 228-",
+            "replacement": "10080 DATA 24,37,70,81,73,103,34,28,0,0,60,70,5,4,4,4: REM 228-"
+          },
+          {
+            "match": "10100 DATA 64,112,40,127,2,3,64,32,1,7,10,127,6\n    4,78,81,96,16,16,16,32,67,2,127,127,105,100,",
+            "replacement": "10100 DATA 64,112,40,127,2,3,64,32,1,7,10,127,64,78,81,96,16,16,16,32,67,2,127,127,105,100,"
+          },
+          {
+            "match": "10100 DATA 64,112,40,127,2,3,64,32,1,7,10,127,64,78,81,96,16,16,16,32,67,2,127,127,105,100,\n    100,104,97,94,127,127: REM 231-",
+            "replacement": "10100 DATA 64,112,40,127,2,3,64,32,1,7,10,127,64,78,81,96,16,16,16,32,67,2,127,127,105,100,100,104,97,94,127,127: REM 231-"
+          },
+          {
+            "match": "10110 DATA 1,1,1,1,1,1,1,1,0,0,0,120,28,38,37,2\n    5,0,24,32,127,64,64,32,24,0,0,0,14,4,4,63,63",
+            "replacement": "10110 DATA 1,1,1,1,1,1,1,1,0,0,0,120,28,38,37,25,0,24,32,127,64,64,32,24,0,0,0,14,4,4,63,63"
+          },
+          {
+            "match": "10110 DATA 1,1,1,1,1,1,1,1,0,0,0,120,28,38,37,25,0,24,32,127,64,64,32,24,0,0,0,14,4,4,63,63\n    ,0,127,30,12,12,12,30,127,127,127,127,127,12",
+            "replacement": "10110 DATA 1,1,1,1,1,1,1,1,0,0,0,120,28,38,37,25,0,24,32,127,64,64,32,24,0,0,0,14,4,4,63,63,0,127,30,12,12,12,30,127,127,127,127,127,12"
+          },
+          {
+            "match": "10110 DATA 1,1,1,1,1,1,1,1,0,0,0,120,28,38,37,25,0,24,32,127,64,64,32,24,0,0,0,14,4,4,63,63,0,127,30,12,12,12,30,127,127,127,127,127,12\n    7,127,127,127: REM 235-",
+            "replacement": "10110 DATA 1,1,1,1,1,1,1,1,0,0,0,120,28,38,37,25,0,24,32,127,64,64,32,24,0,0,0,14,4,4,63,63,0,127,30,12,12,12,30,127,127,127,127,127,127,127,127,127: REM 235-"
+          },
+          {
+            "match": "10120 DATA 0,0,52,74,127,2,4,0,0,0,96,16,127,9,\n    6,0,14,10,10,122,46,42,127,126,0,0,0,15,21,5",
+            "replacement": "10120 DATA 0,0,52,74,127,2,4,0,0,0,96,16,127,9,6,0,14,10,10,122,46,42,127,126,0,0,0,15,21,5"
+          },
+          {
+            "match": "10120 DATA 0,0,52,74,127,2,4,0,0,0,96,16,127,9,6,0,14,10,10,122,46,42,127,126,0,0,0,15,21,5\n    3,127,63,126,118,118,118,118,126,126,126,63,",
+            "replacement": "10120 DATA 0,0,52,74,127,2,4,0,0,0,96,16,127,9,6,0,14,10,10,122,46,42,127,126,0,0,0,15,21,53,127,63,126,118,118,118,118,126,126,126,63,"
+          },
+          {
+            "match": "10120 DATA 0,0,52,74,127,2,4,0,0,0,96,16,127,9,6,0,14,10,10,122,46,42,127,126,0,0,0,15,21,53,127,63,126,118,118,118,118,126,126,126,63,\n    63,57,57,63,63,63,63,48,8,28,34,34,34,28,0: REM",
+            "replacement": "10120 DATA 0,0,52,74,127,2,4,0,0,0,96,16,127,9,6,0,14,10,10,122,46,42,127,126,0,0,0,15,21,53,127,63,126,118,118,118,118,126,126,126,63,63,57,57,63,63,63,63,48,8,28,34,34,34,28,0: REM"
+          },
+          {
+            "match": "10120 DATA 0,0,52,74,127,2,4,0,0,0,96,16,127,9,6,0,14,10,10,122,46,42,127,126,0,0,0,15,21,53,127,63,126,118,118,118,118,126,126,126,63,63,57,57,63,63,63,63,48,8,28,34,34,34,28,0: REM\n    242-",
+            "replacement": "10120 DATA 0,0,52,74,127,2,4,0,0,0,96,16,127,9,6,0,14,10,10,122,46,42,127,126,0,0,0,15,21,53,127,63,126,118,118,118,118,126,126,126,63,63,57,57,63,63,63,63,48,8,28,34,34,34,28,0: REM 242-"
+          }
+        ]
+      },
+      "dump2": {
+        "blocks": [
+          "dump2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "dump3": {
+        "blocks": [
+          "dump3"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
     "0009": {
       "example1": {
         "blocks": [
