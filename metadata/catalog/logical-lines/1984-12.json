@@ -2115,6 +2115,119 @@
           ]
         }
       }
+    },
+    "0024": {
+      "character-table": {
+        "blocks": [
+          "column64-test1-opening"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "140 IF PEEK ( &H8E9 ) <> 0\n    THEN GOTO 1000",
+            "replacement": "140 IF PEEK ( &H8E9 ) <> 0 THEN GOTO 1000"
+          },
+          {
+            "match": "160 SCREEN 0, 0, 2 : OUT &H3000,\n    15",
+            "replacement": "160 SCREEN 0, 0, 2 : OUT &H3000, 15"
+          },
+          {
+            "match": "200 PRINT \"*** 64 COLUMN CHARACT\n    ER TABLE ***\"",
+            "replacement": "200 PRINT \"*** 64 COLUMN CHARACTER TABLE ***\""
+          },
+          {
+            "match": "250 FOR I = &H20 TO &HF0 STEP &H\n    10",
+            "replacement": "250 FOR I = &H20 TO &HF0 STEP &H10"
+          },
+          {
+            "match": "260 LOCATE 3, (I - &H20) / &H10\n    + 6",
+            "replacement": "260 LOCATE 3, (I - &H20) / &H10 + 6"
+          },
+          {
+            "match": "1000 PRINT \"64 COLUMN not Initia\n    lize !!\" : PRINT\"Please key in '",
+            "replacement": "1000 PRINT \"64 COLUMN not Initialize !!\" : PRINT\"Please key in '"
+          },
+          {
+            "match": "1000 PRINT \"64 COLUMN not Initialize !!\" : PRINT\"Please key in '\n    CALL &HE802’\" : BEEP : END",
+            "replacement": "1000 PRINT \"64 COLUMN not Initialize !!\" : PRINT\"Please key in 'CALL &HE802’\" : BEEP : END"
+          }
+        ]
+      },
+      "display-and-music": {
+        "blocks": [
+          "column64-test2-opening",
+          "column64-test2-ending"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "140 IF PEEK ( &H8E9 ) <> 0\n    THEN GOTO 380",
+            "replacement": "140 IF PEEK ( &H8E9 ) <> 0 THEN GOTO 380"
+          },
+          {
+            "match": "200 A$ = \"WELCOME TO '64 COLUMN’\n    PROGRAM\"",
+            "replacement": "200 A$ = \"WELCOME TO '64 COLUMN’ PROGRAM\""
+          },
+          {
+            "match": "290 PLAY \"V15O3C3EDFEGFAGBA+CB+D\n    +C+E:V13O5C5CCCCCCC:V12O2G5ABO3C",
+            "replacement": "290 PLAY \"V15O3C3EDFEGFAGBA+CB+D+C+E:V13O5C5CCCCCCC:V12O2G5ABO3C"
+          },
+          {
+            "match": "290 PLAY \"V15O3C3EDFEGFAGBA+CB+D+C+E:V13O5C5CCCCCCC:V12O2G5ABO3C\nDEFG\"",
+            "replacement": "290 PLAY \"V15O3C3EDFEGFAGBA+CB+D+C+E:V13O5C5CCCCCCC:V12O2G5ABO3CDEFG\""
+          },
+          {
+            "match": "300 PLAY \"V15O4C3EDFEGFAGBA+CB+D\n+C+E:V13O5E5EEEEEEE:V12O2E5FGABO",
+            "replacement": "300 PLAY \"V15O4C3EDFEGFAGBA+CB+D+C+E:V13O5E5EEEEEEE:V12O2E5FGABO"
+          },
+          {
+            "match": "300 PLAY \"V15O4C3EDFEGFAGBA+CB+D+C+E:V13O5E5EEEEEEE:V12O2E5FGABO\n3CDE\"",
+            "replacement": "300 PLAY \"V15O4C3EDFEGFAGBA+CB+D+C+E:V13O5E5EEEEEEE:V12O2E5FGABO3CDE\""
+          },
+          {
+            "match": "310 PLAY \"V15O5C3EDFEGFAGBA+CB+D\n+C+E:V13O5G5GGGGGGG:V12O2G5ABO3C",
+            "replacement": "310 PLAY \"V15O5C3EDFEGFAGBA+CB+D+C+E:V13O5G5GGGGGGG:V12O2G5ABO3C"
+          },
+          {
+            "match": "310 PLAY \"V15O5C3EDFEGFAGBA+CB+D+C+E:V13O5G5GGGGGGG:V12O2G5ABO3C\nDEFG\"",
+            "replacement": "310 PLAY \"V15O5C3EDFEGFAGBA+CB+D+C+E:V13O5G5GGGGGGG:V12O2G5ABO3CDEFG\""
+          },
+          {
+            "match": "320 PLAY \"V15O6C3EDFEGFAGBA+CB+D\n+C+E:V13O6C5CCCCCCC:V12O2E5FGABO",
+            "replacement": "320 PLAY \"V15O6C3EDFEGFAGBA+CB+D+C+E:V13O6C5CCCCCCC:V12O2E5FGABO"
+          },
+          {
+            "match": "320 PLAY \"V15O6C3EDFEGFAGBA+CB+D+C+E:V13O6C5CCCCCCC:V12O2E5FGABO\n3CDE\"",
+            "replacement": "320 PLAY \"V15O6C3EDFEGFAGBA+CB+D+C+E:V13O6C5CCCCCCC:V12O2E5FGABO3CDE\""
+          },
+          {
+            "match": "350 PRINT \" THIS PROGRAM IS TES\nT PROGRAM TO '64 COLUMN \"",
+            "replacement": "350 PRINT \" THIS PROGRAM IS TEST PROGRAM TO '64 COLUMN \""
+          },
+          {
+            "match": "380 PRINT \"64 COLUMN not Initial\nize !!\" : PRINT\"Please key in ’C",
+            "replacement": "380 PRINT \"64 COLUMN not Initialize !!\" : PRINT\"Please key in ’C"
+          },
+          {
+            "match": "380 PRINT \"64 COLUMN not Initialize !!\" : PRINT\"Please key in ’C\nALL &HE802’\" : BEEP : END",
+            "replacement": "380 PRINT \"64 COLUMN not Initialize !!\" : PRINT\"Please key in ’CALL &HE802’\" : BEEP : END"
+          }
+        ]
+      },
+      "column64-assembly-list1": {
+        "blocks": [
+          "column64-assembly-list1"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "column64-font-data-list2": {
+        "blocks": [
+          "column64-font-data-list2"
+        ],
+        "format": "txt",
+        "joins": []
+      }
     }
   }
 }
