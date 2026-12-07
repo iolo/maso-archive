@@ -10749,3 +10749,11 @@ function names and opening parentheses, with their physical row
 numbers recorded separately from Keep. In article 0053 the two
 arguments of DrowSysInfo join after physical row 140, printed as 139.
 The collection reader audit passed all 7,756 export comparisons.
+
+July 1995 article 0066, GLTEST. Replayed the 212 Keep boundaries
+across six source blocks. The five numbered rows 136–140 match at the
+end of panel four and the start of panel five. The export emits that
+sequence once. Rows 164–166 each retain their printed omission dot.
+The numbered-row audit now uses the exporter's overlap check for
+multi-panel listings. Rebuilt the July exports and verified the
+collection reader projection against all 7,756 exports.

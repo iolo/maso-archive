@@ -4924,7 +4924,13 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 213,
-          "boundary_review": "Keep the 212 boundaries of the ordered listing. The five repeated rows 136–140 identify the overlap between panels four and five. The three numbered dots at 164–166 are independent omission rows."
+          "boundary_review": "Keep the 212 boundaries of the ordered listing. The five repeated rows 136–140 identify the overlap between panels four and five. The three numbered dots at 164–166 are independent omission rows.",
+          "keep_after_physical_rows": [
+            [
+              1,
+              212
+            ]
+          ]
         },
         "boundaries": [
           {

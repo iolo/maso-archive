@@ -8,7 +8,7 @@ from tempfile import NamedTemporaryFile
 import json
 
 from tools.export_april_1984_logical_lines import logical_text
-from tools.export_pdf_logical_lines import apply_joins, checksum_basic_source, forth_definition_source, indexed_fortran_source, numbered_rem_source, scan_assembly_source
+from tools.export_pdf_logical_lines import apply_joins, assemble_block_text, checksum_basic_source, forth_definition_source, indexed_fortran_source, numbered_rem_source, scan_assembly_source
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -503,8 +503,10 @@ def reader_inventory(data, projection):
             recipe = listing_recipes.get(filename, {})
             layout = recipe.get('scan_assembly_columns', {})
             if 'keep_after_physical_rows' in layout:
-                block_id, = listing['blocks']
-                physical = scan_assembly_source(block_text(blocks[block_id]), layout)
+                ids = listing['blocks']
+                parts = [block_text(blocks[block_id]) for block_id in ids]
+                printed = assemble_block_text(ids, parts, recipe, filename)
+                physical = scan_assembly_source(printed, layout)
                 origins = [[i] for i in range(1, len(physical.splitlines()) + 1)]
                 replay = apply_tracked_joins(physical, origins, recipe.get('logical_joins', []))
                 spans = layout['keep_after_physical_rows']

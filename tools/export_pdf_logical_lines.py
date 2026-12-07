@@ -450,6 +450,19 @@ def checksum_basic_source(text, listing):
     return '\n'.join(statements) + '\n'
 
 
+def assemble_block_text(ids, parts, spec, group):
+    for block_id, overlap in spec.get('repeated_panel_rows', {}).items():
+        index = ids.index(block_id)
+        if index == 0 or not overlap or not parts[index - 1].endswith(overlap) or not parts[index].startswith(overlap):
+            raise ValueError(f'Repeated panel rows differ: {block_id}')
+        parts[index] = parts[index][len(overlap):]
+    if spec.get('block_rows'):
+        text = '\n'.join(part.removesuffix('\n') for part in parts) + '\n'
+    else:
+        text = ''.join(parts)
+    return text
+
+
 def scan_assembly_source(text, layout):
     statements = []
     continuations = 0
@@ -779,15 +792,7 @@ def export(plan, output, reader=None):
                         parts = [excerpt]
                 else:
                     parts = [blocks[block_id] for block_id in ids]
-                for block_id, overlap in spec.get('repeated_panel_rows', {}).items():
-                    index = ids.index(block_id)
-                    if index == 0 or not overlap or not parts[index - 1].endswith(overlap) or not parts[index].startswith(overlap):
-                        raise ValueError(f'Repeated panel rows differ: {block_id}')
-                    parts[index] = parts[index][len(overlap):]
-                if spec.get('block_rows'):
-                    text = '\n'.join(part.removesuffix('\n') for part in parts) + '\n'
-                else:
-                    text = ''.join(parts)
+                text = assemble_block_text(ids, parts, spec, group)
                 if 'preceding_prose_suffix' in spec:
                     prefix = spec['preceding_prose_suffix']
                     source, = (b for b in article['blocks'] if b['id'] == prefix['block']
