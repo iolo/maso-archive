@@ -3296,6 +3296,18 @@
         ],
         "format": "txt",
         "joins": []
+      },
+      "list4-code-source": {
+        "blocks": [
+          "list4-code"
+        ],
+        "format": "asm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "preamble": "ORG\t0E000H\n",
+          "prefix": "^[0-9A-F]{4}\\t[0-9A-F ]+\\t",
+          "rows": 9
+        }
       }
     },
     "0039": {

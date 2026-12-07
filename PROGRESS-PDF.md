@@ -5803,3 +5803,10 @@ filename precedes row 1 and the object filename falls between rows
 11 and 12. Both headers remain in the addressed edition. The recipes
 check the entire ordinal sequences. Each export reproduced the text
 of every source row, and the reader audit verified 7,722 exports.
+
+August 1984 article 0030 and March 1985 article 0038. The CRTC
+initialization listing now exports all 35 numbered source rows.
+Four object-byte continuations accompany DB directives whose operands
+already fit on the numbered row. March Listing 4 retains the opening
+ORG and nine instructions through RET at E012. Both exports match
+their source columns row for row.

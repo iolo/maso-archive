@@ -7837,3 +7837,10 @@ GOOD BYE. Both paper witnesses now join the FC message. In the
 regression program, the donated scan's :065 row corresponds to line
 1065 in the PDF. Keep its separate IF statement and its witness-specific
 label reading. The rebuild changed only the two FC exports.
+
+November 1984 article 0027, MAX PRINT. Added the 212-row Z80 source
+export from the restored max-print-z80 block. Its label, operation,
+operand and comment columns match the addressed printout on every
+row, including comment-only rows sharing an address. The collection
+reader audit verified 7,725 exports after this and the companion
+August 1984 and March 1985 PDF additions.

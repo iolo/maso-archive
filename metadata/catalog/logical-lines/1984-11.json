@@ -907,6 +907,17 @@
       "example-2": {
         "projection": "reviewed-row-text",
         "format": "bas"
+      },
+      "max-print-z80-source": {
+        "blocks": [
+          "max-print-z80"
+        ],
+        "format": "asm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^[0-9A-F]{4}'?\\t[0-9A-F]*\\t",
+          "rows": 212
+        }
       }
     },
     "0030": {
