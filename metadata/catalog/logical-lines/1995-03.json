@@ -41,14 +41,58 @@
           "b-eotl-quit"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "telnet aus.Stanford.EDU 2010\nTrying 36.21.0.99 ...\n*** THE REVENGE OF THE END OF THE LINE ***\nEnter your name: chimas\nNew character.\nChoose a password:\nPassword (again):\n\nLast logon: Wed Dec 31 16:00:00 1969 from 0\n\nWelcome To: Revenge of the End of the Line (LPmud)\n\n⟦printed dotted omission⟧\nChoose a race, get 'info <race>' on a race, or 'list' races.\nYour Choice: list\nRaces Available:\n\nAndroid\tBeer Elf\tCentaur\tChicKen\tDrow Elf\tDwarf\nElf\tGnome\tGoblin\tGrey Elf\tHalf Elf\tHalfling\nHigh Elf\tHigh Human\tLow Human\tHuman\tImp\tKa’nine\nKender\tKlingon\tNymph\tOrc\tParthan\tSkaven\nSkaven Magi\tSquid\tTeddy Bear\tTrenol\tTroll\tWood Elf\nChoose a race, get 'info <race>' on a race, or 'list' races.\nYour Choice: Elf\n\n⟦printed dotted omission⟧\nEnter the name of a stat to increase it by 1, or '<stat> <v>' to",
+            "reason": "Connection messages, prompts and responses have distinct rows. The five race rows each have six fields. Blank rows and printed omissions separate the session stages."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "Enter the name of a stat to increase it by 1, or '<stat> <v>' to\nraise a stat by v points.",
+            "reason": "On page 271 the instruction continues on a flush-left row. The transcript and print layout do not distinguish a terminal newline from a page wrap."
+          },
+          {
+            "decision": "Keep",
+            "match": "raise a stat by v points.\n\nStr: 8, Int: 13, Wil: 9, Con: 7, Dex: 12, Chr: 11, Free: 5\nYour Choice: str 2\n\nStr: 10, Int: 13, Wil: 9, Con: 7, Dex: 12, Chr: 11, Free: 3\nYour Choice: int 3\n\n⟦printed dotted omission⟧\nThe voice speaks a final time:\n\n\"You are ready to enter the world of the living.  Enter the mirror if",
+            "reason": "The stat snapshots alternate with user choices. A printed omission and speaker introduction precede the quoted speech."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "\"You are ready to enter the world of the living.  Enter the mirror if\nyou are prepared or change into another form if you are unsatisfied with\nyour current one.  We will not meet again.\"",
+            "reason": "The two breaks fall within quoted speech on page 271. The terminal output may already have used these breaks."
+          },
+          {
+            "decision": "Keep",
+            "match": "your current one.  We will not meet again.\"\n\n> enter\n\nYou pass through the surface of the mirror and find yourself at a new",
+            "reason": "Blank separators distinguish the end of speech, the enter command and its response."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "You pass through the surface of the mirror and find yourself at a new\nlocation...",
+            "reason": "The location response continues with a single word. Page 271 leaves the origin of this break unclear."
+          },
+          {
+            "decision": "Keep",
+            "match": "location...\n\n⟦printed dotted omission⟧\n> Babydoll hugs Chong.\nFear leaves down.\n> help\nType 'help <command!topic>' for more information on the following:\n\nCOMMUNICATION: channel [channel[ msg]], converse, emote <msg>, reply <msg>,\n                say <msg>, shout <msg>, tell <who> <msg>, whisper <who> <msg>\n\n⟦printed dotted omission⟧\nType <help index> for list of all available help files.\n> Spot enters the game.\n> who\nBabydoll arrives.\n\n⟦printed dotted omission⟧\n⟦printed horizontal rule⟧\nWizards: 11 Players: 46 Total: 57\n> quit",
+            "reason": "The subsequent prompts, events and omissions have separate rows. The continued command list aligns under the first command after COMMUNICATION; the final rule precedes the user count."
+          }
+        ]
       },
       "b-genocide-transcript": {
         "blocks": [
           "b-genocide-transcript"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "soback> telnet 192.92.115.145 2222\nTrying 192.92.115.145 ...\nConnected to 192.92.115.145.\nEscape character is '^]'.\n\nGenocide\n\nName: jjang\nIs Jjang the name you want to use? [yn]: y\nCreating new character...\n    Welcome to Genocide.\n\n⟦printed dotted omission⟧\n\n    The most important thing, in any case, is to have fun.\nSelect a password:\nPassword: (again)\nEnter your email address (or 'none'): none\nEnter your gender ([m]ale, [f]emale, [n]euter): m\nAdding default aliases:\nAdded alias: u (up).\nAdded alias: d (down).\n\n⟦printed dotted omission⟧\n\nPrompt string set to: >\nYou must wait as a ghost until the war is over!\n\nYou die.\n\n⟦printed dotted omission⟧\n\nghost of Superbabe.\nghost of Defeatus.\n> ghost of Superbabe drifts south.\nghost of Ruby drifts around.\n\n⟦printed dotted omission⟧\n\n> who\n\nGenocide.  Thu Feb 16 10:42:19 1995.  Total users online: 28.\n\nLev\tPerson\tKills\tDeaths\tWins\tK/D\tStatus\n⟦printed horizontal rule⟧\n...\tGclyde\t..... Dev: 5/5/10 .....\tActive\n...\tWyscan\t..... Dev: 5/5/10 .....\tActive\n42\tFear my five foot Atreus\t6841\t637\t348\t10.74\tIn War\n\n38\tStarlite\t5468\t623\t314\t8.78\tDead\n28\tYou deal the killing blow Stilgar\t2666\t355\t155\t7.51\tIn War\n\n.\n.\n.\n.\n\n5\thuntmedownlikeagenoreg Defeatus\t165\t131\t30\t1.26\tDead\n4\tglad to be back is Javalin\t66\t144\t13\t0.46\tIn War\n4\tbeat it creap, I’m a cop Uriel\t62\t127\t12\t0.49\tIn War\n4\tenabnogarD Dragonbane\t58\t84\t8\t0.69\tIn War\n1\tYou have just killed Star\t12\t30\t4\t0.40\tIn War\n1\tJjang\t0\t0\t0\tInf.\tDead\n1\tSuperbabe\t0\t1\t0\t0.00\tDead\n1\tRuby\t0\t1\t0\t0.00\tDead\n⟦printed horizontal rule⟧\n>\n> quit",
+            "reason": "The connection, character prompts, alias confirmations and ghost messages have distinct rows. The who display has its own headings, player records and omission marks before the final prompts."
+          }
+        ]
       }
     },
     "0016": {

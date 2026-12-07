@@ -8731,3 +8731,11 @@ the diagnostic heading and the startup rows shared by both transcripts.
 Each FTP site retains its own row. Only the missing-license transcript
 changed among the 197 rebuilt entries. Updated the collection reader and
 ran the inventory audit across 7,742 exports.
+
+March 1995 article 0003, Genocide and Revenge of the End of the Line
+sessions. Reviewed 132 internal boundaries. Keep 128, including the
+player records, race grid and aligned help commands. Four breaks on
+page 271 remain Uncertain within the stat instruction, quoted speech
+and location response. The printed transcript does not establish
+whether the terminal already supplied those newlines. All 197 March
+reader entries matched after regeneration.
