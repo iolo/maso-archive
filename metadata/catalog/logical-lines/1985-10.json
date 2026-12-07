@@ -300,8 +300,8 @@
             "replacement": "LDA #$04 : 앞의 내용을 인액티브 시"
           },
           {
-            "match": "인액티브 시\n                  킨다.",
-            "replacement": "인액티브 시킨다."
+            "match": "       LDA #$04 : 앞의 내용을 인액티브 시\n                  킨다.",
+            "replacement": "       LDA #$04 : 앞의 내용을 인액티브 시킨다."
           },
           {
             "match": "LDA $300,Y : $300번지의\n                    데이터를 포",
@@ -332,8 +332,8 @@
             "replacement": "LDA #$04 : 위의 내용을 인액티브 시"
           },
           {
-            "match": "인액티브 시\n           킨다.",
-            "replacement": "인액티브 시킨다."
+            "match": "LDA #$04 : 위의 내용을 인액티브 시\n           킨다.",
+            "replacement": "LDA #$04 : 위의 내용을 인액티브 시킨다."
           },
           {
             "match": "INY      : PSG어드레\n           스 증가",

@@ -310,8 +310,8 @@
         "format": "txt",
         "joins": [
           {
-            "match": "THIS IS A\nLIST]",
-            "replacement": "THIS IS A LIST]"
+            "match": "PRINT FIRST BUTFIRST [THIS IS A\nLIST]",
+            "replacement": "PRINT FIRST BUTFIRST [THIS IS A LIST]"
           }
         ],
         "boundary_review": "Keep 5 internal breaks. Each PRINT has a separate output row, including the marked empty result for BUTFIRST [THIS]."

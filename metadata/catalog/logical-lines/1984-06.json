@@ -1614,8 +1614,8 @@
         "format": "logo",
         "joins": [
           {
-            "match": "NUM-\nBER",
-            "replacement": "NUMBER"
+            "match": "TO COUNTDOWN : NUM-\nBER",
+            "replacement": "TO COUNTDOWN : NUMBER"
           },
           {
             "match": "COUNTDOWN : NUMBER\n-1",

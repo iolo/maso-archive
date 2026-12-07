@@ -9011,8 +9011,8 @@
         "format": "pas",
         "joins": [
           {
-            "match": "ord(z-\n                            ero)",
-            "replacement": "ord(zero)"
+            "match": "                            result := radix * result+ord(ch)−ord(z-\n                            ero)",
+            "replacement": "                            result := radix * result+ord(ch)−ord(zero)"
           }
         ],
         "boundary_review": "Keep all 38 breaks. Each constant and variable has its own declaration. The nested loops read digits, accumulate the result and adjust the scale on distinct statement rows, with BEGIN and END marking each block."

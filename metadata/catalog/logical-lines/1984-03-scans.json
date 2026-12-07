@@ -1384,8 +1384,8 @@
             "replacement": "(L>20) THEN 150"
           },
           {
-            "match": "270,\n    90",
-            "replacement": "270,90"
+            "match": "1515 HCOLOR=0:DRAW N3 AT D3*-25+270,\n    90",
+            "replacement": "1515 HCOLOR=0:DRAW N3 AT D3*-25+270,90"
           },
           {
             "match": "270,90\n    +15*II",
@@ -2061,20 +2061,20 @@
             "replacement": "HFF)+CHR$(&H81)+CHR$(&H81)"
           },
           {
-            "match": "$(&H81)+CHR$\n    (&H81)+CHR$(&H",
-            "replacement": "$(&H81)+CHR$(&H81)+CHR$(&H"
+            "match": "10 DEF CHR$(&HD0)=CHR$(&HFF)+CHR$(&H81)+CHR$(&H81)+CHR$\n    (&H81)+CHR$(&H",
+            "replacement": "10 DEF CHR$(&HD0)=CHR$(&HFF)+CHR$(&H81)+CHR$(&H81)+CHR$(&H81)+CHR$(&H"
           },
           {
-            "match": "HR$(&H81)+CH\n    R$(&H81)+CHR$(",
-            "replacement": "HR$(&H81)+CHR$(&H81)+CHR$("
+            "match": "10 DEF CHR$(&HD0)=CHR$(&HFF)+CHR$(&H81)+CHR$(&H81)+CHR$(&H81)+CHR$(&H81)+CH\n    R$(&H81)+CHR$(",
+            "replacement": "10 DEF CHR$(&HD0)=CHR$(&HFF)+CHR$(&H81)+CHR$(&H81)+CHR$(&H81)+CHR$(&H81)+CHR$(&H81)+CHR$("
           },
           {
-            "match": "+CHR$(&H81)+\n    CHR$(&H81)+CHR",
-            "replacement": "+CHR$(&H81)+CHR$(&H81)+CHR"
+            "match": "10 DEF CHR$(&HD0)=CHR$(&HFF)+CHR$(&H81)+CHR$(&H81)+CHR$(&H81)+CHR$(&H81)+CHR$(&H81)+CHR$(&H81)+\n    CHR$(&H81)+CHR",
+            "replacement": "10 DEF CHR$(&HD0)=CHR$(&HFF)+CHR$(&H81)+CHR$(&H81)+CHR$(&H81)+CHR$(&H81)+CHR$(&H81)+CHR$(&H81)+CHR$(&H81)+CHR"
           },
           {
-            "match": ")+CHR$(&H81)\n    +CHR$(&H81)+CH",
-            "replacement": ")+CHR$(&H81)+CHR$(&H81)+CH"
+            "match": "10 DEF CHR$(&HD0)=CHR$(&HFF)+CHR$(&H81)+CHR$(&H81)+CHR$(&H81)+CHR$(&H81)+CHR$(&H81)+CHR$(&H81)+CHR$(&H81)+CHR$(&H81)\n    +CHR$(&H81)+CH",
+            "replacement": "10 DEF CHR$(&HD0)=CHR$(&HFF)+CHR$(&H81)+CHR$(&H81)+CHR$(&H81)+CHR$(&H81)+CHR$(&H81)+CHR$(&H81)+CHR$(&H81)+CHR$(&H81)+CHR$(&H81)+CH"
           },
           {
             "match": "H81)+CHR$(&H\n    FF)",
@@ -4990,8 +4990,8 @@
         "format": "txt",
         "joins": [
           {
-            "match": "L2,\n              ADD,SAVE,REV,NO",
-            "replacement": "L2,ADD,SAVE,REV,NO",
+            "match": "              CRAET,INIT,DEL,LOAD1,L2,\n              ADD,SAVE,REV,NO",
+            "replacement": "              CRAET,INIT,DEL,LOAD1,L2,ADD,SAVE,REV,NO",
             "reason": "Line 10000 prints these options in one menu string. The same menu appears intact above."
           }
         ],

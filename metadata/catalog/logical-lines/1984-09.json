@@ -310,8 +310,8 @@
         "format": "bas",
         "joins": [
           {
-            "match": "I +\n   1;",
-            "replacement": "I + 1;"
+            "match": "I +\n   1;\"DAN\"; TAB(27)I + 2;\"DAN\"",
+            "replacement": "I + 1;\"DAN\"; TAB(27)I + 2;\"DAN\""
           },
           {
             "match": "\";\n   (I + 1)",

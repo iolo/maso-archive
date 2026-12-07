@@ -491,12 +491,12 @@
         "format": "asm",
         "joins": [
           {
-            "match": "HL레지\n        스터",
-            "replacement": "HL레지스터"
+            "match": "HL레지\n        스터에 로드.",
+            "replacement": "HL레지스터에 로드."
           },
           {
-            "match": "타임 카운\n        터",
-            "replacement": "타임 카운터"
+            "match": "타임 카운\n        터에 세이브",
+            "replacement": "타임 카운터에 세이브"
           }
         ],
         "boundary_review": "Keep all breaks. The labeled PUSH opens the counter routine, followed by separate load, increment, store, restore, enable and return instructions."

@@ -3951,8 +3951,8 @@
         "format": "txt",
         "joins": [
           {
-            "match": "(PEEK\n(176)",
-            "replacement": "(PEEK(176)"
+            "match": "(PEEK\n(176)*256+PEEK(175)+1)",
+            "replacement": "(PEEK(176)*256+PEEK(175)+1)"
           }
         ],
         "boundary_review": "Keep all 2 internal breaks. Each circled ordinal introduces a separate command."
@@ -4740,8 +4740,8 @@
         "format": "bas",
         "joins": [
           {
-            "match": "CDBL(X)/\nCDBL(Y)",
-            "replacement": "CDBL(X)/CDBL(Y)"
+            "match": "30 PRINT \"DOUBLE PRECISION 1/7=\";CDBL(X)/\nCDBL(Y)",
+            "replacement": "30 PRINT \"DOUBLE PRECISION 1/7=\";CDBL(X)/CDBL(Y)"
           }
         ],
         "boundary_review": "Keep all 5 breaks between numbered BASIC statements. Each row starts with a line number, increasing from 10 through 50."

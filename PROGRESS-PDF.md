@@ -10544,3 +10544,11 @@ row occurs uniquely in the reader. Verified each character slice and
 both row boundaries. January 1988 article 0012 BGV2.bas, for example,
 retains the joined text starting after four printout characters.
 The standalone join-list check now has 129 entries left to locate.
+
+Repeated Join replacements, November 1983 through July 1995. Used the
+surrounding restored text to identify 57 joins across 14 paper witnesses.
+For each, verified that the extended physical match occurred once and
+produced exactly the same text at that stage of the recipe. In July 1995
+article 0045 the following expression identifies the current_direction
+access. Regenerated all 14 affected witness exports and compared them
+with the reader. The standalone join-list check has 72 entries left.

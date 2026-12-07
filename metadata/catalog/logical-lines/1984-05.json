@@ -1800,8 +1800,8 @@
         "format": "logo",
         "joins": [
           {
-            "match": "HEIG-\n HT",
-            "replacement": "HEIGHT"
+            "match": "HEIG-\n HT : LENGTH",
+            "replacement": "HEIGHT : LENGTH"
           },
           {
             "match": "RI-\n GHT",
@@ -2280,8 +2280,8 @@
         "format": "txt",
         "joins": [
           {
-            "match": "STRUC-\nTURE",
-            "replacement": "STRUCTURE"
+            "match": "“COPY TO ⟨new file⟩ STRUC-\nTURE",
+            "replacement": "“COPY TO ⟨new file⟩ STRUCTURE"
           }
         ],
         "boundary_review": "Keep 7 internal breaks. Each quoted command occupies a separate row."
@@ -2372,8 +2372,8 @@
             "replacement": "다음 명령"
           },
           {
-            "match": "Process\n      A",
-            "replacement": "Process A"
+            "match": "Process\n      A CMD 화일을 수행한 뒤",
+            "replacement": "Process A CMD 화일을 수행한 뒤"
           },
           {
             "match": "늘리기\n    위해",

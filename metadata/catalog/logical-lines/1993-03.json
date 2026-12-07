@@ -72,8 +72,8 @@
             "replacement": "화면용 윈도우 생성자"
           },
           {
-            "match": "const char\n*fmt, ...",
-            "replacement": "const char *fmt, ..."
+            "match": "const char\n*fmt, ... ); //윈도우 printf...",
+            "replacement": "const char *fmt, ... ); //윈도우 printf..."
           },
           {
             "match": "xd=TWidth,\nint yd=TDepth",
@@ -407,12 +407,12 @@
         "format": "cpp",
         "joins": [
           {
-            "match": "const char\n*fmt",
-            "replacement": "const char *fmt"
+            "match": "void wprintfb(Byte fore, Byte back, const char\n*fmt",
+            "replacement": "void wprintfb(Byte fore, Byte back, const char *fmt"
           },
           {
-            "match": "Byte\nback",
-            "replacement": "Byte back"
+            "match": "void wprintxyfb(int xo, int yo, Byte fore, Byte\nback",
+            "replacement": "void wprintxyfb(int xo, int yo, Byte fore, Byte back"
           }
         ],
         "boundaries": [

@@ -1783,24 +1783,24 @@
         "format": "c",
         "joins": [
           {
-            "match": "character_list[i].\n        current_direction",
-            "replacement": "character_list[i].current_direction"
+            "match": "character_list[i].\n        current_direction+*(character_list[i].ani",
+            "replacement": "character_list[i].current_direction+*(character_list[i].ani"
           },
           {
-            "match": "image->\n      imagetable[index]->sx",
-            "replacement": "image->imagetable[index]->sx"
+            "match": "image->\n      imagetable[index]->sx-1,",
+            "replacement": "image->imagetable[index]->sx-1,"
           },
           {
-            "match": "image\n      ->imagetable[index]->sy",
-            "replacement": "image->imagetable[index]->sy"
+            "match": "image\n      ->imagetable[index]->sy-1, my))) [",
+            "replacement": "image->imagetable[index]->sy-1, my))) ["
           },
           {
-            "match": "image->\n    imagetable[index]->sx",
-            "replacement": "image->imagetable[index]->sx"
+            "match": "image->\n    imagetable[index]->sx, character_list[i].image->",
+            "replacement": "image->imagetable[index]->sx, character_list[i].image->"
           },
           {
-            "match": "image->\n    imagetable[index]->sy",
-            "replacement": "image->imagetable[index]->sy"
+            "match": "image->\n    imagetable[index]->sy, ground,",
+            "replacement": "image->imagetable[index]->sy, ground,"
           },
           {
             "match": "imagetable[index]->\n    buffer",

@@ -2801,8 +2801,8 @@
         "format": "html",
         "joins": [
           {
-            "match": "CAD/CAM\nUser Group",
-            "replacement": "CAD/CAM User Group"
+            "match": "img src=\"/gifs/up.gif> <a href=\"cadcam.html\">Go to CAD/CAM\nUser Group",
+            "replacement": "img src=\"/gifs/up.gif> <a href=\"cadcam.html\">Go to CAD/CAM User Group"
           },
           {
             "match": "User Group\nHome Page",
