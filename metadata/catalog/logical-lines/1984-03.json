@@ -5716,6 +5716,42 @@
             "replacement": "63999 D$ = CHR$ (4): PRINT D$;\"OPEN LISTING\": PRINT D$;\"WRITE LISTING\": POKE 33,30: LIST: PRINT D$;\"CLOSE LISTING\": TEXT"
           }
         ]
+      },
+      "p227-session-title": {
+        "blocks": [
+          "ending-output-a"
+        ],
+        "block_kind": "prose",
+        "excerpt": "**** SHAPE MANIPULATE ****\n     <NEED TO INIT OR LOAD FIRST>",
+        "format": "txt",
+        "joins": []
+      },
+      "p227-session-initialize": {
+        "blocks": [
+          "ending-output-a"
+        ],
+        "block_kind": "prose",
+        "excerpt": "CRAET,INIT,DEL,LOAD1,L2,ADD,SAVE,REV,NO\nOPTION(C,I,D,1,2,A,S,R,N,OR Q)\nPLEASE TYPE C,I,D,1,2, A,S,R,N,Q\nCRAET,INIT,DEL,LOAD1,L2,ADD,SAVE,REV,NO\nOPTION(C,I,D,1,2,A,S,R,N,OR Q) I\nWHAT IS THE NAME OF TABLE TO INITIALIZE ?\n                SHAPE\n\n NO.SHAPES TO BE ALLOWED 6\nCRAET,INIT,DEL,LOAD1,L2,ADD,SAVE,REV,NO\nOPTION(C,I,D,1,2,A,S,R,N,OR Q) C",
+        "format": "txt",
+        "joins": []
+      },
+      "p227-session-create": {
+        "blocks": [
+          "ending-output-b"
+        ],
+        "block_kind": "prose",
+        "excerpt": " ENTER STARTING COORDS\nX? 0\nPLEASE TYPE VALUE OF X FROM 1 TO 15\nX? 9\nY? 16\nPLEASE TYPE VALUE OF X FROM 1 TO 15\nY? 8\n\nMOVE PLOT CURSOR WITH KEYS\nI J K M P= PLOT Q=QUIT\n\n SAVE SHAPE (Y OR N) Y\n\n DONE WITH CREATE (Y OR N) Y\nCRAET,INIT,DEL,LOAD1,L2,ADD,SAVE,REV,NO\nOPTION(C,I,D,1,2,A,S,R,N,OR Q)",
+        "format": "txt",
+        "joins": []
+      },
+      "p227-session-load-review": {
+        "blocks": [
+          "ending-output-c"
+        ],
+        "block_kind": "prose",
+        "excerpt": "1\nPLEASE TYPE C,I,D,1,2, A,S,R,N,Q\nCRAET,INIT,DEL,LOAD1,L2,ADD,SAVE,REV,NO\nOPTION(C,I,D,1,2,A,S,R,N,OR Q) 1\nSHAPE TABLE NAME ? HAN\n                CRAET,INIT,DEL,LOAD1,L2,\n                ADD,SAVE,REV,NO\nOPTION(C,I,D,1,2,A,S,R,N,OR Q) R\n HIT RETURN TO GO ON.",
+        "format": "txt",
+        "joins": []
       }
     },
     "0033": {
@@ -6971,6 +7007,41 @@
           "character-listing"
         ],
         "format": "bas",
+        "joins": []
+      },
+      "definition-and-print-example": {
+        "blocks": [
+          "graphic-listing"
+        ],
+        "block_kind": "prose",
+        "excerpt": "100DEFCHR$ (128)=CHR$ (&HFF)+CHR$\n(&H81)+CHR$ (&H81)+CHR$ (&H81)+CHR$ (&H\n81)+CHR$ (&H81)+CHR$ (&H81)+CHR$ (&H81)+\nCHR$ (&H81)+CHR$ (&H81)+CHR$ (&H81)+CHR\n$ (&HFF)\n200 PRINT “　”",
+        "format": "bas",
+        "joins": [
+          {
+            "match": "CHR$\n(&H81)",
+            "replacement": "CHR$ (&H81)"
+          },
+          {
+            "match": "(&H\n81)",
+            "replacement": "(&H81)"
+          },
+          {
+            "match": "(&H81)+\nCHR$",
+            "replacement": "(&H81)+CHR$"
+          },
+          {
+            "match": ")+CHR\n$ (",
+            "replacement": ")+CHR$ ("
+          }
+        ]
+      },
+      "monitor-example": {
+        "blocks": [
+          "a-tower-a"
+        ],
+        "block_kind": "prose",
+        "excerpt": "＊6130 : 20",
+        "format": "txt",
         "joins": []
       }
     }

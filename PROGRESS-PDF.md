@@ -5684,3 +5684,17 @@ CALL, including the printed comma after CALL 0012H. The PDF exports
 use the corresponding passages in opening-entry-a and ending-z80-a.
 All four exports match their scan counterparts. The collection reader
 audit verified 7,698 exports.
+
+March 1984 articles 0032 and 0042. Page 227 now has four console
+transcript exports from the PDF prose blocks. Keep the displayed prompt,
+response, menu and blank rows. The scan and PDF agree on their breaks,
+including the two indented menu rows in the load/review session. The
+initialization response reads SHAPE in the PDF and BHAPE in the scan.
+Both exports retain their respective readings.
+
+Article 0042 has two further PDF exports from graphic-listing and
+a-tower-a. Four joins restore DEFCHR$ line 100 across five printed
+rows, including a split hex literal and the dollar sign of CHR$.
+Keep the break before line 200 and end its PRINT at the closing quote
+before the article resumes. The monitor example is one command with
+the PDF's full-width prompt. The reader audit checked 7,704 exports.
