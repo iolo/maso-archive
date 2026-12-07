@@ -2996,14 +2996,16 @@
           "equivalent-output-b"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Line 190 prints X and both function values together. The five three-field result rows sit between separately printed rules."
       },
       "equivalent-output-c": {
         "blocks": [
           "equivalent-output-c"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Line 190 prints X and both function values together. The five three-field result rows sit between separately printed rules."
       },
       "newton-code": {
         "blocks": [
@@ -3018,14 +3020,16 @@
           "output5a"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The secant listing prints the previous estimate, new estimate and error together at line 230. Each next row begins with the preceding new estimate. A rule and blank row separate the final root."
       },
       "output5b": {
         "blocks": [
           "output5b"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The secant listing prints the previous estimate, new estimate and error together at line 230. Each next row begins with the preceding new estimate. A rule and blank row separate the final root."
       },
       "secant-code": {
         "blocks": [
@@ -3040,14 +3044,16 @@
           "output7a"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Newton program line 240 prints one estimate pair and error per iteration. The next row repeats the previous new estimate in its first column. The final value has its own labeled row."
       },
       "output7b": {
         "blocks": [
           "output7b"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Newton program line 240 prints one estimate pair and error per iteration. The next row repeats the previous new estimate in its first column. The final value has its own labeled row."
       },
       "bis-code": {
         "blocks": [
@@ -3070,14 +3076,16 @@
           "bis-output"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each iteration occupies one four-field row under Low, High, X and Error. The next interval takes its changed endpoint from the preceding X. The final value follows the closing rule and a blank row."
       },
       "fp-output": {
         "blocks": [
           "fp-output"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each iteration occupies one four-field row under Low, High, X and Error. The next interval takes its changed endpoint from the preceding X. The final value follows the closing rule and a blank row."
       },
       "bairstow-code": {
         "blocks": [
@@ -3092,7 +3100,8 @@
           "roots-output"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each row gives one separately indexed root. The program prints the positive and negative imaginary parts in separate calls for the conjugate pair."
       }
     },
     "0031": {

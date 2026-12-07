@@ -9913,3 +9913,10 @@ command, batch and output entries. The Z.MAT dimension header establishes
 three rows of three elements. Two filename displays echo the individual
 arguments of their paired commands. The March reader export matched the
 preceding build.
+
+March 1985 article 0029, numerical-methods output. Reviewed nine
+tables and result displays against the BASIC print statements. In the
+secant and Newton examples the new estimate reappears at the start
+of the next iteration row. The Bairstow program prints each member
+of the conjugate pair on its own indexed row. The March reader export
+matched its preceding build.
