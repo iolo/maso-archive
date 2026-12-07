@@ -1319,21 +1319,42 @@
           "a-listing1"
         ],
         "format": "ps",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "%% Korean Character 'Han'\n%% This character exported from publicized\n%% Mun-Hwa Bu(Minister of Culture)\n%% batang font.\n\n3 setlinewidth\n122 442 moveto\n118 436 lineto\n124 428 134 420 140 414 curveto\n156 402 156 406 170 406 curveto\n188 406 210 406 228 408 curveto\n242 410 248 412 248 420 curveto\n246 430 240 432 224 432 curveto\n172 432 lineto\n156 432 144 434 134 436 curveto\n122 442 lineto\n184 310 moveto\n222 310 240 282 240 254 curveto\n240 228 222 200 184 200 curveto\n144 200 126 228 126 254 curveto\n126 282 144 310 184 310 curveto\n52 370 moveto\n42 374 lineto\n38 366 lineto\n46 360 58 352 70 346 curveto\n92 336 86 346 116 350 curveto\n134 352 154 352 172 354 curveto\n182 338 174 326 166 324 curveto\n118 320 92 284 94 248 curveto\n96 212 124 178 180 178 curveto\n240 178 270 214 272 252 curveto\n272 288 246 324 190 326 curveto\n192 330 196 332 196 336 curveto\n196 340 194 346 182 354 curveto\n212 356 242 356 274 358 curveto\n298 358 308 360 308 370 curveto\n308 378 304 382 280 384 curveto\n234 388 256 376 220 372 curveto\n192 370 150 366 110 366 curveto\n90 366 70 366 52 370 curveto\n196 124 moveto\n196 78 lineto\n198 56 206 42 256 42 curveto\n392 42 lineto\n426 42 428 46 430 56 curveto\n430 62 426 70 396 70 curveto\n348 74 380 58 328 58 curveto\n260 58 lineto\n232 58 228 64 228 80 curveto\n228 122 lineto\n230 142 234 150 218 154 curveto\n202 156 186 158 166 156 curveto\n154 156 144 148 156 144 curveto\n194 134 194 132 196 124 curveto\n358 444 moveto\n362 188 lineto\n362 136 364 118 370 118 curveto\n380 118 388 136 390 218 curveto\n392 252 lineto\n416 252 438 252 460 252 curveto\n482 252 488 254 488 264 curveto\n490 272 486 278 460 280 curveto\n420 284 458 268 392 268 curveto\n394 430 lineto\n394 452 402 456 386 468 curveto\n374 474 356 484 338 490 curveto\n324 492 310 488 326 480 curveto\n358 458 358 452 358 444 curveto\nstroke\nshowpage",
+            "reason": "The four opening comment rows each have their own percent markers. Each drawing row supplies a complete operator and its operands. The final stroke and showpage are separate commands."
+          }
+        ]
       },
       "b-listing2-cone": {
         "blocks": [
           "b-listing2-cone"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "GLvoid drawCone(GLvoid)\n[\n  GLUquadricObj *quadObj;\n  glColor3d(0.0,1.0,0.0);\n  glPushMatrix();\n    glTranslated(-1.0,0.0,0.0);\n      quadObj = gluNewQuadric();\n      gluQuadricDrawStyle(quadObj, GLU_FILL);\n      gluQuadricNormals(quadObj, GLU_SMOOTH);\n      gluCylinder(quadObj, 1.0, 0.0, 1.0, 20, 10);\n      gluDeleteQuadric(quadObj);\n    glPopMatrix();\n]",
+            "reason": "The quadric setup, cylinder drawing, deletion and matrix operations are separate statements. The bracket rows delimit the example."
+          }
+        ]
       },
       "b-listing2-pyramid": {
         "blocks": [
           "b-listing2-pyramid"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "GLvoid drawPyramid(GLvoid)\n[\n  glPushMatrix();\n  glTranslated(1.0,0.0,0.0);\n  glBegin(GL_TRIANGLE_FAN);\n    glColor3d(1.0,0.0,0.0);\n    glVertex3d(0.0,1.0,0.0);\n    glColor3d(0.0,1.0,0.0);\n    glVertex3d(-1.0,0.0,0.0);\n    glColor3d(0.0,0.0,1.0);\n    glVertex3d(0.0,0.0,1.0);\n    glColor3d(0.0,1.0,0.0);\n    glVertex3d(1.0,0.0,0.0);\n  glEnd();\n  glPopMatrix();\n]",
+            "reason": "The color and vertex calls occupy successive rows within the triangle fan. The end and matrix-pop calls each occupy a row."
+          }
+        ]
       }
     },
     "0050": {

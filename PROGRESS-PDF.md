@@ -6068,3 +6068,12 @@ Bison command transcripts preserve inputs and results on separate
 rows. The Bison grammar already has 54 verified printed row numbers,
 including one shared by the opening comment and prologue marker.
 Regeneration reproduced all 45 reader article projections.
+
+September 1991 article 0007 and July 1995 article 0049. The EPS
+example, PostScript glyph outline and two OpenGL routines retain
+172 internal breaks. Every move and line command has its coordinate
+pair on one row, and each curve has its six coordinates together.
+The EPS source ends immediately after the last terminate call.
+Validating a Keep record now preserves that end of file. The three
+existing newline-terminated September 1984 article 0020 BASIC exports
+declare their final newline in their recipes.

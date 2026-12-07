@@ -808,8 +808,8 @@ def export(plan, output, reader=None):
                     text = logical_text([{'text': text}], spec)
                 elif spec.get('boundaries'):
                     text = apply_boundaries(text, spec['boundaries'])
-                    if not text.endswith('\n'):
-                        text += '\n'
+                if spec.get('final_newline') and not text.endswith('\n'):
+                    text += '\n'
                 if 'scan_assembly_columns' in spec:
                     layout = spec['scan_assembly_columns']
                     preamble = layout.get('preamble', '')

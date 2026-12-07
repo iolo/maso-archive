@@ -7,7 +7,14 @@
           "p229-eps-listing"
         ],
         "format": "eps",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "%!PS-Adobe-2.0 EPSF-1.2\n%%Creator: Adobe Illustrator 88(TM) 1.9.3\n%%For: (Flynn Lab) (Columbia University)\n%%Title: (th)\n%%CreationDate: (8/6/91) (10:32 AM)\n%%DocumentProcSets: Adobe_packedarray 0 0\n%%DocumentSuppliedProcSets: Adobe_packedarray 0 0\n%%DocumentProcSets: Adobe_cmykcolor 0 0\n%%DocumentSuppliedProcSets: Adobe_cmykcolor 0 0\n%%DocumentProcSets: Adobe_cshow 0 0\n%%DocumentSuppliedProcSets: Adobe_cshow 0 0\n%%DocumentProcSets: Adobe_customcolor 0 0\n%%DocumentSuppliedProcSets: Adobe_customcolor 0 0\n%%DocumentProcSets: Adobe_Illustrator881 0 0\n%%DocumentSuppliedProcSets: Adobe_Illustrator881 0 0\n%%ColorUsage: Black&White\n%%DocumentProcessColors: Black\n%%BoundingBox:86 419 247 475\n%%TemplateBox:288 360 288 360\n%%TileBox:-552 730 0 1460\n%%DocumentPreview: Macintosh_Pic\n%%EndComments\n%%BeginProcSet: Adobe_packedarray 0 0\n% packedarray Operators\n% Version 1.0 5/9/1988\n% Copyright (C) 1987, 1988\n% Adobe Systems Incorporated\n% All Rights Reserved\nuserdict /Adobe_packedarray 5 dict dup begin put\n/initialize                         % - initialize -\n{\n/packedarray where\n        {\n        pop\n        }\n        {\n        Adobe_packedarray begin\n        Adobe_packedarray\n                {\n                dup xcheck\n                        {\n                        bind\n                        } if\n                userdict 3 1 roll put\n                } forall\n        end\n        } ifelse\n} def\n/terminate                          % - terminate -\n\n%%EndProcSet\n\n%%EndProlog\n%%BeginSetup\n\nAdobe_cmykcolor /initialize get exec\nAdobe_cshow /initialize get exec\nAdobe_customcolor /initialize get exec\nAdobe_Illustrator881 /initialize get exec\n%%EndSetup\n0 O\n0 g\n0 i 0 J 0 j 1 w 4 M []0 d\n%%Note:\n89.5 473.5 m\n88.8699 464.1811 87.6905 454.916 88.7826 445.5329 c\n88.9518 444.0794 90.2974 442.1637 91.5851 441.8552 c\n110.9326 437.2202 130.4891 440.1691 149.0365 447.0549 c\n158.5008 450.5686 171.6382 451.662 181.1863 443.1481 c\n186.7728 438.1667 186.2394 430.253 188.5 423.5 c\n207.3458 420.1494 226.4752 421.8795 245.5 421.5 c\nF\n%%Trailer\nAdobe_Illustrator881 /terminate get exec\nAdobe_customcolor /terminate get exec\nAdobe_cshow /terminate get exec\nAdobe_cmykcolor /terminate get exec",
+            "reason": "Each document comment begins its own row. The initialization calls precede the path, whose move has two coordinates and each curve has six. The fill and trailer follow on separate rows."
+          }
+        ]
       }
     },
     "0008": {

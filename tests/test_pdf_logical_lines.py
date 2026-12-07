@@ -8,6 +8,19 @@ from tools.export_pdf_logical_lines import ROOT, export, read
 
 
 class PDFLogicalLines(unittest.TestCase):
+    def test_eps_keep_preserves_unterminated_final_row(self):
+        plan = read(ROOT / 'metadata/catalog/logical-lines/1991-09.json')
+        article = '0007'
+        group = 'p229-eps-listing'
+        plan['articles'] = {article: {group: plan['articles'][article][group]}}
+        source = ROOT / 'archive/pdf/1991-09/restoration/whole-issue/articles/0007/article.json'
+        block, = (b for b in read(source)['blocks'] if b['id'] == group)
+        with TemporaryDirectory() as folder:
+            export(plan, Path(folder))
+            text = (Path(folder) / article / f'{group}.eps').read_text()
+        self.assertTrue(text.endswith('/terminate get exec'))
+        self.assertEqual(text, block['text'])
+
     def test_makefile_keep_preserves_final_blank_row(self):
         plan = read(ROOT / 'metadata/catalog/logical-lines/1991-09.json')
         group = 'b-p280-make'

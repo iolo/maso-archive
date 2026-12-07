@@ -991,7 +991,8 @@
             "match": "20 WHILE NOT EOF(1)\n……\n100 WEND",
             "reason": "The tutorial places an omission marker on its own row between numbered statements in the loop."
           }
-        ]
+        ],
+        "final_newline": true
       },
       "usr": {
         "blocks": [
@@ -1070,7 +1071,8 @@
             "match": "10 WHITE N>10\n:\n50 N=N+1",
             "reason": "The tutorial places an omission marker on its own row between numbered statements in the loop."
           }
-        ]
+        ],
+        "final_newline": true
       },
       "for-example": {
         "blocks": [
@@ -1086,7 +1088,8 @@
             "match": "10FOR N=0 TO 9\n:\n60 NEXT N",
             "reason": "The tutorial places an omission marker on its own row between numbered statements in the loop."
           }
-        ]
+        ],
+        "final_newline": true
       },
       "fix-session": {
         "blocks": [
