@@ -6666,3 +6666,9 @@ six addressed hex listings. Keep 780 boundaries across 786 rows.
 Every next address equals the preceding row address plus its displayed
 byte count, including all 752 transitions in the April dump. All six
 volumes' reader article projections regenerated exactly.
+
+January 1985 article 0022, eleven CP/M BDOS examples. Keep the
+addressed instruction rows and the bare next-address prompts at the end
+of five examples. Every adjacent address difference matches the
+preceding 8080 instruction length. The January reader article
+projections regenerated exactly.

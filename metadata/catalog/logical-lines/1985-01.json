@@ -626,7 +626,14 @@
         "items": [
           "cpm-getc-text"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0100  MVI  C,01\n0102  CALL 0005\n0105",
+            "reason": "Each new address advances by the encoded length of the preceding 8080 instruction. The final address alone is the next DDT assembly prompt."
+          }
+        ]
       },
       "cpm-string-code": {
         "items": [
@@ -675,7 +682,14 @@
         "items": [
           "cpm-rename-ddt-text"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0100  MVI  C,17\n0102  LXI  D,005C\n0105  CALL 0005\n0108  JMP  0000\n010B",
+            "reason": "Each new address advances by the encoded length of the preceding 8080 instruction. The final address alone is the next DDT assembly prompt."
+          }
+        ]
       },
       "cpm-rename-save": {
         "items": [
@@ -711,7 +725,14 @@
         "items": [
           "cpm-warm-code-text"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0100  MVI  C,00\n0102  CALL 0005",
+            "reason": "Each new address advances by the encoded length of the preceding 8080 instruction."
+          }
+        ]
       },
       "cpm-warm-go": {
         "items": [
@@ -729,13 +750,27 @@
         "items": [
           "cpm-direct-star-text"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0100  MVI  C,06\n0102  MVI  E,2A\n0104  CALL 0005\n0107  JMP  0100\n010A",
+            "reason": "Each new address advances by the encoded length of the preceding 8080 instruction. The final address alone is the next DDT assembly prompt."
+          }
+        ]
       },
       "cpm-direct-key": {
         "items": [
           "cpm-direct-key-text"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0100  MVI  C,06\n0102  MVI  E,FF\n0104  CALL 0005\n0107  PUSH PSW\n0108  MVI  C,02\n010A  MVI  E,2A\n010C  CALL 0005\n010F  POP  PSW\n0110  CPI  5A\n0112  JNZ  0100\n0115  RST  07",
+            "reason": "Each new address advances by the encoded length of the preceding 8080 instruction."
+          }
+        ]
       },
       "cpm-s3": {
         "items": [
@@ -747,7 +782,14 @@
         "items": [
           "cpm-ioget-code-text"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0100  MVI  C,07\n0102  CALL 0005\n0105  RST  07\n0106",
+            "reason": "Each new address advances by the encoded length of the preceding 8080 instruction. The final address alone is the next DDT assembly prompt."
+          }
+        ]
       },
       "cpm-ioget-out": {
         "items": [
@@ -759,13 +801,27 @@
         "items": [
           "cpm-ioset-code-text"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0100  MVI  C,08\n0102  MVI  E,F5\n0104  CALL 0005\n0107  RST  07\n0108",
+            "reason": "Each new address advances by the encoded length of the preceding 8080 instruction. The final address alone is the next DDT assembly prompt."
+          }
+        ]
       },
       "cpm-buffer-code": {
         "items": [
           "cpm-buffer-code-text"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0100  MVI  C,0A\n0102  LXI  D,0110\n0105  CALL 0005\n0108  RST  07\n0109",
+            "reason": "Each new address advances by the encoded length of the preceding 8080 instruction. The final address alone is the next DDT assembly prompt."
+          }
+        ]
       },
       "cpm-micro-five": {
         "items": [
@@ -799,13 +855,27 @@
         "items": [
           "cpm-status-code-text"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0100  MVI  C,0B\n0102  CALL 0005\n0105  CPI  00\n0107  JNZ  0114\n010A  MVI  C,02\n010C  MVI  E,2A\n010E  CALL 0005\n0111  JMP  0100\n0114  RST  07",
+            "reason": "Each new address advances by the encoded length of the preceding 8080 instruction."
+          }
+        ]
       },
       "cpm-version-code": {
         "items": [
           "cpm-version-code-text"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0100  MVI  C,0C\n0102  CALL 0005\n0105  RST  07",
+            "reason": "Each new address advances by the encoded length of the preceding 8080 instruction."
+          }
+        ]
       },
       "cpm-version-out": {
         "items": [
@@ -836,7 +906,14 @@
         "items": [
           "cpm-sector-read-text"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0100  MVI  C,0F\n0102  LXI  D,005C\n0105  CALL 0005\n0108  MVI  C,14\n010A  LXI  D,005C\n010D  CALL 0005\n0110  RST  07",
+            "reason": "Each new address advances by the encoded length of the preceding 8080 instruction."
+          }
+        ]
       },
       "cpm-dma-1": {
         "items": [
