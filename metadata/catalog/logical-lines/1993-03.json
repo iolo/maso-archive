@@ -427,7 +427,14 @@
           "a-p223-alloc-right-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include \"mem.h\"\n\nvoid alloc_mem()\n{\n    int i,j;\n    char *buf;\n\n    buf=farmalloc(imagesize(10,10,90,90));\n    /*메모리 블럭 할당*/\n    if(buf==NULL)\n{\n    perror(\"Memory allocation error in alloc_mem.\");exit(1);\n}\n    :\n    :\nUSE_MEMORY();\n    :          /* 메모리 사용 루틴 */\n    :\nfarfree(buf);   /* 메모리 블럭 해제 */",
+            "reason": "The omission marks separate allocation, use and release of the buffer."
+          }
+        ]
       },
       "time": {
         "blocks": [
@@ -435,14 +442,28 @@
           "a-p224-time-right-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include \"time.h\"\nvoid time_check();\n\nunsigned int diff_time;\nclock_t base,curr;\n\nvoid main()\n{\n    :\n    base=clock();\n    :\n    time_check();\n}\n\nvoid time_check()\n{\n    :\n    curr=clock()\n    :\n    diff_time=(curr-base)/CLK_TCK;\n    :\n}",
+            "reason": "The omission marks separate the initial clock reading from the elapsed-time calculation in time_check."
+          }
+        ]
       },
       "a-p225-algorithm-code": {
         "blocks": [
           "a-p225-algorithm-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "main()\n{\n    GAME초기화();\n    do{\n        GET_TIME();\n        if(BIOSKEY(1))\n        if(GET_KEY())\n            MOVE_IMAGE();\n        CHECK_END();\n    }while(GAME_END);\n}",
+            "reason": "The nested key tests control movement. The end check follows as a separate statement inside the loop."
+          }
+        ]
       },
       "palette-pcx": {
         "blocks": [
@@ -450,35 +471,70 @@
           "a-p225-pcx-right-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct pal {\n    unsigned char red;\n    unsigned char green;\n    unsigned char blue;\n    } palette_info;\n\nstruct PCX {\n    char header;\n    char version;\n    char encode;\n    char bitperpixel;\n    int x1,y1;\n    int x2,y2;\n    int hres,vres;\n    palette_info palette[16];\n    char mode;\n    char nplanes;\n    int byteperline;\n    int palette_info;\n    int scaner_hres;\n    int scaner_vres;\n    char temp[54];\n} PCXheader;",
+            "reason": "The palette channels and PCX header fields have separate declaration rows."
+          }
+        ]
       },
       "a-p225-board-definition-code": {
         "blocks": [
           "a-p225-board-definition-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct pantype {\n    int no;\n    char attr;\n} Board[ ][ ];",
+            "reason": "The board element has separate number and attribute members."
+          }
+        ]
       },
       "a-p225-board-attributes-code": {
         "blocks": [
           "a-p225-board-attributes-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "for(i=0,k=0; i<Max_y; i++)\n    for(j=0; j<Max_x; j++,k++)\n    {\n        Board[j][i].attr = item[k].attr;\n        Board[j][i].no = item[k].no;\n    }",
+            "reason": "The nested loops copy the attribute and number in two assignments."
+          }
+        ]
       },
       "a-p226-board-reset-code": {
         "blocks": [
           "a-p226-board-reset-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "for(i=0; i<Max_y; i++)\n    for(j=0; j<Max_x; j++)\n        Board[j][i].no=-1;\n\nBoard[Max_x-1][Max_y-1].no=Max_x*Max_y-1;",
+            "reason": "The last-cell assignment follows the nested clearing loops on its own row."
+          }
+        ]
       },
       "a-p226-shuffle-code": {
         "blocks": [
           "a-p226-shuffle-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "for(i=0,k=0; i<Max_y; i++)\n    for(j=0; j<Max_x; j++,k++)\n    {\n        if(i==Max_x-1 && j==Max_y-1)\n            continue;\n        do{\n            ran = random(Max_x*Max_y-1)\n            if(check_ran(ran)\n                check=Yes;\n            else\n                check=No;\n        }while(check!=Yes);\n    putimage(x,y,buf[ran],COPY_PUT);\n    Board[j][i].no=ran;\n    }\n\n    int check_bd(int i,int j,int ch)\n    {\n        if(Board[i][j].no==ch)\n            return No;\n        else\n            return Yes;\n    }\n\n    int check_ran(int x)\n    {\n        int i,j;\n\n        for(i=0; i<Max_y; i++)\n        {\n            for(j=0; j<Max_x; j++)\n            {\n                if(check_bd(j,i,x)!=Yes)\n                    return No;\n            }\n        }\n        return Yes;\n    }",
+            "reason": "The full listing repeats the random draw, check_ran test and check assignment on three successive numbered rows."
+          }
+        ]
       },
       "listing1": {
         "blocks": [
@@ -683,7 +739,14 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 1415
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0635:                 ran=random(Max_x*Max_y-1);\n0636:                 if(check_ran(ran))\n0637:                     check=Yes;",
+            "reason": "The random draw, validity test and success assignment occupy consecutive numbered rows, as in the page 226 shuffle example."
+          }
+        ]
       }
     },
     "0016": {

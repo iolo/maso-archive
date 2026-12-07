@@ -7837,3 +7837,10 @@ that produces 432 reader rows in listing 2. Recorded Keep at the
 repeated 67 in listing 1: the first row comments on the destructor and
 the next declares it. Numbered blank rows also separate menu state and
 handler declarations. All 185 March exports matched the previous build.
+
+March 1993 article 0015, eight graphics examples and the PUZZLE.C
+shuffle routine. Printed rows 0635–0637 confirm that the random draw,
+validity test and success assignment in the page 226 example are three
+separate lines, despite the abbreviated example's missing punctuation.
+The exporter verified the sequence of 1,415 numbered rows. All 185
+March reader exports matched the previous build byte for byte.
