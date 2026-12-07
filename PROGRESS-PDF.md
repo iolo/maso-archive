@@ -7844,3 +7844,10 @@ validity test and success assignment in the page 226 example are three
 separate lines, despite the abbreviated example's missing punctuation.
 The exporter verified the sequence of 1,415 numbered rows. All 185
 March reader exports matched the previous build byte for byte.
+
+March 1993 article 0016, pages 240–247. Recorded Keep for 87 boundaries
+in eleven memory-model examples. The symbolic and stored-address forms
+place two calls and the intervening push at the same three offsets.
+The segment arithmetic uses three rows for the operands and sum. Two
+DEBUG transcripts already carry decisions and eight entries are single
+lines. All 185 March reader exports matched the preceding build.

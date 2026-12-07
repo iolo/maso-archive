@@ -755,7 +755,14 @@
           "a-p240-number-example"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "/* NUMBER.C */\nint A;\nmain()\n{\n    A=4;\n    }",
+            "reason": "The global declaration precedes main, whose body assigns A."
+          }
+        ]
       },
       "a-p241-small-call": {
         "blocks": [
@@ -783,7 +790,14 @@
           "a-p241-address-sums"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "3000    301A    2FF0\n+ 01A5    + 0005    + 02A5\n301A5    301A5    301A5",
+            "reason": "Each column is one address calculation. The segment, added offset and result occupy three separate rows."
+          }
+        ]
       },
       "a-p241-small-data": {
         "blocks": [
@@ -804,7 +818,14 @@
           "a-p242-null-example"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "/* NULL.C */\n\nmain()\n{\n}",
+            "reason": "The braces delimit the empty main body below the file comment."
+          }
+        ]
       },
       "debug-session": {
         "blocks": [
@@ -840,14 +861,28 @@
           "b-p244-near-forward"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "xxxx:0180 E81D00    CALL 01A0\nxxxx:0183 ........",
+            "reason": "The near call and its following instruction position carry separate offsets."
+          }
+        ]
       },
       "b-p244-near-backward": {
         "blocks": [
           "b-p244-near-backward"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "xxxx:0160 ......\nxxxx:0180 E8DDFF    CALL 0160\nxxxx:0183 ......",
+            "reason": "The call target, call instruction and following position each carry an offset."
+          }
+        ]
       },
       "b-p244-far-call": {
         "blocks": [
@@ -861,42 +896,84 @@
           "b-p245-symbolic-assembly"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "00F6 9A0B00F63C    CALL    NULL_TEXT:_main\n00FB 50            PUSH    AX\n00FC 9A0A00F93C    CALL    EXIT_TEXT:_exit",
+            "reason": "The two calls and intervening push have distinct offsets, repeated in the stored-address example."
+          }
+        ]
       },
       "b-p245-stored-assembly": {
         "blocks": [
           "b-p245-stored-assembly"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "00F6 9A0B003300    CALL    0033:000B\n00FB 50            PUSH    AX\n00FC 9A0A003600    CALL    0036:000A",
+            "reason": "The offsets 00F6, 00FB and 00FC match the three symbolic instruction rows."
+          }
+        ]
       },
       "b-p245-load-data": {
         "blocks": [
           "b-p245-load-data"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "mov    dx,_DATA\nmov    ds,dx",
+            "reason": "The first instruction loads DX and the second copies DX into DS."
+          }
+        ]
       },
       "b-p245-psp-structure": {
         "blocks": [
           "b-p245-psp-structure"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "typedef struct{\n    char Fill1[2];\n    unsigned HiMem;\n/* 〈0x02〉 프로그램에게 할당된 메모리의 세그먼트 어드레스 */\n/* 스타트 코드에서 PSPHigh(주석에서는 RamTop)으로 사용된다. */\n    char Fill2[40];\n    unsigned Environ;\n/* 〈0x2C〉 환경 테이블의 세그먼트 어드레스 */\n/* 스타트 코드에서 PSPEnv로 사용된다. */\n    char Fill3[82];\n    struct{ /* 스타트 코드에서 PSPCmd로 사용된다. */\n        char Len;\n/* 〈0x80〉 커맨드 라인 파라미터의 길이 */\n        char Line[127]; /* length byte */\n    }CmdLine;\n}PSPType;",
+            "reason": "Each PSP field declaration occupies a separate row. The explanatory comments have separate delimiters."
+          }
+        ]
       },
       "listing1": {
         "blocks": [
           "b-p246-listing1"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "/*    프로그램 1: ENVTBL.C\n      환경 테이블을 직접적으로 읽어 온다    */\n\n#include <dos.h>\n#include <conio.h>\n#include <stdio.h>\n\nextern unsigned _psp;    /* PSP 세그먼트 어드레스 */\nextern unsigned _version;    /* 도스 버전 */\n\nmain()\n{\nchar far *EnvP;\n/* = MK_FP((*unsigned *)MK_FP(_psp,0x2C),0); */\nunsigned far *EnvSeg;\n\n    EnvSeg = MK_FP(_psp,0x2c);\n/* 환경 세그먼트 어드레스 */\n    EnvP = MK_FP(*EnvSeg,0);\n\n    puts(\"Environment entries:\");\n    do{\n        putch(*EnvP++);\n        if( !(*EnvP)){\n            puts(\"\");\n            /* '\\0' : 엔트리의 끝 */\n            EnvP++;\n        }\n    }while(*EnvP);\n    /* 두번째 연속된 '\\0' : 테이블의 끝 */\n    if(_version >= 0x0300){\n    /* 도스 버전 3.x 이상 */\n        cputs(\"Program name: \");\n        for(EnvP += 3; (*EnvP) ;EnvP++)\n            putch(*EnvP);\n        puts(\"\");\n    }\n}",
+            "reason": "The environment traversal separates character output, terminator checks and pointer increments. The version check begins a separate block."
+          }
+        ]
       },
       "listing2": {
         "blocks": [
           "b-p246-listing2"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "/* 프로그램 2: CMDLINE.C */\n#include <dos.h>\n#include <conio.h>\n#include <stdio.h>\n\nextern unsigned _psp;\n\nvoid main( void )\n{\nint x;\nchar far *CParms = MK_FP(_psp,0x80);\n    putch('!');\n    for(x=01;x<=CParms[0];x++)\n    /* 마지막 리턴은 계산되지 않는다. */\n        putch(CParms[x]);\n    puts(\"!\\n\");\n}",
+            "reason": "The parameter loop is followed by its delimited comment and the indented character output statement."
+          }
+        ]
       },
       "b-p247-command1": {
         "blocks": [
