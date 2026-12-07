@@ -6129,3 +6129,14 @@ printed rows and exports as one. Six breaks before labels in Listing
 1 remain Uncertain because both the column width and repeated
 indentation explain their placement. Only these three HTML exports
 changed, and the rebuilt reader audit verified 7,741 downloads.
+
+March 1995 article 0051, final logical-line review. All 15 exports
+are accounted for. Archived PDF page 507 shows the last table header
+running to the column edge before Otherbr>Category, and the fraction
+denominator running to the edge before its closing box tag. Join both
+without inserting spaces. Retain three further Uncertain breaks,
+before the function in the second formula, before the figure credit,
+and within the planner's parenthetical instruction. Preserve the
+blank row separating the HTTP response header from its body.
+Only the table and second formula changed in this pass. The rebuilt
+reader audit verified 7,741 downloads.

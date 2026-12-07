@@ -1433,6 +1433,41 @@
             "decision": "Uncertain",
             "match": "<DD> INPUT TYPE=\"radio\" NAME=\"callfirst\" VALUE=\"yes\" CHECKED>\n  Yes.</I>",
             "reason": "The field tag is complete and its label begins on an indented row. The column width and repeated label indentation support either a wrap or an intentional source break."
+          },
+          {
+            "decision": "Keep",
+            "match": "<TITLE>Fill-Out Form Example #7</TITLE>\n<FORM METHOD=\"POST\" ACTION=\"/cgi-bin/post-query\">\n<H2>Godzilla’s Pizza -- Internet Delivery Service, Part II</H 2>\nType in your street address: INPUT NAME=\"address\"> <P>\nType in your phone number: INPUT NAME=\"phone\"> <P>\nWhich toppings would you like? <P>\n<OL>\n<LI> INPUT TYPE=\"checkbox\" NAME=\"topping\" VALUE=\"pepperoni\">",
+            "reason": "The form headings, prompts, distinct controls and list delimiters start separate source rows."
+          },
+          {
+            "decision": "Keep",
+            "match": "  Pepperoni.\n<LI> INPUT TYPE=\"checkbox\" NAME=\"topping\" VALUE=\"sausage\">",
+            "reason": "The form headings, prompts, distinct controls and list delimiters start separate source rows."
+          },
+          {
+            "decision": "Keep",
+            "match": "  Sausage.\n<LI> INPUT TYPE=\"checkbox\" NAME=\"topping\" VALUE=\"anchovies\">",
+            "reason": "The form headings, prompts, distinct controls and list delimiters start separate source rows."
+          },
+          {
+            "decision": "Keep",
+            "match": "  Anchovies.\n</OL>\nHow would you like to pay? Choose any one of the following: <P>\n<OL>\n<LI> INPUT TYPE=\"radio\" NAME=\"paymethod\" VALUE=\"cash\" CHECKED>Cash.\n<LI> INPUT TYPE=\"radio\" NAME=\"paymethod\" VALUE=\"check\">",
+            "reason": "The form headings, prompts, distinct controls and list delimiters start separate source rows."
+          },
+          {
+            "decision": "Keep",
+            "match": "  Check.\n<LI> Credit card:</I>\n<UL>\n<LI> INPUT TYPE=\"radio\" NAME=\"paymethod\" VALUE=\"mastercard\">",
+            "reason": "The form headings, prompts, distinct controls and list delimiters start separate source rows."
+          },
+          {
+            "decision": "Keep",
+            "match": "  Mastercard.\n<LI> INPUT TYPE=\"radio\" NAME=\"paymethod\" VALUE=\"visa\">Visa.\n<LI> INPUT TYPE=\"radio\" NAME=\"paymethod\" VALUE=\"americanexpress\">American Express.\n</UL>\n</OL>\nWould you like the driver to call before leaving the store? <P>\n<DL>\n<DD> INPUT TYPE=\"radio\" NAME=\"callfirst\" VALUE=\"yes\" CHECKED>",
+            "reason": "The form headings, prompts, distinct controls and list delimiters start separate source rows."
+          },
+          {
+            "decision": "Keep",
+            "match": "  Yes.</I>\n<DD> INPUT TYPE=\"radio\" NAME=\"callfirst\" VALUE=\"no\"> No.</I>\n</DL>\nTo order your pizza, press this button: INPUT TYPE=\"submit\" VALUE=\"Order Pizza\">. <P>\n</FORM>",
+            "reason": "The form headings, prompts, distinct controls and list delimiters start separate source rows."
           }
         ]
       },
@@ -1450,6 +1485,23 @@
             "match": "VALUE=\n  \"Reset\"",
             "replacement": "VALUE=\"Reset\""
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "Control</I>\nto select",
+            "reason": "The parenthetical instruction continues after the closing tag. The source may have put the continuation on its own row."
+          },
+          {
+            "decision": "Keep",
+            "match": "<TITLE>Fill-Out Form Example</TITLE>\n<FORM METHOD=\"GET\" ACTION=\"/cgi-bin/post-query\">\n<H2>Your Daily Planner</H2>\nWhat would you like to do today?\n<SELECT NAME=\"what-to-do\" SIZE=5>\n<OPTION VALUE=\"drink\">Drink Coffee\n<OPTION VALUE=\"read\" SELECTED>Read A Book\n<OPTION value=walk>Take A Walk\n<OPTION> Chop Down Rainforests\n<OPTION> Buy A Bagel\n<OPTION>Watch TV\n<OPTION>    Sell Art\n<OPTION>Buy Jewelry\n<OPTION>Attend A Concert\n<OPTION>Read Poetry\n<OPTION> Exercise\n<OPTION>Whittle\n<OPTION>Cook Stir Fry\n<OPTION>Sip Espresso\n<OPTION value=\"Pig Out\">Munch Teddy Grahams\n</SELECT> <P>\nWho would you like to do it with? <P>\n<DL>\n<DD>\n<SELECT NAME=\"who-to-do-it-with\">\n<OPTION>Marc\n<OPTION>Eric\n<OPTION>George\n<OPTION SELECTED>Aleks\n<OPTION>Jon\n<OPTION> Chouck\n<OPTION>   Wilson\n<OPTION>    Bridgit\n<OPTION>Lisa\n<OPTION>Terry\n<OPTION>Dave\n<OPTION>Sharon\n</SELECT>\n</DL>\nWhat items of clothing do you plan to wear?\n(Hold down Control</I>",
+            "reason": "Each option is a separately tagged choice. The select elements, their prompts and the submit and reset controls are separate rows."
+          },
+          {
+            "decision": "Keep",
+            "match": "to select or deselect disjoint items.) <P>\n<DL>\n<DD>\n<SELECT NAME=\"what-to-wear\" MULTIPLE SIZE=4>\n<OPTION>T-Shirt\n<OPTION SELECTED>Jeans\n<OPTION>Wool Sweater\n<OPTION SELECTED>Sweatshirt\n<OPTION SELECTED>Socks\n<OPTION>Cotton Sweater\n<OPTION>Rugby Shirt\n<OPTION>Leather Jacket\n<OPTION>Boots\n<OPTION>Running Shoes\n<OPTION>Windbreaker\n<OPTION>Vest\n<OPTION>Cape\n</SELECT>\n</DL>\nTo submit your choices, press this button: INPUT TYPE=\"submit\" VALUE=\"Submit Choices\">. <P>\nTo reset the form, press this button: INPUT TYPE=\"reset\" VALUE=\"Reset\">.\n</FORM>",
+            "reason": "Each option is a separately tagged choice. The select elements, their prompts and the submit and reset controls are separate rows."
+          }
         ]
       },
       "a-tables": {
@@ -1457,14 +1509,33 @@
           "a-tables"
         ],
         "format": "html",
-        "joins": []
+        "joins": [
+          {
+            "match": "rowspan=2>\nOtherbr>Category",
+            "replacement": "rowspan=2>Otherbr>Category"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "<table border>\n  <caption>A Simple Table Example</caption>\n  <tr><th>Year<th>Month<th>Day\n  <tr><td>1972<td>June<td>23rd\n  <tr><td>1982<td>October<td>7th\n</table>\n\n<table border>\n  <caption>A Complex Table Example</caption>\n    <tr><th rowspan=2><th colspan=2>Average<th rowspan=2>Otherbr>Category\n  <tr><th>Height<td>Weight\n  <tr><th align=left>males<td>173cm<td>70Kg<td>yyy\n  <tr><th align=left>females<td>160cm<td>48Kg<td>xxx\n</table>",
+            "reason": "The caption, header and data rows are separate. A blank row separates the two table examples."
+          }
+        ]
       },
       "a-output1": {
         "blocks": [
           "a-output1"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Content-type: text/html\n\n<title> .... </title>\n\n........",
+            "reason": "The empty row after Content-type separates the HTTP header from its HTML body. The following blank row precedes omitted content."
+          }
+        ]
       },
       "a-form-tag": {
         "blocks": [
@@ -1494,14 +1565,28 @@
           "a-select-tag"
         ],
         "format": "html",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "<SELECT name=\"input name\" [size=number] [multiple]>\n<OPTION [value=\"input value\"] [selected]> 첫번째 선택 내용\n<OPTION> 두번째 선택 내용\n</SELECT>",
+            "reason": "Each option starts on its own row between the opening and closing select tags."
+          }
+        ]
       },
       "a-textarea-tag": {
         "blocks": [
           "a-textarea-tag"
         ],
         "format": "html",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "<TEXTAREA name=\"input name\" [rows=number] [cols=number]>\nDefault Text\n</TEXTAREA>",
+            "reason": "The default content occupies the row between the opening and closing tags."
+          }
+        ]
       },
       "a-query-example": {
         "blocks": [
@@ -1597,6 +1682,13 @@
             "match": "-st</\nsup>h(t)",
             "replacement": "-st</sup>h(t)"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "<math>\nH(s)=&int;<sub>0</sub><sup>&infin;</sup></sup>e<sup>-st</sup>h(t) dt\n</math>",
+            "reason": "The complete expression occupies the middle row of the math element."
+          }
         ]
       },
       "a-math2": {
@@ -1604,7 +1696,29 @@
           "a-math2"
         ],
         "format": "html",
-        "joins": []
+        "joins": [
+          {
+            "match": "<over>2\n</box>)",
+            "replacement": "<over>2</box>)"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "</sub>\n&tanh;",
+            "reason": "The second row begins a function within the same formula. A deliberate expression break and a column wrap are both plausible."
+          },
+          {
+            "decision": "Keep",
+            "match": "<math>\nCbox>dV<sub>out</sub><over>dt</box>=I<sub>b</sub>",
+            "reason": "The opening and closing math tags occupy separate rows around the expression."
+          },
+          {
+            "decision": "Keep",
+            "match": "&tanh;(box>&kappa;(V<sub>in</sub>-V<sub>out</sub>)<over>2</box>)\n</math>",
+            "reason": "The opening and closing math tags occupy separate rows around the expression."
+          }
+        ]
       },
       "a-list4": {
         "blocks": [
@@ -1619,6 +1733,23 @@
           {
             "match": "for extending\nthe World Wide Web",
             "replacement": "for extending the World Wide Web"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "&copy;\n  Time-Life",
+            "reason": "The credit starts on an indented row after the copyright entity. The exact source whitespace is unclear."
+          },
+          {
+            "decision": "Keep",
+            "match": "<title>A Quick Review of HTML 3.0</title>\n<FIG align=bleedleft src=border.gif></FIG>\n<FIG align=bleedright src=border.gif></FIG>\n<h1>Figures</h1>\n<FIG align=left src=bears2.gif>\n<caption align=center><small>A completely unrelated photograph!&nbsp;&nbsp;\n<A HREF=\"copyright.html\">&nbsp;&copy;",
+            "reason": "Each figure starts on its own row. The caption and its link are distinct elements, followed by closing tags and the paragraph."
+          },
+          {
+            "decision": "Keep",
+            "match": "  Time-Life 1987</a></ small>\n</caption>\n</FIG>\n<p>\nThis paper describes preliminary ideas for extending the World Wide Web to ....",
+            "reason": "Each figure starts on its own row. The caption and its link are distinct elements, followed by closing tags and the paragraph."
           }
         ]
       }
