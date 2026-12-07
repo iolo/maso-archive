@@ -1369,7 +1369,14 @@
         "items": [
           "fortran"
         ],
-        "format": "for"
+        "format": "for",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "C234567890 234567890  34567890   4567890\n\n       CHARACTER item*20\n       INTEGER addr\n       WRITE(*,*) 'Input item name'\n       READ(*,200) item\n       WRITE(*,*) 'Input item length'\n       READ(*,*) length\n       isum=0\n       DO 100 i = 1, length\n          isum = isum + ICHAR(item(i:i+1))\n100    CONTINUE\n       addr = MOD(isum,12)\n       WRITE(*,*) 'Address is ', addr\n200    FORMAT(A20)\n       STOP\n       END",
+            "reason": "The column ruler starts the listing. Labels 100 and 200 mark the loop terminator and format on distinct rows."
+          }
+        ]
       },
       "pascal": {
         "items": [

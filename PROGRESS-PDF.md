@@ -6340,3 +6340,11 @@ renamed list 14 matches October list 15 exactly. Moving the entire
 1150 row before 1070 in October list 14 reproduces the renamed list
 15 exactly. All 24 October reader article projections regenerated
 with the same content.
+
+April, July, September and October 1987 Fortran pass. Thirteen
+listings retain 164 breaks. In September article 0023 the READ
+examples have column-one comment markers and separately labeled
+formats. Each period in the remote-block example occupies its own
+placeholder row. October article 0012 retains the standalone labels
+between the computed GO TO and the loop terminator. All 91 reader
+article projections regenerated exactly.

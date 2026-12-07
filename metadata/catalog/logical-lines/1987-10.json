@@ -642,7 +642,14 @@
         "items": [
           "loop"
         ],
-        "format": "for"
+        "format": "for",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DO 200 i=1, 20\n    GO TO (1, 2, 3, 4, 5, 6) L+1\n1\n6\n200 CONTINUE",
+            "reason": "The computed GO TO precedes the distinct label rows 1 and 6 and the loop terminator labeled 200."
+          }
+        ]
       },
       "computed": {
         "items": [
@@ -654,7 +661,14 @@
         "items": [
           "write"
         ],
-        "format": "for"
+        "format": "for",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "    WRITE(*, 400)\n400 FORMAT(30(/))",
+            "reason": "The WRITE references the format labeled 400 on the next row."
+          }
+        ]
       },
       "basic": {
         "items": [
