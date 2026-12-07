@@ -10882,3 +10882,10 @@ in the digest-checked listing text. The two source row IDs and the
 catalog replacement index identify each removed break, including
 successive joins that end on the same export row. All 478 indexed
 BASIC comparisons passed.
+
+November 1983 BASIC block verification. Some archived index entries
+span multiple printed rows. The inventory now locates each fragment by
+its position within the entry's byte range. Replayed 1,117 additional
+joins in 23 complete exports against the digest-checked source text.
+Previously located joins retained their source and export positions.
+All 478 indexed BASIC comparisons passed.

@@ -1021,25 +1021,36 @@ def indexed_block_joins(archive, corrections, spec, exported):
     digest = hashlib.sha256(source).hexdigest()
     if not any(d['path'] == 'listing.txt' and d['sha256'] == digest for d in article['downloads']):
         return []
+    offsets = {}
+    offset = 0
+    for block, text in blocks.items():
+        offsets[block] = offset
+        offset += len(text.encode())
+    indexed = {}
+    for row in corrections['listing_line_index']:
+        if row.get('download') != 'listing.txt' or not row.get('line_id'):
+            continue
+        start = row['utf8_byte_start']
+        for position, line in enumerate(source[start:row['utf8_byte_end_exclusive']].splitlines(keepends=True), 1):
+            end = start + len(line)
+            indexed[start] = (end, row, position)
+            start = end
     ids = []
+    positions = []
     parts = []
     for block in spec['blocks']:
         if block not in blocks:
             return []
-        pieces = []
-        for row in corrections['listing_line_index']:
-            if row.get('block_id') != block:
-                continue
-            if 'line_id' not in row or 'utf8_byte_start' not in row:
+        start = offsets[block]
+        for line in blocks[block].splitlines(keepends=True):
+            end = start + len(line.encode())
+            item = indexed.get(start)
+            if not item or item[0] != end or not line.endswith('\n') or item[1].get('block_id', block) != block:
                 return []
-            fragment = source[row['utf8_byte_start']:row['utf8_byte_end_exclusive']].decode()
-            if not fragment.endswith('\n') or fragment.count('\n') != 1:
-                return []
-            pieces.append(fragment)
-            ids.append(row['line_id'])
-        if ''.join(pieces) != blocks[block]:
-            return []
-        parts.extend(pieces)
+            parts.append(line)
+            ids.append(item[1]['line_id'])
+            positions.append(item[2])
+            start = end
     text = ''.join(parts)
     for join in spec['joins']:
         if text.count(join['match']) != join.get('occurrences', 1):
@@ -1050,7 +1061,8 @@ def indexed_block_joins(archive, corrections, spec, exported):
     origins = [[] for _ in range(len(ids) + 1)]
     apply_tracked_joins(''.join(parts), origins, spec['joins'], 'indexed')
     return [dict(export_row=n, join_index=e['join_index'],
-                 source_rows=ids[e['after_physical_row'] - 1:e['after_physical_row'] + 1])
+                 source_rows=ids[e['after_physical_row'] - 1:e['after_physical_row'] + 1],
+                 rows_within_index_entries=positions[e['after_physical_row'] - 1:e['after_physical_row'] + 1])
             for n, entries in enumerate(origins, 1) for e in entries]
 
 
