@@ -8276,3 +8276,9 @@ and April 1984 article 0033 uses IFVAL and IFSGN. Recognized ten
 attested function names with their opening parenthesis. The reader
 audit gained 180 Keep boundaries in 22 listings and retained every
 previously recorded numbered span across the collection.
+
+Collection numbered BASIC review, PR# output selection. December 1983
+article 0045 and the January 1985 Apple printer listing contain numbered
+PR# statements. Comparing the paper-reader inventories before and after
+recognizing these statements found 105 additional Keep boundaries across
+41 BASIC exports. Every previously recognized numbered boundary persisted.

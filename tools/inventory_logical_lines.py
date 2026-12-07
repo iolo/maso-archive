@@ -209,6 +209,7 @@ NUMBERED_BASIC = re.compile(
     r'(?:선|점|원)(?=\()|선(?=-\()|'
     r'IF(?=(?:LEN|PEEK|SGN|VAL|INP|INT|ASC|PLAY|SCRN\$|MID\$)\()|'
     r'PRINT(?=(?:TAB|USR|(?:LEFT|MID|RIGHT|CHR|STRING|SPACE|HEX)\$)\()|'
+    r'PR[ \t]*#[ \t]*(?:[0-7]|[A-Z])(?=[ \t]*(?:$|:))|'
     r'NEXT[A-Z](?=[ \t]*(?:,|:|$))|'
     r"['?]|(?:GOTO|GOSUB)(?=[0-9])|"
     r'(?:LET[ \t]+)?(?:[A-Z][A-Z0-9]*|[가-힣]+)[$%#!]?[ \t]*'
