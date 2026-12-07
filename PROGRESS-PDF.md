@@ -4963,3 +4963,18 @@ listings. Execution of the six new exports remains unverified.
 
 Article 0040 Listing 2 continues across six panels on printed pages
 249–251. Its column transitions still need logical-line review.
+
+All five column boundaries in September 1984 article 0040, Listing 2
+(전화걸기 프로그램), have been checked against the six archived panel
+images. Four are Join decisions for the source export.
+
+| Printed transition | Decision | Physical evidence |
+| --- | --- | --- |
+| Page 249, left to right | Join, line 2510 | The left panel ends with PRINT RE$. The right starts with a semicolon and the quoted record number 0 before INPUT LF$. |
+| Page 249 right to page 250 left | Join, line 4110 | The final PRINT takes the A$ expression at the head of the next page. |
+| Page 250, left to right | Join, line 4760 | The left panel ends inside a quoted PRINT operand. The quoted text continues above line 4770. Spaces inside the literal still need transcription. |
+| Page 250 right to page 251 left | Join, line 7030 | The PRINT of "성" continues with a semicolon and a quoted space field before line 7040. |
+| Page 251, left to right | Keep | Line 7540 ends with THEN 7490. The right panel starts a new numbered IF statement, line 7545. |
+
+The internal rows of these panels and the downloadable Listing 2
+transcription remain in progress.
