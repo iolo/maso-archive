@@ -7394,3 +7394,10 @@ the two pieces on screen row 11 begin at columns 16 and 71. Both rows
 of the deduction explanation have their own comment marker, followed
 by the total assignment. The regenerated December reader matched the
 prior export byte for byte.
+
+December 1987 article 0038, RCOTEST.MAC and QUICKKEY.MAC. Keep
+460 boundaries. The displayed word "string" spans two RCOTEST window
+rows. Each has its own DB directive, vertical borders and explicit
+carriage return and line feed. QUICKKEY uses the same structure for
+its menu choices. The regenerated December reader matched the prior
+export byte for byte.
