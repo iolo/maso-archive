@@ -1084,13 +1084,27 @@
         "items": [
           "seven"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Comment *\n    Turbo Basic Hangule Subroutne. (For The IBM-PC/XT  SPC-3000)\n    Using the Macro Assembler Version 4.00\n    Graphics Card is CGA.\n    Video Memory         = B800:0000.\n    Hangule Image Memory = B400:0000.\n    Forst Code           = B400:0000 : nn FFH   00H FFH.\n    Second Code          = B800:0000 : nn Attribute 20H Attribute.\n    ASCII Code           = B800:0000 : nn Attribute.\n\n    Cursor.Position%     = Display Memory Address.\n    Hangule.String$      = Display Hangule String.\n\n    Example:\n            Call   Hangule.Display(Han$,Position%,Attr%)\n\n    Author is    1987.6.22   By  Jang suck woen.\n\nProgram Starting........   *\n\nProgram     Segment\n            assume  Cs:Program\n            push    Bp\n            mov     Bp,sp\n            push    Es\n            push    Ds\n\n            Les     di,[bp + 06h]   ;Attribute Segemnt:Offset\n            mov     ax,Es:[di]\n            xchg    ah,al\n            push    ax\n\n            Les     di,[bp + 0eh]   ;OutPut Hangule String Segemnt:Offset.\n            mov     cx,Es:[di]\n            mov     bx,Es:[di + 2]\n            mov     ax,Ds:[0]\n            mov     ds,ax           ;String Segemnt.\n            Les     di,[bp + 0ah]   ;Memory Address (Position%).\n            mov     dx,Es:[di]\n            mov     si,dx           ;Hangule Image Memory.\n            mov     di,dx           ;CGA Video Memory.\n            mov     ax,0B800h\n            mov     Es,ax\n            pop     ax\n\nDisplay_loop:\n            mov     al,Byte Ptr [bx]\n            cmp     al,0F6h\n            Jne     Not_Double\n            mov     al,0FCh\nNot_Double:\n            Test    al,10000000B\n            Jz      Not_Hangule\n\n            push    Ds\n            mov     dx,0B400h\n            mov     Ds,dx\n            mov     Byte Ptr Ds:[Si],al\n            pop     Ds\n            inc     bx\n            mov     al,Byte Ptr [bx]\n            mov     Byte Ptr Es:[Di],al\n            mov     Byte Ptr Es:[Di+1],ah\n            mov     Byte Ptr Es:[Di+2],20h\n            mov     Byte Ptr Es:[Di+3],ah\n            inc     bx\n            add     si,4\n            add     di,4\n            dec     cx\n            dec     cx\n            Jmp     Counter_Cx\n\nNot_Hangule:\n            mov     Byte Ptr Es:[Di],al\n            mov     Byte Ptr Es:[Di+1],ah\n            inc     Bx\n            add     si,2\n            add     di,2\n            dec     cx\nCounter_Cx:\n            Jnz     Display_loop\n            pop     Ds\n            pop     Es\n            pop     Bp\n\nProgram     Ends\n            End",
+            "reason": "The COMMENT block separates complete descriptions, argument definitions, the example call and the author credit. The body places each directive, label or instruction on its own row and uses blank rows between groups."
+          }
+        ]
       },
       "HANINP": {
         "items": [
           "eight"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Comment *\n    Turbo Basic Hangule Input Subroutne. (For The IBM-PC/XT  SPC-3000)\n    Using the Macro Assembler Version 4.00\n    Graphics Card is CGA.\n\n    Hangule.Input.String$   = Hangule Input String.\n\n    Example:\n            Call   Hangule.Input(Hangule.Input.String$)\n\n    Author is    1987.6.25   By  Jang suck woen.\n\nProgram Starting........   *\n\nDosCall     equ     21h\nLineInput   equ     0ah\n\nProgram     Segment\n            assume  Cs:Program\n            push    Bp\n            mov     Bp,sp\n            push    Es\n            push    Ds\n\n            Les     di,[bp + 06h]   ;Input String Description.\n            mov     cx,Es:[di]      ;String Length\n            mov     dx,Es:[di+2]    ;String Offset\n            mov     ax,ds:[0]\n            mov     Ds,ax\n\n            Sub     cl,3\n            mov     si,dx\n            mov     Byte Ptr Ds:[si],cl\n            mov     ah,LineInput\n            Int     DosCall\n\n            pop     Ds\n            pop     Es\n            pop     Bp\n\nProgram     Ends\n            End",
+            "reason": "The COMMENT block separates complete descriptions, argument definitions, the example call and the author credit. The body places each directive, label or instruction on its own row and uses blank rows between groups."
+          }
+        ]
       },
       "hangule": {
         "items": [
@@ -1102,7 +1116,14 @@
         "items": [
           "ten"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Comment *\n    Turbo Basic Hangule Subroutne. (For The IBM-PC/XT/AT)\n    Using the Macro Assembler Version 4.00\n    Using Hercules Card.\n    Video Memory         = B000:0000.\n\n    Cursor.Position%     = Display Memory Address.\n    Hangule.String$      = Display Hangule String.\n\n    Example:\n            Call   Hangule.Display(Han$,Position%,Attr%)\n\n    Author is    1987.7.12   By  Jang suck woen.\n\nProgram Starting........   *\nProgram     Segment\n            assume  Cs:Program\n\n            push    Bp\n            mov     Bp,sp\n            push    Es\n            push    Ds\n\n            Les     di,[bp + 06h]   ;Attribute Segemnt:Offset\n            mov     ax,Es:[di]\n            xchg    ah,al\n            push    ax\n\n            Les     di,[bp + 0eh]   ;OutPut Hangule String Segemnt:Offset.\n            mov     cx,Es:[di]\n            mov     bx,Es:[di + 2]\n            mov     ax,Ds:[0]\n            mov     ds,ax           ;String Segemnt.\n            Les     di,[bp + 0ah]   ;Memory Address (Position%).\n            mov     dx,Es:[di]\n            mov     si,dx           ;Video Memory.\n            mov     di,dx\n            mov     ax,0B000h\n            mov     Es,ax\n            pop     ax\n\nDisplay_loop:\n            mov     al,Byte Ptr [bx]\n            mov     Byte Ptr Es:[Di],al\n            mov     Byte Ptr Es:[Di+1],ah\n            inc     bx\n            add     di,2\n            dec     cx\n            Jnz     Display_loop\n            pop     Ds\n            pop     Es\n            pop     Bp\n\nProgram     Ends\n            End",
+            "reason": "The COMMENT block separates complete descriptions, argument definitions, the example call and the author credit. The body places each directive, label or instruction on its own row and uses blank rows between groups."
+          }
+        ]
       },
       "eleven": {
         "items": [

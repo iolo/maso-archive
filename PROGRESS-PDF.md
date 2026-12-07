@@ -6581,3 +6581,9 @@ listings. Keep all 216 breaks. The June addtwo example gives each
 argument description and annotated instruction its own row. The
 March slow-print routine has three separate DEFB rows, the last
 labeled COUNT. All 88 reader article projections regenerated exactly.
+
+August 1987 article 0036, HANGULE, HANINP and HANSAMBO. Keep all
+181 boundaries. Each COMMENT block separates the call example from
+its argument descriptions and author credit. The routines retain
+instruction rows, labels and blank lines between groups. All 20
+August reader article projections regenerated exactly.
