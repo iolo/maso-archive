@@ -4921,3 +4921,17 @@ S00599 on page 208. The two page 208 comments continued on separately
 marked semicolon rows retain those breaks. The faint branch-target
 suffixes read as -! here and need comparison with later panels. This
 pass covers four of the 24 panels. Pages 209–218 remain to transcribe.
+
+The September 1984 mini-monitor transcription now extends through printed
+page 212. Pages 209–212 add eight panels. In the left panel of page 212,
+EXECUTED NEXT sits under the instruction comment without a leading
+semicolon. The catalog preserves both printed rows and joins them into
+one comment in the download. The separately marked comment continuation
+on page 209 retains its newline. Through page 212 the source has 887
+physical rows and the download has 886 logical lines.
+
+Page 211's printer loop shows the -! suffix on LTLOOP. That reading is
+consistent with the earlier JR operands. Other unusual readings remain
+in place, including S013110 on page 211 and CALL 01000 on page 212.
+The right edge of two comment rows at S02900 on page 210 is faint. The
+final letters in TO and AND are inferred. Pages 213–218 remain open.

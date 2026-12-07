@@ -711,7 +711,9 @@ def export(plan, output, reader=None):
                 for figure, panel in zip(figures, panels, strict=True):
                     if figure['asset']['sha256'] != panel['sha256'] or not panel['transcript']:
                         raise ValueError(f'{key}/{group}: changed panel or empty transcription')
-                    rows.extend(panel['transcript'])
+                    physical = '\n'.join(panel['transcript'])
+                    rows.extend(apply_joins(physical, panel, panel['region']).split('\n')
+                                if panel.get('joins') else panel['transcript'])
                 text = '\n'.join(rows) + '\n'
                 count = len(rows)
                 extension = spec['format']
