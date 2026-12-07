@@ -800,7 +800,7 @@ def export(plan, output, reader=None):
                 if text.count(marker) != 1:
                     raise ValueError(f'Printed example marker differs: {group}')
                 text = text.replace(marker, '\n')
-            path = output / key / f'{group}.{extension}'
+            path = output / key / f"{spec.get('basename', group)}.{extension}"
             path.parent.mkdir(parents=True, exist_ok=True)
             path.write_bytes(text.encode())
             counts[f'{key}/{group}'] = count

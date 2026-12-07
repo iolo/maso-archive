@@ -1,0 +1,2073 @@
+{
+  "volume": "1992-12",
+  "articles": {
+    "0001": {
+      "a-p161-point-code": {
+        "blocks": [
+          "a-p161-point-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-p163-message-code": {
+        "blocks": [
+          "b-p163-message-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-p163-employee-code": {
+        "blocks": [
+          "b-p163-employee-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-p164-instantiate-a": {
+        "blocks": [
+          "b-p164-instantiate-a"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-p164-instantiate-b": {
+        "blocks": [
+          "b-p164-instantiate-b"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "c-p170-location-code": {
+        "blocks": [
+          "c-p170-location-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "c-p170-instance-code": {
+        "blocks": [
+          "c-p170-instance-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "c-p171-instance-short": {
+        "blocks": [
+          "c-p171-instance-short"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "c-p171-destructor-code": {
+        "blocks": [
+          "c-p171-destructor-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "c-p171-default-code": {
+        "blocks": [
+          "c-p171-default-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "c-p171-constructors-code": {
+        "blocks": [
+          "c-p171-constructors-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "c-p171-message-code": {
+        "blocks": [
+          "c-p171-message-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "c-p171-invalid-code": {
+        "blocks": [
+          "c-p171-invalid-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "c-p172-point-code": {
+        "blocks": [
+          "c-p172-point-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "c-p172-point-messages": {
+        "blocks": [
+          "c-p172-point-messages"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "c-p172-location-code": {
+        "blocks": [
+          "c-p172-location-code"
+        ],
+        "format": "st",
+        "joins": []
+      },
+      "c-p173-instance-code": {
+        "blocks": [
+          "c-p173-instance-code"
+        ],
+        "format": "st",
+        "joins": []
+      },
+      "c-p173-message-code": {
+        "blocks": [
+          "c-p173-message-code"
+        ],
+        "format": "st",
+        "joins": []
+      },
+      "c-p173-point-code": {
+        "blocks": [
+          "c-p173-point-code"
+        ],
+        "format": "st",
+        "joins": []
+      },
+      "d-p174-location-code": {
+        "blocks": [
+          "d-p174-location-code"
+        ],
+        "format": "e",
+        "joins": []
+      },
+      "d-p174-instance-code": {
+        "blocks": [
+          "d-p174-instance-code"
+        ],
+        "format": "e",
+        "joins": []
+      },
+      "d-p174-message-code": {
+        "blocks": [
+          "d-p174-message-code"
+        ],
+        "format": "e",
+        "joins": []
+      },
+      "d-p175-point-code": {
+        "blocks": [
+          "d-p175-point-code"
+        ],
+        "format": "e",
+        "joins": []
+      }
+    },
+    "0011": {
+      "a-list1": {
+        "blocks": [
+          "a-list1"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-read-one": {
+        "blocks": [
+          "a-read-one"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "list4": {
+        "blocks": [
+          "a-list4-partial",
+          "b-list4-tail"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p208-yes-example": {
+        "blocks": [
+          "a-p208-yes-example"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p209-menu-example": {
+        "blocks": [
+          "a-p209-menu-example"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p210-list2": {
+        "blocks": [
+          "a-p210-list2"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p210-list3": {
+        "blocks": [
+          "a-p210-list3"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p211-progress-example": {
+        "blocks": [
+          "a-p211-progress-example"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p211-data1": {
+        "blocks": [
+          "a-p211-data1"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p211-data2": {
+        "blocks": [
+          "a-p211-data2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p211-struct": {
+        "blocks": [
+          "a-p211-struct"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p211-put-prototype": {
+        "blocks": [
+          "a-p211-put-prototype"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p211-get-prototype": {
+        "blocks": [
+          "a-p211-get-prototype"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p212-word-prototype": {
+        "blocks": [
+          "a-p212-word-prototype"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p212-copy-prototype": {
+        "blocks": [
+          "a-p212-copy-prototype"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p212-read-file": {
+        "blocks": [
+          "a-p212-read-file"
+        ],
+        "format": "c",
+        "joins": []
+      }
+    },
+    "0012": {
+      "list3": {
+        "blocks": [
+          "list3"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "list6": {
+        "blocks": [
+          "list6"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "list2": {
+        "blocks": [
+          "p219-list2"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "list4": {
+        "blocks": [
+          "p220-list4"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "list1": {
+        "blocks": [
+          "p219-list1"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "list5": {
+        "blocks": [
+          "p220-list5"
+        ],
+        "format": "c",
+        "joins": []
+      }
+    },
+    "0013": {
+      "a-function-catalogue": {
+        "blocks": [
+          "a-function-catalogue"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p226-variable-catalogue": {
+        "blocks": [
+          "a-p226-variable-catalogue"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "list1": {
+        "blocks": [
+          "a-p227-list1-opening",
+          "b-list1-continuation"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-list5": {
+        "blocks": [
+          "b-list5"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p229-list2": {
+        "blocks": [
+          "b-p229-list2"
+        ],
+        "format": "h",
+        "joins": []
+      },
+      "b-p229-list3": {
+        "blocks": [
+          "b-p229-list3"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p229-list4": {
+        "blocks": [
+          "b-p229-list4"
+        ],
+        "format": "c",
+        "joins": []
+      }
+    },
+    "0014": {
+      "a-p233-list1": {
+        "blocks": [
+          "a-p233-list1"
+        ],
+        "format": "c",
+        "joins": [
+          {
+            "match": "        center(4,75,4,\"ims, iss file manager program - BY Park Jong Cheon\nsoubau\");",
+            "replacement": "        center(4,75,4,\"ims, iss file manager program - BY Park Jong Cheon soubau\");"
+          }
+        ]
+      },
+      "a-p237-loop-examples": {
+        "blocks": [
+          "a-p237-loop-examples"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p237-read-examples": {
+        "blocks": [
+          "a-p237-read-examples"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-list2": {
+        "blocks": [
+          "b-list2"
+        ],
+        "format": "c",
+        "joins": [
+          {
+            "match": "                         if (reindex()!=27) { sort_method(1);goto re\nread; }",
+            "replacement": "                         if (reindex()!=27) { sort_method(1);goto reread; }"
+          },
+          {
+            "match": "                 ((ims[j].date>>9)+80)%100,(ims[j].date>>5)&0x0f,ims[\nj].date&0x1f);",
+            "replacement": "                 ((ims[j].date>>9)+80)%100,(ims[j].date>>5)&0x0f,ims[j].date&0x1f);"
+          },
+          {
+            "match": "       center(4,75,4,\"ims, iss file manager program - BY Park Jong Ch\neon, soubau\");",
+            "replacement": "       center(4,75,4,\"ims, iss file manager program - BY Park Jong Cheon, soubau\");"
+          },
+          {
+            "match": "          center(11,70,13,\"음악 화일들의 이름을 바꾸고 있습니다. [000\n]\");",
+            "replacement": "          center(11,70,13,\"음악 화일들의 이름을 바꾸고 있습니다. [000]\");"
+          },
+          {
+            "match": "             strcpy(buf3,buf);strcat(buf3,str(i+1,3,'0'));strcat(buf3,\n\".IMS\");",
+            "replacement": "             strcpy(buf3,buf);strcat(buf3,str(i+1,3,'0'));strcat(buf3,\".IMS\");"
+          },
+          {
+            "match": "                      \"TAB      : 화일 이름 거름쇠 설정. 기본 확장\n자는 IMS임\",",
+            "replacement": "                      \"TAB      : 화일 이름 거름쇠 설정. 기본 확장자는 IMS임\","
+          },
+          {
+            "match": "                      \"ALT-1~5  : 정렬방법 바꾸기 (그냥/이름/제목/\n크기/날짜)\",",
+            "replacement": "                      \"ALT-1~5  : 정렬방법 바꾸기 (그냥/이름/제목/크기/날짜)\","
+          },
+          {
+            "match": "                      \"F2, ALT-S : 화일 정보를 텍스트 화일로 저장하\n기\",",
+            "replacement": "                      \"F2, ALT-S : 화일 정보를 텍스트 화일로 저장하기\","
+          },
+          {
+            "match": "                      \"F6, ALT-R : 고른 화일의 이름 고치기\n(INSERT)\",",
+            "replacement": "                      \"F6, ALT-R : 고른 화일의 이름 고치기 (INSERT)\","
+          },
+          {
+            "match": "                      \"F7, ALT-F : 같은 노래 화일 찾아가기(크기 순정\n렬 시)\",",
+            "replacement": "                      \"F7, ALT-F : 같은 노래 화일 찾아가기(크기 순정렬 시)\","
+          },
+          {
+            "match": "                      \"F8, ALT-D : 고른 노래, 가사 화일 지우기\n(DELETE)\",",
+            "replacement": "                      \"F8, ALT-D : 고른 노래, 가사 화일 지우기 (DELETE)\","
+          },
+          {
+            "match": "                      \"F10,ALT-X : 작업 끝내고 도스로 나가기\n(ESCAPE)\",",
+            "replacement": "                      \"F10,ALT-X : 작업 끝내고 도스로 나가기 (ESCAPE)\","
+          },
+          {
+            "match": "       color(TITLE); center(10,68,4,\"IMs, ISs 관리기 / XIMs 1.50 판\n좀 더 도움말\");",
+            "replacement": "       color(TITLE); center(10,68,4,\"IMs, ISs 관리기 / XIMs 1.50 판 좀 더 도움말\");"
+          },
+          {
+            "match": "          fputs(\"\\n                 XIMs V1.50  (C) XsOFT Corporati\non, 1991-1992\\n\",out);",
+            "replacement": "          fputs(\"\\n                 XIMs V1.50  (C) XsOFT Corporation, 1991-1992\\n\",out);"
+          },
+          {
+            "match": "          fputs(\"             ims, iss file manager program - BY Park\nJong Cheon, soubau.\\n\\n\",out);",
+            "replacement": "          fputs(\"             ims, iss file manager program - BY Park Jong Cheon, soubau.\\n\\n\",out);"
+          },
+          {
+            "match": "          fputs(\"                         >>> IMs, ISs 정보 화일\n<<<\\n\\n\",out);",
+            "replacement": "          fputs(\"                         >>> IMs, ISs 정보 화일 <<<\\n\\n\",out);"
+          },
+          {
+            "match": "          fputs(\" ===================================================\n==========================\\n\",out);",
+            "replacement": "          fputs(\" =============================================================================\\n\",out);",
+            "occurrences": 2
+          },
+          {
+            "match": "          fputs(\"   번호  이름     노래 제목          노래\n화일 가사 화일 만든 날짜\\n\",out);",
+            "replacement": "          fputs(\"   번호  이름     노래 제목          노래 화일 가사 화일 만든 날짜\\n\",out);"
+          },
+          {
+            "match": "                    ((ims[i].date>>9)+80)%100,(ims[i].date>>5)&0x0f,ims\n[i].date&0x1f);",
+            "replacement": "                    ((ims[i].date>>9)+80)%100,(ims[i].date>>5)&0x0f,ims[i].date&0x1f);"
+          },
+          {
+            "match": "          fputs(\"====================================================\n==========================\\n\",out);",
+            "replacement": "          fputs(\"==============================================================================\\n\",out);"
+          },
+          {
+            "match": "             strcpy(buf,ims[sel].name);strcat(buf,\".ISS\");unlink(bu\nf);",
+            "replacement": "             strcpy(buf,ims[sel].name);strcat(buf,\".ISS\");unlink(buf);"
+          },
+          {
+            "match": "              for (i=0;i<strlen(buf);i++) if (buf[i]=='.') buf[i]=\n0;",
+            "replacement": "              for (i=0;i<strlen(buf);i++) if (buf[i]=='.') buf[i]=0;"
+          }
+        ]
+      }
+    },
+    "0015": {
+      "a-p243-colorcontroller-ctor": {
+        "blocks": [
+          "a-p243-colorcontroller-ctor"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p243-colorcontroller-dtor": {
+        "blocks": [
+          "a-p243-colorcontroller-dtor"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p243-colorcontroller-get": {
+        "blocks": [
+          "a-p243-colorcontroller-get"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p243-getshadedcolor": {
+        "blocks": [
+          "a-p243-getshadedcolor"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p244-status": {
+        "blocks": [
+          "a-p244-status"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p245-direction": {
+        "blocks": [
+          "a-p245-direction"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p245-lux": {
+        "blocks": [
+          "a-p245-lux"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p245-light-ctor": {
+        "blocks": [
+          "a-p245-light-ctor"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p245-light-ctor-full": {
+        "blocks": [
+          "a-p245-light-ctor-full"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p245-light-copyctor": {
+        "blocks": [
+          "a-p245-light-copyctor"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p245-light-dtor": {
+        "blocks": [
+          "a-p245-light-dtor"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p245-light-set-full": {
+        "blocks": [
+          "a-p245-light-set-full"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p245-light-set-copy": {
+        "blocks": [
+          "a-p245-light-set-copy"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p245-light-get": {
+        "blocks": [
+          "a-p245-light-get"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p245-light-assign": {
+        "blocks": [
+          "a-p245-light-assign"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p245-lightnum": {
+        "blocks": [
+          "a-p245-lightnum"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p246-lightptr": {
+        "blocks": [
+          "a-p246-lightptr"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p246-colorctrl": {
+        "blocks": [
+          "a-p246-colorctrl"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p246-error": {
+        "blocks": [
+          "a-p246-error"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p246-sspace-ctor": {
+        "blocks": [
+          "a-p246-sspace-ctor"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p246-sspace-dtor": {
+        "blocks": [
+          "a-p246-sspace-dtor"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p246-setlightnum": {
+        "blocks": [
+          "a-p246-setlightnum"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p246-setlight": {
+        "blocks": [
+          "a-p246-setlight"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p246-setcolorctrl": {
+        "blocks": [
+          "a-p246-setcolorctrl"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p246-getlightnum": {
+        "blocks": [
+          "a-p246-getlightnum"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p246-getlight": {
+        "blocks": [
+          "a-p246-getlight"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p246-getcolorctrl": {
+        "blocks": [
+          "a-p246-getcolorctrl"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p246-sspace-get": {
+        "blocks": [
+          "a-p246-sspace-get"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p246-getillumination": {
+        "blocks": [
+          "a-p246-getillumination"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-p248-sspace-insert": {
+        "blocks": [
+          "b-p248-sspace-insert"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-p248-tempcolornum": {
+        "blocks": [
+          "b-p248-tempcolornum"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-p248-tempcolorptr": {
+        "blocks": [
+          "b-p248-tempcolorptr"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-p248-error": {
+        "blocks": [
+          "b-p248-error"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-p248-sobject-ctor": {
+        "blocks": [
+          "b-p248-sobject-ctor"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-p248-sobject-ctor-solid": {
+        "blocks": [
+          "b-p248-sobject-ctor-solid"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-p248-sobject-ctor-file": {
+        "blocks": [
+          "b-p248-sobject-ctor-file"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-p248-sobject-dtor": {
+        "blocks": [
+          "b-p248-sobject-dtor"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-p248-settempcolornum": {
+        "blocks": [
+          "b-p248-settempcolornum"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-p249-sobject-get": {
+        "blocks": [
+          "b-p249-sobject-get"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-p249-sobject-insert": {
+        "blocks": [
+          "b-p249-sobject-insert"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "clrctrl-header": {
+        "block": "b-list1",
+        "rows": [
+          1,
+          23
+        ],
+        "format": "hpp",
+        "joins": [],
+        "basename": "clrctrl"
+      },
+      "clrctrl": {
+        "block": "b-list1",
+        "rows": [
+          24,
+          43
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "sspace-header": {
+        "block": "b-list2",
+        "rows": [
+          1,
+          83
+        ],
+        "format": "hpp",
+        "joins": [],
+        "basename": "sspace"
+      },
+      "sspace": {
+        "block": "b-list2",
+        "rows": [
+          84,
+          168
+        ],
+        "format": "cpp",
+        "joins": [
+          {
+            "match": "%d\nlights",
+            "replacement": "%d lights",
+            "occurrences": 2
+          }
+        ]
+      },
+      "sobject-header": {
+        "block": "b-list3",
+        "rows": [
+          1,
+          54
+        ],
+        "format": "hpp",
+        "joins": [],
+        "basename": "sobject"
+      },
+      "sobject": {
+        "block": "b-list3",
+        "rows": [
+          55,
+          168
+        ],
+        "format": "cpp",
+        "joins": [
+          {
+            "match": "%d\ntemp colors",
+            "replacement": "%d temp colors",
+            "occurrences": 1
+          }
+        ]
+      },
+      "test3": {
+        "block": "b-list4",
+        "rows": [
+          1,
+          40
+        ],
+        "format": "cpp",
+        "joins": []
+      }
+    },
+    "0016": {
+      "a-p258-config-command": {
+        "blocks": [
+          "a-p258-config-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p258-config-file-line": {
+        "blocks": [
+          "a-p258-config-file-line"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p259-video": {
+        "blocks": [
+          "a-p259-video"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p259-adapter": {
+        "blocks": [
+          "a-p259-adapter"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p259-autokeyname": {
+        "blocks": [
+          "a-p259-autokeyname"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p259-demo-command": {
+        "blocks": [
+          "a-p259-demo-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p259-fpu": {
+        "blocks": [
+          "a-p259-fpu"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p260-passes": {
+        "blocks": [
+          "b-p260-passes"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p260-float": {
+        "blocks": [
+          "b-p260-float"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p260-type": {
+        "blocks": [
+          "b-p260-type"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p260-lname": {
+        "blocks": [
+          "b-p260-lname"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p260-ifs": {
+        "blocks": [
+          "b-p260-ifs"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p260-maxiter": {
+        "blocks": [
+          "b-p260-maxiter"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p260-map": {
+        "blocks": [
+          "b-p260-map"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p260-exitnoask": {
+        "blocks": [
+          "b-p260-exitnoask"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p260-savename": {
+        "blocks": [
+          "b-p260-savename"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p260-textsafe": {
+        "blocks": [
+          "b-p260-textsafe"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p261-printer": {
+        "blocks": [
+          "b-p261-printer"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p261-printer-example": {
+        "blocks": [
+          "b-p261-printer-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p261-printfilename": {
+        "blocks": [
+          "b-p261-printfilename"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p261-copy-command": {
+        "blocks": [
+          "b-p261-copy-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "c-p266-lsystem-code": {
+        "blocks": [
+          "c-p266-lsystem-code"
+        ],
+        "format": "l",
+        "joins": []
+      },
+      "c-p266-testpt-code": {
+        "blocks": [
+          "c-p266-testpt-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "c-p267-formula-code": {
+        "blocks": [
+          "c-p267-formula-code"
+        ],
+        "format": "frm",
+        "joins": []
+      },
+      "c-p267-help-command": {
+        "blocks": [
+          "c-p267-help-command"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0017": {
+      "a-p273-annotated-loop": {
+        "blocks": [
+          "a-p273-annotated-loop"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "create()하고\n        draw()한다.",
+            "replacement": "create()하고 draw()한다."
+          },
+          {
+            "match": "이 함수들은\n        is_sta()",
+            "replacement": "이 함수들은 is_sta()"
+          },
+          {
+            "match": "더이상 아래로 떨\n        어지지",
+            "replacement": "더이상 아래로 떨어지지"
+          },
+          {
+            "match": "down() 함\n        수도",
+            "replacement": "down() 함수도"
+          },
+          {
+            "match": "블럭이 떨\n        어지는",
+            "replacement": "블럭이 떨어지는"
+          }
+        ]
+      },
+      "a-p273-example1-code": {
+        "blocks": [
+          "a-p273-example1-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p274-example2-code": {
+        "blocks": [
+          "a-p274-example2-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p274-example3-code": {
+        "blocks": [
+          "a-p274-example3-code"
+        ],
+        "format": "cpp",
+        "joins": [],
+        "annotation_suffixes": [
+          "    // sco는 각 블럭의 점수이고 rot_n은 한 형태의 블럭",
+          "       이 가지는 모양 수이다. co는 각 블럭의 색이다.",
+          "  // shape[4][3][2]는 블럭 모양 하나당 중심점을 제",
+          "                       외한 3점의 상대 좌표 [3][2]로 rot_n의 최대치가"
+        ],
+        "omit_rows": [
+          "                         4이므로 이처럼 표현한다."
+        ]
+      },
+      "a-p274-example4-code": {
+        "blocks": [
+          "a-p274-example4-code"
+        ],
+        "format": "cpp",
+        "joins": [],
+        "annotation_suffixes": [
+          "         // class block은 매우 중요한 일을 한다. x, y,",
+          "                 rot은 블럭의 중심점 좌표와 모양을 나타내고,",
+          "     sd_idx, *sdp는 static으로, 메모리에 고정된",
+          "       seven_data를 참조하는 데 쓰인다."
+        ]
+      },
+      "a-p275-example5-code": {
+        "blocks": [
+          "a-p275-example5-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-p276-example6-code": {
+        "blocks": [
+          "a-p276-example6-code"
+        ],
+        "format": "cpp",
+        "joins": [
+          {
+            "match": "쌓고 블\n럭이 다시",
+            "replacement": "쌓고 블럭이 다시"
+          }
+        ]
+      },
+      "tet": {
+        "blocks": [
+          "a-list1"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "tet-header": {
+        "blocks": [
+          "a-list2"
+        ],
+        "format": "hpp",
+        "joins": [],
+        "basename": "tet"
+      },
+      "tet_b": {
+        "blocks": [
+          "a-list3",
+          "b-list3"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "tet_t": {
+        "blocks": [
+          "b-list4"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "tet_s": {
+        "blocks": [
+          "b-list5"
+        ],
+        "format": "cpp",
+        "joins": []
+      }
+    },
+    "0023": {
+      "shell-fragment": {
+        "blocks": [
+          "p300-listing-left",
+          "p300-listing-right",
+          "p301-listing-left",
+          "p301-listing-right",
+          "p302-listing-left",
+          "p302-listing-right",
+          "p303-listing-left",
+          "p303-listing-right",
+          "p304-listing-left",
+          "p304-listing-right",
+          "p305-listing-left",
+          "p305-listing-right"
+        ],
+        "format": "c",
+        "joins": [
+          {
+            "match": "            fprintf(stderr, \"%s: No such file or\ndirectory\\n\", cline[1]);",
+            "replacement": "            fprintf(stderr, \"%s: No such file or directory\\n\", cline[1]);"
+          }
+        ]
+      }
+    },
+    "0024": {
+      "a-p311-include-example": {
+        "blocks": [
+          "a-p311-include-example"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "a-p311-model-example": {
+        "blocks": [
+          "a-p311-model-example"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "a-p312-macro-commands": {
+        "blocks": [
+          "a-p312-macro-commands"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p312-turbo-commands": {
+        "blocks": [
+          "a-p312-turbo-commands"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p318-lbc-string": {
+        "blocks": [
+          "b-p318-lbc-string"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "b-p318-lbc-memory-data": {
+        "blocks": [
+          "b-p318-lbc-memory-data"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "b-p318-lbc-boot-data": {
+        "blocks": [
+          "b-p318-lbc-boot-data"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "b-p318-figure14-dump": {
+        "blocks": [
+          "b-p318-figure14-dump"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p318-lbc-memory-cure-data": {
+        "blocks": [
+          "b-p318-lbc-memory-cure-data"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "b-p318-lbc-boot-cure-data": {
+        "blocks": [
+          "b-p318-lbc-boot-cure-data"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "b-p318-pingpong-string": {
+        "blocks": [
+          "b-p318-pingpong-string"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "c-p319-pp-memory-data": {
+        "blocks": [
+          "c-p319-pp-memory-data"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "c-p319-pp-boot-data": {
+        "blocks": [
+          "c-p319-pp-boot-data"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "c-p319-pp-memory-cure-data": {
+        "blocks": [
+          "c-p319-pp-memory-cure-data"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "c-p319-figure15-dump-a": {
+        "blocks": [
+          "c-p319-figure15-dump-a"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "c-p319-figure15-dump-b": {
+        "blocks": [
+          "c-p319-figure15-dump-b"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "c-p319-pp-boot-cure-data": {
+        "blocks": [
+          "c-p319-pp-boot-cure-data"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "c-p319-jerusalem-string": {
+        "blocks": [
+          "c-p319-jerusalem-string"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "c-p319-jerusalem-memory-data": {
+        "blocks": [
+          "c-p319-jerusalem-memory-data"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "c-p319-figure16-dump": {
+        "blocks": [
+          "c-p319-figure16-dump"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "c-p320-jerusalem-com-data": {
+        "blocks": [
+          "c-p320-jerusalem-com-data"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "c-p320-jerusalem-exe-data": {
+        "blocks": [
+          "c-p320-jerusalem-exe-data"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "c-p320-jerusalem-memory-cure-data": {
+        "blocks": [
+          "c-p320-jerusalem-memory-cure-data"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "c-p320-jerusalem-com-cure-data": {
+        "blocks": [
+          "c-p320-jerusalem-com-cure-data"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "c-p320-jerusalem-exe-cure-data": {
+        "blocks": [
+          "c-p320-jerusalem-exe-cure-data"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "c-p320-darkavenger-string": {
+        "blocks": [
+          "c-p320-darkavenger-string"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "c-p320-figure17-jump": {
+        "blocks": [
+          "c-p320-figure17-jump"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "c-p320-figure17-dump": {
+        "blocks": [
+          "c-p320-figure17-dump"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "c-p321-darkavenger-memory-data": {
+        "blocks": [
+          "c-p321-darkavenger-memory-data"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "c-p321-darkavenger-com-data": {
+        "blocks": [
+          "c-p321-darkavenger-com-data"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "c-p321-darkavenger-exe-data": {
+        "blocks": [
+          "c-p321-darkavenger-exe-data"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "c-p321-darkavenger-memory-cure-data": {
+        "blocks": [
+          "c-p321-darkavenger-memory-cure-data"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "c-p321-darkavenger-com-cure-data": {
+        "blocks": [
+          "c-p321-darkavenger-com-cure-data"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "c-p321-darkavenger-exe-cure-data": {
+        "blocks": [
+          "c-p321-darkavenger-exe-cure-data"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "list1": {
+        "blocks": [
+          "c-p322-listing1-code"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "list2": {
+        "blocks": [
+          "c-p322-listing2-code-a",
+          "c-p322-listing2-code-b",
+          "c-p323-listing2-code-c"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "list3": {
+        "blocks": [
+          "c-p323-listing3-code-a",
+          "c-p323-listing3-code-b",
+          "c-p324-listing3-code-c"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "list4": {
+        "blocks": [
+          "c-p324-listing4-code-a",
+          "c-p324-listing4-code-b",
+          "d-p325-listing4-code-c"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "list5": {
+        "blocks": [
+          "d-p325-listing5-code-a",
+          "d-p325-listing5-code-b",
+          "d-p325-listing5-code-c",
+          "d-p325-listing5-code-d"
+        ],
+        "format": "asm",
+        "joins": []
+      }
+    },
+    "0026": {
+      "a-p362-shell1": {
+        "blocks": [
+          "a-p362-shell1"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p362-shell2": {
+        "blocks": [
+          "a-p362-shell2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p362-figure2-console": {
+        "blocks": [
+          "a-p362-figure2-console"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "ASM\\TD\n;C:",
+            "replacement": "ASM\\TD;C:"
+          }
+        ]
+      },
+      "a-p363-figure4-hex-top": {
+        "blocks": [
+          "a-p363-figure4-hex-top"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p363-figure4-ascii-top": {
+        "blocks": [
+          "a-p363-figure4-ascii-top"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p363-figure4-hex-bottom": {
+        "blocks": [
+          "a-p363-figure4-hex-bottom"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p363-figure4-ascii-bottom": {
+        "blocks": [
+          "a-p363-figure4-ascii-bottom"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p364-main-signature": {
+        "blocks": [
+          "a-p364-main-signature"
+        ],
+        "format": "c",
+        "joins": [
+          {
+            "match": "*_\nenv[]",
+            "replacement": "*_env[]"
+          }
+        ]
+      },
+      "a-p364-example1-before": {
+        "blocks": [
+          "a-p364-example1-before"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p364-example1-buffer": {
+        "blocks": [
+          "a-p364-example1-buffer"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p364-example1-after": {
+        "blocks": [
+          "a-p364-example1-after"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p364-example2-fields": {
+        "blocks": [
+          "a-p364-example2-fields"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p365-autopath-signature": {
+        "blocks": [
+          "a-p365-autopath-signature"
+        ],
+        "format": "c",
+        "joins": [
+          {
+            "match": "ch\nar *_argv",
+            "replacement": "char *_argv"
+          }
+        ]
+      },
+      "a-p365-disk-signature": {
+        "blocks": [
+          "a-p365-disk-signature"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "disk-check": {
+        "blocks": [
+          "a-p365-disk-code-a",
+          "a-p365-disk-code-b"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p365-fileio-signature": {
+        "blocks": [
+          "a-p365-fileio-signature"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p365-insert-signature": {
+        "blocks": [
+          "a-p365-insert-signature"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p365-insert-examples": {
+        "blocks": [
+          "a-p365-insert-examples"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p365-delete-signature": {
+        "blocks": [
+          "a-p365-delete-signature"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-p365-delete-example": {
+        "blocks": [
+          "a-p365-delete-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p365-comspec-signature": {
+        "blocks": [
+          "a-p365-comspec-signature"
+        ],
+        "format": "c",
+        "joins": [
+          {
+            "match": "MENU *\nmptr)",
+            "replacement": "MENU *mptr)"
+          }
+        ]
+      },
+      "a-p366-table1-options": {
+        "blocks": [
+          "a-p366-table1-options"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p366-table1-examples": {
+        "blocks": [
+          "a-p366-table1-examples"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-p366-ask-signature": {
+        "blocks": [
+          "a-p366-ask-signature"
+        ],
+        "format": "c",
+        "joins": [
+          {
+            "match": "new_\npath,",
+            "replacement": "new_path,"
+          }
+        ]
+      },
+      "a-p366-warning-command": {
+        "blocks": [
+          "a-p366-warning-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "listing1": {
+        "blocks": [
+          "b-p367-listing1-code-a1",
+          "b-p367-listing1-code-a2",
+          "b-p367-listing1-code-a3",
+          "b-p367-listing1-code-a4",
+          "b-p367-listing1-code-b1",
+          "b-p367-listing1-code-b2",
+          "b-p367-listing1-code-b3",
+          "b-p367-listing1-code-b4",
+          "b-p368-listing1-code-c1",
+          "b-p368-listing1-code-c2"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "listing2": {
+        "blocks": [
+          "b-p368-listing2-code-a1",
+          "b-p368-listing2-code-a2",
+          "b-p368-listing2-code-b1",
+          "b-p368-listing2-code-b2",
+          "b-p368-listing2-code-b3",
+          "b-p368-listing2-code-b4",
+          "b-p369-listing2-code-c1",
+          "b-p369-listing2-code-c2",
+          "b-p369-listing2-code-c3",
+          "b-p369-listing2-code-c4",
+          "b-p369-listing2-code-d1",
+          "b-p369-listing2-code-d2"
+        ],
+        "format": "c",
+        "joins": [
+          {
+            "match": "Environment \\ Path\nthe Insert",
+            "replacement": "Environment \\ Path the Insert"
+          },
+          {
+            "match": "Directory name Environment\nPath \\ the Insert",
+            "replacement": "Directory name Environment Path \\ the Insert"
+          },
+          {
+            "match": "AUTOEXEC.BAT\nTypeing",
+            "replacement": "AUTOEXEC.BAT Typeing"
+          }
+        ]
+      },
+      "listing3": {
+        "blocks": [
+          "b-p369-listing3-code-a1",
+          "b-p369-listing3-code-a2",
+          "b-p369-listing3-code-a3",
+          "b-p370-listing3-code-b1",
+          "b-p370-listing3-code-b2",
+          "b-p370-listing3-code-b3",
+          "b-p370-listing3-code-b4",
+          "b-p370-listing3-code-c1",
+          "b-p370-listing3-code-c2",
+          "b-p370-listing3-code-c3",
+          "b-p370-listing3-code-c4"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "listing4": {
+        "blocks": [
+          "b-p371-listing4-code-a1",
+          "b-p371-listing4-code-a2",
+          "b-p371-listing4-code-b1",
+          "b-p371-listing4-code-b2"
+        ],
+        "format": "h",
+        "joins": []
+      }
+    },
+    "0029": {
+      "b-p385-selection-code": {
+        "blocks": [
+          "b-p385-selection-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p386-mode-code": {
+        "blocks": [
+          "b-p386-mode-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p386-port-code": {
+        "blocks": [
+          "b-p386-port-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p387-hex307": {
+        "blocks": [
+          "b-p387-hex307"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p387-hex90": {
+        "blocks": [
+          "b-p387-hex90"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p388-turbo-example": {
+        "blocks": [
+          "b-p388-turbo-example"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-p388-asm-example1": {
+        "blocks": [
+          "b-p388-asm-example1"
+        ],
+        "format": "asm",
+        "joins": [
+          {
+            "match": "레지스터에 읽어들인\n                  값을 저장",
+            "replacement": "레지스터에 읽어들인 값을 저장"
+          }
+        ]
+      },
+      "b-p388-asm-example2": {
+        "blocks": [
+          "b-p388-asm-example2"
+        ],
+        "format": "asm",
+        "joins": [
+          {
+            "match": "레지스터에 있는 값을\n                  지정 포트",
+            "replacement": "레지스터에 있는 값을 지정 포트"
+          }
+        ]
+      },
+      "b-p388-flow-step1": {
+        "blocks": [
+          "b-p388-flow-step1"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p388-flow-step2": {
+        "blocks": [
+          "b-p388-flow-step2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p388-flow-step3": {
+        "blocks": [
+          "b-p388-flow-step3"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p388-flow-step4": {
+        "blocks": [
+          "b-p388-flow-step4"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p388-flow-step5": {
+        "blocks": [
+          "b-p388-flow-step5"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-p388-flow-step6": {
+        "blocks": [
+          "b-p388-flow-step6"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "my_diz-header": {
+        "blocks": [
+          "c-p391-h01-22",
+          "c-p391-h23-44"
+        ],
+        "format": "h",
+        "joins": [],
+        "basename": "my_diz"
+      },
+      "my_diz": {
+        "blocks": [
+          "c-p391-c001-018",
+          "c-p391-c019-035",
+          "c-p391-c036-065",
+          "c-p391-c066-095",
+          "c-p391-c096-126",
+          "c-p392-c127-156",
+          "c-p392-c157-186",
+          "c-p392-c187-217",
+          "c-p392-c218-247",
+          "c-p392-c248-277",
+          "c-p392-c278-307",
+          "c-p393-c308-337",
+          "c-p393-c338-367",
+          "c-p393-c368-398",
+          "c-p393-c399-428",
+          "c-p393-c429-458",
+          "c-p393-c459-488",
+          "c-p394-c489-518",
+          "c-p394-c519-548",
+          "c-p394-c549-578",
+          "c-p394-c579-608",
+          "c-p394-c609-638",
+          "c-p394-c639-668",
+          "d-p395-c669-698",
+          "d-p395-c699-728",
+          "d-p395-c729-758",
+          "d-p395-c759-788",
+          "d-p395-c789-823"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "assembler": {
+        "blocks": [
+          "d-p395-a001-017",
+          "d-p396-a018-043",
+          "d-p396-a044-068",
+          "d-p396-a069-093",
+          "d-p396-a094-118"
+        ],
+        "format": "asm",
+        "joins": []
+      }
+    },
+    "0032": {
+      "globals": {
+        "blocks": [
+          "b-p411-listing-left",
+          "b-p411-listing-right"
+        ],
+        "format": "bas",
+        "joins": []
+      }
+    },
+    "0034": {
+      "p413-code1": {
+        "blocks": [
+          "p413-code1"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "p413-code2": {
+        "blocks": [
+          "p413-code2"
+        ],
+        "format": "prg",
+        "joins": [
+          {
+            "match": "              →code+SPACE(3)\n              +코드 화일→내용",
+            "replacement": "              →code+SPACE(3)+코드 화일→내용"
+          },
+          {
+            "match": "    mtable[i]:=SPACE(2)+코드 화일\n              →code+SPACE(3)+코드 화일→내용",
+            "replacement": "    mtable[i]:=SPACE(2)+코드 화일→code+SPACE(3)+코드 화일→내용"
+          }
+        ]
+      }
+    },
+    "0035": {
+      "p414-modecon-command": {
+        "blocks": [
+          "p414-modecon-command"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0036": {
+      "p415-listing1-code": {
+        "blocks": [
+          "p415-listing1-code"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "p415-listing2-code": {
+        "blocks": [
+          "p415-listing2-code"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "p416-listing3-code": {
+        "blocks": [
+          "p416-listing3-code"
+        ],
+        "format": "prg",
+        "joins": []
+      }
+    },
+    "0037": {
+      "p422-config-code": {
+        "blocks": [
+          "p422-config-code"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0042": {
+      "p438-war-program": {
+        "blocks": [
+          "p438-war-program"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "제 1 대 수칙 : 방위는 전쟁시에 도시락을 흔들어 적의 레이다를\n        교란시킨다.",
+            "replacement": "제 1 대 수칙 : 방위는 전쟁시에 도시락을 흔들어 적의 레이다를 교란시킨다."
+          },
+          {
+            "match": "제 3 대 수칙 : 방위는 적의 여부대를 만났을 때 몸으로 적의\n        부대를 무력화시킨다.",
+            "replacement": "제 3 대 수칙 : 방위는 적의 여부대를 만났을 때 몸으로 적의 부대를 무력화시킨다."
+          },
+          {
+            "match": "제 5 대 수칙 : 방위는 전쟁 시라도 반드시 5시 30분이면\n        퇴근한다.",
+            "replacement": "제 5 대 수칙 : 방위는 전쟁 시라도 반드시 5시 30분이면 퇴근한다."
+          }
+        ]
+      }
+    },
+    "0044": {
+      "p416-debug-script": {
+        "blocks": [
+          "p416-debug-script"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "p416-commands": {
+        "blocks": [
+          "p416-commands"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    }
+  },
+  "reference_block_order": {
+    "0011": [
+      "a-p208-yes-example",
+      "a-p209-menu-example",
+      "a-list1",
+      "a-p210-list2",
+      "a-p210-list3",
+      "a-p211-progress-example",
+      "a-p211-data1",
+      "a-p211-data2",
+      "a-p211-struct",
+      "a-p211-put-prototype",
+      "a-p211-get-prototype",
+      "a-p212-word-prototype",
+      "a-p212-copy-prototype",
+      "a-p212-read-file",
+      "a-read-one",
+      "a-list4-partial",
+      "b-list4-tail"
+    ],
+    "0012": [
+      "p219-list1",
+      "p219-list2",
+      "list3",
+      "p220-list4",
+      "p220-list5",
+      "list6"
+    ],
+    "0013": [
+      "a-p226-variable-catalogue",
+      "a-function-catalogue",
+      "a-p227-list1-opening",
+      "b-list1-continuation",
+      "b-p229-list2",
+      "b-p229-list3",
+      "b-p229-list4",
+      "b-list5"
+    ]
+  }
+}

@@ -1,5 +1,30 @@
 # PDF restoration progress
 
+## December 1992 logical listings · 2026-12-07
+
+The mapped-listing pass covers all 324 code blocks across 19 articles.
+Its 237 exports include 49 joins. In the XIMs file manager, the column
+edge divided string literals, the reread label and the argument to unlink.
+The recipe records each replacement. Spaces between words in printed
+messages are editorial readings, including the space before soubau in
+article 0014. The shell fragment on pages 300–305 retains the explicit
+backslash continuation and joins a diagnostic split inside its string.
+
+The three graphics header/implementation pairs in article 0015 have
+separate downloads with their printed filenames. The Tetris declaration
+examples on page 274 have commentary alongside the code. Their downloads
+use the declaration column, with both columns preserved in the article.
+Article 0011's page 210 menu excerpt ends at the assignment to by2. Its
+shorter read_one_plan excerpt also ends inside the function. The complete
+return statement is visible in the separate Listing 4 transcription.
+The frame grabber header, main C program and assembler routine each
+span multiple panels. The antivirus listings retain the distinction
+between signatures, diagnostic illustrations and the four vaccine programs.
+
+All 237 reader displays, clipboard copies and downloads matched the
+export files at a 320-pixel viewport. Execution and historical compiler
+compatibility remain unverified.
+
 ## September 1991 logical listings · 2026-12-07
 
 All 111 archived code blocks across 13 articles have reader exports.
