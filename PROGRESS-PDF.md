@@ -10535,3 +10535,12 @@ occurrence count, the single newline in its printed match and the exact
 replacement at each recorded character offset. Each record identifies
 its recipe list and entry index. The other 266 entries still require
 reconciliation with subsequent edits or repeated export text.
+
+August and September 1984, March 1985, January 1988 and March 1993.
+Located 137 Join entries whose replacements still include printed
+columns removed by the export recipe. For each, the audit records where
+the source begins within the replacement and where the entire source
+row occurs uniquely in the reader. Verified each character slice and
+both row boundaries. January 1988 article 0012 BGV2.bas, for example,
+retains the joined text starting after four printout characters.
+The standalone join-list check now has 129 entries left to locate.

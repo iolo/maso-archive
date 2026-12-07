@@ -413,7 +413,23 @@ def reader_inventory(data, projection):
                 locations = []
                 for index, join in enumerate(joins):
                     replacement = join['replacement']
-                    if not replacement or text.count(replacement) != join.get('occurrences', 1):
+                    if not replacement:
+                        continue
+                    if text.count(replacement) != join.get('occurrences', 1):
+                        layout = recipe.get('scan_assembly_columns', {})
+                        if field == 'joins' and layout and replacement not in text and join.get('occurrences', 1) == 1:
+                            prefix = re.match(layout['prefix'], replacement)
+                            if prefix:
+                                column = layout.get('source_column', prefix.end())
+                                row = replacement[column:]
+                                framed = '\n' + text.removesuffix('\n') + '\n'
+                                needle = '\n' + row + '\n'
+                                offset = framed.find(needle)
+                                if (row.strip() and column >= prefix.end() and
+                                        not replacement[prefix.end():column].strip() and
+                                        offset >= 0 and framed.find(needle, offset + 1) < 0):
+                                    locations.append(dict(join_index=index, start_chars=[offset],
+                                                          replacement_source_column=column))
                         continue
                     offsets = [m.start() for m in re.finditer(re.escape(replacement), text)]
                     locations.append(dict(join_index=index, start_chars=offsets))
