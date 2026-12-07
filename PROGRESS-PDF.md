@@ -7692,3 +7692,12 @@ records use repeated coordinate groupings. In the drawing routine the
 second board index continues at a deeper indent. The annotated game loop
 retains one explanation per action after its existing joins. All 237
 December reader exports matched the previous build byte for byte.
+
+December 1992 article 0012, handwritten digit recognition. Applied fourteen
+Join decisions across listings 1, 2, 3 and 5. These restore split arguments,
+comparisons, loop increments and array assignments, including an assignment
+in listing 5 interrupted by a blank row. Recorded Keep for the direction
+branches in listing 4 and the digit conversion switch in listing 6.
+The angle call beside the printed transcription fragment "15:" in listing
+3 still needs a boundary check. Verified all 237 reader exports against
+the prior reader with the recorded joins applied.

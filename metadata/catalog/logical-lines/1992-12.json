@@ -397,42 +397,148 @@
           "list3"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "ang2)\n== -1",
+            "replacement": "ang2) == -1",
+            "reason": "The flush-left fragment completes the preceding argument, comparison, index or assignment."
+          },
+          {
+            "decision": "Join",
+            "match": "ang2) <\n-1",
+            "replacement": "ang2) < -1",
+            "reason": "The flush-left fragment completes the preceding argument, comparison, index or assignment."
+          },
+          {
+            "decision": "Join",
+            "match": "degree[d_index +\n1]",
+            "replacement": "degree[d_index + 1]",
+            "reason": "The flush-left fragment completes the preceding argument, comparison, index or assignment."
+          }
+        ]
       },
       "list6": {
         "blocks": [
           "list6"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "convert_number(int sum)\n{\n        int value;\n\n        switch(sum){\n                case 1 : value = 1;\n                        break;\n                case 5: value = 2;\n                        break;\n                case 6: value = 3;\n                        break;\n                case 14: value = 4;\n                        break;\n                case 18 : value = 5;\n                        break;\n                case 34: value = 6;\n                        break;\n                case 2 : value = 7;\n                        break;\n                case 8 : value = 8;\n                        break;\n                case 44: value = 9;\n                        break;\n                case 24: value = 0;\n                        break;\n        }\n        return(value);\n}",
+            "reason": "Each case assigns a digit and the next row breaks from the switch."
+          }
+        ]
       },
       "list2": {
         "blocks": [
           "p219-list2"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "s->source[j].x,\ns->source[j].y",
+            "replacement": "s->source[j].x,s->source[j].y",
+            "reason": "The flush-left fragment completes the preceding argument, comparison, index or assignment."
+          },
+          {
+            "decision": "Join",
+            "match": "prey) <\nREL_THRESH",
+            "replacement": "prey) < REL_THRESH",
+            "reason": "The flush-left fragment completes the preceding argument, comparison, index or assignment."
+          }
+        ]
       },
       "list4": {
         "blocks": [
           "p220-list4"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include \"global.h\"\n\npre_inc_dec(Stroke_Type *s)\n{\n        int count = 0;\n        int i = 0;\n\n        if(s->trans[0].x < s->trans[1].x ) s->direct[count] = 1;\n        else s->direct[count] = 0;\n\n        for(i = 1; i < s->T_max - 1; i++){\n                if(s->trans[i].x < s->trans[i + 1].x ){\n                        if(s->direct[count] != 1) s->direct[++count] = 1;\n                }\n                else if(s->direct[count] != 0) s->direct[++count] = 0;\n        }\n        s->D_max = count + 1;\n}",
+            "reason": "The branch bodies separately update the direction and count."
+          }
+        ]
       },
       "list1": {
         "blocks": [
           "p219-list1"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "ScrollRegion(x2,\ny2)",
+            "replacement": "ScrollRegion(x2,y2)",
+            "reason": "The flush-left fragment completes the preceding argument, comparison, index or assignment."
+          }
+        ]
       },
       "list5": {
         "blocks": [
           "p220-list5"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "                if(r->result[k].number == 0){\n                        for(j = 0; j < s->stroke[i].D_max;\nj++)",
+            "replacement": "                if(r->result[k].number == 0){\n                        for(j = 0; j < s->stroke[i].D_max; j++)",
+            "reason": "The flush-left increment completes the for header."
+          },
+          {
+            "decision": "Join",
+            "match": "        /* 획이 연결되었을 때 필요한 정보를 이전 정보와 연결한다. */\n                        for(j = 0; j < s->stroke[i].D_max;\nj++)",
+            "replacement": "        /* 획이 연결되었을 때 필요한 정보를 이전 정보와 연결한다. */\n                        for(j = 0; j < s->stroke[i].D_max; j++)",
+            "reason": "The flush-left increment completes the for header."
+          },
+          {
+            "decision": "Join",
+            "match": "direct_con[j] =\n\ns->stroke",
+            "replacement": "direct_con[j] = s->stroke",
+            "reason": "The flush-left fragment completes the preceding argument, comparison, index or assignment."
+          },
+          {
+            "decision": "Join",
+            "match": "number =\ns->stroke",
+            "replacement": "number = s->stroke",
+            "reason": "The flush-left fragment completes the preceding argument, comparison, index or assignment."
+          },
+          {
+            "decision": "Join",
+            "match": "direct_con[r->result[k].number +\nj] =\n\ns->stroke[i].direct[\nj];",
+            "replacement": "direct_con[r->result[k].number + j] = s->stroke[i].direct[j];",
+            "reason": "The flush-left fragment completes the preceding argument, comparison, index or assignment."
+          },
+          {
+            "decision": "Join",
+            "match": "number +=\ns->stroke",
+            "replacement": "number += s->stroke",
+            "reason": "The flush-left fragment completes the preceding argument, comparison, index or assignment."
+          },
+          {
+            "decision": "Join",
+            "match": "sum +=\n1;",
+            "replacement": "sum += 1;",
+            "reason": "The flush-left fragment completes the preceding argument, comparison, index or assignment."
+          },
+          {
+            "decision": "Join",
+            "match": "end_pos +\n2))",
+            "replacement": "end_pos + 2))",
+            "reason": "The flush-left fragment completes the preceding argument, comparison, index or assignment."
+          }
+        ]
       }
     },
     "0013": {
