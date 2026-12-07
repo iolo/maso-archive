@@ -43,7 +43,8 @@
             "",
             ""
           ]
-        }
+        },
+        "boundary_review": "Keep the starts of the 3 numbered BASIC lines. Their numbers increase from 10 through 100."
       },
       "basic-speed-list6": {
         "format": "bas",
@@ -174,7 +175,8 @@
             "",
             " "
           ]
-        }
+        },
+        "boundary_review": "Keep the starts of the 114 numbered BASIC lines. Their numbers increase from 100 through 10090."
       },
       "p105-example1": {
         "block": "opening-p105-example1",
@@ -1217,7 +1219,8 @@
               }
             ]
           }
-        }
+        },
+        "boundary_review": "Keep the starts of the 270 numbered BASIC lines. Their numbers increase from 10 through 2760."
       }
     },
     "0008": {
@@ -1314,7 +1317,8 @@
               "separator": " "
             }
           ]
-        }
+        },
+        "boundary_review": "Keep the starts of the 28 numbered BASIC lines. Their numbers increase from 9 through 360."
       },
       "spin-obj": {
         "blocks": [
@@ -1394,7 +1398,8 @@
               "separator": " "
             }
           ]
-        }
+        },
+        "boundary_review": "Keep the starts of the 10 numbered BASIC lines. Their numbers increase from 100 through 190."
       },
       "crowded-speedway": {
         "blocks": [
@@ -1516,7 +1521,8 @@
             "",
             ""
           ]
-        }
+        },
+        "boundary_review": "Keep the starts of the 67 numbered BASIC lines. Their numbers increase from 0 through 510."
       }
     },
     "0014": {
@@ -1560,7 +1566,8 @@
           "msx-loader-program:printed:8040": [
             ""
           ]
-        }
+        },
+        "boundary_review": "Keep the starts of the 134 numbered BASIC lines. Their numbers increase from 1000 through 8070."
       }
     },
     "0006": {
@@ -2061,7 +2068,8 @@
               "separator": " "
             }
           ]
-        }
+        },
+        "boundary_review": "Keep the starts of the 237 numbered BASIC lines. Their numbers increase from 10 through 41999."
       }
     },
     "0025": {
@@ -2341,7 +2349,8 @@
               "reason": "Adjacent decorative ampersand runs have unresolved counts and spacing in this label comment."
             }
           ]
-        }
+        },
+        "boundary_review": "Keep the starts of the 147 numbered BASIC lines. Their numbers increase from 1 through 1380."
       }
     },
     "0024": {
@@ -2546,7 +2555,8 @@
               "separator": ""
             }
           ]
-        }
+        },
+        "boundary_review": "Keep the starts of the 75 numbered BASIC lines. Their numbers increase from 10 through 700."
       },
       "listing-2": {
         "format": "bas",
@@ -2572,7 +2582,8 @@
               "separator": ""
             }
           ]
-        }
+        },
+        "boundary_review": "Keep the starts of the 42 numbered BASIC lines. Their numbers increase from 10 through 400."
       },
       "listing-3": {
         "format": "bas",
@@ -2591,7 +2602,8 @@
               "separator": ""
             }
           ]
-        }
+        },
+        "boundary_review": "Keep the starts of the 56 numbered BASIC lines. Their numbers increase from 10 through 550."
       },
       "listing-4": {
         "format": "bas",
@@ -2609,7 +2621,8 @@
               "reason": "Only the closing quote is on the continuation row. The original trailing space count in the printed message is unresolved."
             }
           ]
-        }
+        },
+        "boundary_review": "Keep the starts of the 62 numbered BASIC lines. Their numbers increase from 10 through 580."
       }
     },
     "0007": {
@@ -3108,7 +3121,8 @@
               "separator": " "
             }
           ]
-        }
+        },
+        "boundary_review": "Keep the starts of the 568 numbered BASIC lines. Their numbers increase from 1000 through 6670."
       },
       "round-direct-mode": {
         "block": "opening-p71-right-middle",

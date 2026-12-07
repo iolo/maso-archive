@@ -9736,3 +9736,11 @@ Recorded Keep across twenty examples. The repeated XBASE tables on
 pages 55 and 56 both preserve two rows of dots between DFB records.
 The page 58 clear routine uses paired vertical dots for omitted stores.
 All 174 December reader entries matched the preceding export.
+
+December 1984 numbered BASIC pass. Checked the starts of numbered
+lines in fourteen further exports against the restored text. The
+numbers increase within each listing. The Keep notes apply to the
+numbered starts only. Individual continuation decisions still cover
+cases such as the indented 100 in Diamond Field and the lone closing
+quote after line 450 in article 0021. All 174 December reader entries
+matched the preceding export.
