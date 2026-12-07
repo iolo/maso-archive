@@ -10680,3 +10680,14 @@ the printed RE- and TUR N as RETURN. The surrounding Korean sentence
 supplies the target number and resumes immediately after the keyword.
 The exports use ASCII string delimiters. Compared both exports with
 their reader text after rebuilding the October volume.
+
+October 1984 article 0025, 자료구조, Listings 1–3, pages 179, 180
+and 182. Selection sort, bubble sort and quicksort each occupy one
+Pascal panel. Keep the multiline title comments, control headers,
+loop bodies and block endings. In quicksort each repeat assignment
+has its until condition on the next row. The three exports preserve
+30, 34 and 55 nonblank rows respectively. The archived selection-sort
+crop shows an asterisk on the final title-comment row. A closing
+parenthesis there remains unverified. The catalog retains the three
+source region IDs and crop digests. Verified all three exports against
+the rebuilt October reader projection. Execution is unverified.
