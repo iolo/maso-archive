@@ -6967,7 +6967,7 @@
         "excerpt": "10 A=1 : B=2\n30 PRINT A, B\n20 PRINT“A+B”, A+B",
         "format": "bas",
         "joins": [],
-        "boundary_review": "Keep the displayed entry order of 10, 30 and 20. Each PRINT begins a separately numbered input statement."
+        "boundary_review": "Keep all 2 internal breaks. Keep the displayed entry order of 10, 30 and 20. Each PRINT begins a separately numbered input statement."
       }
     },
     "0029": {
@@ -8656,7 +8656,8 @@
               "3350 GOTO 1830"
             ]
           }
-        ]
+        ],
+        "boundary_review": "Keep the 235 breaks before numbered BASIC statements. Preserve the unnumbered display continuations as individually reviewed."
       }
     },
     "0010": {
@@ -20991,7 +20992,7 @@
             ]
           }
         ],
-        "boundary_review": "Keep every printed row. The control headers and their bodies have distinct rows. Horizontal alignment is approximate. Only an asterisk is legible on the last title-comment row. Its closing parenthesis is unverified."
+        "boundary_review": "Keep all 33 internal breaks. Keep every printed row. The control headers and their bodies have distinct rows. Horizontal alignment is approximate. Only an asterisk is legible on the last title-comment row. Its closing parenthesis is unverified."
       },
       "bubble-sort": {
         "format": "pas",
@@ -21042,7 +21043,7 @@
             ]
           }
         ],
-        "boundary_review": "Keep every printed row. The control headers and their bodies have distinct rows. Horizontal alignment is approximate."
+        "boundary_review": "Keep all 38 internal breaks. Keep every printed row. The control headers and their bodies have distinct rows. Horizontal alignment is approximate."
       },
       "quick-sort": {
         "format": "pas",
@@ -21117,7 +21118,7 @@
             ]
           }
         ],
-        "boundary_review": "Keep every printed row. The control headers and their bodies have distinct rows. Horizontal alignment is approximate. Each repeat assignment and its until condition occupy separate rows."
+        "boundary_review": "Keep all 62 internal breaks. Keep every printed row. The control headers and their bodies have distinct rows. Horizontal alignment is approximate. Each repeat assignment and its until condition occupy separate rows."
       }
     },
     "0018": {

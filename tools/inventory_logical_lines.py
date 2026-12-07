@@ -1008,6 +1008,9 @@ def reader_inventory(data, projection):
             if (before or between) and target.suffix.lower() == '.bas':
                 continuation_rows = {item['before_row'] for item in
                                      record.get('basic_index_evidence', {}).get('continuations', [])}
+                for passage in record.get('catalog_passages', []):
+                    if passage['decision'] == 'Uncertain':
+                        continuation_rows.update(range(passage['first_row'] + 1, passage['last_row'] + 1))
                 numbered = [(n, int(label[1])) for n, line in enumerate(listing['text'].splitlines(), 1)
                             if n not in continuation_rows and (label := re.match(r'^\s*(\d+)\b', line))]
                 starts = [n for n, _ in numbered if n > 1]
@@ -1543,6 +1546,7 @@ def retained_catalog_coverage(record, text):
             decisions[passage['decision']].update(range(passage['first_row'] + 1, passage['last_row'] + 1))
     for fragment in record.get('catalog_passage_fragments', []):
         decisions[fragment['decision']].update(fragment['before_rows'])
+    decisions['Uncertain'].update(item['after_export_row'] + 1 for item in record.get('uncertain_panel_breaks', []))
     keep, uncertain = decisions.values()
     edges = set(range(2, len(text.splitlines()) + 1))
     if record.get('counted_keep_review') or record.get('whole_listing_keep_review'):

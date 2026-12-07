@@ -63,7 +63,7 @@
         "excerpt": "10 IF A=B THEN GOSUB 100 : GOTO 30\n20 GOSUB 200\n30",
         "format": "bas",
         "joins": [],
-        "boundary_review": "Keep rows 10, 20 and 30. The final row contains only its number."
+        "boundary_review": "Keep all 2 internal breaks. Keep rows 10, 20 and 30. The final row contains only its number."
       },
       "indexed-branch": {
         "blocks": [
@@ -336,7 +336,8 @@
             "match": "WRITE(6,66) I,J,IXJ1,I2,J,IXJ2,\nA            I3,J,IXJ3\n10    WRITE(0,66) I,J,IXJ1,I2,J,IXJ2,\nA            I3,J,IXJ3",
             "reason": "Both WRITE lists end the first row at the same comma and resume with the same A-marked third group. The restored text preserves the marker but does not establish its fixed-column spacing."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 18 internal breaks. Both continued WRITE statements put the remaining operands on rows marked A. The shared FORMAT, STOP and END are separate statements."
       }
     },
     "0026": {
@@ -1366,7 +1367,8 @@
             "reason": "The tutorial places an omission marker on its own row between numbered statements in the loop."
           }
         ],
-        "final_newline": true
+        "final_newline": true,
+        "boundary_review": "Keep all 3 internal breaks. The omission marker lies between the WHILE and WEND statements. The OPEN command has its own number."
       },
       "usr": {
         "blocks": [
@@ -1452,7 +1454,8 @@
             "reason": "The tutorial places an omission marker on its own row between numbered statements in the loop."
           }
         ],
-        "final_newline": true
+        "final_newline": true,
+        "boundary_review": "Keep all 3 internal breaks. The standalone omission marker separates the opening control statement from the numbered assignment."
       },
       "for-example": {
         "blocks": [
@@ -5014,7 +5017,8 @@
             "match": "7540 IF IP$ = CHR$ (8) AND LEN (A4$) = 0 THEN 7490\n7545 IF IP$ = A$ THEN VTAB 22: HTAB 30: PRINT A$;\"ENGLISH\";: GOTO 7560",
             "reason": "Distinct statement labels 7540 and 7545 establish the break across panels on page 251."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 207 breaks before numbered BASIC statements. Preserve the unnumbered display continuations as individually reviewed."
       }
     },
     "0032": {

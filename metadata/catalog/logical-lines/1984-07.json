@@ -104,7 +104,10 @@
           }
         ]
       },
-      "applesound-table16": {},
+      "applesound-table16": {
+        "boundaries": {},
+        "boundary_review": "Keep all 5 internal breaks. The POKE and GOTO rows both bear the printed label 50 and start different statements."
+      },
       "applesound-table17": {
         "applesound-table17:100:1": [
           " "
@@ -2493,6 +2496,16 @@
             "decision": "Uncertain",
             "match": "Softcard CP/M\nSingle Drive File",
             "reason": "The indented text could be a separate heading or the start of the program title in the narrow box on printed page 109."
+          },
+          {
+            "decision": "Keep",
+            "match": "A>MFT\n          Softcard CP/M",
+            "reason": "The command precedes the banner, and the copyright occupies the last row."
+          },
+          {
+            "decision": "Keep",
+            "match": "Single Drive File Transfer Program\n(C) 1980 by Mycroft Labs",
+            "reason": "The command precedes the banner, and the copyright occupies the last row."
           }
         ]
       },
@@ -2728,7 +2741,8 @@
             "match": " 3.   0       DATA JUL/10,51,54,84,97,45,12,98,41,23,\n***** Error number: 77 in line: 3\n***** Error number: 38 in line: 3\n***** Error number: 79 in line: 3\n 4.  33               39,09,78,35,68,94,16,74,29,02/\n***** Error number: 89 in line: 4\n 5.  33       WRITE(*,1) JUL",
             "reason": "Three diagnostics for line 3 intervene before source row 4, which lacks the continuation marker. Its own diagnostic precedes WRITE on row 5."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 35 internal breaks. Compiler ordinals identify source records. Each error number, symbol entry and final compilation statistic occupies its own output row."
       },
       "compiler-success": {
         "format": "txt",
@@ -2739,7 +2753,8 @@
             "match": " 9.   0       DATA JUL/10,51,54,84,97,45,12,98,41,23,\n10.   0      A        39,09,78,35,68,94,16,74,29,02/\n11.  60       OPEN(6,FILE='PRINTER:')",
             "reason": "Compiler row 10 repeats the marked continuation from the handwritten source. Row 11 starts OPEN and the listing reports zero errors."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 38 internal breaks. The compiler numbers the source records, including the DATA continuation. The symbol table and compilation statistics follow as separate output rows."
       },
       "handwritten-fortran": {
         "format": "f",
@@ -2750,7 +2765,8 @@
             "match": "      DATA JUL/10,51,54,84,97,45,12,98,41,23,\n     A        39,09,78,35,68,94,16,74,29,02/\n      WRITE(*,1) JUL",
             "reason": "The A in column six continues DATA with the last ten of twenty values. Its closing slash ends the initializer before WRITE."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 21 internal breaks. The column ruler, statement labels and column-six DATA continuation identify the fixed-form records."
       },
       "screen-1": {
         "format": "txt",

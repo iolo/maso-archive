@@ -10993,3 +10993,12 @@ decision. Separately reviewed blanks are located by their export rows.
 Across the indexed collection this identifies 440 additional Keep
 locations in 64 exports. All 478 indexed BASIC comparisons and all
 7,756 reader comparisons passed.
+
+July, September and October 1984 retained-break reconciliation. Across
+377 exports, all 21,381 internal breaks have decisions, including 131
+Uncertain. The July sound example prints 50 twice, once for POKE and
+once for GOTO. The September telephone book displays a numbered menu
+option inside a string. That digit belongs to the display continuation.
+October INVADER keeps its two unresolved fragments at lines 1940 and
+3120 with their panel references. Rebuilt all three volumes and passed
+all 7,756 paper reader comparisons.
