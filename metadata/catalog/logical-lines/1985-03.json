@@ -4392,8 +4392,15 @@
             "decision": "Uncertain",
             "match": "1610 PRINT TAB(6);\"⟦가로 대시띠⟧\n⟦가로 대시띠⟧\"",
             "reason": "The archived horizontal band has an unresolved glyph count. Preserve its display rows."
+          },
+          {
+            "decision": "Join",
+            "match": "1000 IF IP$=\"\" THEN IF ASC(Q$)<65 OR ASC(Q$)>1\n22 OR ASC(Q$)>90 AND ASC(Q$)<97 THEN 980",
+            "replacement": "1000 IF IP$=\"\" THEN IF ASC(Q$)<65 OR ASC(Q$)>122 OR ASC(Q$)>90 AND ASC(Q$)<97 THEN 980",
+            "reason": "The character-range test at 1000 matches DICT line 610 and STEST line 2130. The digits 1 and 22 form the upper bound 122."
           }
-        ]
+        ],
+        "boundary_review": "Keep the 228 breaks before numbered BASIC statements. Four breaks inside quoted display strings remain Uncertain."
       },
       "stest": {
         "blocks": [

@@ -8229,3 +8229,10 @@ Kept all 825 breaks before numbered statements and preserved the 40
 Uncertain continuation breaks, including the plus-sign display in the
 low-score listing. Rebuilt both volumes and verified that only empty
 rows were deleted in the four affected reader exports.
+
+November 1984 article 0036 and March 1985 article 0042. Keep all 98
+numbered breaks in the Hangul sort. In DMAKE line 1000, joined the split
+digits of 122. DICT line 610 and STEST line 2130 repeat the same range
+test with the same variable. Four quoted display breaks remain Uncertain.
+Rebuilt both volumes and verified that the digit join was the only
+reader text change.

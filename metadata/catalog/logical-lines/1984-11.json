@@ -1248,7 +1248,8 @@
               "separator": ""
             }
           ]
-        }
+        },
+        "boundary_review": "Keep all 98 internal breaks. Each of the 99 rows starts with a distinct increasing BASIC line number, including the colon-only separator statements."
       }
     },
     "0001": {
