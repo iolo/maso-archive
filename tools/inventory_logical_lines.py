@@ -167,8 +167,9 @@ CPP_COMPLETE_DIRECTIVE = re.compile(
 FIXED_FORM_START = re.compile(
     r'^[ 0-9]{5} [ \t]*(?:'
     r'(?:FORMAT|WRITE|READ|PRINT|DATA|DIMENSION|CALL|RETURN|END|STOP|CONTINUE|'
-    r'IF|DO|GOTO|PROGRAM|SUBROUTINE|FUNCTION|INTEGER|REAL|COMMON)\b|'
-    r'[A-Z][A-Z0-9]*[ \t]*=[ \t]*\S)', re.I)
+    r'IF|ELSE|ENDIF|DO|GO[ \t]*TO|PROGRAM|SUBROUTINE|FUNCTION|INTEGER|REAL|COMMON|'
+    r'LOGICAL|DOUBLE[ \t]+PRECISION|CHARACTER|OPEN)\b|'
+    r'[A-Z][A-Z0-9]*[ \t]*(?:\([^()\r\n]+\)[ \t]*)?=[ \t]*\S)', re.I)
 
 
 def fixed_form_statement_starts(text):

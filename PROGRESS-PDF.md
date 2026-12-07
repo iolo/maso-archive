@@ -10345,3 +10345,12 @@ lines 10, 13, 15, 18, 20, 25 and 30, and July 1984 HOSTAGE line 1070).
 October 1987 article 0003 Listing 5 line 340 has a clipped expression
 between PEEK(AD+ and the next row's closing parenthesis. Retained the
 physical break in each case.
+
+Fixed-form Fortran statement boundaries. August 1985 article 0010
+sets IROW(I)=I on its own row. November 1985 article 0041 uses separate
+ELSE IF and ENDIF rows. With column six blank and a recognizable
+statement on both sides, these breaks are Keep. The reader audit now
+also recognizes printed type declarations, OPEN and spaced GO TO.
+Compared the positions across 7,745 exports and found 359 additional
+statement boundaries in 17 Fortran listings across 12 volumes, with
+all previously recorded statement boundaries retained.
