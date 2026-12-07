@@ -2180,21 +2180,42 @@
           "a-p312-macro-commands"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "C>masm v : \nC>link v : ",
+            "reason": "The assembler and linker are invoked at separate DOS prompts."
+          }
+        ]
       },
       "a-p312-turbo-commands": {
         "blocks": [
           "a-p312-turbo-commands"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "C>tasm v \nC>tlink v ",
+            "reason": "The assembler and linker are invoked at separate DOS prompts."
+          }
+        ]
       },
       "b-p318-lbc-string": {
         "blocks": [
           "b-p318-lbc-string"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "LbcStr  DB  10\n        DB  48h, 48h, 89h, 7, 0B1h, 6, 0D3h, 0E0h, 8Eh, 0C0h",
+            "reason": "The second row starts its own DB directive after the labeled length byte."
+          }
+        ]
       },
       "b-p318-lbc-memory-data": {
         "blocks": [
@@ -2229,21 +2250,42 @@
           "b-p318-lbc-memory-cure-data"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "MemStrT  DB  0\n         DW 178h",
+            "reason": "The labeled DB directive is followed by a distinct DW directive for word data."
+          }
+        ]
       },
       "b-p318-lbc-boot-cure-data": {
         "blocks": [
           "b-p318-lbc-boot-cure-data"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "MbrStrT  DB  0\n         DW  5Eh, 63h, 5Dh",
+            "reason": "The labeled DB directive is followed by a distinct DW directive for word data."
+          }
+        ]
       },
       "b-p318-pingpong-string": {
         "blocks": [
           "b-p318-pingpong-string"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PPSur  DB  10\n       DB  2Dh, 0C0h, 7, 8Eh, 0C0h, 0BEh, 0, 7Ch, 8Bh, 0FEh",
+            "reason": "The second row starts its own DB directive after the labeled length byte."
+          }
+        ]
       },
       "c-p319-pp-memory-data": {
         "blocks": [
@@ -2264,7 +2306,14 @@
           "c-p319-pp-memory-cure-data"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "MemStrT  DB  0\n         DW  12Ah*",
+            "reason": "The labeled DB directive is followed by a distinct DW directive for word data."
+          }
+        ]
       },
       "c-p319-figure15-dump-a": {
         "blocks": [
@@ -2299,14 +2348,28 @@
           "c-p319-pp-boot-cure-data"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DbrStrT  DB  80h\n         DW  1F9h, 1",
+            "reason": "The labeled DB directive is followed by a distinct DW directive for word data."
+          }
+        ]
       },
       "c-p319-jerusalem-string": {
         "blocks": [
           "c-p319-jerusalem-string"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "JeruStr  DB  10\n         DB  0FCh, 6, 2Eh, 8Ch, 6, 31h, 0, 2Eh, 8Ch, 6",
+            "reason": "The second row starts its own DB directive after the labeled length byte."
+          }
+        ]
       },
       "c-p319-jerusalem-memory-data": {
         "blocks": [
@@ -2348,28 +2411,56 @@
           "c-p320-jerusalem-memory-cure-data"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "MemStrT  DB  0\n         DW  17h",
+            "reason": "The labeled DB directive is followed by a distinct DW directive for word data."
+          }
+        ]
       },
       "c-p320-jerusalem-com-cure-data": {
         "blocks": [
           "c-p320-jerusalem-com-cure-data"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ComStrT  DB 30h\n         DW 710h, 11h",
+            "reason": "The labeled DB directive is followed by a distinct DW directive for word data."
+          }
+        ]
       },
       "c-p320-jerusalem-exe-cure-data": {
         "blocks": [
           "c-p320-jerusalem-exe-cure-data"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ExeStrT  DB  90h\n         DW  0C5h, 49h, 47h, 45h, 43h",
+            "reason": "The labeled DB directive is followed by a distinct DW directive for word data."
+          }
+        ]
       },
       "c-p320-darkavenger-string": {
         "blocks": [
           "c-p320-darkavenger-string"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DavStr  DB  10\n        DB  0E8h, 0, 0, 5Eh, 81h, 0EEh, 6Bh, 0, 0FCh, 2Eh",
+            "reason": "The second row starts its own DB directive after the labeled length byte."
+          }
+        ]
       },
       "c-p320-figure17-jump": {
         "blocks": [
@@ -2418,21 +2509,42 @@
           "c-p321-darkavenger-memory-cure-data"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "MemStrT  DB  0\n         DW  74Fh",
+            "reason": "The labeled DB directive is followed by a distinct DW directive for word data."
+          }
+        ]
       },
       "c-p321-darkavenger-com-cure-data": {
         "blocks": [
           "c-p321-darkavenger-com-cure-data"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ComStrT  DB  20h\n         DW  68h, 705h, 3",
+            "reason": "The labeled DB directive is followed by a distinct DW directive for word data."
+          }
+        ]
       },
       "c-p321-darkavenger-exe-cure-data": {
         "blocks": [
           "c-p321-darkavenger-exe-cure-data"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ExeStrT  DB  90h\n         DW  68h, 6FFh, 6FDh, 703h, 701h",
+            "reason": "The labeled DB directive is followed by a distinct DW directive for word data."
+          }
+        ]
       },
       "list1": {
         "blocks": [

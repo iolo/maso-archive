@@ -7771,3 +7771,9 @@ Recorded Keep for all 64 internal boundaries. Figure 15 has two distinct
 ranges, 0000–0090 and 0160–01F0. Figure 17 retains its partially filled
 first row at 9410. Verified all 237 December reader exports byte for byte
 against the previous build.
+
+December 1992 article 0024, page 312 command examples and pages
+318–321 data declarations. Recorded Keep for sixteen two-row examples.
+Both command pairs repeat the DOS prompt. In each data example the
+second row starts its own DB or DW directive. All 237 December reader
+exports matched the previous build byte for byte.
