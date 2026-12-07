@@ -1,5 +1,25 @@
 # PDF restoration progress
 
+## March 1995 logical listings · 2026-12-07
+
+All 208 archived code blocks across 19 articles contribute to 197
+exports. The MUD directory on pages 268–269 forms one tab-separated
+table. The End of the Line session retains the race grid, command
+prompts and printed omission marks. The Windows communications article
+gives the SetCommState example and its API reference separate downloads.
+
+The catalog records 18 joins. The exception handler's diagnostic string
+occupies one logical line with its printed /n spelling. The game engine's
+MK_FP macro crosses two numbered print rows. The Visual C++ listing
+splits the comment containing CMaso1App across ordinals 140 and 141.
+Both joins are applied after checking the original ordinals. The HTML
+math example recovers a closing sup tag split immediately after the slash.
+The Soundex header prints 004 twice, and its main listing skips 016.
+The curve article's two listings skip 136 and 55 respectively, and the Win32
+output listing skips 36. These gaps have no supplied replacement text.
+All 197 reader displays, clipboard copies and downloads matched the
+export files at a 320-pixel viewport. Execution remains unverified.
+
 ## March 1993 logical listings · 2026-12-07
 
 All 306 restored code blocks in 19 articles are mapped to 183 exports.

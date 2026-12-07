@@ -1,0 +1,1831 @@
+{
+  "volume": "1995-03",
+  "articles": {
+    "0003": {
+      "directory": {
+        "blocks": [
+          "b-directory268-data",
+          "b-directory269-data"
+        ],
+        "format": "tsv",
+        "joins": []
+      },
+      "b-telnet-command": {
+        "blocks": [
+          "b-telnet-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "eotl-session": {
+        "blocks": [
+          "b-eotl-connect",
+          "b-eotl-tagline",
+          "b-eotl-character",
+          "b-eotl-race-prompt",
+          "b-eotl-race-grid",
+          "b-eotl-race-choice",
+          "b-eotl-stats",
+          "b-eotl-enter",
+          "b-eotl-help",
+          "b-eotl-who",
+          "b-eotl-quit"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-genocide-transcript": {
+        "blocks": [
+          "b-genocide-transcript"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0016": {
+      "listing": {
+        "blocks": [
+          "listing"
+        ],
+        "format": "asm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 199
+        }
+      },
+      "com-entry-code": {
+        "blocks": [
+          "com-entry-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "exe-entry-code": {
+        "blocks": [
+          "exe-entry-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "stack-code": {
+        "blocks": [
+          "stack-code"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "variable-code": {
+        "blocks": [
+          "variable-code"
+        ],
+        "format": "asm",
+        "joins": []
+      }
+    },
+    "0017": {
+      "soundex-main": {
+        "blocks": [
+          "soundex-main"
+        ],
+        "format": "c",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 89,
+          "missing_ordinals": [
+            16
+          ]
+        }
+      },
+      "backup-code": {
+        "blocks": [
+          "backup-code"
+        ],
+        "format": "bat",
+        "joins": []
+      },
+      "soundex-struct": {
+        "blocks": [
+          "soundex-struct"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "soundex-command": {
+        "blocks": [
+          "soundex-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "soundex-output": {
+        "blocks": [
+          "soundex-output"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "soundex-header": {
+        "blocks": [
+          "soundex-header"
+        ],
+        "format": "h",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 9,
+          "printed_ordinals": {
+            "5": 4
+          }
+        }
+      }
+    },
+    "0024": {
+      "q03-answer-code": {
+        "blocks": [
+          "q03-answer-code"
+        ],
+        "format": "c",
+        "joins": []
+      }
+    },
+    "0028": {
+      "a-cwnd-code": {
+        "blocks": [
+          "a-cwnd-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-register-code": {
+        "blocks": [
+          "a-register-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-createwindow-code": {
+        "blocks": [
+          "a-createwindow-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-cedit-code": {
+        "blocks": [
+          "a-cedit-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-superproc-code": {
+        "blocks": [
+          "a-superproc-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-derivedproc-code": {
+        "blocks": [
+          "a-derivedproc-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-attach-code": {
+        "blocks": [
+          "a-attach-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-onchar-code": {
+        "blocks": [
+          "b-onchar-code"
+        ],
+        "format": "cpp",
+        "joins": [
+          {
+            "match": "UINT\nnFlags)",
+            "replacement": "UINT nFlags)"
+          }
+        ]
+      },
+      "b-resource-code": {
+        "blocks": [
+          "b-resource-code"
+        ],
+        "format": "rc",
+        "joins": []
+      },
+      "b-dialog-code": {
+        "blocks": [
+          "b-dialog-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-listing1": {
+        "blocks": [
+          "b-listing1"
+        ],
+        "format": "cpp",
+        "joins": [
+          {
+            "match": "behaviors for the\napplication.",
+            "replacement": "behaviors for the application."
+          }
+        ],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 141
+        },
+        "logical_joins": [
+          {
+            "match": "// CMaso\n1App commands",
+            "replacement": "// CMaso1App commands"
+          }
+        ]
+      },
+      "b-notify-code": {
+        "blocks": [
+          "b-notify-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-inputchar-code": {
+        "blocks": [
+          "b-inputchar-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-style-code": {
+        "blocks": [
+          "b-style-code"
+        ],
+        "format": "rc",
+        "joins": []
+      }
+    },
+    "0029": {
+      "a-open-signature": {
+        "blocks": [
+          "a-open-signature"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-definition-code": {
+        "blocks": [
+          "a-definition-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-example1": {
+        "blocks": [
+          "a-example1"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-example2": {
+        "blocks": [
+          "a-example2"
+        ],
+        "format": "c",
+        "joins": [
+          {
+            "match": "발생한 데이터를\n  재배치 시킬",
+            "replacement": "발생한 데이터를 재배치 시킬"
+          }
+        ]
+      },
+      "a-example4": {
+        "blocks": [
+          "a-example4"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-example5": {
+        "blocks": [
+          "a-example5"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-example7": {
+        "blocks": [
+          "a-example7"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-example8": {
+        "blocks": [
+          "a-example8"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-example9": {
+        "blocks": [
+          "a-example9"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-example10": {
+        "blocks": [
+          "a-example10"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-example11": {
+        "blocks": [
+          "a-example11"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-example3-source": {
+        "block": "a-example3",
+        "rows": [
+          1,
+          12
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-example3-reference": {
+        "block": "a-example3",
+        "rows": [
+          14,
+          19
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0030": {
+      "a-listing1": {
+        "blocks": [
+          "a-listing1"
+        ],
+        "format": "h",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 139,
+          "missing_ordinals": [
+            136
+          ]
+        }
+      },
+      "b-listing2": {
+        "blocks": [
+          "b-listing2"
+        ],
+        "format": "cpp",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 56,
+          "missing_ordinals": [
+            55
+          ]
+        }
+      }
+    },
+    "0031": {
+      "a-error-signature": {
+        "blocks": [
+          "a-error-signature"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-fields-signature": {
+        "blocks": [
+          "a-fields-signature"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-constructor-signature": {
+        "blocks": [
+          "a-constructor-signature"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-destructor-signature": {
+        "blocks": [
+          "a-destructor-signature"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-identity-signature": {
+        "blocks": [
+          "a-identity-signature"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-sizes-signature": {
+        "blocks": [
+          "a-sizes-signature"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-palette-signature": {
+        "blocks": [
+          "a-palette-signature"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-draw-signature": {
+        "blocks": [
+          "a-draw-signature"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-forward-declaration": {
+        "blocks": [
+          "a-forward-declaration"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-library-command": {
+        "blocks": [
+          "a-library-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-listing1": {
+        "blocks": [
+          "b-listing1"
+        ],
+        "format": "hpp",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 74
+        }
+      },
+      "b-listing2": {
+        "blocks": [
+          "b-listing2"
+        ],
+        "format": "hpp",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 80
+        }
+      },
+      "b-listing3": {
+        "blocks": [
+          "b-listing3"
+        ],
+        "format": "cpp",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 11
+        }
+      }
+    },
+    "0033": {
+      "a-listing1": {
+        "blocks": [
+          "a-listing1"
+        ],
+        "format": "asm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 90
+        }
+      },
+      "b-listing2": {
+        "blocks": [
+          "b-listing2"
+        ],
+        "format": "asm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 110
+        }
+      },
+      "b-listing3": {
+        "blocks": [
+          "b-listing3"
+        ],
+        "format": "c",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 16
+        }
+      },
+      "b-listing4": {
+        "blocks": [
+          "b-listing4"
+        ],
+        "format": "c",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 35
+        }
+      },
+      "b-listing5": {
+        "blocks": [
+          "b-listing5"
+        ],
+        "format": "c",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 17
+        },
+        "logical_joins": [
+          {
+            "match": "#define MK_FP(seg, ofs) ((void far *)((unsigned long)\n          (seg)<16¦(ofs)))",
+            "replacement": "#define MK_FP(seg, ofs) ((void far *)((unsigned long)(seg)<16¦(ofs)))"
+          }
+        ]
+      },
+      "b-listing6": {
+        "blocks": [
+          "b-listing6"
+        ],
+        "format": "c",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 23
+        }
+      },
+      "b-listing7": {
+        "blocks": [
+          "b-listing7"
+        ],
+        "format": "c",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 24
+        }
+      }
+    },
+    "0034": {
+      "a-turtle-skeleton": {
+        "blocks": [
+          "a-turtle-skeleton"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-more-code": {
+        "blocks": [
+          "a-more-code"
+        ],
+        "format": "cpp",
+        "joins": [
+          {
+            "match": "mini language ?\n          (M)\"",
+            "replacement": "mini language ? (M)\""
+          }
+        ]
+      },
+      "a-turtle-commands": {
+        "blocks": [
+          "a-turtle-commands"
+        ],
+        "format": "fth",
+        "joins": []
+      },
+      "a-hanla-code": {
+        "blocks": [
+          "a-hanla-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-dictionary-code": {
+        "blocks": [
+          "a-dictionary-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-instance-code": {
+        "blocks": [
+          "a-instance-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-input-code": {
+        "blocks": [
+          "a-input-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-init-code": {
+        "blocks": [
+          "a-init-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-postfix-code": {
+        "blocks": [
+          "a-postfix-code"
+        ],
+        "format": "fth",
+        "joins": []
+      },
+      "b-move-code": {
+        "blocks": [
+          "b-move-code"
+        ],
+        "format": "fth",
+        "joins": []
+      },
+      "b-constructor-code": {
+        "blocks": [
+          "b-constructor-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-triangle-definition": {
+        "blocks": [
+          "b-triangle-definition"
+        ],
+        "format": "fth",
+        "joins": []
+      },
+      "b-triangle-call": {
+        "blocks": [
+          "b-triangle-call"
+        ],
+        "format": "fth",
+        "joins": []
+      },
+      "b-triangle-expanded": {
+        "blocks": [
+          "b-triangle-expanded"
+        ],
+        "format": "fth",
+        "joins": []
+      },
+      "b-drawto-code": {
+        "blocks": [
+          "b-drawto-code"
+        ],
+        "format": "cpp",
+        "joins": [
+          {
+            "match": "DataStack.\n    Pop()]",
+            "replacement": "DataStack.Pop()]"
+          }
+        ]
+      },
+      "b-heading-variable": {
+        "blocks": [
+          "b-heading-variable"
+        ],
+        "format": "fth",
+        "joins": []
+      },
+      "b-coordinate-variables": {
+        "blocks": [
+          "b-coordinate-variables"
+        ],
+        "format": "fth",
+        "joins": []
+      },
+      "b-screen-code": {
+        "blocks": [
+          "b-screen-code"
+        ],
+        "format": "fth",
+        "joins": []
+      },
+      "b-home-code": {
+        "blocks": [
+          "b-home-code"
+        ],
+        "format": "fth",
+        "joins": []
+      },
+      "b-clear-code": {
+        "blocks": [
+          "b-clear-code"
+        ],
+        "format": "fth",
+        "joins": []
+      },
+      "b-replace-code": {
+        "blocks": [
+          "b-replace-code"
+        ],
+        "format": "fth",
+        "joins": []
+      },
+      "b-turn-right-code": {
+        "blocks": [
+          "b-turn-right-code"
+        ],
+        "format": "fth",
+        "joins": []
+      },
+      "b-turn-left-code": {
+        "blocks": [
+          "b-turn-left-code"
+        ],
+        "format": "fth",
+        "joins": []
+      },
+      "b-forward-code": {
+        "blocks": [
+          "b-forward-code"
+        ],
+        "format": "fth",
+        "joins": []
+      },
+      "b-circle-code": {
+        "blocks": [
+          "b-circle-code"
+        ],
+        "format": "fth",
+        "joins": []
+      },
+      "b-dragon-code": {
+        "blocks": [
+          "b-dragon-code"
+        ],
+        "format": "fth",
+        "joins": []
+      },
+      "b-right-cpp-code": {
+        "blocks": [
+          "b-right-cpp-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-right-add-code": {
+        "blocks": [
+          "b-right-add-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      }
+    },
+    "0035": {
+      "a-enter-code": {
+        "blocks": [
+          "a-enter-code"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "b-protect-listing": {
+        "blocks": [
+          "b-protect-listing"
+        ],
+        "format": "asm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 317
+        }
+      }
+    },
+    "0038": {
+      "b-class-syntax": {
+        "blocks": [
+          "b-class-syntax"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "b-class-example": {
+        "blocks": [
+          "b-class-example"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "b-method-example": {
+        "blocks": [
+          "b-method-example"
+        ],
+        "format": "prg",
+        "joins": []
+      }
+    },
+    "0039": {
+      "a-view-class": {
+        "blocks": [
+          "a-view-class"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-include-code": {
+        "blocks": [
+          "a-include-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-input-code": {
+        "blocks": [
+          "a-input-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-dialog-class": {
+        "blocks": [
+          "a-dialog-class"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-constructor-code": {
+        "blocks": [
+          "a-constructor-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-initialize-code": {
+        "blocks": [
+          "a-initialize-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-scroll-code": {
+        "blocks": [
+          "a-scroll-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-value-code": {
+        "blocks": [
+          "b-value-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-ok-code": {
+        "blocks": [
+          "b-ok-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-enable-code": {
+        "blocks": [
+          "b-enable-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-disable-code": {
+        "blocks": [
+          "b-disable-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-show-code": {
+        "blocks": [
+          "b-show-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-hide-code": {
+        "blocks": [
+          "b-hide-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      }
+    },
+    "0040": {
+      "a-range1-code": {
+        "blocks": [
+          "a-range1-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-range2-code": {
+        "blocks": [
+          "a-range2-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-handler-code": {
+        "blocks": [
+          "a-handler-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-basic-code": {
+        "blocks": [
+          "a-basic-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-template-code1": {
+        "blocks": [
+          "a-template-code1"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-template-code2": {
+        "blocks": [
+          "a-template-code2"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-range-report-code": {
+        "blocks": [
+          "a-range-report-code"
+        ],
+        "format": "cpp",
+        "joins": [
+          {
+            "match": " 까지입니다.\n      귀하의 프로그램은",
+            "replacement": " 까지입니다. 귀하의 프로그램은"
+          },
+          {
+            "match": "사용했으므로\n      오류가 발생했습니다.",
+            "replacement": "사용했으므로 오류가 발생했습니다."
+          }
+        ]
+      },
+      "a-group-classes": {
+        "blocks": [
+          "a-group-classes"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-group-base": {
+        "blocks": [
+          "a-group-base"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-group-catch": {
+        "blocks": [
+          "a-group-catch"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-group-catches": {
+        "blocks": [
+          "a-group-catches"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-network-code": {
+        "blocks": [
+          "a-network-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-derived-code": {
+        "blocks": [
+          "a-derived-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-rethrow-code": {
+        "blocks": [
+          "a-rethrow-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-reroute-code": {
+        "blocks": [
+          "b-reroute-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-stack-code": {
+        "blocks": [
+          "b-stack-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-interface-code": {
+        "blocks": [
+          "b-interface-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-all-code": {
+        "blocks": [
+          "b-all-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-resource-code": {
+        "blocks": [
+          "b-resource-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-close-code": {
+        "blocks": [
+          "b-close-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-fileptr-code": {
+        "blocks": [
+          "b-fileptr-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-clear-code": {
+        "blocks": [
+          "b-clear-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-interface-decl": {
+        "blocks": [
+          "b-interface-decl"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-unexpected-decl": {
+        "blocks": [
+          "b-unexpected-decl"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-set-unexpected": {
+        "blocks": [
+          "b-set-unexpected"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-defaults-code": {
+        "blocks": [
+          "b-defaults-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-own-code": {
+        "blocks": [
+          "b-own-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-scope-code": {
+        "blocks": [
+          "b-scope-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-scope-fix": {
+        "blocks": [
+          "b-scope-fix"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-retry-code": {
+        "blocks": [
+          "b-retry-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      }
+    },
+    "0041": {
+      "a-nested-menu": {
+        "blocks": [
+          "a-nested-menu"
+        ],
+        "format": "rc",
+        "joins": []
+      },
+      "a-example1": {
+        "blocks": [
+          "a-example1"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-example2": {
+        "blocks": [
+          "a-example2"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-example3": {
+        "blocks": [
+          "a-example3"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-bitmap-resource": {
+        "blocks": [
+          "a-bitmap-resource"
+        ],
+        "format": "rc",
+        "joins": []
+      },
+      "a-bitblt-signature": {
+        "blocks": [
+          "a-bitblt-signature"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-menu-script": {
+        "blocks": [
+          "a-menu-script"
+        ],
+        "format": "rc",
+        "joins": []
+      },
+      "a-register-code": {
+        "blocks": [
+          "a-register-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-listing1": {
+        "blocks": [
+          "b-listing1"
+        ],
+        "format": "c",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+):",
+          "first": 1,
+          "rows": 192,
+          "missing_ordinals": [
+            36
+          ]
+        }
+      },
+      "b-instance-code": {
+        "blocks": [
+          "b-instance-code"
+        ],
+        "format": "c",
+        "joins": []
+      }
+    },
+    "0044": {
+      "a-install-code": {
+        "blocks": [
+          "a-install-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-listing1": {
+        "blocks": [
+          "b-listing1"
+        ],
+        "format": "cpp",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 76
+        }
+      }
+    },
+    "0050": {
+      "a-platforms": {
+        "blocks": [
+          "a-platforms"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-terminal-output": {
+        "blocks": [
+          "a-terminal-output"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-mail-command": {
+        "blocks": [
+          "a-mail-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-mail-headers": {
+        "blocks": [
+          "a-mail-headers"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-ftp-sites": {
+        "blocks": [
+          "b-ftp-sites"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-license-output": {
+        "blocks": [
+          "b-license-output"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-host-address-output": {
+        "blocks": [
+          "b-host-address-output"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-news-servers": {
+        "blocks": [
+          "b-news-servers"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0051": {
+      "a-list1": {
+        "blocks": [
+          "a-list1"
+        ],
+        "format": "html",
+        "joins": [
+          {
+            "match": "Delivery Service,\n  Part II",
+            "replacement": "Delivery Service, Part II"
+          }
+        ]
+      },
+      "a-list2": {
+        "blocks": [
+          "a-list2"
+        ],
+        "format": "html",
+        "joins": []
+      },
+      "a-tables": {
+        "blocks": [
+          "a-tables"
+        ],
+        "format": "html",
+        "joins": []
+      },
+      "a-output1": {
+        "blocks": [
+          "a-output1"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-form-tag": {
+        "blocks": [
+          "a-form-tag"
+        ],
+        "format": "html",
+        "joins": []
+      },
+      "a-input-tag": {
+        "blocks": [
+          "a-input-tag"
+        ],
+        "format": "html",
+        "joins": []
+      },
+      "a-select-tag": {
+        "blocks": [
+          "a-select-tag"
+        ],
+        "format": "html",
+        "joins": []
+      },
+      "a-textarea-tag": {
+        "blocks": [
+          "a-textarea-tag"
+        ],
+        "format": "html",
+        "joins": []
+      },
+      "a-query-example": {
+        "blocks": [
+          "a-query-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-output2-location1": {
+        "blocks": [
+          "a-output2-location1"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-output2-location2": {
+        "blocks": [
+          "a-output2-location2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-list3": {
+        "blocks": [
+          "a-list3"
+        ],
+        "format": "html",
+        "joins": [
+          {
+            "match": "CAD/CAM\nUser Group",
+            "replacement": "CAD/CAM User Group"
+          },
+          {
+            "match": "User Group\nHome Page",
+            "replacement": "User Group Home Page"
+          },
+          {
+            "match": "Message to CAD/\n  CAM",
+            "replacement": "Message to CAD/CAM"
+          },
+          {
+            "match": "CAM\nUsergroup Manager",
+            "replacement": "CAM Usergroup Manager"
+          }
+        ]
+      },
+      "a-math1": {
+        "blocks": [
+          "a-math1"
+        ],
+        "format": "html",
+        "joins": [
+          {
+            "match": "-st</\nsup>h(t)",
+            "replacement": "-st</sup>h(t)"
+          }
+        ]
+      },
+      "a-math2": {
+        "blocks": [
+          "a-math2"
+        ],
+        "format": "html",
+        "joins": []
+      },
+      "a-list4": {
+        "blocks": [
+          "a-list4"
+        ],
+        "format": "html",
+        "joins": [
+          {
+            "match": "unrelated\nphotograph!",
+            "replacement": "unrelated photograph!"
+          },
+          {
+            "match": "for extending\nthe World Wide Web",
+            "replacement": "for extending the World Wide Web"
+          }
+        ]
+      }
+    },
+    "0053": {
+      "a-custom-enum": {
+        "blocks": [
+          "a-custom-enum"
+        ],
+        "format": "tex",
+        "joins": []
+      },
+      "a-counter-code": {
+        "blocks": [
+          "a-counter-code"
+        ],
+        "format": "tex",
+        "joins": []
+      },
+      "a-font-code": {
+        "blocks": [
+          "a-font-code"
+        ],
+        "format": "tex",
+        "joins": []
+      },
+      "font-size-commands": {
+        "blocks": [
+          "a-font-size-commands-left",
+          "a-font-size-commands-right"
+        ],
+        "format": "tex",
+        "joins": []
+      },
+      "a-newfont-syntax": {
+        "blocks": [
+          "a-newfont-syntax"
+        ],
+        "format": "tex",
+        "joins": []
+      },
+      "a-newfont-code": {
+        "blocks": [
+          "a-newfont-code"
+        ],
+        "format": "tex",
+        "joins": []
+      },
+      "a-korean-font-commands": {
+        "blocks": [
+          "a-korean-font-commands"
+        ],
+        "format": "tex",
+        "joins": []
+      },
+      "a-setlength-syntax": {
+        "blocks": [
+          "a-setlength-syntax"
+        ],
+        "format": "tex",
+        "joins": []
+      },
+      "a-enum-code": {
+        "blocks": [
+          "a-enum-code"
+        ],
+        "format": "tex",
+        "joins": []
+      },
+      "a-input-sidebar-code": {
+        "blocks": [
+          "a-input-sidebar-code"
+        ],
+        "format": "tex",
+        "joins": []
+      },
+      "a-raisebox-code": {
+        "blocks": [
+          "a-raisebox-code"
+        ],
+        "format": "tex",
+        "joins": []
+      },
+      "a-table3-col1": {
+        "blocks": [
+          "a-table3-col1"
+        ],
+        "format": "tex",
+        "joins": []
+      },
+      "a-parbox-code": {
+        "blocks": [
+          "a-parbox-code"
+        ],
+        "format": "tex",
+        "joins": []
+      },
+      "a-fbox-code": {
+        "blocks": [
+          "a-fbox-code"
+        ],
+        "format": "tex",
+        "joins": []
+      },
+      "a-savebox-code": {
+        "blocks": [
+          "a-savebox-code"
+        ],
+        "format": "tex",
+        "joins": [
+          {
+            "match": "사태 진전의\n중대성을",
+            "replacement": "사태 진전의 중대성을"
+          }
+        ]
+      },
+      "a-tabular-syntax": {
+        "blocks": [
+          "a-tabular-syntax"
+        ],
+        "format": "tex",
+        "joins": []
+      },
+      "a-tabular-code": {
+        "blocks": [
+          "a-tabular-code"
+        ],
+        "format": "tex",
+        "joins": []
+      },
+      "b-multicolumn-syntax": {
+        "blocks": [
+          "b-multicolumn-syntax"
+        ],
+        "format": "tex",
+        "joins": []
+      },
+      "b-multicolumn-code": {
+        "blocks": [
+          "b-multicolumn-code"
+        ],
+        "format": "tex",
+        "joins": []
+      },
+      "b-separator-code": {
+        "blocks": [
+          "b-separator-code"
+        ],
+        "format": "tex",
+        "joins": []
+      },
+      "b-table-environment-code": {
+        "blocks": [
+          "b-table-environment-code"
+        ],
+        "format": "tex",
+        "joins": []
+      }
+    }
+  },
+  "reference_block_order": {
+    "0016": [
+      "com-entry-code",
+      "exe-entry-code",
+      "stack-code",
+      "variable-code",
+      "listing"
+    ],
+    "0017": [
+      "backup-code",
+      "soundex-struct",
+      "soundex-command",
+      "soundex-output",
+      "soundex-header",
+      "soundex-main"
+    ],
+    "0028": [
+      "a-createwindow-code",
+      "a-cwnd-code",
+      "a-cedit-code",
+      "a-superproc-code",
+      "a-register-code",
+      "a-derivedproc-code",
+      "a-attach-code",
+      "b-onchar-code",
+      "b-notify-code",
+      "b-inputchar-code",
+      "b-resource-code",
+      "b-style-code",
+      "b-dialog-code",
+      "b-listing1"
+    ],
+    "0029": [
+      "a-open-signature",
+      "a-example1",
+      "a-example2",
+      "a-example3",
+      "a-definition-code",
+      "a-example4",
+      "a-example5",
+      "a-example7",
+      "a-example8",
+      "a-example9",
+      "a-example10",
+      "a-example11"
+    ],
+    "0033": [
+      "a-listing1",
+      "b-listing3",
+      "b-listing4",
+      "b-listing5",
+      "b-listing6",
+      "b-listing7",
+      "b-listing2"
+    ],
+    "0034": [
+      "a-more-code",
+      "a-turtle-commands",
+      "a-turtle-skeleton",
+      "a-hanla-code",
+      "a-dictionary-code",
+      "a-instance-code",
+      "a-input-code",
+      "a-init-code",
+      "a-postfix-code",
+      "b-triangle-definition",
+      "b-triangle-call",
+      "b-triangle-expanded",
+      "b-drawto-code",
+      "b-heading-variable",
+      "b-coordinate-variables",
+      "b-screen-code",
+      "b-home-code",
+      "b-clear-code",
+      "b-replace-code",
+      "b-turn-right-code",
+      "b-turn-left-code",
+      "b-move-code",
+      "b-forward-code",
+      "b-circle-code",
+      "b-dragon-code",
+      "b-right-cpp-code",
+      "b-right-add-code",
+      "b-constructor-code"
+    ],
+    "0039": [
+      "a-view-class",
+      "a-include-code",
+      "a-input-code",
+      "a-dialog-class",
+      "a-constructor-code",
+      "a-initialize-code",
+      "a-scroll-code",
+      "b-ok-code",
+      "b-value-code",
+      "b-enable-code",
+      "b-disable-code",
+      "b-show-code",
+      "b-hide-code"
+    ],
+    "0040": [
+      "a-basic-code",
+      "a-range1-code",
+      "a-range2-code",
+      "a-template-code1",
+      "a-template-code2",
+      "a-range-report-code",
+      "a-group-classes",
+      "a-group-base",
+      "a-group-catch",
+      "a-group-catches",
+      "a-network-code",
+      "a-derived-code",
+      "a-handler-code",
+      "a-rethrow-code",
+      "b-all-code",
+      "b-reroute-code",
+      "b-resource-code",
+      "b-close-code",
+      "b-fileptr-code",
+      "b-stack-code",
+      "b-clear-code",
+      "b-interface-decl",
+      "b-interface-code",
+      "b-unexpected-decl",
+      "b-set-unexpected",
+      "b-defaults-code",
+      "b-own-code",
+      "b-scope-code",
+      "b-scope-fix",
+      "b-retry-code"
+    ],
+    "0041": [
+      "a-example1",
+      "a-example2",
+      "a-example3",
+      "a-bitmap-resource",
+      "a-bitblt-signature",
+      "a-menu-script",
+      "a-nested-menu",
+      "a-register-code",
+      "b-instance-code",
+      "b-listing1"
+    ],
+    "0050": [
+      "a-platforms",
+      "a-terminal-output",
+      "a-mail-command",
+      "a-mail-headers",
+      "b-license-output",
+      "b-host-address-output",
+      "b-ftp-sites",
+      "b-news-servers"
+    ],
+    "0051": [
+      "a-form-tag",
+      "a-input-tag",
+      "a-select-tag",
+      "a-list1",
+      "a-textarea-tag",
+      "a-list2",
+      "a-query-example",
+      "a-output1",
+      "a-output2-location1",
+      "a-output2-location2",
+      "a-list3",
+      "a-tables",
+      "a-math1",
+      "a-math2",
+      "a-list4"
+    ],
+    "0053": [
+      "a-font-code",
+      "a-font-size-commands-left",
+      "a-font-size-commands-right",
+      "a-newfont-syntax",
+      "a-newfont-code",
+      "a-korean-font-commands",
+      "a-setlength-syntax",
+      "a-enum-code",
+      "a-custom-enum",
+      "a-input-sidebar-code",
+      "a-counter-code",
+      "a-raisebox-code",
+      "a-parbox-code",
+      "a-fbox-code",
+      "a-savebox-code",
+      "a-table3-col1",
+      "a-tabular-syntax",
+      "a-tabular-code",
+      "b-multicolumn-syntax",
+      "b-multicolumn-code",
+      "b-separator-code",
+      "b-table-environment-code"
+    ]
+  }
+}

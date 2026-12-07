@@ -730,6 +730,8 @@ def export(plan, output, reader=None):
                     if not text.startswith(preamble):
                         raise ValueError(f'Listing preamble differs: {group}')
                     text = preamble + scan_assembly_source(text[len(preamble):], layout)
+                if 'logical_joins' in spec:
+                    text = apply_joins(text, {'joins': spec['logical_joins']}, group)
                 for suffix in spec.get('split_before', []):
                     marker = ' ' + suffix + '\n'
                     if not suffix or '\n' in suffix or text.count(marker) != 1:
