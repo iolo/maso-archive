@@ -8428,3 +8428,10 @@ branch comments, omission markers, and the explanatory Korean rows in
 the record handlers. The filter constructor places its base initializer
 on its own indented line. Rebuilt and compared all 322 July exports
 with the collection reader projection.
+
+July 1995 article 0050, five remaining multi-line excerpts. Reviewed
+the mapped PDF regions for the WinExec expression, filename combo,
+filter expression, MCI call and bitmap prototype. Recorded 79 Keep
+boundaries and one Uncertain. The filter assignment before strFilter.Left
+has equal indentation on both rows, leaving its source newline unclear.
+The July rebuild reproduced all 322 reader entries.

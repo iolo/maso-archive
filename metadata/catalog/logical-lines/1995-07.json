@@ -1809,7 +1809,14 @@
           "a-jpeg-winexec"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "...\nCString Djpeg(\"c:\\\\peg5\\\\djpeg.exe -bmp \" + pszPathName +\n    \" \" + pszPathName.Left(pszPathName.GetLength() - 3)\n    + \"bmp\");\n::WinExec(Djpeg, SW_SHOWNORMAL ¦ SW_HIDE);\n...",
+            "reason": "Both continuation rows have the same hanging indent within the CString expression. WinExec and the omission markers return to the outer margin."
+          }
+        ]
       },
       "a-tip2-code": {
         "blocks": [
@@ -1919,14 +1926,38 @@
           "b-filename-combo"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "// 파일명 콤보 박스가 열리기 직전에 파일명 레코드 세트로부터\n// 자료를 읽어들인다.\n\nvoid CFilterDlg::OnSetfocusFilterFileName()\n{\n  // TODO: Add your control notification handler code here\n  m_ctlFileName.ResetContent();\n  if(m_pView->m_pFNSet->IsOpen())\n  {\n    m_pView->m_pFNSet->MoveFirst();\n\n    // 파일명 레코드 세트(m_pView->m_pFNSet)로부터\n    // 컨트롤로 자료를 읽어들임\n    while(!m_pView->m_pFNSet->IsEOF())\n    {\n      m_ctlFileName.AddString(\n        m_pView->m_pFNSet->m_FileName);\n      m_pView->m_pFNSet->MoveNext();\n    }\n  }\n}",
+            "reason": "The AddString argument is indented one level deeper than the call. Comment prefixes, loop statements and closing braces establish the remaining rows across the two mapped columns."
+          }
+        ]
       },
       "b-filter-expression": {
         "blocks": [
           "b-filter-expression"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void CMdbView::OnFilter()\n{\n  ...\n  CFilterDlg FilterDlg(this);\n  ...\n  if(FilterDlg.DoModal() == IDOK)\n  {\n    m_FilterDlgStruct.m_FileName =FilterDlg.m_FileName;\n    m_FilterDlgStruct.m_SearchWord =\n      FilterDlg.m_SearchWord;\n    m_FilterDlgStruct.m_Title =FilterDlg.m_Title;\n    m_FilterDlgStruct.m_AndOr =FilterDlg.m_AndOr;\n    //0=AND, 1=OR\n\n    // 지금부터 필터 대화 상자를 참조해\n    // 필터링할 문장을 만든다.\n    if(m_FilterDlgStruct.m_AndOr ==0)\n    strAndOr =\" AND \";\n    else\n    strAndOr =\" OR \";\n\n  // 파일명\n    if(!m_FilterDlgStruct.m_FileName.IsEmpty()){\n      strFileName = \"FileName = '\" +\n      m_FilterDlgStruct.m_FileName + \"'\";\n      strFilter =strFileName + strAndOr;\n    }\n\n  // 검색어\n    if(!m_FilterDlgStruct.m_SearchWord.IsEmpty()){\n      strSearchWord = \"SearchWord = '\" +\n      m_FilterDlgStruct.m_SearchWord + \"'\";\n    strFilter +=strSearchWord + strAndOr;\n    }\n\n    // 제목\n      if(!m_FilterDlgStruct.m_Title.IsEmpty()){\n        strTitle = \"Title = '\" +\n        m_FilterDlgStruct.m_Title + \"'\";\n      strFilter +=strTitle;\n    }\n\n    // 필터 문장의 오른쪽 끝에 AND 또는 OR를 제거\n    strFilter =",
+            "reason": "The repeated filename, search-word and title clauses have parallel expression and statement layouts. The search-word comment ends the first page and its test starts the next."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "    strFilter =\n    strFilter.Left(strFilter.ReverseFind('\\'')+1);",
+            "reason": "The scan places the right-hand expression on the next row at the same indentation. The column width and layout do not establish whether the source had a newline."
+          },
+          {
+            "decision": "Keep",
+            "match": "    strFilter.Left(strFilter.ReverseFind('\\'')+1);\n\n  // 레코드 세트를 닫고 필터문장을 세팅한 후 다시 오픈\n  m_pSet->Close();\n  m_pSet->m_strFilter =strFilter;\n  m_pSet->Open();\n  ...\n}",
+            "reason": "The completed expression precedes a blank row, a comment and separate record-set calls."
+          }
+        ]
       },
       "b-filter-members": {
         "blocks": [
@@ -2129,7 +2160,14 @@
           "b-avi-mci-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "...\n::mciSendString((LPSTR)\"status video windowhandle\",\n    Buffer,size(Buffer),NULL);\n...",
+            "reason": "The Buffer argument begins at a hanging indent under the mciSendString call, between two distinct omission markers."
+          }
+        ]
       },
       "b-wav-signature": {
         "blocks": [
@@ -2171,7 +2209,14 @@
           "b-bitmap-paint-signature"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PaintDIB(HDC hDC, LPRECT lpDCRect, HDIB hDIB,\n    LPRECT lpDIBRect, CPalette* pPal);",
+            "reason": "The second group of parameters starts at a hanging indent within the PaintDIB prototype."
+          }
+        ]
       },
       "b-bitmap-read-signature": {
         "blocks": [
