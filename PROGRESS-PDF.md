@@ -1,5 +1,31 @@
 # PDF restoration progress
 
+## November 1983 logical listings · 2026-12-07
+
+The first pass covers 163 code blocks in 24 articles, with 91 reader
+exports and 706 joins. The maze's input loop splits DIR between panels.
+In the circle examples the row below an angle calculation supplies the
+final zero of 180. The matchstick game's two replacement examples have
+their own exports so they can be tried independently of the main program.
+In the Pascal converter, the declaration and earlier use of zero resolve
+the printed z- / ero break. The sorting examples retain separate sample
+output, and the disassembler's addressed hex dump continues in address
+order from A448 to A458 at the column boundary.
+
+In article 0017 the isolated quote below line 400 remains uncertain.
+Article 0035 retains uncertain boundaries at lines 270, 1100, 4060,
+4090, 5090, 5160, 7070, 7200, 7210, 7230, 7240, 7260, 7280, 7310,
+7390, 7480, 7500, 7520, 10040, 10050, 10060, 10065, 10075 and 20020.
+These rows meet unresolved glyphs or display strings whose spacing
+cannot be established. For example, the apparent number 200 at the
+start of the continuation of 7200 belongs to a quoted instruction.
+
+The library management article (0021) remains pending. Its 51 code
+blocks include a catalog manager, search and lending programs, and
+ten subject-classification data listings.
+All 91 reader displays, clipboard copies and downloads matched the
+export files at a 320-pixel viewport. Runtime behavior remains unverified.
+
 ## July 1995 logical listings · 2026-12-07
 
 The pass covers 350 code blocks across 26 articles and produces 322
