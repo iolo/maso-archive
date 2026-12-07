@@ -1099,7 +1099,14 @@
         "items": [
           "show"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>copy con show.bat\necho off\nfind “%1” ph\n^Z\n    1 File(s) copied",
+            "reason": "COPY CON opens a batch file. Each body row is a separate command, and control-Z ends input before the DOS copy confirmation."
+          }
+        ]
       },
       "show-file": {
         "session": "show.txt",
@@ -1116,13 +1123,27 @@
         "items": [
           "matches"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "---------- ph\nKim Dongho (051) 623-9988 cons chemist\nTak Hojin (051) 462-1133 cons mech eng pkg\nPark Pooja (051) 623-9999 cons chem engineer",
+            "reason": "The search output lists one matching directory record per row, following the header or echoed command."
+          }
+        ]
       },
       "and": {
         "items": [
           "and"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>copy con showand.bat\necho off\nfind “%1” ph | find “%2”\n^Z\n    1 File(s) copied",
+            "reason": "COPY CON opens a batch file. Each body row is a separate command, and control-Z ends input before the DOS copy confirmation."
+          }
+        ]
       },
       "and-file": {
         "session": "and.txt",
@@ -1139,13 +1160,27 @@
         "items": [
           "resand"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>echo off\nPark Pooja (051) 623-9999 cons chem engineer",
+            "reason": "The search output lists one matching directory record per row, following the header or echoed command."
+          }
+        ]
       },
       "xcpt": {
         "items": [
           "xcpt"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>copy con showxcpt.bat\necho off\nfind /v “%1” ph\n^Z\n    1 File(s) copied",
+            "reason": "COPY CON opens a batch file. Each body row is a separate command, and control-Z ends input before the DOS copy confirmation."
+          }
+        ]
       },
       "xcpt-file": {
         "session": "xcpt.txt",
@@ -1162,13 +1197,27 @@
         "items": [
           "resxcpt"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>echo off\nKim Insoo (02) 783-4949 cust mathteach\nCho Jinsil (02) 474-0051 vend caterer",
+            "reason": "The search output lists one matching directory record per row, following the header or echoed command."
+          }
+        ]
       },
       "newshow": {
         "items": [
           "newshow"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>copy con show.bat\necho off\nif %1==xcpt showxcpt %2\nif %1==and showand %2 %3\nfind “%1” ph\n^Z\n    1 File(s) copied",
+            "reason": "COPY CON opens a batch file. Each body row is a separate command, and control-Z ends input before the DOS copy confirmation."
+          }
+        ]
       },
       "newshow-file": {
         "session": "newshow.txt",
@@ -1179,7 +1228,14 @@
         "items": [
           "complex"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>show and Jung eng\nB>echo off\nJung Gisin (051) 623-0636 cust elec eng",
+            "reason": "The search output lists one matching directory record per row, following the header or echoed command."
+          }
+        ]
       },
       "trace": {
         "items": [
@@ -1257,7 +1313,14 @@
         "items": [
           "moveex"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "move report.doc \\eng\\wp\nmove \\eng\\wp budget.jan\nmove *.* \\word\\mkt",
+            "reason": "Each MOVE invocation supplies its own source and destination."
+          }
+        ]
       },
       "archhead": {
         "items": [
@@ -1281,7 +1344,14 @@
         "items": [
           "archout"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>arch1 p.old q.doc q.old\nB>echo off\n***Archiving p.old***\n***Archiving q.doc***\n    1 File(s) copied\n***Archiving q.old***\n    1 File(s) copied",
+            "reason": "Each filename has its own archive message or conditional copy command. DOS reports successful copies on separate rows."
+          }
+        ]
       },
       "forsyntax": {
         "items": [
@@ -1293,7 +1363,14 @@
         "items": [
           "for1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>copy con for1.bat\nfor %%p in june july august) do echo %%p\n^Z\n    1 File(s) copied",
+            "reason": "COPY CON opens a batch file. Each body row is a separate command, and control-Z ends input before the DOS copy confirmation."
+          }
+        ]
       },
       "for1-file": {
         "session": "for1.txt",
@@ -1310,13 +1387,27 @@
         "items": [
           "forout"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>for %p in (june july august) do echo %p\nB>echo june\njune\nB>echo july\njuly\nB>echo august\naugust",
+            "reason": "Each echoed command is followed by its own one-word output."
+          }
+        ]
       },
       "for2": {
         "items": [
           "for2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>copy con for2.bat\nfor %%p in (%1 %2 %3) do echo %%p\n^Z\n    1 File(s) copied",
+            "reason": "COPY CON opens a batch file. Each body row is a separate command, and control-Z ends input before the DOS copy confirmation."
+          }
+        ]
       },
       "for2-file": {
         "session": "for2.txt",
@@ -1339,13 +1430,27 @@
         "items": [
           "words"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>echo dog\ndog\nB>echo easy\neasy\nB>echo fox\nfox",
+            "reason": "Each echoed command is followed by its own one-word output."
+          }
+        ]
       },
       "arch2": {
         "items": [
           "arch2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>copy con arch2.bat\nfor %%p in (%1) do if not exist a:%%p copy %%p a:\n^Z\n    1 File(s) copied",
+            "reason": "COPY CON opens a batch file. Each body row is a separate command, and control-Z ends input before the DOS copy confirmation."
+          }
+        ]
       },
       "arch2-file": {
         "session": "arch2.txt",
@@ -1368,7 +1473,14 @@
         "items": [
           "copyout"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>if not exist a:Q.DOC copy Q.DOC a:\nB>if not exist a:Q.BAK copy Q.BAK a:\n1 File(s) copied\nB>if not exist a:Q.OLD copy Q.OLD a:",
+            "reason": "Each filename has its own archive message or conditional copy command. DOS reports successful copies on separate rows."
+          }
+        ]
       },
       "reviewbat": {
         "items": [

@@ -7132,3 +7132,9 @@ assembly and batch listings. Keep 458 boundaries. Twelve listings
 have uninterrupted printed line-number sequences. In article 0003
 the LOOP label stands between the initialization of HL and the ADD
 instruction. All 20 July reader outputs matched after regeneration.
+
+July 1987 article 0019, sixteen DOS batch creation, search, loop
+and archive examples. Keep 57 boundaries. The two FIND commands in
+the piped search share one command row. Each ECHO command in the loop
+trace is followed by its one-word result on another row. All 20
+July reader outputs matched after regeneration.
