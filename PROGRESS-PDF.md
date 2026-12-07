@@ -5810,3 +5810,13 @@ Four object-byte continuations accompany DB directives whose operands
 already fit on the numbered row. March Listing 4 retains the opening
 ORG and nine instructions through RET at E012. Both exports match
 their source columns row for row.
+
+June 1984 article 0029, relocator listing, pages 184–185. The 21
+restored blocks contain consecutive source ordinals 0000 through
+0296. All 296 boundaries are Keep, including the crossings between
+columns and pages. A new assembly export preserves the source field
+of each row. Four related examples each have three instructions.
+Their separate exports keep both boundaries, including the label on
+the first instruction in examples 1 and 2. All 309 source rows were
+compared with their addressed printouts. The collection reader audit
+verified 7,730 exports.

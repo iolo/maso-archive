@@ -2913,6 +2913,82 @@
         "format": "txt",
         "joins": [],
         "row_kind": "numbered"
+      },
+      "example-1-source": {
+        "blocks": [
+          "example1"
+        ],
+        "format": "asm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^[0-9A-F]{4} (?:[0-9A-F]{2} ){2,3} *",
+          "rows": 3
+        }
+      },
+      "example-2-source": {
+        "blocks": [
+          "example2"
+        ],
+        "format": "asm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^[0-9A-F]{4} (?:[0-9A-F]{2} ){2,3} *",
+          "rows": 3
+        }
+      },
+      "example-3-source": {
+        "blocks": [
+          "example3"
+        ],
+        "format": "asm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^[0-9A-F]{4} (?:[0-9A-F]{2} ){2,3} *",
+          "rows": 3
+        }
+      },
+      "example-4-source": {
+        "blocks": [
+          "example4"
+        ],
+        "format": "asm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^[0-9A-F]{4} (?:[0-9A-F]{2} ){2,3} *",
+          "rows": 3
+        }
+      },
+      "relocator-assembly-source": {
+        "blocks": [
+          "assembly-p184-left-1",
+          "assembly-p184-left-2",
+          "assembly-p184-left-3",
+          "assembly-p184-left-4",
+          "assembly-p184-left-5",
+          "assembly-p184-right-1",
+          "assembly-p184-right-2",
+          "assembly-p184-right-3",
+          "assembly-p184-right-4",
+          "assembly-p184-right-5",
+          "assembly-p184-right-6",
+          "assembly-p184-right-7",
+          "assembly-p184-right-8",
+          "assembly-p185-left-1",
+          "assembly-p185-left-2",
+          "assembly-p185-right-1",
+          "assembly-p185-right-2",
+          "assembly-p185-right-3",
+          "assembly-p185-right-4",
+          "assembly-p185-right-5",
+          "assembly-p185-right-6"
+        ],
+        "format": "asm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "first": 0,
+          "prefix": "^(?P<ordinal>\\d{4})\\t[0-9A-F]{4}\\t[0-9A-F]*\\t",
+          "rows": 297
+        }
       }
     },
     "0031": {
