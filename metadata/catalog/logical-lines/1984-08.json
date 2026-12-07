@@ -3597,7 +3597,14 @@
       },
       "fortran-110-compiler-source-rows": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "6.  82 10    FORMAT(' HIGH = ',F4.0,' LONG =\n7.  82      A      F4.0,' SPACE = ',F5.2)\n8.  82       STOP",
+            "reason": "The program and compiler rows 6 and 7 both show A in continuation column six. STOP starts a separate statement on compiler row 8. The visible FORMAT punctuation is retained."
+          }
+        ]
       },
       "fortran-110-compiler-summary": {
         "format": "txt",
@@ -3677,7 +3684,14 @@
       },
       "fortran-complete-triangle-program": {
         "format": "f",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10    FORMAT(' HIGH = ',F4.0,' LONG =\n     A      F4.0,' SPACE = ',F5.2)\n      STOP",
+            "reason": "The program and compiler rows 6 and 7 both show A in continuation column six. STOP starts a separate statement on compiler row 8. The visible FORMAT punctuation is retained."
+          }
+        ]
       },
       "fortran-triangle-area-assignment": {
         "format": "txt",

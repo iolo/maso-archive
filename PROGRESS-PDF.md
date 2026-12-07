@@ -8171,3 +8171,9 @@ blank and reports four diagnostics on the two source rows. Recorded
 Keep separately for all three witnesses, including the closing slash
 before the following statement. Verified the July PDF reader exports
 against the combined build.
+
+August 1984 article 0016, triangle area program. The source and the
+compiler transcript both place A in continuation column six on the
+second FORMAT row. Compiler row 8 starts STOP. Recorded Keep in both
+exports and retained the visible punctuation at the end of the LONG
+field. Verified the August PDF projections against the combined reader.
