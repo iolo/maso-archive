@@ -9339,3 +9339,9 @@ addresses, command values, mnemonics and operand roles establish each row
 from restored text. All 196 rebuilt May entries matched the reader.
 The volunteer reading-room build following the March article 0020 comment
 joins also passed.
+
+May 1984 article 0015, Z80 block transfers and indexed loads. Reviewed
+all 14 exported examples and recorded 172 Keep boundaries. In Listings
+2 and 4 the assembler prints successive addresses alongside the bytes
+emitted by a single DEFM directive. These addresses establish distinct
+object-code rows. Compared all 196 May exports with the existing reader.

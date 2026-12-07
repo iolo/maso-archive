@@ -1526,35 +1526,43 @@
     "0015": {
       "comparison-ldd": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 9 internal breaks. Three comment rows and a blank row introduce the disassembly. Each subsequent row pairs instruction bytes with one mnemonic."
       },
       "comparison-lddr": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 11 internal breaks. Three comment rows and a blank row introduce the disassembly. Each subsequent row pairs instruction bytes with one mnemonic."
       },
       "comparison-ldi": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 9 internal breaks. Three comment rows and a blank row introduce the disassembly. Each subsequent row pairs instruction bytes with one mnemonic."
       },
       "comparison-ldir": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 11 internal breaks. Three comment rows and a blank row introduce the disassembly. Each subsequent row pairs instruction bytes with one mnemonic."
       },
       "listing-1": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 31 internal breaks. The framed heading, equates and origin precede two addressed loops and a return."
       },
       "listing-2": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 33 internal breaks. The origin directives separate code and storage. Each continuation of the DEFM object bytes carries its own address through 813F or 815F."
       },
       "listing-4": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 32 internal breaks. Each instruction has an address. The DEFM object-byte rows advance independently through 823F and 825F."
       },
       "listing-5": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 20 internal breaks. Addresses distinguish the repeated increments of IX. A blank row separates the input and output loops."
       },
       "register-pair-load": {
         "blocks": [
@@ -1563,7 +1571,8 @@
         "block_kind": "prose",
         "excerpt": "LD H,80H\nLD L,50H\n",
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. Separate instructions load H and L."
       },
       "indirect-load-examples": {
         "blocks": [
@@ -1572,7 +1581,8 @@
         "block_kind": "prose",
         "excerpt": "LD BC,(1365H)\nLD IX,(A371H)\nLD HL,(3913H)\n",
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 2 internal breaks. The destination registers BC, IX and HL identify three separate loads."
       },
       "indirect-byte-loads": {
         "blocks": [
@@ -1581,7 +1591,8 @@
         "block_kind": "prose",
         "excerpt": "LD H,(1234H＋1H)\nLD L,(1235H)\n",
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 1 internal break. The two loads have distinct destinations H and L."
       },
       "forward-transfer-loop": {
         "blocks": [
@@ -1590,7 +1601,8 @@
         "block_kind": "prose",
         "excerpt": "LP2: LD A,(HL)\nLALL ACCPRT\nLDI\nJR PO,LP2\n",
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 3 internal breaks. The labeled load, printer call, block transfer and branch occupy separate instruction rows."
       },
       "reverse-transfer-loop": {
         "blocks": [
@@ -1599,7 +1611,8 @@
         "block_kind": "prose",
         "excerpt": "LP3 LD A,(HL)\nCALL ACCPRT\nLDD\nJR PO,LP3\n",
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 3 internal breaks. The labeled load, printer call, block transfer and branch occupy separate instruction rows."
       },
       "indexed-address-examples": {
         "blocks": [
@@ -1608,7 +1621,8 @@
         "block_kind": "prose",
         "excerpt": "LD A,A0H\nLD HL,1234H\nLD IX,1230H\nLD IY,1234H\nLD (HL),A ……(1)\nLD (IX＋4),A ……(2)\nLD (IY),A ……(3)\n",
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 6 internal breaks. Four register loads precede three individually numbered stores."
       }
     },
     "0016": {
