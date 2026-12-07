@@ -6543,3 +6543,12 @@ annotated instruction on each row. PutJeop groups the nine starting
 positions in three rows of three assignments. All 25 April reader
 article projections regenerated exactly. The interiors on pages
 228–236 remain to be checked.
+
+April 1987 article 0029, BADUCK.PAS, pages 228–236. Keep 1,128
+breaks within the remaining eighteen panels. The directional searches
+repeat indented THEN jumps, and the separate labels mark entries
+to those branches. The white and black move handlers each group
+timer updates and display commands on corresponding rows. Verified
+coverage of all 1,381 breaks across the full 22-panel listing,
+including its 21 panel transitions. All 25 April reader article
+projections regenerated exactly.
