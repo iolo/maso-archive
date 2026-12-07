@@ -165,6 +165,22 @@ def apple_assembler_source(text, rows):
     return '\n'.join(lines) + '\n'
 
 
+def numbered_assembly_source(text, entries, spaces):
+    physical = []
+    statements = []
+    for entry in entries:
+        rows = [r['transcription_excerpt'] for r in entry['physical_fragments']]
+        physical.extend(rows)
+        number, statement = rows[0].split(' ', 1)
+        if number != entry['printed_line_number']:
+            raise ValueError(f'Assembly line number differs: {number}')
+        separator = ' ' if number in spaces else ''
+        statements.append(separator.join([statement, *rows[1:]]))
+    if physical != text.splitlines():
+        raise ValueError('Assembly fragments differ from the printed listing')
+    return '\n'.join(statements) + '\n'
+
+
 def assembly_source_fields(text, corrections, block):
     rows = [r for r in corrections['assembly_physical_row_index'] if r['block_id'] == block]
     headers = [r for r in corrections['assembly_header_index'] if r['block_id'] == block]
@@ -483,6 +499,9 @@ def export(plan, output, reader=None):
                     units = [u for u in corrections['logical_listing_line_index']
                              if u['listing_id'] == spec['assembler_group']]
                     text = assembler_source(text, units)
+                if 'numbered_assembly_index' in spec:
+                    text = numbered_assembly_source(text, corrections[spec['numbered_assembly_index']],
+                                                    spec['space_at_wrap'])
                 if spec.get('indexed_assembly_fields'):
                     block, = ids
                     text = assembly_source_fields(text, corrections, block)

@@ -193,6 +193,283 @@
         "joins": []
       }
     },
+    "0002": {
+      "presence-example236": {
+        "blocks": [
+          "presence-example236"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "init-example236": {
+        "blocks": [
+          "init-example236"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "LDA #$07 : ‘00000111’=PB0-\n           PB2만 출력모드",
+            "replacement": "LDA #$07 : ‘00000111’=PB0-PB2만 출력모드"
+          }
+        ]
+      },
+      "write-data237": {
+        "blocks": [
+          "write-data237"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "write-example": {
+        "blocks": [
+          "write-example237-left",
+          "write-example237-middle"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "LDY #$00 : PSG의 레지\n                  스터 번호",
+            "replacement": "LDY #$00 : PSG의 레지스터 번호"
+          },
+          {
+            "match": "LOOP : STY $C401 : 포트 A로 출\n                  력한다.",
+            "replacement": "LOOP : STY $C401 : 포트 A로 출력한다."
+          },
+          {
+            "match": "LDA #$07 : 포트 A로 부\n                  터 온 레지스",
+            "replacement": "LDA #$07 : 포트 A로 부터 온 레지스"
+          },
+          {
+            "match": "터 온 레지스\n                  터 번호를 래",
+            "replacement": "터 온 레지스터 번호를 래"
+          },
+          {
+            "match": "터 번호를 래\n                  치시킨다.",
+            "replacement": "터 번호를 래치시킨다."
+          },
+          {
+            "match": "LDA #$04 : 앞의 내용을\n                  인액티브 시",
+            "replacement": "LDA #$04 : 앞의 내용을 인액티브 시"
+          },
+          {
+            "match": "인액티브 시\n                  킨다.",
+            "replacement": "인액티브 시킨다."
+          },
+          {
+            "match": "LDA $300,Y : $300번지의\n                    데이터를 포",
+            "replacement": "LDA $300,Y : $300번지의 데이터를 포"
+          },
+          {
+            "match": "데이터를 포\n                    트A로 출력",
+            "replacement": "데이터를 포트A로 출력"
+          },
+          {
+            "match": "트A로 출력\n                    한다.",
+            "replacement": "트A로 출력한다."
+          },
+          {
+            "match": "LDA #$06 : 포트A로 부\n           터 온 데이",
+            "replacement": "LDA #$06 : 포트A로 부터 온 데이"
+          },
+          {
+            "match": "터 온 데이\n           터를 PSG에",
+            "replacement": "터 온 데이터를 PSG에"
+          },
+          {
+            "match": "터를 PSG에\n           쓴다.",
+            "replacement": "터를 PSG에 쓴다."
+          },
+          {
+            "match": "LDA #$04 : 위의 내용을\n           인액티브 시",
+            "replacement": "LDA #$04 : 위의 내용을 인액티브 시"
+          },
+          {
+            "match": "인액티브 시\n           킨다.",
+            "replacement": "인액티브 시킨다."
+          },
+          {
+            "match": "INY      : PSG어드레\n           스 증가",
+            "replacement": "INY      : PSG어드레스 증가"
+          },
+          {
+            "match": "CPY #$10 : 16개의 모든\n           레지스터에",
+            "replacement": "CPY #$10 : 16개의 모든 레지스터에"
+          },
+          {
+            "match": "레지스터에\n           데이터를 출",
+            "replacement": "레지스터에 데이터를 출"
+          },
+          {
+            "match": "데이터를 출\n           력했는가?",
+            "replacement": "데이터를 출력했는가?"
+          }
+        ]
+      },
+      "read-example237": {
+        "blocks": [
+          "read-example237"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "LDA #$07 : 포트B 중 PB0-PB\n           2를 출력상태로.",
+            "replacement": "LDA #$07 : 포트B 중 PB0-PB2를 출력상태로."
+          },
+          {
+            "match": "LDA #$00 : 포트A를 입력상태로\n           만든다.",
+            "replacement": "LDA #$00 : 포트A를 입력상태로 만든다."
+          },
+          {
+            "match": "LDA #$05 : PSG읽기 상태로 만\n           든다.",
+            "replacement": "LDA #$05 : PSG읽기 상태로 만든다."
+          },
+          {
+            "match": "STA $C400 : 위 내용을 인액티브\n            시킨다.",
+            "replacement": "STA $C400 : 위 내용을 인액티브 시킨다."
+          }
+        ]
+      },
+      "reset-example237": {
+        "blocks": [
+          "reset-example237"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "LDA #$00 : ORB로 0을 출력한\n           다.",
+            "replacement": "LDA #$00 : ORB로 0을 출력한다."
+          },
+          {
+            "match": "LDA #$04 : 위 내용을 인액티브\n           시킨다.",
+            "replacement": "LDA #$04 : 위 내용을 인액티브 시킨다."
+          }
+        ]
+      },
+      "interrupt-init238": {
+        "blocks": [
+          "interrupt-init238"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "LDA #$00 : 인터럽트 루틴이 $300\n           부터 시작됨을 인터",
+            "replacement": "LDA #$00 : 인터럽트 루틴이 $300부터 시작됨을 인터"
+          },
+          {
+            "match": "부터 시작됨을 인터\n           럽트 벡터에 기억시",
+            "replacement": "부터 시작됨을 인터럽트 벡터에 기억시"
+          },
+          {
+            "match": "럽트 벡터에 기억시\n           킨다.",
+            "replacement": "럽트 벡터에 기억시킨다."
+          },
+          {
+            "match": "LDA #$40 : 타이머1을 인터럽\n           트에 이용한다.",
+            "replacement": "LDA #$40 : 타이머1을 인터럽트에 이용한다."
+          },
+          {
+            "match": "LDA #$C0 : 타이머1 인터럽트\n           인에이블",
+            "replacement": "LDA #$C0 : 타이머1 인터럽트 인에이블"
+          },
+          {
+            "match": "LDA #$FF : 인터럽트 주기를 결\n           정한다.",
+            "replacement": "LDA #$FF : 인터럽트 주기를 결정한다."
+          }
+        ]
+      },
+      "interrupt-example": {
+        "blocks": [
+          "interrupt-example238",
+          "interrupt-example239"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "TXA : X, Y레지스터의 내\n      용을 보관한다.",
+            "replacement": "TXA : X, Y레지스터의 내용을 보관한다."
+          },
+          {
+            "match": "LDA $C404 : 인터럽트 플래그를\n            클리어시킨다.",
+            "replacement": "LDA $C404 : 인터럽트 플래그를 클리어시킨다."
+          },
+          {
+            "match": "PLA : X, Y레지스터 내용\n      복구",
+            "replacement": "PLA : X, Y레지스터 내용 복구"
+          }
+        ]
+      },
+      "save-command": {
+        "blocks": [
+          "save-command240",
+          "save-command241"
+        ],
+        "format": "txt",
+        "joins": [
+          {
+            "match": "A$8C00,\nL$940",
+            "replacement": "A$8C00,L$940"
+          }
+        ]
+      },
+      "run-command241": {
+        "blocks": [
+          "run-command241"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "hex-dump": {
+        "blocks": [
+          "hex241-left",
+          "hex241-middle",
+          "hex241-right",
+          "hex242-left",
+          "hex242-middle",
+          "hex242-right",
+          "hex243-left",
+          "hex243-middle",
+          "hex243-right"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "assembly-source": {
+        "blocks": [
+          "asm243-left",
+          "asm243-middle",
+          "asm243-right",
+          "asm244-left",
+          "asm244-middle",
+          "asm244-right",
+          "asm245-first",
+          "asm245-second",
+          "asm245-third",
+          "asm245-fourth",
+          "asm246-left",
+          "asm246-middle",
+          "asm246-right",
+          "asm247-first",
+          "asm247-second",
+          "asm247-third",
+          "asm247-fourth",
+          "asm248-first",
+          "asm248-second",
+          "asm248-third",
+          "asm248-fourth",
+          "asm249-first",
+          "asm249-second",
+          "asm249-third",
+          "asm249-fourth"
+        ],
+        "format": "asm",
+        "joins": [],
+        "numbered_assembly_index": "complete_assembly_numbered_entry_index",
+        "space_at_wrap": [
+          "86",
+          "87"
+        ]
+      }
+    },
     "0003": {
       "worked-output": {
         "blocks": [
