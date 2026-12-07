@@ -2404,7 +2404,8 @@
           "p243-listing2-right"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 1040 addressed rows from 4000 through 6078. Addresses advance by eight across all 52 groups. Each group has a separate heading, separator and SUM row."
       },
       "listing3": {
         "blocks": [
@@ -2416,7 +2417,8 @@
           "p245-listing3-right"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 200 addressed rows from 6000 through 6638. Addresses advance by eight across all 10 groups. Each group has a separate heading, separator and SUM row."
       },
       "listing4": {
         "blocks": [
@@ -2890,7 +2892,8 @@
           "apple-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the 60 addressed rows from 9400 through 95D8. Addresses advance by eight across all 3 groups. Each group has a separate heading, separator and SUM row."
       },
       "spc-code": {
         "blocks": [
@@ -3732,7 +3735,8 @@
           "code114b"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 370 addressed rows from D000 through D2A3. Each address introduces a distinct instruction. Each advance matches the preceding object-code width."
       }
     },
     "0046": {

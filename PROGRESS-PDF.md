@@ -10122,3 +10122,9 @@ Article 0041 groups derivative results by order and integration results
 by method. Article 0042 has two distinct three-instruction examples
 with matching row addresses. Verified the November reader export against
 the preceding build byte for byte.
+
+November 1985 articles 0013, 0029 and 0045. Verified that 1,300
+addressed dump rows advance by eight within their respective listings,
+including across checksum group headings. Reviewed the 370 addressed
+rows in the hardcopy disassembly separately. The November reader export
+matched its preceding build.
