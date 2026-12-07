@@ -5763,3 +5763,12 @@ These forms account for 4,387 boundaries. Sixteen-cell dumps with a
 hyphen between the two groups of eight account for another 58,
 including the CP/M listing in August 1984 article 0018. All prior
 addressed spans were retained when comparing the same 7,705 exports.
+
+March 1985 article 0026, CP/M에서 사용 가능한 MAT 명령어 패키지.
+Keep all 21 boundaries in the memory-dump transcript. The command
+requests 005C through 00FF. Its first output row contains four bytes,
+then the rows from 0060 through 00F8 contain eight each. The ASCII
+display band printed beside a row represents the same data. Counting
+the byte cells alone verifies all 20 output-to-output boundaries.
+The reader audit gained exactly that span across 7,705 exports.
+Regenerating March reproduced its 28 article projections.

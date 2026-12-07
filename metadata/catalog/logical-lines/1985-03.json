@@ -1407,7 +1407,14 @@
           "memory-dump"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "-D5C,FF\n005C 00 41 20 20 ⟦ASCII display band: A⟧",
+            "reason": "The D command requests addresses 005C through 00FF. The next row starts its output at 005C."
+          }
+        ]
       },
       "file1-listing-command": {
         "block": "file1-listing",

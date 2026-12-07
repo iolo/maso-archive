@@ -98,7 +98,8 @@ def inventory():
 # (including commands and disassembly) needs its own review.
 MONITOR_ROW = re.compile(
     r'[ \t]*([0-9A-Fa-f]{4})(?:[ \t]*[-:][ \t]*|[ \t]+)'
-    r'([0-9A-Fa-f]{2}(?:[ \t]+[0-9A-Fa-f]{2})*)[ \t]*'
+    r'([0-9A-Fa-f]{2}(?:[ \t]+[0-9A-Fa-f]{2})*)'
+    r'(?:[ \t]+⟦ASCII display band(?:: [^⟦⟧\r\n]+)?⟧)?[ \t]*'
 )
 
 # Eight payload cells precede a colon and two check digits or a plus and four.
