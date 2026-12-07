@@ -7076,3 +7076,9 @@ and the QuickBASIC function statements and include directives on
 their own rows. Both hex dumps advance by eight throughout. The
 two-byte row at 95B0 ends at the requested 95B1. All 25 April
 reader outputs matched after regeneration.
+
+April 1987 article 0016, 42 editor and DOS examples. Keep 335
+boundaries. Repeated editor line numbers show the original and edited
+versions on separate rows. COPY CON transcripts delimit batch input
+with control-Z before the copy status, and directory output displays
+one file per row. All 25 April reader outputs matched after regeneration.

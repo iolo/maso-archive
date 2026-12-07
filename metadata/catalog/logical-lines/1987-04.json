@@ -1412,7 +1412,14 @@
         "items": [
           "eof"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "End of input file\n* _",
+            "reason": "The editor reports end of input before displaying its prompt."
+          }
+        ]
       },
       "print-ex": {
         "items": [
@@ -1424,91 +1431,196 @@
         "items": [
           "tab1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1: Final Project Review--3/17/87\n2:\n3: To : Project team\n4:\n5: This diskette has 5 files on it :\n6:\n7: FORECAST.DIF\n8: OPTION1.PLN\n9: OPTION2.PLN\n10: LETTER.TXT\n11: PROPOSAL.TXT\n12:\n13: Please check the spread-sheets and print the\n14: documents to make sure they agree with our\n15: assumptions.\n16:\n17: Let’s do this quickly, it’s due Monday.\n18:\n19: Lee",
+            "reason": "Editor line numbers identify the memo rows. Repeated numbers in edit interactions mark separate displays of the same line, and prompts distinguish commands from text."
+          }
+        ]
       },
       "p109x4": {
         "items": [
           "p109x4"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "*3\n3: *To : Project team\n3: *To : PROJECT TEAM\n* _",
+            "reason": "Editor line numbers identify the memo rows. Repeated numbers in edit interactions mark separate displays of the same line, and prompts distinguish commands from text."
+          }
+        ]
       },
       "p109x6": {
         "items": [
           "p109x6"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "*3〈Return〉\n3: *To : PROJECT TEAM\n3: *〈Return〉\n* _",
+            "reason": "Editor line numbers identify the memo rows. Repeated numbers in edit interactions mark separate displays of the same line, and prompts distinguish commands from text."
+          }
+        ]
       },
       "p109x9": {
         "items": [
           "p109x9"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "*8\n8: *OPTION1.PLN\n8: *OPTION1.PLN Higher sales\n* _",
+            "reason": "Editor line numbers identify the memo rows. Repeated numbers in edit interactions mark separate displays of the same line, and prompts distinguish commands from text."
+          }
+        ]
       },
       "p109x12": {
         "items": [
           "p109x12"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "*〈Return〉\n9: *OPTION2.PLN\n9: *OPTION2.PLN No staff increase\n* _",
+            "reason": "Editor line numbers identify the memo rows. Repeated numbers in edit interactions mark separate displays of the same line, and prompts distinguish commands from text."
+          }
+        ]
       },
       "p109x14": {
         "items": [
           "p109x14"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "*1l\n1: Final Project Review--3/17/87\n2:\n3: To : PROJECT TEAM\n4:\n5: This diskette has 5 files on it :\n6:\n7: FORECAST.PLN\n8: OPTION1.PLN Higher sales\n9: *OPTION2.PLN No staff increase\n10: LETTER.DOC\n11: PROPOSAL.DOC\n12:\n13: Please check the spreadsheets and print the\n14: documents to make sure they agree with our\n15: assumptions.\n16:\n17: Let’s do this quickly, it’s due Monday.\n18:\n19: Lee\n* _",
+            "reason": "Editor line numbers identify the memo rows. Repeated numbers in edit interactions mark separate displays of the same line, and prompts distinguish commands from text."
+          }
+        ]
       },
       "p110x2": {
         "items": [
           "p110x2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "*13\n13: *Please check the spreadsheets and print the\n13: *Please check the spreadsheets and _",
+            "reason": "Editor line numbers identify the memo rows. Repeated numbers in edit interactions mark separate displays of the same line, and prompts distinguish commands from text."
+          }
+        ]
       },
       "p110x4": {
         "items": [
           "p110x4"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "13: *Please check the spreadsheets and print the\n13: *Please check the spreadsheets and make\n* _",
+            "reason": "Editor line numbers identify the memo rows. Repeated numbers in edit interactions mark separate displays of the same line, and prompts distinguish commands from text."
+          }
+        ]
       },
       "p110x6": {
         "items": [
           "p110x6"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "*〈Return〉\n14: *documents to make sure they agree with our\n14: * _",
+            "reason": "Editor line numbers identify the memo rows. Repeated numbers in edit interactions mark separate displays of the same line, and prompts distinguish commands from text."
+          }
+        ]
       },
       "p110x8": {
         "items": [
           "p110x8"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "14: *documents to make sure they agree with our\n14: *sure they agree with our _",
+            "reason": "Editor line numbers identify the memo rows. Repeated numbers in edit interactions mark separate displays of the same line, and prompts distinguish commands from text."
+          }
+        ]
       },
       "p110x11": {
         "items": [
           "p110x11"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "14: *documents to make sure they agree with our\n14: *sure they agree with our assumptions.\n* _",
+            "reason": "Editor line numbers identify the memo rows. Repeated numbers in edit interactions mark separate displays of the same line, and prompts distinguish commands from text."
+          }
+        ]
       },
       "p110x13": {
         "items": [
           "p110x13"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "*〈Return〉\n15: *assumptions.\n15: *You can review the documents on the\n* _",
+            "reason": "Editor line numbers identify the memo rows. Repeated numbers in edit interactions mark separate displays of the same line, and prompts distinguish commands from text."
+          }
+        ]
       },
       "p110x15": {
         "items": [
           "p110x15"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "*16i\n16: *screen. To check the proposal, type :\n17: *〈Return〉\n18: *TYPE B:PROPOSAL ¦ MORE\n19: *〈Return〉\n20: *This displays one screen at a time.\n21: *Press the space bar to display the\n22: *next screen, or Ctrl-Break to stop.\n23: *〈Ctrl-Break〉\n* _",
+            "reason": "Editor line numbers identify the memo rows. Repeated numbers in edit interactions mark separate displays of the same line, and prompts distinguish commands from text."
+          }
+        ]
       },
       "p110x17": {
         "items": [
           "p110x17"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "*1l\n1: Final Project Review--3/17/87\n2:\n3: To : PROJECT TEAM\n4:\n5: This diskette has 5 files on it :\n6:\n7: FORECAST.PLN\n8: OPTION1.PLN Higher sales\n9: OPTION2.PLN No staff increase\n10: LETTER.DOC\n11: PROPOSAL.DOC\n12:\n13: Please check the spreadsheets and make\n14: sure they agree with our assumptions.\n15: You can review the documents on the\n16: screen. To check the proposal, type :\n17:\n18: TYPE B:PROPOSAL ¦ MORE\n19:\n20: This displays one screen at a time.\n21: Press the space bar to display the\n22: next screen, or Ctrl-Break to stop.\n23: *\n* _",
+            "reason": "Editor line numbers identify the memo rows. Repeated numbers in edit interactions mark separate displays of the same line, and prompts distinguish commands from text."
+          }
+        ]
       },
       "p110x20": {
         "items": [
           "p110x20"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "*24l\n24: Let’s do this quickly, it’s due Monday.\n25:\n26: Lee\n* _",
+            "reason": "Editor line numbers identify the memo rows. Repeated numbers in edit interactions mark separate displays of the same line, and prompts distinguish commands from text."
+          }
+        ]
       },
       "p110x22": {
         "items": [
@@ -1520,13 +1632,27 @@
         "items": [
           "p111x6"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "*1p\n1: Final Project Review--3/17/87\n2:\n3: To : PROJECT TEAM\n4:\n5: This diskette has 5 files on it :\n6:\n7: FORECAST.PLN\n8: OPTION1.PLN Higher sales\n9: OPTION2.PLN No staff increase\n10: LETTER.DOC\n11: PROPOSAL.DOC\n12:\n13: Please check the spreadsheets and make\n14: sure they agree with our assumptions.\n15: You can review the documents on the\n16: screen. To check the proposal, type :\n17:\n18: TYPE B:PROPOSAL ¦ MORE\n19:\n20: This displays one screen at a time.\n21: Press the space bar to display the\n22: next screen, or Ctrl-Break to stop.\n23: *\n* _",
+            "reason": "Editor line numbers identify the memo rows. Repeated numbers in edit interactions mark separate displays of the same line, and prompts distinguish commands from text."
+          }
+        ]
       },
       "p111x9": {
         "items": [
           "p111x9"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "*P\n24: Let’s do this quickly, it’s due Monday.\n25:\n26: *Lee\n* _",
+            "reason": "Editor line numbers identify the memo rows. Repeated numbers in edit interactions mark separate displays of the same line, and prompts distinguish commands from text."
+          }
+        ]
       },
       "p111x16": {
         "items": [
@@ -1538,7 +1664,14 @@
         "items": [
           "p111x18"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1: Final Project Review--3/17/87\n2:\n3: To : PROJECT TEAM\n4:\n5: Please check the spreadsheets and make\n6: sure they agree with our assumptions.\n7: You can review the documents on the\n8: screen. To check the proposal, type :\n9:\n10: TYPE B:PROPOSAL ¦ MORE\n11:\n12: This displays one screen at a time.\n13: Press the space bar to display the\n14: next screen, or Ctrl-Break to stop.\n15:\n16: This diskette has 5 files on it :\n17:\n18: FORECAST.PLN\n19: OPTION1.PLN Higher sales\n20: OPTION2.PLN No staff increase\n21: LETTER.DOC\n22: PROPOSAL.DOC\n23: *\n* _",
+            "reason": "Editor line numbers identify the memo rows. Repeated numbers in edit interactions mark separate displays of the same line, and prompts distinguish commands from text."
+          }
+        ]
       },
       "p112x6": {
         "items": [
@@ -1550,7 +1683,14 @@
         "items": [
           "p112x8"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "16: This diskette has 5 files on it :\n17:\n18: FORECAST.PLN\n19: OPTION1.PLN Higher sales\n20: OPTION2.PLN No staff increase\n21: LETTER.DOC\n22: PROPOSAL.DOC\n23:\n24: Let’s do this quickly, it’s due Monday.\n25:\n26: Lee\n27: This diskette has 5 files on it :\n28:\n29: FORECAST.PLN\n30: OPTION1.PLN Higher sales\n31: OPTION2.PLN No staff increase\n32: LETTER.DOC\n33: *PROPOSAL.DOC\n* _",
+            "reason": "Editor line numbers identify the memo rows. Repeated numbers in edit interactions mark separate displays of the same line, and prompts distinguish commands from text."
+          }
+        ]
       },
       "p112x11": {
         "items": [
@@ -1562,31 +1702,66 @@
         "items": [
           "p112x15"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "*q\nAbort edit (Y/N) ? y\nB>edlin address\nNew file\n*i",
+            "reason": "The abort confirmation precedes the DOS command opening a new file, its status and the editor insert command."
+          }
+        ]
       },
       "p113x1": {
         "items": [
           "p113x1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1: *XXX ADDRESS LIST XXX\n2: *〈Return〉\n3: *〈Ctrl-Break〉\n*1,1,2,3c;1p\n1: XXX ADDRESS LIST XXX\n2: XXX ADDRESS LIST XXX\n3: XXX ADDRESS LIST XXX\n4: XXX ADDRESS LIST XXX\n5: *\n*e.\n\nB>edlin memo.txt\nEnd of input file\n*p",
+            "reason": "Editor line numbers identify the memo rows. Repeated numbers in edit interactions mark separate displays of the same line, and prompts distinguish commands from text."
+          }
+        ]
       },
       "p113x3": {
         "items": [
           "p113x3"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "*3taddress, 1p\n1: Final Project Review--3/17/87\n2:\n3: XXX ADDRESS LIST XXX\n4: XXX ADDRESS LIST XXX\n5: XXX ADDRESS LIST XXX\n6: XXX ADDRESS LIST XXX\n7:\n8: To : PROJECT TEAM\n9:\n10: This diskette has 5 files on it :\n11:\n12: FORECAST.PLN\n13: OPTION1.PLN Higher sales\n14: OPTION2.PLN No staff increase\n15: LETTER.DOC\n16: PROPOSAL.DOC\n17:\n18: Please check the spreadsheets and make\n19: sure they agree with our assumptions.\n20: You can review the documents on the\n21: screen. To check the proposal, type :\n22:\n23: *TYPE B:PROPOSAL ¦ MORE\n* _",
+            "reason": "Editor line numbers identify the memo rows. Repeated numbers in edit interactions mark separate displays of the same line, and prompts distinguish commands from text."
+          }
+        ]
       },
       "p114x6": {
         "items": [
           "p114x6"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>b:\nB> _",
+            "reason": "DOS prompts, echoed batch commands and output occupy separate rows."
+          }
+        ]
       },
       "p114x9": {
         "items": [
           "p114x9"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>copy con letr1.doc\nThis is the sample file.\n^Z\nFile(s) copied\nB>copy letr1.doc let2.*\n1 File(s) copied\nB>copy letr1.doc letr3.*\n1 File(s) copied\nB> _",
+            "reason": "COPY CON introduces file contents. The separate control-Z row terminates input before the copy status and subsequent prompts."
+          }
+        ]
       },
       "letr1": {
         "session": "p114x9.txt",
@@ -1597,7 +1772,14 @@
         "items": [
           "p114x13"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>copy con dirlet.bat\ndir letr*.doc\n^Z\n1 File(s) copied\nB> _",
+            "reason": "COPY CON introduces file contents. The separate control-Z row terminates input before the copy status and subsequent prompts."
+          }
+        ]
       },
       "dirlet": {
         "session": "p114x13.txt",
@@ -1608,7 +1790,14 @@
         "items": [
           "p114x15"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>dirlet\nB>dir letr*.doc\n Volume in drive B has no label\n Directory of B:\\\nLETR1 DOC   26 4-01-87 12:03p\nLETR2 DOC   26 4-01-87 12:04p\nLETR3 DOC   26 4-01-87 12:05p\n3 File(s) 357376 bytes free\nB> _",
+            "reason": "Commands, directory headings, individual filenames and status messages each occupy a separate display row."
+          }
+        ]
       },
       "p114x19": {
         "items": [
@@ -1620,7 +1809,14 @@
         "items": [
           "p115x2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>copy con dirlet.bat\nrem DIRECTORY OF LETTERS\ndir letr*.doc\n^Z\n1 File(s) copied\nB> _",
+            "reason": "COPY CON introduces file contents. The separate control-Z row terminates input before the copy status and subsequent prompts."
+          }
+        ]
       },
       "dirlet-revised": {
         "session": "p115x2.txt",
@@ -1637,13 +1833,27 @@
         "items": [
           "p115x6"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>rem DIRECTORY OF LETTERS\nB>dir letr*.doc\n Volume in drive B has no label\n Directory of B:\\\nLETR1 DOC   26 4-01-87 12:03p\nLETR2 DOC   26 4-01-87 12:04p\nLETR3 DOC   26 4-01-87 12:05p\n3 File(s) 357376 bytes free\nB> _",
+            "reason": "Commands, directory headings, individual filenames and status messages each occupy a separate display row."
+          }
+        ]
       },
       "p115x12": {
         "items": [
           "p115x12"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>copy con prnt.bat\ncopy %1 prn\n^Z\n1 File(s) copied\nB> _",
+            "reason": "COPY CON introduces file contents. The separate control-Z row terminates input before the copy status and subsequent prompts."
+          }
+        ]
       },
       "prnt": {
         "session": "p115x12.txt",
@@ -1660,13 +1870,27 @@
         "items": [
           "p115x16"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>copy letr1.doc prn\n1 File(s) copied\nB> _",
+            "reason": "DOS prompts, echoed batch commands and output occupy separate rows."
+          }
+        ]
       },
       "p115x21": {
         "items": [
           "p115x21"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>copy con dirs.bat\ndir a:\ndir\n^Z\n1 File(s) copied\nB> _",
+            "reason": "COPY CON introduces file contents. The separate control-Z row terminates input before the copy status and subsequent prompts."
+          }
+        ]
       },
       "dirs": {
         "session": "p115x21.txt",
@@ -1677,25 +1901,53 @@
         "items": [
           "p115x23"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>dirs\nB>dir a:\n Volume in drive A has no label\n Directory of A:\\\nANSI   SYS   1651  4-01-87 1:43p\nASSIGN COM   1509  4-01-87 1:43p\nATTRIB EXE  15091  4-01-87 1:43p\nBACKUP COM   5577  4-01-87 1:43p\nBASIC  COM  17792  4-01-^C\nTerminate batch job (Y/N)?_",
+            "reason": "Commands, directory headings, individual filenames and status messages each occupy a separate display row."
+          }
+        ]
       },
       "p116x3": {
         "items": [
           "p116x3"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>dir\n Volume in drive B has no label\n Directory of B:\\\nDIRLET BAT  41  4-01-87 12:13p\nPRNT   BAT  13  4-01-87 12:22p\nDIRS   BAT  13  4-01-87 12:31p\nLETR1  DOC  26  4-01-87 12:03p\nLETR2  DOC  26  4-01-87 12:04p\nLETR3  DOC  26  4-01-87 12:05p\n6 File(s) 356352 bytes free\nB> _",
+            "reason": "Commands, directory headings, individual filenames and status messages each occupy a separate display row."
+          }
+        ]
       },
       "p116x5": {
         "items": [
           "p116x5"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>dirs\nB>dir a:\n Volume in drive A has no label\n Directory of A:\\\nANSI   SYS   1651  4-01-87 1:43p\nASSIGN COM   1509  4-01-87 1:43p\nATTRIB EXE  15091  4-01-87 1:43p\nBACKUP COM   5577  4-01-87 1:43p\nBASIC  C ^C\nTerminate batch job (Y/N)?y\nB> _",
+            "reason": "Commands, directory headings, individual filenames and status messages each occupy a separate display row."
+          }
+        ]
       },
       "p116x8": {
         "items": [
           "p116x8"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>copy con a:autoexec.bat\nrem NEW START-UP PROCEDURE\ndate\ntime\nb:\ndir\n^Z\n1 File(s) copied\nB> _",
+            "reason": "COPY CON introduces file contents. The separate control-Z row terminates input before the copy status and subsequent prompts."
+          }
+        ]
       },
       "autoexec": {
         "session": "p116x8.txt",
@@ -1706,13 +1958,27 @@
         "items": [
           "p116x10"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>rem NEW START-UP PROCEDURE\nA>date\nCurrent date is Tue 0-01-1980\nEnter new date(mm-dd-yy) : 4-01-87\n\nA>time\nCurrent time is 0:00:17.41\nEnter new time:12:50\n\nA>b:\nB>dir\nVolume in drive B has no label\nDirectory of B:\\\nDIRLET BAT  41 4-01-87 12:13p\nPRNT   BAT  13 4-01-87 12:22p\nDIRS   BAT  13 4-01-87 12:31p\nLETR1  DOC  20 4-01-87 12:03p\nLETR2  DOC  20 4-01-87 12:04p\nLETR3  DOC  20 4-01-87 12:05p\n6File(s) 35632 bytes free",
+            "reason": "Commands, directory headings, individual filenames and status messages each occupy a separate display row."
+          }
+        ]
       },
       "p117x2": {
         "items": [
           "p117x2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>copy con dirprt.bat\ndir %1\nprnt %1\n^Z\n1 File(s) copied\nB>copy con disprt.bat\ntype %1\nprnt %1\n^Z\n1 File(s) copied\nB> _",
+            "reason": "COPY CON introduces file contents. The separate control-Z row terminates input before the copy status and subsequent prompts."
+          }
+        ]
       },
       "dirprt": {
         "session": "p117x2.txt",
@@ -1734,7 +2000,14 @@
         "items": [
           "p117x6"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>dir a:autoexec.bat\n Volume in drive A has no label\n Directory of A:\\\nAUTOEXEC BAT   50  4-01-87 12:51p\n1 File(s) 59392 bytes free",
+            "reason": "Commands, directory headings, individual filenames and status messages each occupy a separate display row."
+          }
+        ]
       },
       "p117x8": {
         "items": [
@@ -1746,7 +2019,14 @@
         "items": [
           "p117x10"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>copy a:autoexec.bat prn\n1 File(s) copied\nB> _",
+            "reason": "DOS prompts, echoed batch commands and output occupy separate rows."
+          }
+        ]
       },
       "p117x12": {
         "items": [
@@ -1758,13 +2038,27 @@
         "items": [
           "p117x14"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>type a:autoexec.bat\nrem NEW START-UP PROCEDURE\ndate\ntime\nb:\ndir",
+            "reason": "DOS prompts, echoed batch commands and output occupy separate rows."
+          }
+        ]
       },
       "p117x16": {
         "items": [
           "p117x16"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>prnt a:autoexec.bat\nB>copy a:autoexec.bat prn\n1 File(s) copied\nB> _",
+            "reason": "DOS prompts, echoed batch commands and output occupy separate rows."
+          }
+        ]
       }
     },
     "0018": {
