@@ -336,6 +336,432 @@
           "bi-demo"
         ],
         "format": "bas"
+      },
+      "var-result": {
+        "block": "var-output",
+        "excerpt": "]RUN\n2166\n2173\n2180\n2216",
+        "format": "txt"
+      }
+    },
+    "0005": {
+      "e01-dp-loader": {
+        "items": [
+          "e01-dp-loader"
+        ],
+        "format": "bas"
+      },
+      "e01-dp-example1": {
+        "items": [
+          "e01-dp-example1"
+        ],
+        "format": "txt"
+      },
+      "e01-dp-example2": {
+        "items": [
+          "e01-dp-example2"
+        ],
+        "format": "txt"
+      },
+      "e01-dp-example3": {
+        "items": [
+          "e01-dp-example3"
+        ],
+        "format": "txt"
+      },
+      "e02-ab-loader": {
+        "items": [
+          "e02-ab-loader"
+        ],
+        "format": "bas"
+      },
+      "e02-ab-source1": {
+        "items": [
+          "e02-ab-source1"
+        ],
+        "format": "asm",
+        "numbered_rem_source": [
+          1000,
+          1440,
+          10
+        ]
+      },
+      "e03-sr-dump": {
+        "items": [
+          "e03-sr-dump"
+        ],
+        "format": "txt"
+      },
+      "e04-hc-loader": {
+        "items": [
+          "e04-hc-loader"
+        ],
+        "format": "bas"
+      },
+      "e04-hc-source": {
+        "items": [
+          "e04-hc-source"
+        ],
+        "format": "asm",
+        "numbered_rem_source": [
+          10,
+          25,
+          1
+        ]
+      },
+      "e05-rc-loader": {
+        "items": [
+          "e05-rc-loader"
+        ],
+        "format": "bas"
+      },
+      "e05-rc-source": {
+        "items": [
+          "e05-rc-source"
+        ],
+        "format": "asm",
+        "numbered_rem_source": [
+          100,
+          540,
+          10
+        ]
+      },
+      "e06-bf-loader": {
+        "items": [
+          "e06-bf-loader"
+        ],
+        "format": "bas"
+      },
+      "e06-bf-example": {
+        "items": [
+          "e06-bf-example"
+        ],
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "1 FOR I = 1 TO 86: POKE I + 767,\n    PEEK (I * 2 + 2100) * 16 +\n    PEEK (I * 2 + 2101) - 816: NEXT\n   : REM 20;>=>?04><922=00320;1\n   00:5678506:5688507:0??<8<8;1\n   06?037<8;10685?<<8;10685?;<8\n   9818650685069002>607:0??<8;1\n   ;8?00:=106?0?7;106=0>6?0=498\n   48:5?;:6?<2024>=:201204:?968\n   =0=54<=<=9",
+            "replacement": "1 FOR I = 1 TO 86: POKE I + 767, PEEK (I * 2 + 2100) * 16 + PEEK (I * 2 + 2101) - 816: NEXT: REM 20;>=>?04><922=00320;100:5678506:5688507:0??<8<8;106?037<8;10685?<<8;10685?;<89818650685069002>607:0??<8;1;8?00:=106?0?7;106=0>6?0=49848:5?;:6?<2024>=:201204:?968=0=54<=<=9",
+            "reason": "Encoded REM payload agrees with the compact loader."
+          }
+        ]
+      },
+      "e06-bf-session": {
+        "items": [
+          "e06-bf-session"
+        ],
+        "format": "txt"
+      },
+      "e07-pc-loader": {
+        "items": [
+          "e07-pc-loader"
+        ],
+        "format": "bas"
+      },
+      "e07-pc-source": {
+        "items": [
+          "e07-pc-source"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "[0-9A-F]{4}:[ A-F0-9]{10}(?P<ordinal> *\\d+) ",
+          "first": 1,
+          "step": 1,
+          "rows": 36,
+          "keep_blank_rows": true
+        }
+      },
+      "e08-er-loader": {
+        "items": [
+          "e08-er-loader"
+        ],
+        "format": "bas"
+      },
+      "e08-er-source": {
+        "items": [
+          "e08-er-source"
+        ],
+        "format": "txt"
+      },
+      "e09-fl-listing": {
+        "items": [
+          "e09-fl-listing"
+        ],
+        "format": "bas"
+      },
+      "e10-gm-listing": {
+        "items": [
+          "e10-gm-listing"
+        ],
+        "format": "bas"
+      },
+      "e11-ck60-loader": {
+        "items": [
+          "e11-ck60-loader"
+        ],
+        "format": "bas"
+      },
+      "e11-ck60-variant": {
+        "items": [
+          "e11-ck60-variant"
+        ],
+        "format": "txt"
+      },
+      "e11-ck60-source": {
+        "items": [
+          "e11-ck60-source"
+        ],
+        "format": "asm",
+        "omit_rows": [
+          "----- NEXT OBJECT FILE NAME IS LIST CHECKSUM.OBJ0"
+        ],
+        "scan_assembly_columns": {
+          "prefix": "[0-9A-F]{4}:[ A-F0-9]{9}(?P<ordinal> *\\d+) ",
+          "first": 1,
+          "step": 1,
+          "rows": 34,
+          "keep_blank_rows": true
+        }
+      },
+      "e12-th-loader": {
+        "items": [
+          "e12-th-loader"
+        ],
+        "format": "bas"
+      },
+      "e12-th-prompt": {
+        "items": [
+          "e12-th-prompt"
+        ],
+        "format": "txt"
+      },
+      "e12-th-example": {
+        "items": [
+          "e12-th-example"
+        ],
+        "format": "bas"
+      },
+      "e12-th-init": {
+        "items": [
+          "e12-th-init"
+        ],
+        "format": "txt"
+      },
+      "e13-rt-loader": {
+        "items": [
+          "e13-rt-loader"
+        ],
+        "format": "bas"
+      },
+      "e13-rt-src1": {
+        "items": [
+          "e13-rt-src1",
+          "e13-rt-src2"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "[0-9A-F]{4}:[ A-F0-9]{9}(?P<ordinal> *\\d+) ",
+          "first": 1,
+          "step": 1,
+          "rows": 45,
+          "keep_blank_rows": true
+        }
+      },
+      "e14-gn-loader": {
+        "items": [
+          "e14-gn-loader"
+        ],
+        "format": "bas"
+      },
+      "e14-gn-ex1": {
+        "items": [
+          "e14-gn-ex1"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          5
+        ]
+      },
+      "e14-gn-ex1-session": {
+        "items": [
+          "e14-gn-ex1"
+        ],
+        "item_rows": [
+          6,
+          29
+        ],
+        "format": "txt"
+      },
+      "e14-gn-ex2": {
+        "items": [
+          "e14-gn-ex2"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          8
+        ]
+      },
+      "e14-gn-ex2-session": {
+        "items": [
+          "e14-gn-ex2"
+        ],
+        "item_rows": [
+          9,
+          26
+        ],
+        "format": "txt"
+      },
+      "e14-gn-ex3": {
+        "items": [
+          "e14-gn-ex3"
+        ],
+        "format": "bas",
+        "item_rows": [
+          1,
+          4
+        ]
+      },
+      "e14-gn-ex3-session": {
+        "items": [
+          "e14-gn-ex3"
+        ],
+        "item_rows": [
+          5,
+          16
+        ],
+        "format": "txt"
+      },
+      "e14-gn-tape": {
+        "items": [
+          "e14-gn-tape"
+        ],
+        "format": "bas"
+      },
+      "e15-pf-loader": {
+        "items": [
+          "e15-pf-loader"
+        ],
+        "format": "bas"
+      },
+      "e15-pf-source": {
+        "items": [
+          "e15-pf-source"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": " *(?P<ordinal>\\d+) ",
+          "first": 1,
+          "step": 1,
+          "rows": 19,
+          "keep_blank_rows": true
+        }
+      },
+      "e16-cc-loader": {
+        "items": [
+          "e16-cc-loader"
+        ],
+        "format": "bas"
+      },
+      "e16-cc-src1": {
+        "items": [
+          "e16-cc-src1"
+        ],
+        "format": "asm"
+      },
+      "e17-cl-loader": {
+        "items": [
+          "e17-cl-loader"
+        ],
+        "format": "bas"
+      },
+      "e17-cl-ex1": {
+        "items": [
+          "e17-cl-ex1"
+        ],
+        "format": "bas"
+      },
+      "e17-cl-ex2": {
+        "items": [
+          "e17-cl-ex2"
+        ],
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "1190         IF I<100\n             GOTO DLYLP\n             ELSE RETURN",
+            "replacement": "1190         IF I<100 GOTO DLYLP ELSE RETURN",
+            "reason": "Both indented branches belong to BASIC line 1190. The parallel example expresses this conditional in one numbered statement."
+          }
+        ]
+      },
+      "e18-tp-loader": {
+        "items": [
+          "e18-tp-loader"
+        ],
+        "format": "bas"
+      },
+      "e18-tp-src": {
+        "items": [
+          "e18-tp-src"
+        ],
+        "format": "asm"
+      },
+      "e19-sp-loader": {
+        "items": [
+          "e19-sp-loader"
+        ],
+        "format": "bas"
+      },
+      "e19-sp-src": {
+        "items": [
+          "e19-sp-src"
+        ],
+        "format": "asm"
+      },
+      "e20-hc-loader": {
+        "items": [
+          "e20-hc-loader"
+        ],
+        "format": "bas"
+      },
+      "e20-hc-src": {
+        "items": [
+          "e20-hc-src"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "(?P<ordinal>\\d+):[ A-F0-9=]{18}",
+          "first": 100,
+          "step": 10,
+          "rows": 33,
+          "keep_blank_rows": true
+        }
+      },
+      "find-pro": {
+        "block": "e06-bf-lower",
+        "excerpt": "CALL 768, PRO\nCALL 768, “PRO”",
+        "format": "txt"
+      },
+      "find-program": {
+        "block": "e06-bf-mid",
+        "excerpt": "CALL 768, PROGRAM\nCALL 768, “PROGRAM”",
+        "format": "txt"
+      },
+      "find-gosub": {
+        "block": "e06-bf-mid",
+        "excerpt": "& GOSUB 100",
+        "format": "txt"
+      },
+      "find-call": {
+        "block": "e06-bf-mid",
+        "excerpt": "& CALL",
+        "format": "txt"
+      },
+      "find-return": {
+        "block": "e06-bf-mid",
+        "excerpt": "& RETURN",
+        "format": "txt"
       }
     },
     "0008": {
@@ -1635,6 +2061,46 @@
           "last"
         ],
         "format": "txt"
+      },
+      "drive": {
+        "block": "d182",
+        "excerpt": "A>b:",
+        "format": "txt"
+      },
+      "path": {
+        "block": "e182",
+        "excerpt": "B>path a:\\",
+        "format": "txt"
+      },
+      "open": {
+        "block": "f182",
+        "excerpt": "B>edlin memo.txt",
+        "format": "txt"
+      },
+      "new-file": {
+        "block": "f182",
+        "excerpt": "New file\n* _",
+        "format": "txt"
+      },
+      "list-range": {
+        "block": "f183",
+        "excerpt": "*2,6l",
+        "format": "txt"
+      },
+      "print": {
+        "block": "e184",
+        "excerpt": "B>copy memo.txt prn",
+        "format": "txt"
+      },
+      "abort": {
+        "block": "i184",
+        "excerpt": "Abort edit(Y/N) ? y\nB>",
+        "format": "txt"
+      },
+      "reopen": {
+        "block": "i184",
+        "excerpt": "B>edlin memo.txt\nEnd of input file\n*_",
+        "format": "txt"
       }
     },
     "0017": {
@@ -1825,6 +2291,21 @@
       "d174",
       "d175",
       "c179"
+    ],
+    "0004": [
+      "var-output"
+    ],
+    "0005": [
+      "e06-bf-lower",
+      "e06-bf-mid"
+    ],
+    "0016": [
+      "d182",
+      "e182",
+      "f182",
+      "f183",
+      "e184",
+      "i184"
     ]
   },
   "mixed_prose_regions": {
@@ -1844,6 +2325,24 @@
       "d175",
       "c179",
       "a180"
+    ],
+    "0004": [
+      "var-output"
+    ],
+    "0005": [
+      "e06-bf-lower",
+      "e06-bf-mid",
+      "e06-bf-right"
+    ],
+    "0016": [
+      "d182",
+      "e182",
+      "f182",
+      "a183",
+      "f183",
+      "e184",
+      "i184",
+      "a185"
     ]
   }
 }

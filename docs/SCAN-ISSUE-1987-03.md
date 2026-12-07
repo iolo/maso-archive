@@ -152,3 +152,23 @@ beside the Insert Key listing's object bytes. Numbered comment wrappers
 and the assembler's object-file notices remain in the archive.
 All 244 exports across fifteen articles matched their reader entries.
 Article 0005 and the volume-wide checks remain.
+
+The second utility collection (0005) adds 50 downloads. The BASIC
+finder's expanded loader wraps through both its POKE expression and
+its encoded REM payload. The compact loader independently confirms
+every payload character across the joins. In the labeling example,
+line 1190 continues through GOTO and ELSE, as the adjacent version
+of the same conditional confirms. The line-generator examples each
+separate the input program from the subsequent RUN and LIST session.
+
+Fourteen further exports recover examples embedded in prose, including
+the variable-pointer results, quoted and unquoted finder arguments,
+and EDLIN commands and responses. All 308 exports across the sixteen
+articles matched the generated reader entries. All 308 passed the
+reading-room download, selection and clipboard check.
+
+The April 1987 bulletin (article 0031) supplies additional evidence for
+March. It corrects source rows 1 and 14 in Bank DOS and the page 236
+column order and two statement positions in MTSE.PAS. The separate
+erratum readings still need reconciliation against the March exports
+before closing the volume pass.
