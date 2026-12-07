@@ -10610,3 +10610,12 @@ spelling MOVE-MENT within line 1030. In article 0040, two later BASIC
 statements repeat the same HLIN drawing sequence as line 295. Added the
 numbered statement to the original match, rebuilt the April exports and
 verified the unique Join against the reader.
+
+Collection PDF listing-group inventory. Of 1,939 archived groups, 1,490
+have a directly selected recipe. The other 449 groups across ten
+volumes have complete links by indexed source block (370) or page
+region (79) to recipes under other names. Verified every linked recipe
+filename against the reader exports. The inventory now reports these
+links explicitly and reserves pending for groups lacking full coverage
+by either kind of anchor. These statuses describe source linkage;
+boundary evidence remains in the individual listing records.

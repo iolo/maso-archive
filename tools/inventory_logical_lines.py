@@ -41,6 +41,7 @@ def inventory():
                         for panel in records.get('source_listing_panels', []):
                             panels.append(dict(index=str(path.relative_to(mapping.parent)),
                                                region=panel['region_id'], sha256=panel['scan']['sha256']))
+                    group_evidence = {}
                     owners = set()
                     indexed_blocks = {}
                     unit_blocks = {}
@@ -90,7 +91,18 @@ def inventory():
                                     stored.extend(sorted(set(shared) - set(stored)))
                             owners.update(b['id'] for b in a['blocks'] if b.get('region_ids')
                                           and set(b['region_ids']).issubset(region_ids))
+                        evidence = group_evidence.setdefault(name, {'blocks': set(), 'regions': set()})
+                        evidence['blocks'].update(source_blocks)
+                        evidence['regions'].update(region_ids)
                         groups[name] = 'selected' if name in selected.get(key, {}) else 'pending'
+                    for name, evidence in group_evidence.items():
+                        if groups[name] == 'selected':
+                            continue
+                        for kind, links in [('blocks', block_exports), ('regions', region_exports)]:
+                            covered = {anchor for shared in links.get(name, {}).values() for anchor in shared}
+                            if evidence[kind] and evidence[kind] <= covered:
+                                groups[name] = f'linked-by-{kind}'
+                                break
                     outside = [b['id'] for b in a['blocks'] if b['kind'] == 'code' and b['id'] not in owners]
                 yield dict(medium=medium, volume=volume.name, article=key, map=str(mapping.relative_to(ROOT)),
                            code_regions=code_regions, pdf_groups=groups, pdf_group_region_exports=region_exports,
