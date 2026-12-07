@@ -304,7 +304,14 @@
         "items": [
           "l37"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ";MSX_BASIC_INTERPRETER ROUTINES 7-1\n;REC/JCYMBT 87.07.05\n;==================================\n;\n; for \"REAL WAREFARE MSX\" 7th-Column\n;\n6D48 CD 4A 01    CALL   014AH\n6D4B CA 40 46    JP     Z,4640H\n6D4E AF          XOR    A\n6D4F CD 24 6B    CALL   6B24H\n6D52 C3 71 6E    JP     6E71H\n;\n;DIRECT routine\n;\n4640 D7          RST    10H\n4641 11 01 46    LD     DE,4601H\n4644 D5          PUSH   DE         ;jump entry\n4645 C8          RET    Z\n4646 CD 43 FF    CALL   FF43H\n4649 FE 5F       CP     5FH        ;'_' ?\n464B CA A7 55    JP     Z,55A7H\n464E D6 81       SUB    81H\n4650 DA 80 48    JP     C,4880H    ;function ?\n4653 FE 58       CP     58H\n4655 D2 AD 51    JP     NC,51ADH\n4658 07          RLCA              ;2 times\n4659 4F          LD     C,A\n465A 06 00       LD     B,00H\n465C EB          EX     DE,HL\n465D 21 2E 39    LD     HL,392EH\n4660 09          ADD    HL,BC\n4661 4E          LD     C,(HL)\n4662 23          INC    HL\n4663 46          LD     B,(HL)\n4664 C5          PUSH   BC\n4665 EB          EX     DE,HL\n4666 CD 48 FF    CALL   FF48H\n4669 23          INC    HL\n466A 7E          LD     A,(HL)\n466B FE 3A       CP     3AH        ;':' ?\n466D D0          RET    NC\n466E FE 20       CP     20H        ;' ' ?\n4670 28 F4       JR     Z,$-4666\n4672 30 6C       JR     NC,$-46E0\n4674 B7          OR     A\n4675 C8          RET    Z\n4676 FE 0B       CP     0BH;\n4678 38 61       JR     C,$-46DB\n467A FE 1E       CP     1EH;\n467C 20 05       JR     NZ,$-4683\n467E 3A 68 F6    LD     A,(F668H)\n4681 B7          OR     A\n4682 C9          RET\n;\n;CALL routine\n;\n55A8 11 89 FD    LD     DE,FD89H;key_buffer\n55AB 06 0F       LD     B,0FH       ;size\n55AD 7E          LD     A,(HL)\n55AE A7          AND    A\n55AF 28 0D       JR     Z,$-55BE\n55B1 FE 3A       CP     3AH        ;':' ?\n55B3 28 09       JR     Z,$-55BE\n55B5 FE 28       CP     28H        ;'(' ?\n55B7 28 05       JR     Z,$-55BE\n55B9 12          LD     (DE),A\n55BA 13          INC    DE\n55BB 23          INC    HL\n55BC 10 EF       DJNZ   $-55AD\n55BE 78          LD     A,B\n55BF FE 0F       CP     0FH\n55C1 28 15       JR     Z,$-55D8\n;\n55C3 AF          XOR    A\n55C4 12          LD     (DE),A\n55C5 1B          DEC    DE\n55C6 1A          LD     A,(DE)\n55C7 FE 20       CP     20H        ;skip space\n55C9 28 F8       JR     Z,$-55C3\n55CB 06 40       LD     B,40H\n55CD 11 C9 FC    LD     DE,FCC9H\n;\n55D0 1A          LD     A,(DE)\n55D1 E6 20       AND    20H\n55D3 20 06       JR     NZ,$-55DB\n55D5 13          INC    DE\n55D6 10 F8       DJNZ   $-55D0\n;\n;jump vector (to \"Syntax error\")\n;\n55D8 C3 55 40    JP     4055H\n;\n;call external slot\n;\n55DB C5          PUSH   BC\n55DC D5          PUSH   DE\n55DD E5          PUSH   HL\n55DE CD 2A 7E    CALL   7E2AH\n55E1 F5          PUSH   AF\n55E2 4F          LD     C,A\n55E3 2E 04       LD     L,04H\n55E5 CD 1A 7E    CALL   7E1AH\n55E8 D5          PUSH   DE\n55E9 DD E1       POP    IX;address\n55EB FD E1       POP    IY;slot Pt\n55ED E1          POP    HL\n55EE 2B          DEC    HL\n55EF D7          RST    10H\n55F0 CD 1C 00    CALL   001CH\n55F3 D1          POP    DE\n55F4 C1          POP    BC\n55F5 38 DE       JR     C,$-55D5\n55F7 C9          RET\n;\n;NEWSTT routine\n;\n4601 CD 3E FF    CALL   FF3EH\n4604 ED 73 B1 F6 LD     (F6B1H),SP;save SP\n4608 CD BA 00    CALL   00BAH      ;stop ?\n460B 3A D8 FB    LD     A,(FBD8H)\n460E B7          OR     A\n460F C4 89 63    CALL   NZ,6389H\n4612 FB          EI\n4613 22 AF F6    LD     (F6AFH),HL\n4616 7E          LD     A,(HL)\n4617 FE 3A       CP     3AH        ;':' ?\n4619 28 25       JR     Z,$-4640\n461B B7          OR     A\n461C C2 55 40    JP     NZ,4055H\n461F 23          INC    HL\n4620 7E          LD     A,(HL)\n4621 23          INC    HL\n4622 B6          OR     (HL)\n4623 CA 39 40    JP     Z,4039H\n4626 23          INC    HL\n4627 5E          LD     E,(HL)\n4628 23          INC    HL\n4629 56          LD     D,(HL)\n462A EB          EX     DE,HL\n462B 22 1C F4    LD     (F41CH),HL\n462E 3A C4 F7    LD     A,(F7C4H)\n4631 B7          OR     A;no trace mode ?\n4632 28 0B       JR     Z,$-463F\n;\n;TRACE routine\n;\n4634 D5          PUSH   DE\n4635 3E 5B       LD     A,5BH;'¡'\n4637 DF          RST    18H\n4638 CD 12 34    CALL   3412H;print line Pt\n463B 3E 5D       LD     A,5DH;'¿'\n463D DF          RST    18H\n463E D1          POP    DE\n463F EB          EX     DE,HL\n;\n;list 7-1 end.\n;rearragement by Jeong,ChanYong MBT\n;",
+            "reason": "Instruction addresses and standalone semicolon comments delimit the interpreter routine rows."
+          }
+        ]
       },
       "asm1": {
         "items": [
@@ -327,7 +334,14 @@
         "items": [
           "dump"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "-DS D800.D8DF\nD800 21 CB FE 11 4B D8 CD 39 :24\nD808 D8 21 DB FD 11 22 D8 CD :A9\nD810 39 D8 21 43 FF 11 60 D8 :BD\nD818 CD 39 D8 C9 3E C9 32 43 :23\nD820 FF C9 F5 3A DA D8 B7 28 :88\nD828 0E 3A DB D8 FE FE 28 07 :26\nD830 CD 40 D8 AF 32 DA D8 F1 :69\nD838 C9 36 C3 23 73 23 72 C9 :B6\nD840 3E 0D CD A5 00 3E 0A CD :D2\nD848 A5 00 C9 F5 E5 21 FF FF :67\nD850 22 D8 D8 3E FE 32 DB D8 :F3\nD858 3E 01 32 DA D8 E1 F1 C9 :BE\nD860 F5 3A DA D8 B7 28 11 E5 :B6\nD868 D5 AF 2A D8 D8 ED 5B 1C :C2\nD870 F4 ED 52 C4 7A D8 D1 E1 :FB\nD878 F1 C9 C5 ED 53 D8 D8 3A :A9\nD880 DB D8 3C 32 DB D8 FE 0B :DD\nD888 38 08 CD 40 D8 3E 01 32 :96\nD890 DB D8 3E 20 CD A5 00 01 :84\nD898 10 27 EB EB CD BE D8 7B :EB\nD8A0 C6 30 CD A5 00 79 3D 28 :46\nD8A8 0E 59 50 01 0A 00 E5 CD :74\nD8B0 BE D8 E1 4B 42 18 E4 3E :3E\nD8B8 20 CD A5 00 C1 C9 21 00 :3D\nD8C0 00 D9 06 10 D9 CB 23 CB :81\nD8C8 12 ED 6A ED 42 38 03 1C :EF\nD8D0 18 01 09 D9 10 EE D9 C9 :9B\nD8D8 F6 80 CD 2F 44 E1 C1 B7 :0F",
+            "reason": "The requested D800–D8DF range is displayed in eight-byte rows beginning at D800 through D8D8."
+          }
+        ]
       },
       "auto-syntax": {
         "block": "c42",
@@ -496,7 +510,14 @@
         "items": [
           "dump"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "P:1    +0 +1 +2 +3 +4 +5 +6 +7  SUM\n8000-  2C 81 C0 2C 81 C0 A9 d0 :53\n8008-  85 3d A9 00 85 3C A8 b1 :85\n8010-  3C 91 3C C8 d0 F9 E6 3d :bd\n8018-  d0 F5 A9 80 85 3d A9 52 :Ab\n8020-  85 3C A0 00 b1 3C F0 23 :61\n8028-  85 42 C8 b1 3C 85 43 C8 :0C\n8030-  b1 3C 85 3E C8 b1 3C 85 :EA\n8038-  3F C8 98 18 65 3C 85 3C :19\n8040-  90 02 E6 3d A0 00 20 2C :A1\n8048-  FE b0 d7 2C 82 C0 2C 80 :9F\n8050-  C0 60 28 F1 02 81 A2 FF :5d\n8058-  86 76 86 73 86 6F A2 Fb :87\n8060-  9A 20 73 F2 A9 4C 85 00 :99\n8068-  85 03 85 90 85 0A A9 99 :6E\n8070-  A0 E1 85 0b 84 0C A2 1C :5F\n8078-  bd 0A F1 95 b0 CA d0 F8 :8F\n8080-  86 F2 86 A4 86 54 8A 8d :93\n8088-  00 08 48 A9 03 85 8F 20 :30\n8090-  Fb dA A9 01 85 F1 8d Fd :7F\n8098-  01 8d FC 01 85 67 A9 55 :75\n----------------------------------\nSUM    89 bd 1F b9 14 Ed 53 0E :80\n\nP:2    +0 +1 +2 +3 +4 +5 +6 +7  SUM\n80A0-  85 52 A9 bF 85 74 85 70 :2d\n80A8-  A0 08 84 68 A5 67 20 E3 :A3\n80b0-  d3 20 4b d6 A9 3A A0 db :72\n80b8-  85 04 84 05 A9 3C A0 d4 :6b\n80C0-  85 01 84 02 6C 01 00 20 :99\n80C8-  19 Ed A5 76 A6 75 85 51 :12\n80d0-  86 50 20 1A d6 A2 FF 86 :0d\n80d8-  76 E8 86 b8 A0 02 84 b9 :7b\n80E0-  8A 91 b8 81 b8 4C dA d6 :08\n80E8-  90 80 00 00 00 C9 19 b0 :A2\n80F0-  01 60 4C C9 dE 8d 8d 8d :Fb\n80F8-  8d 8d 8d 8d 8d 99 4C 65 :0b\n8100-  FF F0 Fb 60 d5 10 81 d0 :80\n8108-  0A 20 72 Eb A5 A2 09 7F :56\n8110-  60 94 F0 1E 81 24 9b 70 :b2\n8118-  03 4C 61 EC 4C 99 E1 Ab :0d\n8120-  d5 26 81 90 00 90 00 9C :38\n8128-  d7 2E 81 20 62 d5 EA 9A :61\n8130-  EC 35 81 4C 94 F0 d3 E6 :2b\n8138-  3b 81 90 00 70 d9 40 81 :56\n----------------------------------\nSUM    FE 9C 2d 74 d4 43 bC 31 :3F\n\nP:3    +0 +1 +2 +3 +4 +5 +6 +7  SUM\n8140-  86 39 d4 47 81 20 99 F1 :05\n8148-  18 d0 4C 81 d2 b2 E9 53 :75\n8150-  81 4C FE E0 77 db 5b 81 :d9\n8158-  4C 76 dd 00 1C dA 63 81 :79\n8160-  20 bF F1 EA AC d7 6A 81 :28\n8168-  4C 23 dE FE E0 72 81 38 :56\n8170-  4C dA E8 E3 F2 79 81 20 :Fd\n8178-  A3 d9 12 E1 81 81 A9 bA :d4\n8180-  A0 F1 00                :91\n----------------------------------\nSUM    66 51 C4 54 E5 CA 55 d9 :AC",
+            "reason": "Addresses advance by eight across the groups. Headings, separators and SUM rows describe the dump on separate rows."
+          }
+        ]
       },
       "panel1": {
         "items": [
@@ -568,25 +589,53 @@
         "items": [
           "rom1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "GET   DBA0- 20 06 E3 JSR $E306\n      DBA3- A2 01    LDX #$01\n      DBA5- A0 02    LDY #$02\n      DBA7- A9 00    LDA #$00\n      DBA9- 8D 01 02 STA $0201\n      DBAC- A9 40    LDA #$40\n      DBAE- 20 EB DB JSR $DBEB\n      DBB1- 60       RTS\nINPUT DBB2- C9 22    CMP #$22\n      DBB4- D0 0E    BNE $DBC4\n      DBB6- 20 81 DE JSR $DE81\n      DBB9- A9 3B    LDA #$3B\n      DBBB- 20 C0 DE JSR $DEC0\n      DBBE- 20 3D DB JSR $DB3D\n      DBC1- 4C C7 DB JMP $DBC7\n      DBC4- 20 5A DB JSR $DB5A\n      DBC7- 20 06 E3 JSR $E306\n      DBCA- A9 2C    LDA #$2C\n      DBCC- 8D FF 01 STA $01FF\n      DBCF- 20 2C D5 JSR $D52C\n      DBD2- AD 00 02 LDA $0200\n      DBD5- C9 03    CMP #$03\n      DBD7- D0 10    BNE $DBE9\n      DBD9- 4C 63 D8 JMP $D863\nREAD  DBDC- 20 5A DB JSR $DB5A\n      DBDF- 4C 2C D5 JMP $D52C\n      DBE2- A6 7D    LDX $7D\n      DBE4- A4 7E    LDY $7E\n      DBE6- A9 98    LDA #$98\n      DBE8- 2C A9 00 BIT $00A9\n        DBE9- A9 00    LDA #$00\n      DBEB- 85 15    STA $15\n      DBED- 86 7F    STX $7F\n      DBEF- 84 80    STY $80\n      DBF1- 20 E3 DF JSR $DFE3\n      DBF4- 85 85    STA $85\n      DBF6- 84 86    STY $86\n      DBF8- A5 B8    LDA $B8\n      DBFA- A4 B9    LDY $B9\n      DBFC- 85 87    STA $87\n      DBFE- 84 88    STY $88\n      DC00- A6 7F    LDX $7F\n      DC02- A4 80    LDY $80\n      DC04- 86 B8    STX $B8\n      DC06- 84 B9    STY $B9",
+            "reason": "Each instruction has its own printed address. The GET label shares the first instruction row."
+          }
+        ]
       },
       "rom4": {
         "items": [
           "rom4"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "E306- A6 76    LDX $76\nE308- E8       INX\nE309- D0 A1    BNE $E2AC\nE30B- A2 95    LDX #$95\nE30D- 2C A2 E0 BIT $E0A2\nE310- 4C 12 D4 JMP $D412\n\nE2AC- 60       RTS",
+            "reason": "The blank separates the JMP instruction from the separately addressed RTS at E2AC."
+          }
+        ]
       },
       "example": {
         "items": [
           "example"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "]LIST\n\n10  INPUT A\n\n]CALL-151\n\n*804:FF\n\n*〈CTRL-C〉\n\n]LIST\n\n65290  INPUT A\n\n]RUN\n?\n?ILLEGAL DIRECT ERROR\n]",
+            "reason": "BASIC and monitor prompts distinguish inputs. Each LIST response has its own line number, and the final RUN produces a prompt and error on separate rows."
+          }
+        ]
       },
       "rom7": {
         "items": [
           "rom7"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DC08- 20 B7 00 JSR $00B7\n       ⋮\nDC7E- A5 B8    LDA $B8\nDC80- A4 B9    LDY $B9\nDC82- 85 7F    STA $7F\nDC84- 84 80    STY $80\nDC86- A5 87    LDA $87\nDC88- A4 88    LDY $88\nDC8A- 85 B8    STA $B8\nDC8C- 84 B9    STY $B9\nDC8E- 20 B7 00 JSR $00B7\nDC91- F0 33    BEQ $DCC6\nDC93- 20 BE DE JSR $DEBE\nDC96- 4C F1 DB JMP $DBF1\n\nDCC6- A5 7F    LDA $7F\nDCC8- A4 80    LDY $80\nDCCA- A6 15    LDX $15\nDCCC- 10 03    BPL $DCD1\nDCCE- 4C 53 D8 JMP $D853\nDCD1- A0 00    LDY #$00\nDCD3- B1 7F    LDA ($7F),Y\nDCD5- F0 07    BEQ $DCDE\nDCD7- A9 DF    LDA #$DF\nDCD9- A0 DC    LDY #$DC\nDCDB- 4C 3A DB JMP $DB3A\nDCDE- 60       RTS\n\nD853- 85 7D    STA $7D\nD855- 84 7E    STY $7E\nD857- 60       RTS",
+            "reason": "Each instruction has its own address. The vertical omission mark and blank rows separate excerpts."
+          }
+        ]
       },
       "msg": {
         "items": [
@@ -767,7 +816,14 @@
         "items": [
           "dump"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "P:1   +0 +1 +2 +3 +4 +5 +6 +7 SUM\n9340- 8D 81 C0 20 8E FD 20 8E :27\n9348- FD 20 8E FD 20 BE 93 20 :39\n9350- CB 93 20 A8 93 20 CB 93 :37\n9358- A9 1B 8D AB 93 A9 94 8D :59\n9360- AC 93 20 A8 93 A9 67 8D :37\n9368- AB 93 A9 94 8D AC 93 20 :67\n9370- A8 93 A9 D0 85 73 A9 94 :E9\n9378- 85 74 20 E2 95 8D 83 C0 :60\n9380- A9 30 8D 81 FB A9 3A 8D :52\n9388- 82 FB A9 0A 8D A8 FB A0 :00\n9390- 0C B9 9B 93 99 B3 FB 88 :C2\n9398- 10 F7 60 C9 D0 D0 E0 8D :3D\n93A0- 06 96 4C DE 94 4C D0 94 :0A\n93A8- A0 00 B9 D8 93 F0 1B 10 :DF\n93B0- 07 20 ED FD C8 4C AA 93 :62\n93B8- 20 BE 93 4C B4 93 A9 A0 :4D\n93C0- A2 00 20 ED FD E8 E0 09 :7D\n93C8- 90 F8 60 A9 AD A2 00 20 :00\n93D0- ED FD E8 E0 16 90 F8 60 :B0\n93D8- 8D 20 AD AD 20 20 AD AD :A1\nSUM    42 E0 58 67 82 02 0B 1E :8E\n\nP:2   +0 +1 +2 +3 +4 +5 +6 +7 SUM\n93E0- 8D 20 AD AD A0 D3 C3 D2 :0F\n93E8- C5 C5 CE A0 C8 C1 D2 C4 :17\n93F0- A0 C3 CF D0 D9 A0 AD AD :D5\n93F8- 8D 20 AD AD A0 A0 A0 A0 :87\n9400- 20 8E FD 20 8E FD 20 8E :04\n9408- FD A0 00 F0 15 20 2D FF :EE\n9410- 20 8E FD A0 35 20 30 95 :65\n9418- 20 0C FD C9 D9 F0 E1 4C :E8\n9420- 69 FF 84 FD 20 30 95 20 :EE\n9428- 8E FD 20 8E FD A9 A4 20 :A3\n9430- 6C FD 20 8E FD A0 00 84 :38\n9438- 31 20 A7 FF C9 A7 F0 07 :5E\n9440- C9 A5 D0 C9 A2 00 2C A2 :77\n9448- 80 85 31 86 FE 20 89 95 :F8\n9450- A0 18 20 30 95 E6 FD A6 :26\n9458- FD A9 00 20 24 ED A9 06 :86\n9460- 85 24 A0 1A 20 30 95 A9 :F1\n9468- 14 85 FC A9 00 85 FB A2 :60\n9470- 07 9D 81 95 CA 10 FA 20 :AE\n9478- 92 FD 84 FA A5 3C 29 07 :1E\nSUM    88 D7 1B 4C 5D 15 77 71 :20\n\nP:3   +0 +1 +2 +3 +4 +5 +6 +7 SUM\n9480- 85 FF F0 07 20 48 F9 C6 :A2\n9488- FF D0 F9 A9 A0 20 ED FD :1B\n9490- B1 3C 48 20 DA FD 68 48 :DC\n9498- 18 65 FA 85 FA A5 3C 29 :00\n94A0- 07 AA 68 18 7D 81 95 9D :61\n94A8- 81 95 A5 3C C5 3E A5 3D :DC\n94B0- E5 3F 90 0A A9 01 85 FC :E9\n94B8- A9 40 85 FE D0 09 20 C2 :27\n94C0- FC A5 3C 29 07 D0 C4 A9 :4A\n94C8- 1E 85 24 A9 BA 20 ED FD :34\n94D0- A5 FA 48 20 DA FD 68 18 :5E\n94D8- 65 FB 85 FB C6 FC D0 97 :09\n94E0- 20 8E FD A2 21 A9 AD 20 :E4\n94E8- ED FD CA D0 F8 20 8E FD :27\n94F0- A0 32 20 30 95 A0 06 84 :E1\n94F8- 24 A0 00 B9 81 95 20 DA :8D\n9500- FD A9 A0 20 ED FD C8 C0 :D8\n9508- 08 D0 F0 A9 BA 20 ED FD :35\n9510- A5 FB 20 DA FD 20 8E FD :42\n9518- 24 FE 70 0B 30 03 20 0C :FC\nSUM    26 1C 81 A7 B3 FA 16 62 :8F\n\nP:4   +0 +1 +2 +3 +4 +5 +6 +7 SUM\n9520- FD 20 8E FD 4C 50 94 4C :24\n9528- A4 95 09 80 20 ED FD C8 :94\n9530- B9 3A 95 10 F5 20 ED FD :97\n9538- C8 60 49 4E 50 55 54 20 :D8\n9540- 53 54 41 52 54 2C 20 45 :1F\n9548- 4E 44 20 41 44 44 52 45 :12\n9550- 53 D3 50 BA 2B 30 20 2B :D6\n9558- 31 20 2B 32 20 2B 33 20 :4C\n9560- 2B 34 20 2B 35 20 2B 36 :60\n9568- 20 2B 37 20 53 55 CD 54 :6B\n9570- 52 59 20 41 47 41 49 4E :2B\n9578- 20 28 59 2F 4E 29 20 3F :A6\n9580- 87 8B 45 66 7B 2C 88 80 :6C\n9588- 9D 20 A7 FF A9 97 85 36 :5E\n9590- A9 95 85 37 4C EA 03 C9 :FC\n9598- C2 F0 04 C9 C4 D0 02 69 :7E\n95A0- 1F 4C 00 C1 A9 FD 85 37 :8E\n95A8- A9 F0 85 36 20 EA 03 4C :AD\n95B0- 13 94 83 C0 AD 02 96 85 :B4\n95B8- 28 AD 03 96 85 29 AD 05 :CE\nSUM    96 67 A1 C7 E0 EB D5 12 :17\n\nP:5   +0 +1 +2 +3 +4 +5 +6 +7 SUM\n95C0- 96 85 25 AD 04 96 85 24 :30\n95C8- AD 00 96 85 36 AD 01 96 :42\n95D0- 85 37 20 3F FF 2C 06 96 :E2\n95D8- 70 05 F0 1E 4C D4 94 4C :83\n95E0- 97 FB A0 00 B9 00 D0 99 :54\n95E8- 00 D0 C8 D0 F7 EE E6 95 :C8\n95F0- EE E9 95 AD E9 95 C9 00 :60\n95F8- D0 E8 60                :18\nSUM    8D 5D 28 0C 1E C6 9F CA :6B",
+            "reason": "Eight-byte row addresses advance continuously from 9340 to 95F8, including across the SUM and heading rows."
+          }
+        ]
       },
       "dump-erratum": {
         "format": "txt",

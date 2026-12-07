@@ -7188,3 +7188,10 @@ assembly and command examples. Keep 155 boundaries. Bracket prompts
 distinguish BASIC edits from results. The assembler report places
 the byte count and error count on separate rows, and M80 and L80
 are separate invocations. All 20 August reader outputs matched.
+
+August 1987 articles 0005, 0006, 0007 and 0011, eight dump,
+interpreter and console examples. Keep 443 boundaries. Each of the
+three dumps advances by eight bytes per addressed row, including
+across checksum groups. In article 0007 the omission mark separates
+addressed excerpts and LIST shows the line number before and after
+the monitor edit. All 20 August reader outputs matched.
