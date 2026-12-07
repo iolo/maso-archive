@@ -1218,6 +1218,17 @@ def indexed_keep_spans(labels, continuations=()):
     return spans
 
 
+def check_indexed_catalog_joins(spec, locations, path):
+    """Require both source rows for each literal catalog join in an indexed export."""
+    if not spec.get('joins'):
+        return
+    expected = {i: join.get('occurrences', 1) for i, join in enumerate(spec['joins'])}
+    if Counter(item['join_index'] for item in locations) != expected or any(
+        len(item['source_rows']) != 2 for item in locations
+    ):
+        raise ValueError(f'{path}: incomplete physical-row references for catalog joins')
+
+
 def native_basic_inventory(folder, volume, article, archive, recipes, corrections):
     """Compare the native BASIC statement index when its fragments identify the export block."""
     by_block = {}
@@ -1296,6 +1307,7 @@ def native_basic_inventory(folder, volume, article, archive, recipes, correction
                 else:
                     if merged == line:
                         indexed_joins.extend(traced)
+        check_indexed_catalog_joins(spec, indexed_joins, path)
         yield dict(volume=volume, article=article, medium='pdf', group=name,
                    indexed_groups=list(dict.fromkeys(row['group_id'] for row in rows)),
                    index='basic_logical_line_index', indexed_joins=indexed_joins, archive=str(archive.relative_to(ROOT)),
@@ -1429,6 +1441,7 @@ def indexed_basic_inventory(folder):
                     joins = indexed_join_locations(archive, corrections, groups, rows, boundaries, path.read_text(), spec, recipes)
                 if (spec.get('blocks') or spec.get('block')) and spec.get('joins') and not joins:
                     joins = indexed_block_joins(archive, corrections, spec, path.read_text())
+                check_indexed_catalog_joins(spec, joins, path)
                 yield dict(volume=volume, article=article, medium='pdf', group=group, indexed_groups=groups, index=index,
                            indexed_joins=joins,
                            archive=str(archive.with_name('corrections.json').relative_to(ROOT)),

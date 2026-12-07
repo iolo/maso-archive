@@ -10940,3 +10940,9 @@ replacement and export row. Statements 142 and 1220 continue into the
 next panel. Removing the printed hexadecimal prefixes after replaying
 the joins reproduced all 155 exported statements. All 478 indexed
 BASIC comparisons passed.
+
+Indexed PDF BASIC catalog-join reconciliation. Checked each literal
+join recipe against its physical-row references. Across 73 exports,
+all 3,242 expected occurrences have both source rows. The indexed BASIC
+audit now checks the occurrence count for each recipe and the number
+of source references per occurrence. All 478 comparisons passed.
