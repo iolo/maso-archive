@@ -3607,6 +3607,79 @@
             ]
           }
         ]
+      },
+      "ph207-listing3": {
+        "anchor": "opening-listing3-caption",
+        "format": "txt",
+        "panel_index": "source_terminal_images",
+        "panels": [
+          {
+            "region": "ph207-listing3",
+            "segment": "opening",
+            "sha256": "6277e5dc9f467c294571648528e2a261b4a44589799e69aa6c0335b25bd9933f",
+            "transcript": [
+              "HIDDEN TECHNIQUE",
+              "1 REM *******HIDDEN TECHNIQUE"
+            ]
+          }
+        ]
+      },
+      "ph207-listing4": {
+        "anchor": "opening-listing4-caption",
+        "format": "txt",
+        "panel_index": "source_terminal_images",
+        "panels": [
+          {
+            "region": "ph207-listing4",
+            "segment": "opening",
+            "sha256": "d41303e5677c998056502cd760bd4af9817a4ae85b30aa39892b940ba1ff9840",
+            "transcript": [
+              "]CALL-151",
+              "",
+              "*0800.083F",
+              "",
+              "0800- 00 1E 08 00 00 B2 2A 2A",
+              "0808- 2A 2A 2A 2A 2A 48 49 44",
+              "0810- 44 45 4E 20 54 45 43 48",
+              "0818- 4E 49 51 55 45 00 38 08",
+              "0820- 01 00 B2 2A 2A 2A 2A 2A",
+              "0828- 2A 2A 48 49 44 44 45 4E",
+              "0830- 20 54 45 43 48 4E 49 51",
+              "0838- 55 45 00 00 00 FF FF FF"
+            ]
+          }
+        ]
+      },
+      "ph207-memory-code": {
+        "anchor": "opening-memory-explanation",
+        "format": "txt",
+        "panel_index": "source_terminal_images",
+        "panels": [
+          {
+            "region": "ph207-memory-code",
+            "segment": "opening",
+            "sha256": "e99312ecbb3775be893e4e0b05ee66d58d0d82d5ad9ae423945c2efa7e476395",
+            "transcript": [
+              "*0806: 08 08 08 08 08 08 08"
+            ]
+          }
+        ]
+      },
+      "ph208-figure1": {
+        "anchor": "opening-figure1-caption",
+        "format": "txt",
+        "panel_index": "source_terminal_images",
+        "panels": [
+          {
+            "region": "ph208-figure1",
+            "segment": "opening",
+            "sha256": "4400a794fa2c3c5f43a9148c7eaa3fe1970db5cec76504e77616d174d17566a1",
+            "transcript": [
+              "0  REM *******HIDDEN TECHNIQUE",
+              "1234567"
+            ]
+          }
+        ]
       }
     }
   },

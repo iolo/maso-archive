@@ -127,6 +127,19 @@ def project_numbered_panels(spec, corrections, folder):
         source, = (r for r in records[segment][index] if r['region_id'] == panel['region'])
         if source['scan']['sha256'] != panel['sha256']:
             raise ValueError(f"Changed source panel: {panel['region']}")
+        if 'transcript' in panel:
+            rows = panel['transcript']
+            if 'source_dump_addresses' in source:
+                dump = rows[-source['source_dump_rows']:]
+                cells = [row.split('- ', 1) for row in dump]
+                if ([address for address, _ in cells] != source['source_dump_addresses']
+                        or sum(len(bytes.fromhex(data)) for _, data in cells) != source['source_dump_bytes']
+                        or len([row for row in rows[:-len(dump)] if row]) != source['source_command_lines']):
+                    raise ValueError(f"Dump layout differs: {panel['region']}")
+            elif len(rows) != source['source_physical_text_rows']:
+                raise ValueError(f"Transcript row count differs: {panel['region']}")
+            output.extend(rows)
+            continue
         numbers = source.get('printed_number_labels')
         if numbers is None:
             numbers = range(source['first_printed_number'], source['last_printed_number'] + 1,
