@@ -889,6 +889,328 @@
         "joins": []
       }
     },
+    "0028": {
+      "structure-code": {
+        "blocks": [
+          "structure-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "for-end": {
+        "blocks": [
+          "for-end"
+        ],
+        "format": "c",
+        "joins": [],
+        "preceding_prose_suffix": {
+          "block": "for-start",
+          "text": "expression-1;\nwhile(expression-2) {"
+        }
+      },
+      "switch-template": {
+        "blocks": [
+          "switch-template"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "switch-example": {
+        "blocks": [
+          "switch-example"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "caller": {
+        "blocks": [
+          "caller-start",
+          "caller-end"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "hanoi-code": {
+        "blocks": [
+          "hanoi-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "hanoi-session": {
+        "blocks": [
+          "hanoi-session"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "library-shared": {
+        "blocks": [
+          "library-shared-col1",
+          "library-shared-col2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "library-bds": {
+        "blocks": [
+          "library-bds-col1",
+          "library-bds-col2",
+          "library-bds-col3"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "library-unix": {
+        "blocks": [
+          "library-unix-col"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "bios-code": {
+        "blocks": [
+          "bios-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "qsort-code": {
+        "blocks": [
+          "qsort-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "qsort-session": {
+        "blocks": [
+          "qsort-session"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "compiler-session": {
+        "blocks": [
+          "compiler-session"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "linker-session": {
+        "blocks": [
+          "linker-session"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "assembly-code": {
+        "blocks": [
+          "assembly-code"
+        ],
+        "format": "asm",
+        "joins": []
+      },
+      "asm-caller-code": {
+        "blocks": [
+          "asm-caller-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "asm-caller-session": {
+        "blocks": [
+          "asm-caller-session"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "casm-session": {
+        "blocks": [
+          "casm-session"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "clib-session": {
+        "blocks": [
+          "clib-session"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "float-code": {
+        "blocks": [
+          "float-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "float-session": {
+        "blocks": [
+          "float-session"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "long-code": {
+        "blocks": [
+          "long-code-start",
+          "long-code-end"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "long-session": {
+        "blocks": [
+          "long-session"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "file-copy": {
+        "blocks": [
+          "file-copy-start",
+          "file-copy-end"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "dio-template": {
+        "blocks": [
+          "dio-template"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "dio-copy-code": {
+        "blocks": [
+          "dio-copy-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "dio-uppercase-code": {
+        "blocks": [
+          "dio-uppercase-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "uppercase-ty-session": {
+        "blocks": [
+          "uppercase-ty-session"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0029": {
+      "equivalent-code": {
+        "blocks": [
+          "equivalent-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "equivalent-output-b": {
+        "blocks": [
+          "equivalent-output-b"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "equivalent-output-c": {
+        "blocks": [
+          "equivalent-output-c"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "newton-code": {
+        "blocks": [
+          "newton-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "output5a": {
+        "blocks": [
+          "output5a"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "output5b": {
+        "blocks": [
+          "output5b"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "secant-code": {
+        "blocks": [
+          "secant-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "output7a": {
+        "blocks": [
+          "output7a"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "output7b": {
+        "blocks": [
+          "output7b"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "bis-code": {
+        "blocks": [
+          "bis-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "fp-code": {
+        "blocks": [
+          "fp-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "bis-output": {
+        "blocks": [
+          "bis-output"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "fp-output": {
+        "blocks": [
+          "fp-output"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "bairstow-code": {
+        "blocks": [
+          "bairstow-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "roots-output": {
+        "blocks": [
+          "roots-output"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
     "0031": {
       "dump-a": {
         "blocks": [

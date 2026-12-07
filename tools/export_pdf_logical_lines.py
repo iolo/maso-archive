@@ -390,6 +390,13 @@ def export(plan, output, reader=None):
                     text = '\n'.join(part.removesuffix('\n') for part in parts) + '\n'
                 else:
                     text = ''.join(parts)
+                if 'preceding_prose_suffix' in spec:
+                    prefix = spec['preceding_prose_suffix']
+                    source, = (b for b in article['blocks'] if b['id'] == prefix['block']
+                               and b['kind'] == 'prose')
+                    if not source['text'].rstrip('\n').endswith('\n' + prefix['text']):
+                        raise ValueError(f'Preceding listing fragment differs: {group}')
+                    text = prefix['text'] + '\n' + text
                 text = apply_joins(text, spec, group)
                 if 'numbered_segments' in spec:
                     segments = spec['numbered_segments']
