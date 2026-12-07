@@ -2763,7 +2763,13 @@
           "editor-session"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [
+          {
+            "match": "ed>\nc human",
+            "replacement": "ed> c human"
+          }
+        ],
+        "boundary_review": "Join the isolated editor prompt to c human on page 143. The adjacent annotation identifies predicate selection, and the later ed> c mortal shows the same command on one row. Keep the separate predicate names after w, the numbered clauses after l, and the indented body of mortal."
       },
       "interrupt-session": {
         "blocks": [

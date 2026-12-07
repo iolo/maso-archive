@@ -10196,3 +10196,9 @@ October 1985 article 0014, file-open error transcript. Checked the
 error-session-end region of archived page 142. Its three-row explanation
 forms one sentence between blank separators. Joined its two internal
 breaks with spaces. Verified that these were the only reader changes.
+
+October 1985 article 0014, editor transcript on page 143. The prompt
+after the predicate list is printed alone above c human. The adjacent
+annotation describes predicate selection, and the later ed> c mortal
+demonstrates the same command. Joined the prompt and command with one
+space. Verified that this was the only October reader change.
