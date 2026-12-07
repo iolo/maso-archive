@@ -3079,7 +3079,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+):",
           "first": 1,
-          "rows": 60
+          "rows": 60,
+          "boundary_review": "Keep each numbered form property, control delimiter, event statement and blank separator."
         }
       },
       "b-listing2": {
@@ -3087,7 +3088,25 @@
           "b-listing2"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Microsoft (R) EXE File Header Utility Version 3.20\nCopyright (C) Microsoft Corp 1985-1993. All rights reserved.\n\nLibrary:        TOOLHELP\nDescription:    TOOLHELP - Debug/Tool Helper library\nData:           SHARED\nInitialization: Global\nInitial CS:IP:   seg 1 offset 016a\nInitial SS:SP:   seg 0 offset 0000\nDGROUP:         seg 2\nHeap allocation: 0200 bytes\nApplication type: WINDOWAPI\nOther module flags: Contains gangload area; start: 0x3e0;",
+            "reason": "The utility banner, labeled fields and blank separators have distinct rows."
+          },
+          {
+            "decision": "Join",
+            "match": "Other module flags: Contains gangload area; start: 0x3e0;\nsize 0x3160",
+            "replacement": "Other module flags: Contains gangload area; start: 0x3e0; size 0x3160",
+            "reason": "The gangload start and size are parts of the same Other module flags field. The start reaches the print column edge and size resumes at the left margin."
+          },
+          {
+            "decision": "Keep",
+            "match": "Other module flags: Contains gangload area; start: 0x3e0; size 0x3160\nRuns in protected mode only\n\nno. type address file mem flags\n  1 CODE 00000400 02eee 02eee PRELOAD\n  2 DATA 000033e0 00120 00120 SHARED, PRELOAD\n\nExports:\nord seg offset name\n   1  1 018a WEP exported, shared data\n  81  1 0d68 TASKSETCSIP exported, shared data\n  72  1 13f4 MEMMANINFO exported, shared data\n  66  1 0f1c STACKTRACEFIRST exported, shared data\n  79  1 2b6c MEMORYWRITE exported, shared data\n  53  1 02a2 GLOBALINFO exported, shared data\n64 1 0ced TASKNEXT exported, shared data\n70 1 2925 CLASSNEXT exported, shared data\n54 1 0417 GLOBALENTRYHANDLE exported, shared data\n50 1 057b GLOBALHANDLETOSEL exported, shared data\n75 1 2060 INTERRUPTREGISTER exported, shared data\n67 1 0f67 STACKTRACECSIPFIRST exported, shared data\n58 1 09e9 LOCALNEXT exported, shared data\n76 1 2111 INTERRUPTUNREGISTER exported, shared data\n60 1 0ad9 MODULENEXT exported, shared data\n56 1 090e LOCALINFO exported, shared data\n65 1 0d2e TASKFINDHANDLE exported, shared data\n83 1 0dc0 TASKSWITCH exported, shared data\n78 1 29c4 MEMORYREAD exported, shared data\n73 1 1b72 NOTIFYREGISTER exported, shared data\n52 1 0399 GLOBALNEXT exported, shared data\n80 1 2dae TIMERCOUNT exported, shared data\n62 1 0b8c MODULEFINDHANDLE exported, shared data\n59 1 0a90 MODULEFIRST exported, shared data\n55 1 04a9 GLOBALENTRYMODULE exported, shared data\n68 1 0fca STACKTRACENEXT exported, shared data\n51 1 0318 GLOBALFIRST exported, shared data\n71 1 11ce SYSTEMHEAPINFO exported, shared data\n77 1 26ea TERMINATEAPP exported, shared data\n63 1 0caa TASKFIRST exported, shared data\n74 1 1c29 NOTIFYUNREGISTER exported, shared data\n82 1 0d97 TASKGETCSIP exported, shared data\n69 1 28b0 CLASSFIRST exported, shared data\n61 1 0b15 MODULEFINDNAME exported, shared data\n57 1 095e LOCALFIRST exported, shared data",
+            "reason": "The following mode description, segment table and export table retain separate headings and one record per row."
+          }
+        ]
       },
       "b-listing3": {
         "blocks": [
@@ -3101,7 +3120,8 @@
           "rows": 142,
           "restart_at_row": {
             "133": 132
-          }
+          },
+          "boundary_review": "Keep each numbered form property, control delimiter, event statement and blank separator. The timer handler joins the two rows of its DrowSysInfo call. Physical row 133 repeats printed ordinal 132."
         },
         "logical_joins": [
           {
@@ -3119,7 +3139,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+):",
           "first": 1,
-          "rows": 101
+          "rows": 101,
+          "boundary_review": "Keep each numbered form property, control delimiter, event statement and blank separator."
         }
       },
       "b-libmain-code": {

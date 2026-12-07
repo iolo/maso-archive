@@ -8529,3 +8529,11 @@ and input-mode excerpts. Recorded 135 Keep boundaries after the existing
 joins. Each profile API declaration retains its complete argument list,
 and each of the four control-border edges has a comment followed by a
 complete Line command. Verified all 322 July reader entries after rebuild.
+
+July 1995 article 0053, Listings 1–4. Replayed 303 numbered form
+rows against the three form exports, including the repeated ordinal
+132 and the reviewed DrowSysInfo argument join. In Listing 2 the
+archive shows the gangload start and size in one utility-output field
+split at the column margin. Joined with one space and kept the segment
+and export records separate. Only this output field changed across the
+July rebuild. The reader audit passed on all 7,742 paper exports.
