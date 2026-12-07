@@ -217,3 +217,13 @@ separate the address from them with whitespace or a colon. Recognizing
 these forms added 2,487 verified boundaries in 57 of the 7,653
 then-current exports across 24 paper witnesses. The same byte-count
 test applies to both packed and separated fields.
+
+In numbered BASIC exports, assignments also establish a statement
+start. Recognize optional LET, a scalar or subscripted variable,
+an equals sign and the start of its value. April 1984 article 0007
+line 3025, for example, starts with an assignment to BP(K,1). The
+increasing-number check still applies. Comparing both rules over
+the same 7,654 exports added 18,688 Keep boundaries in 1,166 BASIC
+exports across 38 paper witnesses. This records the boundary between
+exported statements; a wrap inside either statement needs its own
+source evidence.
