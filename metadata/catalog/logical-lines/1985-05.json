@@ -370,7 +370,13 @@
           2,
           16
         ],
-        "boundary_review": "Keep all breaks. Three successive putfmt calls use the same two-row layout: a complete format string followed by a comma, then three indented function arguments."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "main()\n{\n    int round(), trunc();\n    float sin(), cos(), arctan(), exp(), ln(), sqr(), sqrt();\n\n    float d = 2.53;\n\n    putfmt(\"some arithmatic functions¥nd   =%7.3f¥n\", d);\n    putfmt(\"sin =%7.3f    cos   =%7.3f    arctan =%7.3f¥n\",\n        sin(d), cos(d), arctan(d));\n    putfmt(\"exp =%7.3f    ln    =%7.3f    sqrt   =%7.3f¥n\",\n        exp(d), ln(d), sqrt(d));\n    putfmt(\"sqr =%7.3f    round =%7i     trunc  =%7i¥n\",\n        sqr(d), round(d), trunc(d));",
+            "reason": "Keep all breaks. Three successive putfmt calls use the same two-row layout: a complete format string followed by a comma, then three indented function arguments."
+          }
+        ]
       },
       "trans-session": {
         "items": [
@@ -381,7 +387,13 @@
           17,
           23
         ],
-        "boundary_review": "Keep all breaks. The first putfmt emits the heading and d on separate rows. Each subsequent call emits one row of three labeled values."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>trans\nsome arithmatic functions\nd   =  2.530\nsin =  0.574    cos   = -0.819    arctan =  1.194\nexp = 12.554    ln    =  0.928    sqrt   =  1.591\nsqr =  6.401    round =      3    trunc  =      2\nA>",
+            "reason": "Keep all breaks. The first putfmt emits the heading and d on separate rows. Each subsequent call emits one row of three labeled values."
+          }
+        ]
       },
       "copy-a": {
         "items": [
@@ -493,7 +505,13 @@
           1,
           2
         ],
-        "boundary_review": "Keep all breaks. The first row is a bare shell prompt. The next prompt introduces a complete TYPE command and filename."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>\nA>type cc.sub",
+            "reason": "Keep all breaks. The first row is a bare shell prompt. The next prompt introduces a complete TYPE command and filename."
+          }
+        ]
       },
       "cc": {
         "items": [
@@ -597,7 +615,13 @@
           1,
           2
         ],
-        "boundary_review": "Keep all breaks. The first row is a bare shell prompt. The next prompt introduces a complete TYPE command and filename."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>\nA>type cpm.c",
+            "reason": "Keep all breaks. The first row is a bare shell prompt. The next prompt introduces a complete TYPE command and filename."
+          }
+        ]
       },
       "cpm": {
         "items": [
@@ -608,7 +632,13 @@
           3,
           15
         ],
-        "boundary_review": "Keep all breaks. The message declaration and the putfmt call supply the two displayed messages. The format begins and ends with newline escapes."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <std.h>\n#include <cpm.h>\n\nTEXT  message[] = \"Here comes the Sun$¥0\"\n\nmain()\n{\n    IMPORT TEXT  message[];\n\n    cpm(CPRBUF, message);\n    putfmt(\"¥nCP/M interface test¥n\");\n}",
+            "reason": "Keep all breaks. The message declaration and the putfmt call supply the two displayed messages. The format begins and ends with newline escapes."
+          }
+        ]
       },
       "cpm-session": {
         "items": [
@@ -619,7 +649,13 @@
           16,
           20
         ],
-        "boundary_review": "Keep all breaks. The message declaration and the putfmt call supply the two displayed messages. The format begins and ends with newline escapes."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>cpm\nHere comes the Sun\nCP/M interface test\n\nA>",
+            "reason": "Keep all breaks. The message declaration and the putfmt call supply the two displayed messages. The format begins and ends with newline escapes."
+          }
+        ]
       },
       "file-io": {
         "items": [
@@ -679,7 +715,13 @@
           2,
           53
         ],
-        "boundary_review": "Keep all breaks. Each option has a separate comment row. The getflags call places the four corresponding argument addresses on a single indented continuation row. Nested control statements and helper functions have separate headings and bodies."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "/* sample of getflags */\n\n#include <std.h>\n\n/*   flags:\n***  +b      do process 1\n***  -n#     read only # input data\n***  -o*     output to *, default is out.d\n***  -xsup   supress process 2\n*/\n\nBOOL   bflag = NO;\nBOOL   xflag = NO;\nBYTES  ndata = -1;\nTEXT   *outname = \"out.d\";\n\nTEXT   *_pname = \"getflag\";\n\nmain(ac, av)\nBYTES  ac;\nTEXT  **av;\n{\n    IMPORT BOOL   bflag, xflag;\n    IMPORT BYTES  ndata;\n    IMPORT TEXT   *outname;\n    FILE          fd;\n    UCOUNT        indata;\n\n    getflags(&ac, &av, \"+b,n#, o*, xsup:F <files>\",\n             &bflag, &ndata, &outname, &xflag);\n    if ((fd = create(outname, WRITE, 1)) < 0)\n        error(\"can't open: \", outname);\n    while (getfmt(\"%s\", &indata) != EOF) {\n        if (bflag)\n            proc1();\n        if (xflag)\n            proc2();\n        if (ndata != -1 && !--ndata)\n            break;\n        }\n}\n\nproc1()\n{\n    putfmt(\"process 1¥n\");\n}\n\nproc2()\n{\n    putfmt(\"process 2¥n\");\n}",
+            "reason": "Keep all breaks. Each option has a separate comment row. The getflags call places the four corresponding argument addresses on a single indented continuation row. Nested control statements and helper functions have separate headings and bodies."
+          }
+        ]
       },
       "getflag-prompt": {
         "items": [
@@ -713,7 +755,13 @@
           1,
           14
         ],
-        "boundary_review": "Keep all breaks. Two defines precede the function. The if and else each introduce an indented assignment before the return."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#define STATUS_PORT  0xD8\n#define DATA_PORT    0xD9\n\ncon()\n{\n    int  c;\n\n    c = in(STATUS_PORT);\n    if ((c & 0x01) != 0)\n        c = in(DATA_PORT);\n    else\n        c = -1;\n    return(c);\n}",
+            "reason": "Keep all breaks. Two defines precede the function. The if and else each introduce an indented assignment before the return."
+          }
+        ]
       },
       "annotated-output": {
         "items": [
@@ -724,7 +772,13 @@
           15,
           52
         ],
-        "boundary_review": "Keep all breaks. The two calls to _in repeat the same push, call and restore sequence. Horizontal rules delimit the instruction groups, and the comments share rows with the operations they explain."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "public _in\npublic _con\n_con:\ncall c.ent\naf=>sp=>sp=>sp=>sp\nhl=&0177770+de\nsp<=hl\n----------------------------------------\nhl=&0330=>sp\ncall _in          ... function in call\naf<=sp\n----------------------------------------\nhl<=sp\na=c->*hl=b->*(hl+1)  ... restore result\n----------------------------------------\nhl=&0177770+de\nhl=a^hl\na=l&0401\njz L1\nhl=&0177770+de\nsp<=hl\n----------------------------------------\nhl=&0331=>sp\ncall _in          ... function in call\naf<=sp\n----------------------------------------\nhl<=sp\na=c->*hl=b->*(hl+1)  ... restore result\n----------------------------------------\njmp L3\nL1: /11\nhl=&0177770+de\na=0377->*hl=0377->*(hl+1)\nL3: / 12\nhl=&0177770+de\nhl=a^hl\nbc=hl\njmp c.ret",
+            "reason": "Keep all breaks. The two calls to _in repeat the same push, call and restore sequence. Horizontal rules delimit the instruction groups, and the comments share rows with the operations they explain."
+          }
+        ]
       },
       "type-anlink": {
         "items": [
@@ -735,7 +789,13 @@
           1,
           2
         ],
-        "boundary_review": "Keep all breaks. The first row is a bare shell prompt. The next prompt introduces a complete TYPE command and filename."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>\nA>type anlink.c",
+            "reason": "Keep all breaks. The first row is a bare shell prompt. The next prompt introduces a complete TYPE command and filename."
+          }
+        ]
       },
       "anlink": {
         "items": [
@@ -746,7 +806,13 @@
           3,
           12
         ],
-        "boundary_review": "Keep all breaks. The two initialized operands and the call to addint lead to one formatted equation on its own output row."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "main()\n{\n    int  addint(), c;\n    int  a = 4862;\n    int  b = 5137;\n\n    c = addint(a, b);\n    putfmt(\"%4i + %4i = %4i¥n\", a, b, c);\n}",
+            "reason": "Keep all breaks. The two initialized operands and the call to addint lead to one formatted equation on its own output row."
+          }
+        ]
       },
       "type-addint": {
         "items": [
@@ -767,7 +833,13 @@
           14,
           25
         ],
-        "boundary_review": "Keep all breaks. The public declaration, text directive and entry label introduce the routine. Separate annotated operations fetch the two arguments, add them and return the result."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "public   _addint\n.:=.text\n\n_addint:\n        sp <= de                                      / stack <-- de\n        a  = *(hl = &6 + sp) -> c = *(hl + 1) -> b   / bc <-- arg2\n        a  = *(hl = &4 + sp) -> e = *(hl + 1) -> d   / de <-- arg1\n        hl = bc + de                                  / hl <-- arg1 + arg2\n        bc = hl                                       / bc <-- function value\n        sp => de                                      / de <-- stack\n        ret",
+            "reason": "Keep all breaks. The public declaration, text directive and entry label introduce the routine. Separate annotated operations fetch the two arguments, add them and return the result."
+          }
+        ]
       },
       "anlink-session": {
         "items": [
@@ -778,7 +850,13 @@
           26,
           29
         ],
-        "boundary_review": "Keep all breaks. The two initialized operands and the call to addint lead to one formatted equation on its own output row."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>anlink\n4862 + 5137 = 9999\n\nA>",
+            "reason": "Keep all breaks. The two initialized operands and the call to addint lead to one formatted equation on its own output row."
+          }
+        ]
       },
       "type-z80": {
         "items": [
@@ -799,7 +877,13 @@
           2,
           24
         ],
-        "boundary_review": "Keep all breaks. Every nonblank row defines one mnemonic and its byte pair. Blank rows separate the register input and bit-test groups."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#define     LDD        0xED,0xA8\n#define     LDDR       0xED,0xB8\n#define     LDI        0xED,0xA0\n#define     LDIR       0xED,0xB0\n#define     NEG        0xED,0x44\n\n#define     IN_A_C     0xED,0x78\n#define     IN_B_C     0xED,0x40\n#define     IN_C_C     0xED,0x48\n#define     IN_D_C     0xED,0x50\n#define     IN_E_C     0xED,0x58\n#define     IN_H_C     0xED,0x60\n#define     IN_L_C     0xED,0x68\n\n#define     BIT_0_C    0xCB,0x41\n#define     BIT_1_C    0xCB,0x49\n#define     BIT_2_C    0xCB,0x51\n#define     BIT_3_C    0xCB,0x59\n#define     BIT_4_C    0xCB,0x61\n#define     BIT_5_C    0xCB,0x69\n#define     BIT_6_C    0xCB,0x71\n#define     BIT_7_C    0xCB,0x79",
+            "reason": "Keep all breaks. Every nonblank row defines one mnemonic and its byte pair. Blank rows separate the register input and bit-test groups."
+          }
+        ]
       },
       "type-z80test": {
         "items": [
@@ -820,7 +904,13 @@
           26,
           50
         ],
-        "boundary_review": "Keep all breaks. The _blkxfer and _in labels introduce separate routines. Macro invocations occupy individual instruction rows, including IN_C_C and BIT_7_C."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <z80.lib>\n\npublic   _blkxfer\npublic   _in\n.:=.text\n\n_blkxfer:       / blkxfer(source_addr, dest_addr, block_size)\n    sp <= de\n    a = *(hl = &8 + sp) -> c = *(hl + 1) -> b     / set block_size\n    a = *(hl = &6 + sp) -> c = *(hl + 1) -> d     / set dest_addr\n    a = *(hl = &4 + sp); h = *(hl + 1); l = a    / set source_addr\n    LDIR                                           / do it!\n    sp => de\n    ret\n\n_in:            / in(input_port)\n    c = *(hl = &2 + sp)\n    IN_C_C                                         / IN C, (C)\n    BIT_7_C                                        / BIT 7, C\n    jz .1f\n    b = 0xFF\n    ret\n.1: b = 0\n    ret",
+            "reason": "Keep all breaks. The _blkxfer and _in labels introduce separate routines. Macro invocations occupy individual instruction rows, including IN_C_C and BIT_7_C."
+          }
+        ]
       },
       "z80test-prompt": {
         "items": [
@@ -841,7 +931,13 @@
           1,
           11
         ],
-        "boundary_review": "Keep all breaks. The loop condition precedes its indented increment. The return statement follows on a separate row outside the loop."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "/* unary operator */\ncount()                    /* count characters */\n{\n    int  c, nc;\n\n    nc = 0;\n    while (getch() != EOF)\n        nc = nc + 1;       /* Pascal style */\n    return(nc);\n}",
+            "reason": "Keep all breaks. The loop condition precedes its indented increment. The return statement follows on a separate row outside the loop."
+          }
+        ]
       },
       "count-second": {
         "items": [
@@ -852,7 +948,13 @@
           12,
           20
         ],
-        "boundary_review": "Keep all breaks. The loop condition precedes its indented increment. The return statement follows on a separate row outside the loop."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "count()    /* C style */\n{\n    int  nc = 0;\n\n    while (getchar() != EOF)\n        ++nc;              /* C style */\n    return(nc);\n}",
+            "reason": "Keep all breaks. The loop condition precedes its indented increment. The return statement follows on a separate row outside the loop."
+          }
+        ]
       },
       "div-first": {
         "items": [
@@ -863,7 +965,13 @@
           21,
           28
         ],
-        "boundary_review": "Keep all breaks. The function heading, parameter declaration, division assignment and return each occupy separate rows within the displayed function structure."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "/* assignment operator */\ndiv(x, y)\nint  x, y;\n{\n    x = x / y;             /* Pascal style */\n    return(x);\n}",
+            "reason": "Keep all breaks. The function heading, parameter declaration, division assignment and return each occupy separate rows within the displayed function structure."
+          }
+        ]
       },
       "div-second": {
         "items": [
@@ -874,7 +982,13 @@
           29,
           35
         ],
-        "boundary_review": "Keep all breaks. The function heading, parameter declaration, division assignment and return each occupy separate rows within the displayed function structure."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "div(x, y)\nint  x, y;\n{\n    x /= y;                /* C style */\n    return(x);\n}",
+            "reason": "Keep all breaks. The function heading, parameter declaration, division assignment and return each occupy separate rows within the displayed function structure."
+          }
+        ]
       },
       "strcpy-first": {
         "items": [
@@ -885,7 +999,13 @@
           36,
           46
         ],
-        "boundary_review": "Keep all breaks. The function heading precedes its parameter declaration. The indexed loop has a separate increment, while the pointer loop fits on a single row."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "/* using pointer */\nstrcpy(s, t)               /* copy t to s */\nchar  s[], t[];\n{\n    int  i;\n\n    i = 0;\n    while ((s[i] = t[i]) != '¥0')\n        i = i + 1;         /* Pascal style */\n}",
+            "reason": "Keep all breaks. The function heading precedes its parameter declaration. The indexed loop has a separate increment, while the pointer loop fits on a single row."
+          }
+        ]
       },
       "strcpy-second": {
         "items": [
@@ -896,7 +1016,13 @@
           47,
           51
         ],
-        "boundary_review": "Keep all breaks. The function heading precedes its parameter declaration. The indexed loop has a separate increment, while the pointer loop fits on a single row."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "strcpy(s, t)\nchar *s, *t;\n{\n    while (*s++ = *t++);   /* C style */\n}",
+            "reason": "Keep all breaks. The function heading precedes its parameter declaration. The indexed loop has a separate increment, while the pointer loop fits on a single row."
+          }
+        ]
       },
       "type-prime": {
         "items": [
@@ -907,7 +1033,13 @@
           1,
           2
         ],
-        "boundary_review": "Keep all breaks. The first row is a bare shell prompt. The next prompt introduces a complete TYPE command and filename."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>\nA>type b:prime.c",
+            "reason": "Keep all breaks. The first row is a bare shell prompt. The next prompt introduces a complete TYPE command and filename."
+          }
+        ]
       },
       "prime": {
         "items": [
@@ -918,7 +1050,13 @@
           3,
           32
         ],
-        "boundary_review": "Keep all breaks. The macro definitions precede the main function. Indented loop bodies separate flag initialization, marking multiples and counting. The two putfmt calls bracket the loops."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "/* compute primes using sieve of Eratostenes */\n\n#include <std.h>\n\n#define SIZE  8190  /* size of number array */\n#define TRUE     1\n#define FALSE    0\n\nmain()\n{\n    BOOL    flag[SIZE + 1];\n    COUNT   prime, i, iter, k, count;\n\n    putfmt(\"10 iterations :\");\n    for (iter = 0; iter <= 10; iter++) {\n        count = 0;\n        for (i = 0; i < SIZE; i++)\n            flag[i] = TRUE;\n        for (i = 0; i < SIZE; i++) {\n            if (flag[i]) {\n                prime = i + i + 3;\n                for (k = i + prime; k <= SIZE; k += prime)\n                    flag[k] = FALSE;  /* discard multiples *\n                count++;\n                }\n            }\n        }\n    putfmt(\"%5i primes¥n\", count);\n}",
+            "reason": "Keep all breaks. The macro definitions precede the main function. Indented loop bodies separate flag initialization, marking multiples and counting. The two putfmt calls bracket the loops."
+          }
+        ]
       },
       "prime-session": {
         "items": [
@@ -929,7 +1067,13 @@
           33,
           36
         ],
-        "boundary_review": "Keep all breaks. The two putfmt calls produce one result row: the first prints the iteration label and the second appends the count before emitting a newline."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>b:prime\n10 iterations : 1899 primes\n\nA>",
+            "reason": "Keep all breaks. The two putfmt calls produce one result row: the first prints the iteration label and the second appends the count before emitting a newline."
+          }
+        ]
       },
       "block-scope": {
         "block": "x153a0-1",

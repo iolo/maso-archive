@@ -8064,3 +8064,10 @@ seven internal breaks as Keep. Together with the 69 indexed breaks in
 July 1987 STING.dat, this accounts for all 76 retained boundaries in
 the three DAT exports. Rebuilt the August exports and checked all
 7,756 paper exports against the reader.
+
+May 1985 article 0023, selected source and terminal rows. Linked 24
+existing Keep decisions to their complete exported passages and checked
+coverage of all 274 internal breaks. These include the ten breaks in
+addint.s and 23 in z80test.anl, where the public declarations, routine
+labels and annotated instructions identify the source rows. Rebuilt the
+May exports and passed the reader comparison for all 7,756 paper exports.
