@@ -7381,3 +7381,9 @@ display rows. Both the menu and help program place the final SAY and
 GET at different screen columns. The calculation routine gives each
 CASE threshold and its REPLACE action separate rows. The regenerated
 December reader matched the prior export byte for byte.
+
+December 1987 article 0003, SA-IB payroll update. Joined the printed
+w / ith break in the aa4 field assignment. Across the two adjacent
+REPLACE commands, four explicit continuation semicolons establish
+intentional source breaks. The regenerated December reader differed
+only at the split keyword. Review of the rest of SA-IB remains open.

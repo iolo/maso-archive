@@ -119,7 +119,20 @@
             1,
             39
           ]
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "aa4 w\nith xaa4",
+            "replacement": "aa4 with xaa4",
+            "reason": "The break splits WITH inside the repeated field WITH value clauses of REPLACE. There is no printed continuation semicolon inside the keyword."
+          },
+          {
+            "decision": "Keep",
+            "match": "replace no with mcode,cono with xcono,name with xname,duty with xduty,;\nmdno with xmdno,mdcl with xmdcl,sex with xsex,fam1 with xfam1,fam20 with xfam20,;\nfam60 with xfam60,fam3 with xfam3,aa1 with xaa1,aa2 with xaa2,aa3 with xaa3,aa4 with xaa4\nreplace aa5 with xaa5,aa6 with xaa6,ab1 with xab1,ab2 with xab2,ab3 with xab3,;\nyal with xyal,ya3 with xya3,ya4 with xya4,ya7 with xya7,;\nya8 with xya8",
+            "reason": "The first two rows of each REPLACE command end with explicit dBASE continuation semicolons. The next REPLACE begins a separate command."
+          }
+        ]
       },
       "sa-calc": {
         "items": [
