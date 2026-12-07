@@ -9287,3 +9287,10 @@ witness establishes 1,081 Keep boundaries. The printer and support
 dumps advance in sixteen-byte address steps. The two POP instructions
 before the screen routine's final RET retain their unresolved labels.
 All 261 rebuilt March entries reproduced the preceding reader.
+
+March 1984 articles 0018 and 0019. Matched all fourteen assembly source
+rows to numbered assembler output before the separate error count.
+Checked five monitor examples in each witness. The address at 0330
+establishes a new record even where the representation splits a Korean
+placeholder or the annotated address 9600. Kept 67 boundaries per
+witness. All 261 rebuilt entries matched the preceding reader.

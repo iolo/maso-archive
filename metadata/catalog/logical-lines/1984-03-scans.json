@@ -2151,14 +2151,16 @@
           "b-source-program"
         ],
         "format": "asm",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 13 breaks. The assembler output numbers the corresponding source rows 0001 through 0014, including both EQU directives and END."
       },
       "ending-assembler-output": {
         "blocks": [
           "b-assembler-output"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 14 breaks. Each numbered assembler row corresponds to a separate source row. The error count follows END on its own row."
       }
     },
     "0019": {
@@ -2226,14 +2228,16 @@
           "opening-game-keyboard-dump-image-text"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 6 breaks. The seven addressed records advance by eight from 0300 through 0330. The new address at 0330 establishes a record boundary even within the printed placeholder."
       },
       "opening-game-screen-dump-image-text": {
         "blocks": [
           "opening-game-screen-dump-image-text"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 10 breaks. The seven addressed records advance by eight from 0300 through 0330. The new address at 0330 establishes a record boundary even within the printed placeholder. Each following legend row explains a separate symbol."
       },
       "ending-snack-keyboard-dump": {
         "blocks": [
@@ -2248,21 +2252,24 @@
           "ending-snack-screen-dump-text"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 9 breaks. The seven addressed records advance by eight from 0300 through 0330. The new address at 0330 establishes a record boundary within the annotated end address 9600. Each following legend row explains a separate symbol."
       },
       "ending-make-keyboard-dump-text": {
         "blocks": [
           "ending-make-keyboard-dump-text"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 6 breaks. The seven addressed records advance by eight from 0300 through 0330. The new address at 0330 establishes a record boundary even within the printed placeholder."
       },
       "ending-make-screen-dump-text": {
         "blocks": [
           "ending-make-screen-dump-text"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 9 breaks. The seven addressed records advance by eight from 0300 through 0330. The new address at 0330 establishes a record boundary even within the printed placeholder. Each following legend row explains a separate symbol."
       }
     },
     "0020": {
