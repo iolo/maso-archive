@@ -2360,6 +2360,1068 @@
         "joins": []
       }
     },
+    "0042": {
+      "command-e-example": {
+        "blocks": [
+          "command-e-example"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "command-t-questions": {
+        "blocks": [
+          "command-t-questions"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "command-w-example1": {
+        "blocks": [
+          "command-w-example1"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "command-w-example2-a": {
+        "blocks": [
+          "command-w-example2-a"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "command-w-example2-b": {
+        "blocks": [
+          "command-w-example2-b"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "main": {
+        "blocks": [
+          "main-a",
+          "main-b"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "3000 '       < < < D I S P L A Y >\n > >",
+            "replacement": "3000 '       < < < D I S P L A Y > > >"
+          },
+          {
+            "match": "3020 VTAB 5:HTAB 18:PRINT \"< <  O P E N I\nN G M E N U  > >\"",
+            "replacement": "3020 VTAB 5:HTAB 18:PRINT \"< <  O P E N I N G M E N U  > >\""
+          },
+          {
+            "match": "3040 PRINT \"   M A I N   \";A$;\"\n T E S T   \";A$",
+            "replacement": "3040 PRINT \"   M A I N   \";A$;\" T E S T   \";A$"
+          },
+          {
+            "match": "3047 PRINT \"             \";A$;\"\n        \";A$",
+            "replacement": "3047 PRINT \"             \";A$;\"        \";A$"
+          },
+          {
+            "match": "3050 PRINT \" D  DICTIONARY   \";A$;\"\n        \";A$;\" ^Q  SYSTEM\"",
+            "replacement": "3050 PRINT \" D  DICTIONARY   \";A$;\"        \";A$;\" ^Q  SYSTEM\""
+          },
+          {
+            "match": "3053 PRINT \"             \";A$;\"\n S  SCREEN TEST     \";A$",
+            "replacement": "3053 PRINT \"             \";A$;\" S  SCREEN TEST     \";A$"
+          },
+          {
+            "match": "3055 PRINT \" W  WORD COLLECTION  \";A$;\"\n        \";A$;\" F  FILE CHE",
+            "replacement": "3055 PRINT \" W  WORD COLLECTION  \";A$;\"        \";A$;\" F  FILE CHE"
+          },
+          {
+            "match": "3055 PRINT \" W  WORD COLLECTION  \";A$;\"        \";A$;\" F  FILE CHE\nCK \"",
+            "replacement": "3055 PRINT \" W  WORD COLLECTION  \";A$;\"        \";A$;\" F  FILE CHECK \""
+          },
+          {
+            "match": "3057 PRINT \"             \";A$;\"\n        \";A$",
+            "replacement": "3057 PRINT \"             \";A$;\"        \";A$"
+          },
+          {
+            "match": "3081 PRINT:PRINT TAB(16);\"C r e a t e d  b y\n L E E , S u n g - M i n\"",
+            "replacement": "3081 PRINT:PRINT TAB(16);\"C r e a t e d  b y L E E , S u n g - M i n\""
+          },
+          {
+            "match": "3082 PRINT:PRINT TAB(27);\"S o g a n g  U n\ni v.\"",
+            "replacement": "3082 PRINT:PRINT TAB(27);\"S o g a n g  U n i v.\""
+          },
+          {
+            "match": "3090 GET Q$:PRINT Q$;:VTAB 1:HTAB 1:IF Q$=\"\" T\nHEN 3090",
+            "replacement": "3090 GET Q$:PRINT Q$;:VTAB 1:HTAB 1:IF Q$=\"\" THEN 3090"
+          },
+          {
+            "match": "3120 IF ASC(Q$)=A OR ASC(Q$)=A+32 THEN ON I GO\nTO 3210,3220",
+            "replacement": "3120 IF ASC(Q$)=A OR ASC(Q$)=A+32 THEN ON I GOTO 3210,3220"
+          },
+          {
+            "match": "3210 HOME:VTAB 10 :HTAB 22 :PRINT \"< < <  F A\n R E W E L L  > > >\":END",
+            "replacement": "3210 HOME:VTAB 10 :HTAB 22 :PRINT \"< < <  F A R E W E L L  > > >\":END"
+          },
+          {
+            "match": "3220 HOME:VTAB 10:HTAB 22:PRINT \"< < <  F A R\n E W E L L  > > >\":SYSTEM",
+            "replacement": "3220 HOME:VTAB 10:HTAB 22:PRINT \"< < <  F A R E W E L L  > > >\":SYSTEM"
+          },
+          {
+            "match": "4000 PRINT \"*** ERR4\";:HTAB 1:VTAB 1:FOR J=1 T\nO 1000:NEXT J:RUN",
+            "replacement": "4000 PRINT \"*** ERR4\";:HTAB 1:VTAB 1:FOR J=1 TO 1000:NEXT J:RUN"
+          }
+        ]
+      },
+      "dict": {
+        "blocks": [
+          "dict-a",
+          "dict-b",
+          "dict-c",
+          "dict-d",
+          "dict-e",
+          "dict-f"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "60 FIELD 1,25 AS WD$,2 AS L2$,2 AS M1$,2 AS M2\n$,2 AS SY$,2 AS AY$",
+            "replacement": "60 FIELD 1,25 AS WD$,2 AS L2$,2 AS M1$,2 AS M2$,2 AS SY$,2 AS AY$"
+          },
+          {
+            "match": "130 VTAB 2:PRINT TAB(22);\"< < <  D I C T I O\n N A R Y  > > >\"",
+            "replacement": "130 VTAB 2:PRINT TAB(22);\"< < <  D I C T I O N A R Y  > > >\""
+          },
+          {
+            "match": "150 PRINT TAB(5);\"   ^E  VIEW WORD\n :     ^Q  MAIN\"",
+            "replacement": "150 PRINT TAB(5);\"   ^E  VIEW WORD :     ^Q  MAIN\""
+          },
+          {
+            "match": "160 PRINT TAB(5);\"   ^EC  COLLECT WORD\n :     ESC  FILE CHECK\"",
+            "replacement": "160 PRINT TAB(5);\"   ^EC  COLLECT WORD :     ESC  FILE CHECK\""
+          },
+          {
+            "match": "220 VTAB 23:PRINT\"   A : ASK WORD   E : EX\nPLANATION  S : SYNONYM   A : ANTONYM\"",
+            "replacement": "220 VTAB 23:PRINT\"   A : ASK WORD   E : EXPLANATION  S : SYNONYM   A : ANTONYM\""
+          },
+          {
+            "match": "260 IF ASC(Q$)=5 THEN VTAB 15:HTAB 36:GOSUB 11\n70:IF ASC(Q$)>47 AND ASC(Q$)<58 THEN GET 1,P2:",
+            "replacement": "260 IF ASC(Q$)=5 THEN VTAB 15:HTAB 36:GOSUB 1170:IF ASC(Q$)>47 AND ASC(Q$)<58 THEN GET 1,P2:"
+          },
+          {
+            "match": "260 IF ASC(Q$)=5 THEN VTAB 15:HTAB 36:GOSUB 1170:IF ASC(Q$)>47 AND ASC(Q$)<58 THEN GET 1,P2:\nVTAB 7:HTAB 19:PRINT WD$:GOTO 340 ELSE V",
+            "replacement": "260 IF ASC(Q$)=5 THEN VTAB 15:HTAB 36:GOSUB 1170:IF ASC(Q$)>47 AND ASC(Q$)<58 THEN GET 1,P2:VTAB 7:HTAB 19:PRINT WD$:GOTO 340 ELSE V"
+          },
+          {
+            "match": "260 IF ASC(Q$)=5 THEN VTAB 15:HTAB 36:GOSUB 1170:IF ASC(Q$)>47 AND ASC(Q$)<58 THEN GET 1,P2:VTAB 7:HTAB 19:PRINT WD$:GOTO 340 ELSE V\nTAB 1:HTAB 1:GOTO 490",
+            "replacement": "260 IF ASC(Q$)=5 THEN VTAB 15:HTAB 36:GOSUB 1170:IF ASC(Q$)>47 AND ASC(Q$)<58 THEN GET 1,P2:VTAB 7:HTAB 19:PRINT WD$:GOTO 340 ELSE VTAB 1:HTAB 1:GOTO 490"
+          },
+          {
+            "match": "300 IF CK=1 THEN CK$=\"  \":GOSUB 1380 ELSE CK$\n=\"WR\":GOSUB 1380",
+            "replacement": "300 IF CK=1 THEN CK$=\"  \":GOSUB 1380 ELSE CK$=\"WR\":GOSUB 1380"
+          },
+          {
+            "match": "320 IF P2<1 THEN HTAB 1:VTAB 1:PRINT \" have no\n word \";:HTAB 1:GET Q$:PRINT BW$;:HTAB 1:GOTO",
+            "replacement": "320 IF P2<1 THEN HTAB 1:VTAB 1:PRINT \" have no word \";:HTAB 1:GET Q$:PRINT BW$;:HTAB 1:GOTO"
+          },
+          {
+            "match": "320 IF P2<1 THEN HTAB 1:VTAB 1:PRINT \" have no word \";:HTAB 1:GET Q$:PRINT BW$;:HTAB 1:GOTO\n490",
+            "replacement": "320 IF P2<1 THEN HTAB 1:VTAB 1:PRINT \" have no word \";:HTAB 1:GET Q$:PRINT BW$;:HTAB 1:GOTO 490"
+          },
+          {
+            "match": "330 GET 1,P2 :IF DIR$=\"ON\" THEN VTAB 7:HTAB 19\n:PRINT WD$:DIR$=\"OFF\"",
+            "replacement": "330 GET 1,P2 :IF DIR$=\"ON\" THEN VTAB 7:HTAB 19:PRINT WD$:DIR$=\"OFF\""
+          },
+          {
+            "match": "490 IF ASC(Q$)=32 THEN 520 ELSE IF ASC(Q$)=17\nOR ASC(Q$)=27 THEN 240 ELSE IF ASC(Q$)=5 THEN",
+            "replacement": "490 IF ASC(Q$)=32 THEN 520 ELSE IF ASC(Q$)=17 OR ASC(Q$)=27 THEN 240 ELSE IF ASC(Q$)=5 THEN"
+          },
+          {
+            "match": "490 IF ASC(Q$)=32 THEN 520 ELSE IF ASC(Q$)=17 OR ASC(Q$)=27 THEN 240 ELSE IF ASC(Q$)=5 THEN\n260 IF ASC(Q$)=32 THEN 520",
+            "replacement": "490 IF ASC(Q$)=32 THEN 520 ELSE IF ASC(Q$)=17 OR ASC(Q$)=27 THEN 240 ELSE IF ASC(Q$)=5 THEN 260 IF ASC(Q$)=32 THEN 520"
+          },
+          {
+            "match": "500 IF ASC(Q$)>64 AND ASC(Q$)<92 OR ASC(Q$)>96\nAND ASC(Q$)<123 THEN VTAB 7:HTAB 19:PRINT BW$",
+            "replacement": "500 IF ASC(Q$)>64 AND ASC(Q$)<92 OR ASC(Q$)>96 AND ASC(Q$)<123 THEN VTAB 7:HTAB 19:PRINT BW$"
+          },
+          {
+            "match": "500 IF ASC(Q$)>64 AND ASC(Q$)<92 OR ASC(Q$)>96 AND ASC(Q$)<123 THEN VTAB 7:HTAB 19:PRINT BW$\n;:HTAB 19:PRINT Q$;:L=25:IF ASC(Q$)<91 T",
+            "replacement": "500 IF ASC(Q$)>64 AND ASC(Q$)<92 OR ASC(Q$)>96 AND ASC(Q$)<123 THEN VTAB 7:HTAB 19:PRINT BW$;:HTAB 19:PRINT Q$;:L=25:IF ASC(Q$)<91 T"
+          },
+          {
+            "match": "500 IF ASC(Q$)>64 AND ASC(Q$)<92 OR ASC(Q$)>96 AND ASC(Q$)<123 THEN VTAB 7:HTAB 19:PRINT BW$;:HTAB 19:PRINT Q$;:L=25:IF ASC(Q$)<91 T\nHEN IP$=CHR$(ASC(Q$)+32):GOSUB 590:GOTO 240 EL",
+            "replacement": "500 IF ASC(Q$)>64 AND ASC(Q$)<92 OR ASC(Q$)>96 AND ASC(Q$)<123 THEN VTAB 7:HTAB 19:PRINT BW$;:HTAB 19:PRINT Q$;:L=25:IF ASC(Q$)<91 THEN IP$=CHR$(ASC(Q$)+32):GOSUB 590:GOTO 240 EL"
+          },
+          {
+            "match": "500 IF ASC(Q$)>64 AND ASC(Q$)<92 OR ASC(Q$)>96 AND ASC(Q$)<123 THEN VTAB 7:HTAB 19:PRINT BW$;:HTAB 19:PRINT Q$;:L=25:IF ASC(Q$)<91 THEN IP$=CHR$(ASC(Q$)+32):GOSUB 590:GOTO 240 EL\nSE IP$=Q$:GOSUB 590:GOTO 240",
+            "replacement": "500 IF ASC(Q$)>64 AND ASC(Q$)<92 OR ASC(Q$)>96 AND ASC(Q$)<123 THEN VTAB 7:HTAB 19:PRINT BW$;:HTAB 19:PRINT Q$;:L=25:IF ASC(Q$)<91 THEN IP$=CHR$(ASC(Q$)+32):GOSUB 590:GOTO 240 ELSE IP$=Q$:GOSUB 590:GOTO 240"
+          },
+          {
+            "match": "510 IF ASC(Q$)>47 AND ASC(Q$)<58 THEN GOSUB 60\n0:GOTO 320",
+            "replacement": "510 IF ASC(Q$)>47 AND ASC(Q$)<58 THEN GOSUB 600:GOTO 320"
+          },
+          {
+            "match": "590 GET Q$:IF ASC(Q$)=27 OR ASC(Q$)=17 OR ASC(\nQ$)=13 OR ASC(Q$)=5 OR ASC(Q$)=14 THEN GOSUB 1",
+            "replacement": "590 GET Q$:IF ASC(Q$)=27 OR ASC(Q$)=17 OR ASC(Q$)=13 OR ASC(Q$)=5 OR ASC(Q$)=14 THEN GOSUB 1"
+          },
+          {
+            "match": "590 GET Q$:IF ASC(Q$)=27 OR ASC(Q$)=17 OR ASC(Q$)=13 OR ASC(Q$)=5 OR ASC(Q$)=14 THEN GOSUB 1\n570:VTAB 1:HTAB 1:RETURN",
+            "replacement": "590 GET Q$:IF ASC(Q$)=27 OR ASC(Q$)=17 OR ASC(Q$)=13 OR ASC(Q$)=5 OR ASC(Q$)=14 THEN GOSUB 1570:VTAB 1:HTAB 1:RETURN"
+          },
+          {
+            "match": "600 IF IP$=\"\" THEN IF ASC(Q$)>47 AND ASC(Q$)<5\n8 THEN P2=P(VAL(Q$)):DIR$=\"ON\":RETURN",
+            "replacement": "600 IF IP$=\"\" THEN IF ASC(Q$)>47 AND ASC(Q$)<58 THEN P2=P(VAL(Q$)):DIR$=\"ON\":RETURN"
+          },
+          {
+            "match": "610 IF IP$=\"\" THEN IF ASC(Q$)<65 OR ASC(Q$)>12\n2 OR ASC(Q$)>90 AND ASC(Q$)<97 THEN 590",
+            "replacement": "610 IF IP$=\"\" THEN IF ASC(Q$)<65 OR ASC(Q$)>122 OR ASC(Q$)>90 AND ASC(Q$)<97 THEN 590"
+          },
+          {
+            "match": "640 PRINT Q$;:IF ASC(Q$)<91 AND ASC(Q$)>64 THE\nN Q$=CHR$(ASC(Q$)+32)",
+            "replacement": "640 PRINT Q$;:IF ASC(Q$)<91 AND ASC(Q$)>64 THEN Q$=CHR$(ASC(Q$)+32)"
+          },
+          {
+            "match": "710 IP=LEN(IP$)-1:IP$=LEFT$(IP$,IP):PRINT Q$+\"\n \"+Q$;:RETURN",
+            "replacement": "710 IP=LEN(IP$)-1:IP$=LEFT$(IP$,IP):PRINT Q$+\" \"+Q$;:RETURN"
+          },
+          {
+            "match": "860 VTAB 1:HTAB 1:GET Q$:IF Q$=\" \" THEN GOSUB\n1610:GOTO 740 ELSE RETURN",
+            "replacement": "860 VTAB 1:HTAB 1:GET Q$:IF Q$=\" \" THEN GOSUB 1610:GOTO 740 ELSE RETURN"
+          },
+          {
+            "match": "970 LSET SY$=MKI$(0):LSET AY$=MKI$(0):LSET M2$\n=MKI$(0)",
+            "replacement": "970 LSET SY$=MKI$(0):LSET AY$=MKI$(0):LSET M2$=MKI$(0)"
+          },
+          {
+            "match": "1110 F=ASC(IP$):IF F>96 THEN F=F-96 ELSE F=F-6\n4",
+            "replacement": "1110 F=ASC(IP$):IF F>96 THEN F=F-96 ELSE F=F-64"
+          },
+          {
+            "match": "1190 GET Q$:IF ASC(Q$)=27 OR ASC(Q$)=17 THEN R\nETURN",
+            "replacement": "1190 GET Q$:IF ASC(Q$)=27 OR ASC(Q$)=17 THEN RETURN"
+          },
+          {
+            "match": "1200 IF ASC(Q$)=3 THEN CK=1:VTAB 1:HTAB 75:PRI\nNT \"^EC\":VTAB 15:HTAB 36:GOTO 1190",
+            "replacement": "1200 IF ASC(Q$)=3 THEN CK=1:VTAB 1:HTAB 75:PRINT \"^EC\":VTAB 15:HTAB 36:GOTO 1190"
+          },
+          {
+            "match": "1210 IF ASC(Q$)<65 OR ASC(Q$)>90 AND ASC(Q$)<9\n7 OR ASC(Q$)>122 THEN 1190",
+            "replacement": "1210 IF ASC(Q$)<65 OR ASC(Q$)>90 AND ASC(Q$)<97 OR ASC(Q$)>122 THEN 1190"
+          },
+          {
+            "match": "1270 FOR I=0 TO 4:VTAB 17+I:HTAB 11:PRINT BW$;\n:HTAB 43:PRINT BW$:NEXT I",
+            "replacement": "1270 FOR I=0 TO 4:VTAB 17+I:HTAB 11:PRINT BW$;:HTAB 43:PRINT BW$:NEXT I"
+          },
+          {
+            "match": "1300 IF ASC(Q$)>47 AND ASC(Q$)<58 THEN P2=P(VA\nL(Q$))",
+            "replacement": "1300 IF ASC(Q$)>47 AND ASC(Q$)<58 THEN P2=P(VAL(Q$))"
+          },
+          {
+            "match": "1360 IF LEN(IP$)>L THEN IP$=\"\":VTAB VV:HTAB HH\n:IF INT(L/25)=1 THEN PRINT BW$+\" \":VTAB VV:HTA",
+            "replacement": "1360 IF LEN(IP$)>L THEN IP$=\"\":VTAB VV:HTAB HH:IF INT(L/25)=1 THEN PRINT BW$+\" \":VTAB VV:HTA"
+          },
+          {
+            "match": "1360 IF LEN(IP$)>L THEN IP$=\"\":VTAB VV:HTAB HH:IF INT(L/25)=1 THEN PRINT BW$+\" \":VTAB VV:HTA\nB HH ELSE PRINT BS$+\" \":VTAB VV:HTAB HH",
+            "replacement": "1360 IF LEN(IP$)>L THEN IP$=\"\":VTAB VV:HTAB HH:IF INT(L/25)=1 THEN PRINT BW$+\" \":VTAB VV:HTAB HH ELSE PRINT BS$+\" \":VTAB VV:HTAB HH"
+          },
+          {
+            "match": "1380 IF P2<1 THEN IF CK$=\"WR\" THEN RETURN ELSE\n GOSUB 920:RETURN",
+            "replacement": "1380 IF P2<1 THEN IF CK$=\"WR\" THEN RETURN ELSE GOSUB 920:RETURN"
+          },
+          {
+            "match": "1440 IF WM=IM OR WM=IM+32 OR WM=IM-32 THEN 146\n0",
+            "replacement": "1440 IF WM=IM OR WM=IM+32 OR WM=IM-32 THEN 1460"
+          },
+          {
+            "match": "1490 PRINT TAB(6);\"⟦가로 대시띠⟧<\";W$;\"> >\n        <⟦가로 대시띠⟧",
+            "replacement": "1490 PRINT TAB(6);\"⟦가로 대시띠⟧<\";W$;\"> >        <⟦가로 대시띠⟧"
+          },
+          {
+            "match": "1490 PRINT TAB(6);\"⟦가로 대시띠⟧<\";W$;\"> >        <⟦가로 대시띠⟧\n\"",
+            "replacement": "1490 PRINT TAB(6);\"⟦가로 대시띠⟧<\";W$;\"> >        <⟦가로 대시띠⟧\""
+          },
+          {
+            "match": "1530 HTAB 5:PRINT \": (S:\";:HTAB 37:PRINT \")\n(A:\";:HTAB 71:PRINT \") :\"",
+            "replacement": "1530 HTAB 5:PRINT \": (S:\";:HTAB 37:PRINT \")(A:\";:HTAB 71:PRINT \") :\""
+          },
+          {
+            "match": "1610 FOR I=0 TO 4:VTAB 17+I:HTAB 11:PRINT BW$;\n:HTAB 43:PRINT BW$:NEXT I:RETURN",
+            "replacement": "1610 FOR I=0 TO 4:VTAB 17+I:HTAB 11:PRINT BW$;:HTAB 43:PRINT BW$:NEXT I:RETURN"
+          },
+          {
+            "match": "1620 VTAB 17:FOR I=1 TO 5:HTAB 37:PRINT \":\":NE\nXT I:RETURN",
+            "replacement": "1620 VTAB 17:FOR I=1 TO 5:HTAB 37:PRINT \":\":NEXT I:RETURN"
+          }
+        ]
+      },
+      "dmake": {
+        "blocks": [
+          "dmake-a",
+          "dmake-b",
+          "dmake-c",
+          "dmake-d",
+          "dmake-e",
+          "dmake-f",
+          "dmake-g"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "20 DIM WW$(25),SS$(25),SM$(25),AM$(25),PP(25),\nWO(25),W1$(25),W2$(25),W3$(25),W4$(25)",
+            "replacement": "20 DIM WW$(25),SS$(25),SM$(25),AM$(25),PP(25),WO(25),W1$(25),W2$(25),W3$(25),W4$(25)"
+          },
+          {
+            "match": "60 FIELD 1,25 AS WD$,2 AS L2$,2 AS M1$,2 AS M2\n$,2 AS SY$,2 AS AY$",
+            "replacement": "60 FIELD 1,25 AS WD$,2 AS L2$,2 AS M1$,2 AS M2$,2 AS SY$,2 AS AY$"
+          },
+          {
+            "match": "130 VTAB 2:PRINT TAB(21);\"< < <  M A K E  D\nI C T.  > > >\"",
+            "replacement": "130 VTAB 2:PRINT TAB(21);\"< < <  M A K E  D I C T.  > > >\""
+          },
+          {
+            "match": "160 IF LAST<2 THEN FOR I=1 TO 26:P=I*100:FOR J\n=0 TO 26:LSET K2$=MKI$(0):PUT 2,P+J:NEXT J:NEX",
+            "replacement": "160 IF LAST<2 THEN FOR I=1 TO 26:P=I*100:FOR J=0 TO 26:LSET K2$=MKI$(0):PUT 2,P+J:NEXT J:NEX"
+          },
+          {
+            "match": "160 IF LAST<2 THEN FOR I=1 TO 26:P=I*100:FOR J=0 TO 26:LSET K2$=MKI$(0):PUT 2,P+J:NEXT J:NEX\nT I:LSET WD$=MKI$(2):PUT 1,1",
+            "replacement": "160 IF LAST<2 THEN FOR I=1 TO 26:P=I*100:FOR J=0 TO 26:LSET K2$=MKI$(0):PUT 2,P+J:NEXT J:NEXT I:LSET WD$=MKI$(2):PUT 1,1"
+          },
+          {
+            "match": "210 PRINT TAB(12);\"^S  DATA REMOVE     :\n      ^Q  SAVE & MAIN\"",
+            "replacement": "210 PRINT TAB(12);\"^S  DATA REMOVE     :      ^Q  SAVE & MAIN\""
+          },
+          {
+            "match": "220 PRINT TAB(12);\"^R  LINE REWRITE    :\n      ESC  SAVE & RESUME\"",
+            "replacement": "220 PRINT TAB(12);\"^R  LINE REWRITE    :      ESC  SAVE & RESUME\""
+          },
+          {
+            "match": "260 VTAB 23:PRINT \"   W = WORD   E = EXPL\nANATION   S = SYNONYM   A = ANTONYM\"",
+            "replacement": "260 VTAB 23:PRINT \"   W = WORD   E = EXPLANATION   S = SYNONYM   A = ANTONYM\""
+          },
+          {
+            "match": "300 VTAB V:HTAB 19:PRINT CHR$(7);:VV=V:HH=19:G\nOSUB 960",
+            "replacement": "300 VTAB V:HTAB 19:PRINT CHR$(7);:VV=V:HH=19:GOSUB 960"
+          },
+          {
+            "match": "310 IF ASC(Q$)=27 OR ASC(Q$)=17 THEN 550 ELSE\nWW$(XY)=IP$",
+            "replacement": "310 IF ASC(Q$)=27 OR ASC(Q$)=17 THEN 550 ELSE WW$(XY)=IP$"
+          },
+          {
+            "match": "350 IF ASC(IP$)<65 OR ASC(IP$)>122 OR ASC(IP$)\n>90 AND ASC(IP$)<97 THEN 300",
+            "replacement": "350 IF ASC(IP$)<65 OR ASC(IP$)>122 OR ASC(IP$)>90 AND ASC(IP$)<97 THEN 300"
+          },
+          {
+            "match": "360 VTAB V+2:HTAB 11:VV=V+2:HH=11:GOSUB 1110 '\n< < SO$ INPUT > >",
+            "replacement": "360 VTAB V+2:HTAB 11:VV=V+2:HH=11:GOSUB 1110 '< < SO$ INPUT > >"
+          },
+          {
+            "match": "370 IF ASC(Q$)=27 OR ASC(Q$)=17 THEN 550 ELSE\nSS$(XY)=IP$",
+            "replacement": "370 IF ASC(Q$)=27 OR ASC(Q$)=17 THEN 550 ELSE SS$(XY)=IP$"
+          },
+          {
+            "match": "410 VTAB V+4:HTAB 11:VV=V+4:HH=11:GOSUB 960 '<\n < SY$ INPUT > >",
+            "replacement": "410 VTAB V+4:HTAB 11:VV=V+4:HH=11:GOSUB 960 '< < SY$ INPUT > >"
+          },
+          {
+            "match": "420 IF ASC(Q$)=27 OR ASC(Q$)=17 THEN 550 ELSE\nSM$(XY)=IP$",
+            "replacement": "420 IF ASC(Q$)=27 OR ASC(Q$)=17 THEN 550 ELSE SM$(XY)=IP$"
+          },
+          {
+            "match": "460 VTAB V+4:HTAB 45:VV=V+4:HH=45:GOSUB 960 '<\n < AY$ INPUT > >",
+            "replacement": "460 VTAB V+4:HTAB 45:VV=V+4:HH=45:GOSUB 960 '< < AY$ INPUT > >"
+          },
+          {
+            "match": "470 IF ASC(Q$)=27 OR ASC(Q$)=17 THEN 550 ELSE\nAM$(XY)=IP$",
+            "replacement": "470 IF ASC(Q$)=27 OR ASC(Q$)=17 THEN 550 ELSE AM$(XY)=IP$"
+          },
+          {
+            "match": "570 VTAB 1:HTAB 1:PRINT BW$;:HTAB 1:PRINT \"JUS\nT MOMENT \";:HTAB 79",
+            "replacement": "570 VTAB 1:HTAB 1:PRINT BW$;:HTAB 1:PRINT \"JUST MOMENT \";:HTAB 79"
+          },
+          {
+            "match": "640 GOSUB 1770:IF CK$=\"P2>2\" THEN CK$=\"  \":GOT\nO 790",
+            "replacement": "640 GOSUB 1770:IF CK$=\"P2>2\" THEN CK$=\"  \":GOTO 790"
+          },
+          {
+            "match": "660 IF ASC(SS$(K))<64 OR ASC(SS$(K))>122 OR AS\nC(SS$(K))>90 AND ASC(SS$(K))<97 THEN 680",
+            "replacement": "660 IF ASC(SS$(K))<64 OR ASC(SS$(K))>122 OR ASC(SS$(K))>90 AND ASC(SS$(K))<97 THEN 680"
+          },
+          {
+            "match": "840 FOR LO=0 TO 500:A$=INKEY$:IF A$<>\"\" THEN 8\n50:NEXT LO",
+            "replacement": "840 FOR LO=0 TO 500:A$=INKEY$:IF A$<>\"\" THEN 850:NEXT LO"
+          },
+          {
+            "match": "850 IF ASC(Q$)=27 THEN 130 ELSE CLOSE:RUN \"MAI\nN\"",
+            "replacement": "850 IF ASC(Q$)=27 THEN 130 ELSE CLOSE:RUN \"MAIN\""
+          },
+          {
+            "match": "880 PRINT :PRINT TAB(17);\"[N] SAVE input words\n & explanations\"",
+            "replacement": "880 PRINT :PRINT TAB(17);\"[N] SAVE input words & explanations\""
+          },
+          {
+            "match": "940 PRINT \" ALL RIGHT (cancel) ? (Y/N)\";:GET Q\n2$:IF Q2$=\"Y\" OR Q2$=\"y\" THEN HOME:GOTO 130 EL",
+            "replacement": "940 PRINT \" ALL RIGHT (cancel) ? (Y/N)\";:GET Q2$:IF Q2$=\"Y\" OR Q2$=\"y\" THEN HOME:GOTO 130 EL"
+          },
+          {
+            "match": "940 PRINT \" ALL RIGHT (cancel) ? (Y/N)\";:GET Q2$:IF Q2$=\"Y\" OR Q2$=\"y\" THEN HOME:GOTO 130 EL\nSE 860",
+            "replacement": "940 PRINT \" ALL RIGHT (cancel) ? (Y/N)\";:GET Q2$:IF Q2$=\"Y\" OR Q2$=\"y\" THEN HOME:GOTO 130 ELSE 860"
+          },
+          {
+            "match": "950 PRINT \" ALL RIGHT (save) ? (Y/N)\";:GET Q2$\n:IF Q2$=\"Y\" OR Q2$=\"y\" THEN 550 ELSE 860",
+            "replacement": "950 PRINT \" ALL RIGHT (save) ? (Y/N)\";:GET Q2$:IF Q2$=\"Y\" OR Q2$=\"y\" THEN 550 ELSE 860"
+          },
+          {
+            "match": "980 GET Q$:IF ASC(Q$)=27 OR ASC(Q$)=13 OR ASC(\nQ$)>16 AND ASC(Q$)<21 THEN VTAB 1 :HTAB 1:GOS",
+            "replacement": "980 GET Q$:IF ASC(Q$)=27 OR ASC(Q$)=13 OR ASC(Q$)>16 AND ASC(Q$)<21 THEN VTAB 1 :HTAB 1:GOS"
+          },
+          {
+            "match": "980 GET Q$:IF ASC(Q$)=27 OR ASC(Q$)=13 OR ASC(Q$)>16 AND ASC(Q$)<21 THEN VTAB 1 :HTAB 1:GOS\nUB 1630:RETURN",
+            "replacement": "980 GET Q$:IF ASC(Q$)=27 OR ASC(Q$)=13 OR ASC(Q$)>16 AND ASC(Q$)<21 THEN VTAB 1 :HTAB 1:GOSUB 1630:RETURN"
+          },
+          {
+            "match": "1030 PRINT Q$;:IF ASC(Q$)<91 AND ASC(Q$)>64 TH\nEN Q$=CHR$(ASC(Q$)+32)",
+            "replacement": "1030 PRINT Q$;:IF ASC(Q$)<91 AND ASC(Q$)>64 THEN Q$=CHR$(ASC(Q$)+32)"
+          },
+          {
+            "match": "1100 IP=LEN(IP$)-1:IP$=LEFT$(IP$,IP):PRINT Q$+\n\" \"+Q$;:RETURN",
+            "replacement": "1100 IP=LEN(IP$)-1:IP$=LEFT$(IP$,IP):PRINT Q$+\" \"+Q$;:RETURN"
+          },
+          {
+            "match": "1140 GET Q$:IF ASC(Q$)=13 OR ASC(Q$)=27 OR ASC\n(Q$)>16 AND ASC(Q$)<21 THEN VTAB 1:HTAB 1:GOS",
+            "replacement": "1140 GET Q$:IF ASC(Q$)=13 OR ASC(Q$)=27 OR ASC(Q$)>16 AND ASC(Q$)<21 THEN VTAB 1:HTAB 1:GOS"
+          },
+          {
+            "match": "1140 GET Q$:IF ASC(Q$)=13 OR ASC(Q$)=27 OR ASC(Q$)>16 AND ASC(Q$)<21 THEN VTAB 1:HTAB 1:GOS\nUB 1630:RETURN",
+            "replacement": "1140 GET Q$:IF ASC(Q$)=13 OR ASC(Q$)=27 OR ASC(Q$)>16 AND ASC(Q$)<21 THEN VTAB 1:HTAB 1:GOSUB 1630:RETURN"
+          },
+          {
+            "match": "1180 IP$=IP$+Q$:IP=LEN(IP$):IF IP>56 THEN GOSU\nB 1500",
+            "replacement": "1180 IP$=IP$+Q$:IP=LEN(IP$):IF IP>56 THEN GOSUB 1500"
+          },
+          {
+            "match": "1250 LSET SY$=MKI$(0):LSET AY$=MKI$(0):LSET M2\n$=MKI$(0)",
+            "replacement": "1250 LSET SY$=MKI$(0):LSET AY$=MKI$(0):LSET M2$=MKI$(0)"
+          },
+          {
+            "match": "1390 F=ASC(IP$):IF F>96 THEN F=F-96 ELSE F=F-6\n4",
+            "replacement": "1390 F=ASC(IP$):IF F>96 THEN F=F-96 ELSE F=F-64"
+          },
+          {
+            "match": "1460 IF P2<1 THEN IF CK$=\"WR\" THEN RETURN ELSE\n GOSUB 1200:RETURN",
+            "replacement": "1460 IF P2<1 THEN IF CK$=\"WR\" THEN RETURN ELSE GOSUB 1200:RETURN"
+          },
+          {
+            "match": "1480 IF WM$=IP$ THEN 1490 ELSE P2=CVI(L2$):GOT\nO 1460",
+            "replacement": "1480 IF WM$=IP$ THEN 1490 ELSE P2=CVI(L2$):GOTO 1460"
+          },
+          {
+            "match": "1520 IF LEN(IP$)>L THEN IP$=\"\":VTAB VV:HTAB HH\n:IF INT(L/25)=1 THEN PRINT BW$+\" \":VTAB VV:HTA",
+            "replacement": "1520 IF LEN(IP$)>L THEN IP$=\"\":VTAB VV:HTAB HH:IF INT(L/25)=1 THEN PRINT BW$+\" \":VTAB VV:HTA"
+          },
+          {
+            "match": "1520 IF LEN(IP$)>L THEN IP$=\"\":VTAB VV:HTAB HH:IF INT(L/25)=1 THEN PRINT BW$+\" \":VTAB VV:HTA\nB HH ELSE PRINT BS$+\" \":VTAB VV:HTAB HH",
+            "replacement": "1520 IF LEN(IP$)>L THEN IP$=\"\":VTAB VV:HTAB HH:IF INT(L/25)=1 THEN PRINT BW$+\" \":VTAB VV:HTAB HH ELSE PRINT BS$+\" \":VTAB VV:HTAB HH"
+          },
+          {
+            "match": "1550 PRINT TAB(6);\"⟦가로 대시띠⟧<\";W$;\"> >\n        <⟦가로 대시띠⟧",
+            "replacement": "1550 PRINT TAB(6);\"⟦가로 대시띠⟧<\";W$;\"> >        <⟦가로 대시띠⟧"
+          },
+          {
+            "match": "1550 PRINT TAB(6);\"⟦가로 대시띠⟧<\";W$;\"> >        <⟦가로 대시띠⟧\n\"",
+            "replacement": "1550 PRINT TAB(6);\"⟦가로 대시띠⟧<\";W$;\"> >        <⟦가로 대시띠⟧\""
+          },
+          {
+            "match": "1590 HTAB 5:PRINT \": (S:\";:HTAB 37:PRINT \")\n(A:\";:HTAB 71:PRINT \") :\"",
+            "replacement": "1590 HTAB 5:PRINT \": (S:\";:HTAB 37:PRINT \")(A:\";:HTAB 71:PRINT \") :\""
+          },
+          {
+            "match": "1770 IP$=WW$(K):GOSUB 1330:CK$=\"WR\":GOSUB 1450\n:CK$=\"  \"",
+            "replacement": "1770 IP$=WW$(K):GOSUB 1330:CK$=\"WR\":GOSUB 1450:CK$=\"  \""
+          },
+          {
+            "match": "1780 IF P2>1 THEN PP(N)=P2:WO(N)=CVI(L2$):W1$(\nN)=WW$(K):W2$(N)=SS$(K):W3$(N)=SM$(K):W4$(N)=A",
+            "replacement": "1780 IF P2>1 THEN PP(N)=P2:WO(N)=CVI(L2$):W1$(N)=WW$(K):W2$(N)=SS$(K):W3$(N)=SM$(K):W4$(N)=A"
+          },
+          {
+            "match": "1780 IF P2>1 THEN PP(N)=P2:WO(N)=CVI(L2$):W1$(N)=WW$(K):W2$(N)=SS$(K):W3$(N)=SM$(K):W4$(N)=A\nM$(K):N=N+1:CK$=\"P2>2\":RETURN",
+            "replacement": "1780 IF P2>1 THEN PP(N)=P2:WO(N)=CVI(L2$):W1$(N)=WW$(K):W2$(N)=SS$(K):W3$(N)=SM$(K):W4$(N)=AM$(K):N=N+1:CK$=\"P2>2\":RETURN"
+          },
+          {
+            "match": "1800 IF ASC(SS$(K))<65 OR ASC(SS$(K))>122 OR A\nSC(SS$(K))>90 AND ASC(SS$(K))<97 THEN O2$=MKI$",
+            "replacement": "1800 IF ASC(SS$(K))<65 OR ASC(SS$(K))>122 OR ASC(SS$(K))>90 AND ASC(SS$(K))<97 THEN O2$=MKI$"
+          },
+          {
+            "match": "1800 IF ASC(SS$(K))<65 OR ASC(SS$(K))>122 OR ASC(SS$(K))>90 AND ASC(SS$(K))<97 THEN O2$=MKI$\n(0):GOTO 1830",
+            "replacement": "1800 IF ASC(SS$(K))<65 OR ASC(SS$(K))>122 OR ASC(SS$(K))>90 AND ASC(SS$(K))<97 THEN O2$=MKI$(0):GOTO 1830"
+          },
+          {
+            "match": "1840 IF ASC(SM$(K))<65 OR ASC(SM$(K))>122 OR A\nSC(SM$(K))>90 AND ASC(SM$(K))<97 THEN S2$=MKI$",
+            "replacement": "1840 IF ASC(SM$(K))<65 OR ASC(SM$(K))>122 OR ASC(SM$(K))>90 AND ASC(SM$(K))<97 THEN S2$=MKI$"
+          },
+          {
+            "match": "1840 IF ASC(SM$(K))<65 OR ASC(SM$(K))>122 OR ASC(SM$(K))>90 AND ASC(SM$(K))<97 THEN S2$=MKI$\n(0):GOTO 1870",
+            "replacement": "1840 IF ASC(SM$(K))<65 OR ASC(SM$(K))>122 OR ASC(SM$(K))>90 AND ASC(SM$(K))<97 THEN S2$=MKI$(0):GOTO 1870"
+          },
+          {
+            "match": "1880 IF ASC(AM$(K))<65 OR ASC(AM$(K))>122 OR A\nSC(AM$(K))>90 AND ASC(AM$(K))<97 THEN A2$=MKI$",
+            "replacement": "1880 IF ASC(AM$(K))<65 OR ASC(AM$(K))>122 OR ASC(AM$(K))>90 AND ASC(AM$(K))<97 THEN A2$=MKI$"
+          },
+          {
+            "match": "1880 IF ASC(AM$(K))<65 OR ASC(AM$(K))>122 OR ASC(AM$(K))>90 AND ASC(AM$(K))<97 THEN A2$=MKI$\n(0):GOTO 1910",
+            "replacement": "1880 IF ASC(AM$(K))<65 OR ASC(AM$(K))>122 OR ASC(AM$(K))>90 AND ASC(AM$(K))<97 THEN A2$=MKI$(0):GOTO 1910"
+          },
+          {
+            "match": "1970 GET 1,PP(I):D3=CVI(SY$):D4=CVI(AY$):D2=CV\nI(M2$)",
+            "replacement": "1970 GET 1,PP(I):D3=CVI(SY$):D4=CVI(AY$):D2=CVI(M2$)"
+          },
+          {
+            "match": "1980 IF D2<2 THEN D2$=\"\" :GET 3,1:D2=CVI(SO$)\nELSE GET 3,D2:D2$=SO$",
+            "replacement": "1980 IF D2<2 THEN D2$=\"\" :GET 3,1:D2=CVI(SO$) ELSE GET 3,D2:D2$=SO$"
+          },
+          {
+            "match": "2040 VTAB 14:PRINT \"> SELECT ⟦가로 등호띠⟧> (1) OL\nD WORD      (2) NEW WORD     (3) REWRITE\"",
+            "replacement": "2040 VTAB 14:PRINT \"> SELECT ⟦가로 등호띠⟧> (1) OLD WORD      (2) NEW WORD     (3) REWRITE\""
+          },
+          {
+            "match": "2070 GET Q9$:IF ASC(Q9$)<49 OR ASC(Q9$)>51 THE\nN 2070",
+            "replacement": "2070 GET Q9$:IF ASC(Q9$)<49 OR ASC(Q9$)>51 THEN 2070"
+          },
+          {
+            "match": "2080 IF VAL(Q9$)<>1 THEN GOSUB 2220:IF ASC(QQ$\n)=89 OR ASC(QQ$)=121 THEN 2100 ELSE 2060",
+            "replacement": "2080 IF VAL(Q9$)<>1 THEN GOSUB 2220:IF ASC(QQ$)=89 OR ASC(QQ$)=121 THEN 2100 ELSE 2060"
+          },
+          {
+            "match": "2090 VTAB 1:HTAB 79:GET QQ$:IF ASC(QQ$)=89 OR\nASC(QQ$)=121 THEN 2100 ELSE 2060",
+            "replacement": "2090 VTAB 1:HTAB 79:GET QQ$:IF ASC(QQ$)=89 OR ASC(QQ$)=121 THEN 2100 ELSE 2060"
+          },
+          {
+            "match": "2100 VTAB 18:HTAB 13:PRINT BS$:HTAB 13:PRINT B\nW$;:HTAB 43:PRINT BW$",
+            "replacement": "2100 VTAB 18:HTAB 13:PRINT BS$:HTAB 13:PRINT BW$;:HTAB 43:PRINT BW$"
+          },
+          {
+            "match": "2220 IF VAL(Q9$)=3 THEN Q7$=Q$:VTAB 18:HTAB 10\n:PRINT \"E: \";:VV=18:HH=13:GOSUB 1110:D2$=IP$:V",
+            "replacement": "2220 IF VAL(Q9$)=3 THEN Q7$=Q$:VTAB 18:HTAB 10:PRINT \"E: \";:VV=18:HH=13:GOSUB 1110:D2$=IP$:V"
+          },
+          {
+            "match": "2220 IF VAL(Q9$)=3 THEN Q7$=Q$:VTAB 18:HTAB 10:PRINT \"E: \";:VV=18:HH=13:GOSUB 1110:D2$=IP$:V\nTAB 19:HTAB 10:PRINT \"S: \";:VV=19:HH=13:",
+            "replacement": "2220 IF VAL(Q9$)=3 THEN Q7$=Q$:VTAB 18:HTAB 10:PRINT \"E: \";:VV=18:HH=13:GOSUB 1110:D2$=IP$:VTAB 19:HTAB 10:PRINT \"S: \";:VV=19:HH=13:"
+          },
+          {
+            "match": "2220 IF VAL(Q9$)=3 THEN Q7$=Q$:VTAB 18:HTAB 10:PRINT \"E: \";:VV=18:HH=13:GOSUB 1110:D2$=IP$:VTAB 19:HTAB 10:PRINT \"S: \";:VV=19:HH=13:\nGOSUB 960:D3$=IP$:VTAB 19:HTAB 40:PRINT \"A: \";",
+            "replacement": "2220 IF VAL(Q9$)=3 THEN Q7$=Q$:VTAB 18:HTAB 10:PRINT \"E: \";:VV=18:HH=13:GOSUB 1110:D2$=IP$:VTAB 19:HTAB 10:PRINT \"S: \";:VV=19:HH=13:GOSUB 960:D3$=IP$:VTAB 19:HTAB 40:PRINT \"A: \";"
+          },
+          {
+            "match": "2220 IF VAL(Q9$)=3 THEN Q7$=Q$:VTAB 18:HTAB 10:PRINT \"E: \";:VV=18:HH=13:GOSUB 1110:D2$=IP$:VTAB 19:HTAB 10:PRINT \"S: \";:VV=19:HH=13:GOSUB 960:D3$=IP$:VTAB 19:HTAB 40:PRINT \"A: \";\n:HH=43:GOSUB 960:D4$=IP$:Q$=Q7$",
+            "replacement": "2220 IF VAL(Q9$)=3 THEN Q7$=Q$:VTAB 18:HTAB 10:PRINT \"E: \";:VV=18:HH=13:GOSUB 1110:D2$=IP$:VTAB 19:HTAB 10:PRINT \"S: \";:VV=19:HH=13:GOSUB 960:D3$=IP$:VTAB 19:HTAB 40:PRINT \"A: \";:HH=43:GOSUB 960:D4$=IP$:Q$=Q7$"
+          },
+          {
+            "match": "2230 VTAB 1:HTAB 79:GET QQ$:IF ASC(QQ$)=89 OR\nASC(QQ$)=121 THEN 2240 ELSE RETURN",
+            "replacement": "2230 VTAB 1:HTAB 79:GET QQ$:IF ASC(QQ$)=89 OR ASC(QQ$)=121 THEN 2240 ELSE RETURN"
+          },
+          {
+            "match": "2240 K=1:GET 1,PP(I):WW$(K)=WD$:SS$(K)=D2$:SM$\n(K)=D3$:AM$(K)=D4$:LT=D2:LAST=PP(I):GOSUB 1790",
+            "replacement": "2240 K=1:GET 1,PP(I):WW$(K)=WD$:SS$(K)=D2$:SM$(K)=D3$:AM$(K)=D4$:LT=D2:LAST=PP(I):GOSUB 1790"
+          },
+          {
+            "match": "2250 GET 3,1:IF D2=CVI(SO$) THEN LSET SO$=MKI$\n(D2+1):PUT 3,1",
+            "replacement": "2250 GET 3,1:IF D2=CVI(SO$) THEN LSET SO$=MKI$(D2+1):PUT 3,1"
+          }
+        ]
+      },
+      "stest": {
+        "blocks": [
+          "stest-a",
+          "stest-b",
+          "stest-c",
+          "stest-d",
+          "stest-e",
+          "stest-f",
+          "stest-g",
+          "stest-h"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "30 FIELD 1,25 AS WD$,2 AS L2$,2 AS M1$,2 AS M2\n$,2 AS SY$,2 AS AY$",
+            "replacement": "30 FIELD 1,25 AS WD$,2 AS L2$,2 AS M1$,2 AS M2$,2 AS SY$,2 AS AY$"
+          },
+          {
+            "match": "160 IF ASC(Q$)=27 THEN IF CK$=\"CK\" THEN RETURN\n ELSE 2600",
+            "replacement": "160 IF ASC(Q$)=27 THEN IF CK$=\"CK\" THEN RETURN ELSE 2600"
+          },
+          {
+            "match": "250 VTAB 1:PRINT TAB(16);BS$;:HTAB 1:PRINT \" F\nROM 1 TO \";K1;\"->\";",
+            "replacement": "250 VTAB 1:PRINT TAB(16);BS$;:HTAB 1:PRINT \" FROM 1 TO \";K1;\"->\";"
+          },
+          {
+            "match": "300 K=VAL(IP$):IF K<1 OR K>K1 THEN 250 ELSE K=\n(K-1)*10",
+            "replacement": "300 K=VAL(IP$):IF K<1 OR K>K1 THEN 250 ELSE K=(K-1)*10"
+          },
+          {
+            "match": "360 IF QQ=1 THEN GET 3,M2:WC(I)=M2:WE(I)=P2:SS\n$(I)=SO$:GOTO 390",
+            "replacement": "360 IF QQ=1 THEN GET 3,M2:WC(I)=M2:WE(I)=P2:SS$(I)=SO$:GOTO 390"
+          },
+          {
+            "match": "370 IF QQ=2 THEN GET 1,SY:WC(I)=P2:SS$(I)=WD$:\nGOTO 390",
+            "replacement": "370 IF QQ=2 THEN GET 1,SY:WC(I)=P2:SS$(I)=WD$:GOTO 390"
+          },
+          {
+            "match": "410 IF QQ=1 THEN GOSUB 2860:GOSUB 650 ELSE GOS\nUB 2930:GOSUB 460",
+            "replacement": "410 IF QQ=1 THEN GOSUB 2860:GOSUB 650 ELSE GOSUB 2930:GOSUB 460"
+          },
+          {
+            "match": "540 HH=49:VV=V1:HTAB 49:VTAB V1:PRINT BW$;:HTA\nB 49:GOSUB 2090",
+            "replacement": "540 HH=49:VV=V1:HTAB 49:VTAB V1:PRINT BW$;:HTAB 49:GOSUB 2090"
+          },
+          {
+            "match": "850 FOR I=1 TO 500:Q$=INKEY$:IF Q$=\"\" THEN NEX\nT",
+            "replacement": "850 FOR I=1 TO 500:Q$=INKEY$:IF Q$=\"\" THEN NEXT"
+          },
+          {
+            "match": "870 FOR I=1 TO 5:V1=7+(I-1)*3:VTAB V1:HTAB 9:P\nRINT BW$;:HTAB 41:PRINT \"  \";:HTAB 47:PRINT B",
+            "replacement": "870 FOR I=1 TO 5:V1=7+(I-1)*3:VTAB V1:HTAB 9:PRINT BW$;:HTAB 41:PRINT \"  \";:HTAB 47:PRINT B"
+          },
+          {
+            "match": "870 FOR I=1 TO 5:V1=7+(I-1)*3:VTAB V1:HTAB 9:PRINT BW$;:HTAB 41:PRINT \"  \";:HTAB 47:PRINT B\nW$:NEXT I",
+            "replacement": "870 FOR I=1 TO 5:V1=7+(I-1)*3:VTAB V1:HTAB 9:PRINT BW$;:HTAB 41:PRINT \"  \";:HTAB 47:PRINT BW$:NEXT I"
+          },
+          {
+            "match": "930 IF QQ=1 THEN GOSUB 3170 ELSE GOSUB 3100:GO\nTO 1250",
+            "replacement": "930 IF QQ=1 THEN GOSUB 3170 ELSE GOSUB 3100:GOTO 1250"
+          },
+          {
+            "match": "980 VTAB 8:HTAB 5:PRINT STR$(K2);:HTAB 11:PRIN\nT WD$",
+            "replacement": "980 VTAB 8:HTAB 5:PRINT STR$(K2);:HTAB 11:PRINT WD$"
+          },
+          {
+            "match": "1050 VTAB 16:HTAB 5:IF K2=2 THEN PRINT STR$(K2\n)+\" \";:ELSE PRINT STR$(K2);",
+            "replacement": "1050 VTAB 16:HTAB 5:IF K2=2 THEN PRINT STR$(K2)+\" \";:ELSE PRINT STR$(K2);"
+          },
+          {
+            "match": "1120 IF ASC(Q$)>52 OR ASC(Q$)<49 THEN 1100 ELS\nE PRINT Q$",
+            "replacement": "1120 IF ASC(Q$)>52 OR ASC(Q$)<49 THEN 1100 ELSE PRINT Q$"
+          },
+          {
+            "match": "1130 IF VAL(Q$)=A THEN VTAB 8:HTAB 62:PRINT \"R\n\" ELSE VTAB 8:HTAB 61:PRINT A",
+            "replacement": "1130 IF VAL(Q$)=A THEN VTAB 8:HTAB 62:PRINT \"R\" ELSE VTAB 8:HTAB 61:PRINT A"
+          },
+          {
+            "match": "1160 IF ASC(Q$)>52 OR ASC(Q$)<49 THEN 1140 ELS\nE PRINT Q$",
+            "replacement": "1160 IF ASC(Q$)>52 OR ASC(Q$)<49 THEN 1140 ELSE PRINT Q$"
+          },
+          {
+            "match": "1170 IF VAL(Q$)=B THEN VTAB 16:HTAB 62 :PRINT\n\"R\" ELSE VTAB 16:HTAB 61:PRINT B",
+            "replacement": "1170 IF VAL(Q$)=B THEN VTAB 16:HTAB 62 :PRINT \"R\" ELSE VTAB 16:HTAB 61:PRINT B"
+          },
+          {
+            "match": "1200 FOR I=1 TO 500:Q$=INKEY$:IF Q$=\"\" THEN NE\nXT I",
+            "replacement": "1200 FOR I=1 TO 500:Q$=INKEY$:IF Q$=\"\" THEN NEXT I"
+          },
+          {
+            "match": "1220 FOR I=0 TO 1:VTAB 8+8*I:HTAB 53:PRINT \" \"\n;:HTAB 61:PRINT \"   \":NEXT I",
+            "replacement": "1220 FOR I=0 TO 1:VTAB 8+8*I:HTAB 53:PRINT \" \";:HTAB 61:PRINT \"   \":NEXT I"
+          },
+          {
+            "match": "1300 VTAB 8:HTAB 4:PRINT K2:VTAB 8:HTAB 11:PRI\nNT WD$",
+            "replacement": "1300 VTAB 8:HTAB 4:PRINT K2:VTAB 8:HTAB 11:PRINT WD$"
+          },
+          {
+            "match": "1330 IF WC(K2)=A(JJ) THEN GET 1,P2 ELSE GET 1,\nA(JJ)",
+            "replacement": "1330 IF WC(K2)=A(JJ) THEN GET 1,P2 ELSE GET 1,A(JJ)"
+          },
+          {
+            "match": "1360 IF WC(K2)=A(JJ) THEN GET 1,P2 ELSE GET 1,\nA(JJ)",
+            "replacement": "1360 IF WC(K2)=A(JJ) THEN GET 1,P2 ELSE GET 1,A(JJ)"
+          },
+          {
+            "match": "1430 VTAB 14:HTAB 4:PRINT K2:VTAB 14:HTAB 11:P\nRINT WD$",
+            "replacement": "1430 VTAB 14:HTAB 4:PRINT K2:VTAB 14:HTAB 11:PRINT WD$"
+          },
+          {
+            "match": "1460 IF WC(K2)=B(JJ) THEN GET 1,P2 ELSE GET 1,\nB(JJ)",
+            "replacement": "1460 IF WC(K2)=B(JJ) THEN GET 1,P2 ELSE GET 1,B(JJ)"
+          },
+          {
+            "match": "1490 IF WC(K2)=B(JJ) THEN GET 1,P2 ELSE GET 1,\nB(JJ)",
+            "replacement": "1490 IF WC(K2)=B(JJ) THEN GET 1,P2 ELSE GET 1,B(JJ)"
+          },
+          {
+            "match": "1550 IF ASC(Q$)>52 OR ASC(Q$)<49 THEN 1530 ELS\nE PRINT Q$",
+            "replacement": "1550 IF ASC(Q$)>52 OR ASC(Q$)<49 THEN 1530 ELSE PRINT Q$"
+          },
+          {
+            "match": "1560 IF VAL(Q$)=A THEN VTAB 8:HTAB 62:PRINT \"R\n\" ELSE VTAB 8:HTAB 61:PRINT A",
+            "replacement": "1560 IF VAL(Q$)=A THEN VTAB 8:HTAB 62:PRINT \"R\" ELSE VTAB 8:HTAB 61:PRINT A"
+          },
+          {
+            "match": "1590 IF ASC(Q$)>52 OR ASC(Q$)<49 THEN 1570 ELS\nE PRINT Q$",
+            "replacement": "1590 IF ASC(Q$)>52 OR ASC(Q$)<49 THEN 1570 ELSE PRINT Q$"
+          },
+          {
+            "match": "1600 IF VAL(Q$)=B THEN VTAB 14:HTAB 62:PRINT \"\nR\" ELSE VTAB 14:HTAB 61:PRINT B",
+            "replacement": "1600 IF VAL(Q$)=B THEN VTAB 14:HTAB 62:PRINT \"R\" ELSE VTAB 14:HTAB 61:PRINT B"
+          },
+          {
+            "match": "1610 Q$=\"\":FOR I=1 TO 500:Q$=INKEY$:IF Q$=\"\" T\nHEN NEXT I",
+            "replacement": "1610 Q$=\"\":FOR I=1 TO 500:Q$=INKEY$:IF Q$=\"\" THEN NEXT I"
+          },
+          {
+            "match": "1630 FOR I=0 TO 1:VTAB 8+I*6:HTAB 53:PRINT \" \"\n;:HTAB 61:PRINT \"   \":NEXT I",
+            "replacement": "1630 FOR I=0 TO 1:VTAB 8+I*6:HTAB 53:PRINT \" \";:HTAB 61:PRINT \"   \":NEXT I"
+          },
+          {
+            "match": "2110 GET Q$:IF ASC(Q$)=27 OR ASC(Q$)=13 OR ASC\n(Q$)=5 THEN VTAB 1 :HTAB 1:GOSUB 2550:RETURN",
+            "replacement": "2110 GET Q$:IF ASC(Q$)=27 OR ASC(Q$)=13 OR ASC(Q$)=5 THEN VTAB 1 :HTAB 1:GOSUB 2550:RETURN"
+          },
+          {
+            "match": "2130 IF IP$=\"\" THEN IF ASC(Q$)<65 OR ASC(Q$)>1\n22 OR ASC(Q$)>90 AND ASC(Q$)<97 THEN 2110",
+            "replacement": "2130 IF IP$=\"\" THEN IF ASC(Q$)<65 OR ASC(Q$)>122 OR ASC(Q$)>90 AND ASC(Q$)<97 THEN 2110"
+          },
+          {
+            "match": "2220 IP=LEN(IP$)-1:IP$=LEFT$(IP$,IP):PRINT Q$;\n:RETURN",
+            "replacement": "2220 IP=LEN(IP$)-1:IP$=LEFT$(IP$,IP):PRINT Q$;:RETURN"
+          },
+          {
+            "match": "2530 IF LEN(IP$)>L THEN IP$=\"\":VTAB VV:HTAB HH\n:IF INT(L/25)=1 THEN PRINT BW$+\" \":VTAB VV:HTA",
+            "replacement": "2530 IF LEN(IP$)>L THEN IP$=\"\":VTAB VV:HTAB HH:IF INT(L/25)=1 THEN PRINT BW$+\" \":VTAB VV:HTA"
+          },
+          {
+            "match": "2530 IF LEN(IP$)>L THEN IP$=\"\":VTAB VV:HTAB HH:IF INT(L/25)=1 THEN PRINT BW$+\" \":VTAB VV:HTA\nB HH ELSE PRINT BS$+\" \":VTAB VV:HTAB HH",
+            "replacement": "2530 IF LEN(IP$)>L THEN IP$=\"\":VTAB VV:HTAB HH:IF INT(L/25)=1 THEN PRINT BW$+\" \":VTAB VV:HTAB HH ELSE PRINT BS$+\" \":VTAB VV:HTAB HH"
+          },
+          {
+            "match": "2610 VTAB 2:HTAB 17:PRINT \"< < < <  W O R\nD  T E S T  > > > >\"",
+            "replacement": "2610 VTAB 2:HTAB 17:PRINT \"< < < <  W O R D  T E S T  > > > >\""
+          },
+          {
+            "match": "2630 PRINT \"       T E S T  M A\n I N       :   OTHERS\"",
+            "replacement": "2630 PRINT \"       T E S T  M A I N       :   OTHERS\""
+          },
+          {
+            "match": "2650 PRINT \" GENERAL TEST  :  SYNONYM TES\nT  :  ANTONYM TEST  :\"",
+            "replacement": "2650 PRINT \" GENERAL TEST  :  SYNONYM TEST  :  ANTONYM TEST  :\""
+          },
+          {
+            "match": "2670 PRINT \" A  TEST 1  :  C  TEST 1\n :  E  TEST 1  :  ^Q  WORD MAIN\"",
+            "replacement": "2670 PRINT \" A  TEST 1  :  C  TEST 1 :  E  TEST 1  :  ^Q  WORD MAIN\""
+          },
+          {
+            "match": "2680 PRINT \" B  TEST 2  :  D  TEST 2\n :  F  TEST 2  :\"",
+            "replacement": "2680 PRINT \" B  TEST 2  :  D  TEST 2 :  F  TEST 2  :\""
+          },
+          {
+            "match": "2740 IF Q$=\"A\" OR Q$=\"a\" OR Q$=\"B\" OR Q$=\"b\" T\nHEN NA$=\"GENT\":X$=\"  G E N E R A L  T E S T",
+            "replacement": "2740 IF Q$=\"A\" OR Q$=\"a\" OR Q$=\"B\" OR Q$=\"b\" THEN NA$=\"GENT\":X$=\"  G E N E R A L  T E S T"
+          },
+          {
+            "match": "2740 IF Q$=\"A\" OR Q$=\"a\" OR Q$=\"B\" OR Q$=\"b\" THEN NA$=\"GENT\":X$=\"  G E N E R A L  T E S T\n\":V=3: GOTO 2780",
+            "replacement": "2740 IF Q$=\"A\" OR Q$=\"a\" OR Q$=\"B\" OR Q$=\"b\" THEN NA$=\"GENT\":X$=\"  G E N E R A L  T E S T\":V=3: GOTO 2780"
+          },
+          {
+            "match": "2750 IF Q$=\"C\" OR Q$=\"c\" OR Q$=\"D\" OR Q$=\"d\" T\nHEN NA$=\"SYNT\":X$=\"  S Y N O N Y M  T E S T",
+            "replacement": "2750 IF Q$=\"C\" OR Q$=\"c\" OR Q$=\"D\" OR Q$=\"d\" THEN NA$=\"SYNT\":X$=\"  S Y N O N Y M  T E S T"
+          },
+          {
+            "match": "2750 IF Q$=\"C\" OR Q$=\"c\" OR Q$=\"D\" OR Q$=\"d\" THEN NA$=\"SYNT\":X$=\"  S Y N O N Y M  T E S T\n\":V=3:GOTO 2780",
+            "replacement": "2750 IF Q$=\"C\" OR Q$=\"c\" OR Q$=\"D\" OR Q$=\"d\" THEN NA$=\"SYNT\":X$=\"  S Y N O N Y M  T E S T\":V=3:GOTO 2780"
+          },
+          {
+            "match": "2760 IF Q$=\"E\" OR Q$=\"e\" OR Q$=\"f\" OR Q$=\"F\" T\nHEN NA$=\"ANT\":X$=\"  A N T O N Y M  T E S T\"",
+            "replacement": "2760 IF Q$=\"E\" OR Q$=\"e\" OR Q$=\"f\" OR Q$=\"F\" THEN NA$=\"ANT\":X$=\"  A N T O N Y M  T E S T\""
+          },
+          {
+            "match": "2760 IF Q$=\"E\" OR Q$=\"e\" OR Q$=\"f\" OR Q$=\"F\" THEN NA$=\"ANT\":X$=\"  A N T O N Y M  T E S T\"\n:V=3:GOTO 2780",
+            "replacement": "2760 IF Q$=\"E\" OR Q$=\"e\" OR Q$=\"f\" OR Q$=\"F\" THEN NA$=\"ANT\":X$=\"  A N T O N Y M  T E S T\":V=3:GOTO 2780"
+          },
+          {
+            "match": "2780 HOME:VTAB 2:HTAB 20:PRINT BS$:VTAB 4:PRIN\nT BS$+BS$",
+            "replacement": "2780 HOME:VTAB 2:HTAB 20:PRINT BS$:VTAB 4:PRINT BS$+BS$"
+          },
+          {
+            "match": "2800 B$=\"      **\n     **      \"",
+            "replacement": "2800 B$=\"      **     **      \""
+          },
+          {
+            "match": "2810 GOSUB 110:IF ASC(Q$)>96 THEN Q0=ASC(Q$)-9\n6 ELSE Q0=ASC(Q$)-64",
+            "replacement": "2810 GOSUB 110:IF ASC(Q$)>96 THEN Q0=ASC(Q$)-96 ELSE Q0=ASC(Q$)-64"
+          },
+          {
+            "match": "2820 QQ=INT(Q0/2.4)+1:IF QQ>3 OR QQ<1 THEN 272\n0",
+            "replacement": "2820 QQ=INT(Q0/2.4)+1:IF QQ>3 OR QQ<1 THEN 2720"
+          },
+          {
+            "match": "2830 Q8=(ASC(Q$)/2)-INT(ASC(Q$)/2):IF Q8<>0 TH\nEN T$=\"1\" ELSE T$=\"2\"",
+            "replacement": "2830 Q8=(ASC(Q$)/2)-INT(ASC(Q$)/2):IF Q8<>0 THEN T$=\"1\" ELSE T$=\"2\""
+          },
+          {
+            "match": "2840 VTAB V+1:HTAB H+4:PRINT X$+T$:ON VAL(T$)\nGOTO 170,890",
+            "replacement": "2840 VTAB V+1:HTAB H+4:PRINT X$+T$:ON VAL(T$) GOTO 170,890"
+          },
+          {
+            "match": "2870 VTAB 7+I:HTAB 4:PRINT \" > (\n        )  <<  >>\"",
+            "replacement": "2870 VTAB 7+I:HTAB 4:PRINT \" > (        )  <<  >>\""
+          },
+          {
+            "match": "2950 PRINT \"(  :\n⟦가로 대시띠⟧<  >⟦가로 대시띠⟧>                 )\"",
+            "replacement": "2950 PRINT \"(  :⟦가로 대시띠⟧<  >⟦가로 대시띠⟧>                 )\""
+          },
+          {
+            "match": "3020 IF WM=IM OR WM=IM+32 OR WM=IM-32 THEN 304\n0",
+            "replacement": "3020 IF WM=IM OR WM=IM+32 OR WM=IM-32 THEN 3040"
+          },
+          {
+            "match": "3060 VTAB V+1:PRINT \"             *\n          *",
+            "replacement": "3060 VTAB V+1:PRINT \"             *          *"
+          },
+          {
+            "match": "3060 VTAB V+1:PRINT \"             *          *\n  \"",
+            "replacement": "3060 VTAB V+1:PRINT \"             *          *  \""
+          },
+          {
+            "match": "3070 IF Q$=\"1\" THEN VTAB V+1:PRINT \"     G E\nN E R A L  T E S T \"+T$:RETURN",
+            "replacement": "3070 IF Q$=\"1\" THEN VTAB V+1:PRINT \"     G E N E R A L  T E S T \"+T$:RETURN"
+          },
+          {
+            "match": "3080 IF Q$=\"2\" THEN VTAB V+1:PRINT \"     S Y\nN O N Y M  T E S T \"+T$:RETURN",
+            "replacement": "3080 IF Q$=\"2\" THEN VTAB V+1:PRINT \"     S Y N O N Y M  T E S T \"+T$:RETURN"
+          },
+          {
+            "match": "3090              VTAB V+1:PRINT \"     A N\nT O N Y M  T E S T \"+T$:RETURN",
+            "replacement": "3090              VTAB V+1:PRINT \"     A N T O N Y M  T E S T \"+T$:RETURN"
+          },
+          {
+            "match": "3120 VTAB V1:HTAB 8:PRINT \")\n     ⟦가로 대시띠⟧(   )  <<  >>\"",
+            "replacement": "3120 VTAB V1:HTAB 8:PRINT \")     ⟦가로 대시띠⟧(   )  <<  >>\""
+          },
+          {
+            "match": "3130 VTAB V1+2:HTAB 10:PRINT \"(1)\n       (2)\"",
+            "replacement": "3130 VTAB V1+2:HTAB 10:PRINT \"(1)       (2)\""
+          },
+          {
+            "match": "3140 VTAB V1+3:HTAB 10:PRINT \"(3)\n       (4)\"",
+            "replacement": "3140 VTAB V1+3:HTAB 10:PRINT \"(3)       (4)\""
+          },
+          {
+            "match": "3190 VTAB V1:HTAB 8:PRINT \")\n     ⟦가로 대시띠⟧(   )  <<  >>\"",
+            "replacement": "3190 VTAB V1:HTAB 8:PRINT \")     ⟦가로 대시띠⟧(   )  <<  >>\""
+          },
+          {
+            "match": "3200 PRINT:FOR J=1 TO 4:HTAB 8:PRINT \"(\";J;\")\"\n:NEXT J",
+            "replacement": "3200 PRINT:FOR J=1 TO 4:HTAB 8:PRINT \"(\";J;\")\":NEXT J"
+          }
+        ]
+      },
+      "check": {
+        "blocks": [
+          "check-a",
+          "check-b",
+          "check-c",
+          "check-d",
+          "check-e",
+          "check-f",
+          "check-f-final"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "50 FIELD 1,25 AS WD$,2 AS L2$,2 AS M1$,2 AS M2\n$,2 AS SY$,2 AS AY$",
+            "replacement": "50 FIELD 1,25 AS WD$,2 AS L2$,2 AS M1$,2 AS M2$,2 AS SY$,2 AS AY$"
+          },
+          {
+            "match": "170 L2=CVI(L2$):M2=CVI(M2$):SY=CVI(SY$):AY=CVI\n(AY$)",
+            "replacement": "170 L2=CVI(L2$):M2=CVI(M2$):SY=CVI(SY$):AY=CVI(AY$)"
+          },
+          {
+            "match": "230 PRINT \">\";S$;\" \";WD$;L$;\" \";M$;\" \";Y$;\" \";\nA$",
+            "replacement": "230 PRINT \">\";S$;\" \";WD$;L$;\" \";M$;\" \";Y$;\" \";A$"
+          },
+          {
+            "match": "235 IF P=1 THEN LPRINT \">\";S$;\" \";WD$;L$;\" \";M\n$;\" \";Y$;\" \";A$",
+            "replacement": "235 IF P=1 THEN LPRINT \">\";S$;\" \";WD$;L$;\" \";M$;\" \";Y$;\" \";A$"
+          },
+          {
+            "match": "300 W$=WD$:L2=CVI(L2$):M2=CVI(M2$):SY=CVI(SY$)\n:AY=CVI(AY$)",
+            "replacement": "300 W$=WD$:L2=CVI(L2$):M2=CVI(M2$):SY=CVI(SY$):AY=CVI(AY$)"
+          },
+          {
+            "match": "310 IF M2<2 THEN M$=BS$:GOTO 320 ELSE GET 3,M2\n:M$=SO$",
+            "replacement": "310 IF M2<2 THEN M$=BS$:GOTO 320 ELSE GET 3,M2:M$=SO$"
+          },
+          {
+            "match": "320 IF SY<2 THEN Y$=BW$:GOTO 330 ELSE GET 1,SY\n:Y$=WD$",
+            "replacement": "320 IF SY<2 THEN Y$=BW$:GOTO 330 ELSE GET 1,SY:Y$=WD$"
+          },
+          {
+            "match": "330 IF AY<2 THEN A$=BW$:GOTO 340 ELSE GET 1,AY\n:A$=WD$",
+            "replacement": "330 IF AY<2 THEN A$=BW$:GOTO 340 ELSE GET 1,AY:A$=WD$"
+          },
+          {
+            "match": "450 CK$=\"N\":GOSUB 160:W1$=WD$:L1$=L$:MM$=M$:Y1\n$=Y$:A1$=A$:GOSUB 310:CK$=\"F\"",
+            "replacement": "450 CK$=\"N\":GOSUB 160:W1$=WD$:L1$=L$:MM$=M$:Y1$=Y$:A1$=A$:GOSUB 310:CK$=\"F\""
+          },
+          {
+            "match": "460 PRINT TAB(5);\"(e)\";M$:PRINT TAB(5);\"(s)\";Y\n$;\"-(a)\";A$",
+            "replacement": "460 PRINT TAB(5);\"(e)\";M$:PRINT TAB(5);\"(s)\";Y$;\"-(a)\";A$"
+          },
+          {
+            "match": "500 IF IP$=\"\" THEN PRINT L1$ ELSE L1$=IP$:CH$=\n\"ON\":PRINT",
+            "replacement": "500 IF IP$=\"\" THEN PRINT L1$ ELSE L1$=IP$:CH$=\"ON\":PRINT"
+          },
+          {
+            "match": "530 IF IP$=\"\" THEN PRINT MM$ ELSE MM$=IP$:CH$=\n\"ON\":PRINT",
+            "replacement": "530 IF IP$=\"\" THEN PRINT MM$ ELSE MM$=IP$:CH$=\"ON\":PRINT"
+          },
+          {
+            "match": "560 IF IP$=\"\" THEN PRINT Y1$ ELSE Y1$=IP$:CH$=\n\"ON\":PRINT",
+            "replacement": "560 IF IP$=\"\" THEN PRINT Y1$ ELSE Y1$=IP$:CH$=\"ON\":PRINT"
+          },
+          {
+            "match": "590 IF IP$=\"\" THEN PRINT A1$ ELSE A1$=IP$:CH$=\n\"ON\":PRINT",
+            "replacement": "590 IF IP$=\"\" THEN PRINT A1$ ELSE A1$=IP$:CH$=\"ON\":PRINT"
+          },
+          {
+            "match": "610 LL=VAL(L1$):M=VAL(MM$):Y=VAL(Y1$):A=VAL(A1\n$)",
+            "replacement": "610 LL=VAL(L1$):M=VAL(MM$):Y=VAL(Y1$):A=VAL(A1$)"
+          },
+          {
+            "match": "620 LSET WD$=W1$:LSET L2$=MKI$(LL):LSET M2$=MK\nI$(M):LSET SY$=MKI$(Y):LSET AY$=MKI$(A)",
+            "replacement": "620 LSET WD$=W1$:LSET L2$=MKI$(LL):LSET M2$=MKI$(M):LSET SY$=MKI$(Y):LSET AY$=MKI$(A)"
+          },
+          {
+            "match": "700 PRINT \">SELECT ---> (1) Remove old test fi\nles & make new test files again.\"",
+            "replacement": "700 PRINT \">SELECT ---> (1) Remove old test files & make new test files again.\""
+          },
+          {
+            "match": "710 PRINT \"             (2) Merge new test wor\nds into old test files.\"",
+            "replacement": "710 PRINT \"             (2) Merge new test words into old test files.\""
+          },
+          {
+            "match": "750 PRINT \"All right ? (Y/N)\";:GET QS$:PRINT Q\nS$:IF QS$=\"Y\" OR QS$=\"y\" THEN 760 ELSE 700",
+            "replacement": "750 PRINT \"All right ? (Y/N)\";:GET QS$:PRINT QS$:IF QS$=\"Y\" OR QS$=\"y\" THEN 760 ELSE 700"
+          },
+          {
+            "match": "770 READ RD$(I):PRINT \"Check the \"+RD$(I)+\" ?\n(Y/N)\";:GET QU$:PRINT QU$:IF QU$=\"Y\" OR QU$=\"y",
+            "replacement": "770 READ RD$(I):PRINT \"Check the \"+RD$(I)+\" ?(Y/N)\";:GET QU$:PRINT QU$:IF QU$=\"Y\" OR QU$=\"y"
+          },
+          {
+            "match": "770 READ RD$(I):PRINT \"Check the \"+RD$(I)+\" ?(Y/N)\";:GET QU$:PRINT QU$:IF QU$=\"Y\" OR QU$=\"y\n\" THEN 780 ELSE 980",
+            "replacement": "770 READ RD$(I):PRINT \"Check the \"+RD$(I)+\" ?(Y/N)\";:GET QU$:PRINT QU$:IF QU$=\"Y\" OR QU$=\"y\" THEN 780 ELSE 980"
+          },
+          {
+            "match": "800 IF VAL(QT$)=1 THEN START=2:LSET B2$=MKI$(2\n):PUT 2,1 ELSE GET 2,1:SA=CVI(B2$):PRINT SA:GE",
+            "replacement": "800 IF VAL(QT$)=1 THEN START=2:LSET B2$=MKI$(2):PUT 2,1 ELSE GET 2,1:SA=CVI(B2$):PRINT SA:GE"
+          },
+          {
+            "match": "800 IF VAL(QT$)=1 THEN START=2:LSET B2$=MKI$(2):PUT 2,1 ELSE GET 2,1:SA=CVI(B2$):PRINT SA:GE\nT 2,SA-1:START=CVI(B2$)+1",
+            "replacement": "800 IF VAL(QT$)=1 THEN START=2:LSET B2$=MKI$(2):PUT 2,1 ELSE GET 2,1:SA=CVI(B2$):PRINT SA:GET 2,SA-1:START=CVI(B2$)+1"
+          },
+          {
+            "match": "820 IF ED<2 THEN PRINT \"Empty \":FOR II=1 TO 10\n00:NEXT II:CLOSE 2:GOTO 990",
+            "replacement": "820 IF ED<2 THEN PRINT \"Empty \":FOR II=1 TO 1000:NEXT II:CLOSE 2:GOTO 990"
+          },
+          {
+            "match": "990 RESTORE:OPEN \"R\",2,\"WRL\",4:FIELD 2,2 AS K2\n$:GOTO 1770",
+            "replacement": "990 RESTORE:OPEN \"R\",2,\"WRL\",4:FIELD 2,2 AS K2$:GOTO 1770"
+          },
+          {
+            "match": "1000 DATA \"GENERAL TEST\",\"SYNONYM TEST\",\"ANTON\nYM TEST\"",
+            "replacement": "1000 DATA \"GENERAL TEST\",\"SYNONYM TEST\",\"ANTONYM TEST\""
+          },
+          {
+            "match": "1120 SN$=STR$(SN):SN=LEN(SN$):SN$=RIGHT$(SN$,S\nN-1):SN=6-SN",
+            "replacement": "1120 SN$=STR$(SN):SN=LEN(SN$):SN$=RIGHT$(SN$,SN-1):SN=6-SN"
+          },
+          {
+            "match": "1210 IF IP$=\"\" THEN IF PS=1 THEN PRINT W$:GOTO\n1250 ELSE W1$=RIGHT$(W$,23):PRINT W1$:GOTO 12",
+            "replacement": "1210 IF IP$=\"\" THEN IF PS=1 THEN PRINT W$:GOTO 1250 ELSE W1$=RIGHT$(W$,23):PRINT W1$:GOTO 12"
+          },
+          {
+            "match": "1210 IF IP$=\"\" THEN IF PS=1 THEN PRINT W$:GOTO 1250 ELSE W1$=RIGHT$(W$,23):PRINT W1$:GOTO 12\n50",
+            "replacement": "1210 IF IP$=\"\" THEN IF PS=1 THEN PRINT W$:GOTO 1250 ELSE W1$=RIGHT$(W$,23):PRINT W1$:GOTO 1250"
+          },
+          {
+            "match": "1290 LL=59:GOSUB 1620:LL=23:IF ASC(Q$)=27 THEN\n 1770",
+            "replacement": "1290 LL=59:GOSUB 1620:LL=23:IF ASC(Q$)=27 THEN 1770"
+          },
+          {
+            "match": "1390 IF IP$=\"\" THEN IF PS=1 THEN PRINT Y$:GOTO\n1430 ELSE W1$=RIGHT$(Y$,23):PRINT W1$:GOTO 14",
+            "replacement": "1390 IF IP$=\"\" THEN IF PS=1 THEN PRINT Y$:GOTO 1430 ELSE W1$=RIGHT$(Y$,23):PRINT W1$:GOTO 14"
+          },
+          {
+            "match": "1390 IF IP$=\"\" THEN IF PS=1 THEN PRINT Y$:GOTO 1430 ELSE W1$=RIGHT$(Y$,23):PRINT W1$:GOTO 14\n30",
+            "replacement": "1390 IF IP$=\"\" THEN IF PS=1 THEN PRINT Y$:GOTO 1430 ELSE W1$=RIGHT$(Y$,23):PRINT W1$:GOTO 1430"
+          },
+          {
+            "match": "1400 IF PS=1 THEN W1$=IP$:PS=0 ELSE W1$=WO$+IP\n$",
+            "replacement": "1400 IF PS=1 THEN W1$=IP$:PS=0 ELSE W1$=WO$+IP$"
+          },
+          {
+            "match": "1470 IF IP$=\"\" THEN IF PS=1 THEN PRINT A$:GOTO\n1510 ELSE W1$=RIGHT$(A$,23):PRINT W1$:GOTO 15",
+            "replacement": "1470 IF IP$=\"\" THEN IF PS=1 THEN PRINT A$:GOTO 1510 ELSE W1$=RIGHT$(A$,23):PRINT W1$:GOTO 15"
+          },
+          {
+            "match": "1470 IF IP$=\"\" THEN IF PS=1 THEN PRINT A$:GOTO 1510 ELSE W1$=RIGHT$(A$,23):PRINT W1$:GOTO 15\n10",
+            "replacement": "1470 IF IP$=\"\" THEN IF PS=1 THEN PRINT A$:GOTO 1510 ELSE W1$=RIGHT$(A$,23):PRINT W1$:GOTO 1510"
+          },
+          {
+            "match": "1480 IF PS=1 THEN W1$=IP$:PS=0 ELSE W1$=WO$+IP\n$",
+            "replacement": "1480 IF PS=1 THEN W1$=IP$:PS=0 ELSE W1$=WO$+IP$"
+          },
+          {
+            "match": "1530 GET Q$:IF ASC(Q$)=27 OR ASC(Q$)=13 OR ASC\n(Q$)=17 THEN RETURN",
+            "replacement": "1530 GET Q$:IF ASC(Q$)=27 OR ASC(Q$)=13 OR ASC(Q$)=17 THEN RETURN"
+          },
+          {
+            "match": "1540 IF SW$=\"N\" THEN IF Q$=\"-\" THEN IF IP$=\"\"\nTHEN 1530 ELSE K1=VAL(IP$):PRINT \"-\";:GOTO 152",
+            "replacement": "1540 IF SW$=\"N\" THEN IF Q$=\"-\" THEN IF IP$=\"\" THEN 1530 ELSE K1=VAL(IP$):PRINT \"-\";:GOTO 152"
+          },
+          {
+            "match": "1540 IF SW$=\"N\" THEN IF Q$=\"-\" THEN IF IP$=\"\" THEN 1530 ELSE K1=VAL(IP$):PRINT \"-\";:GOTO 152\n0",
+            "replacement": "1540 IF SW$=\"N\" THEN IF Q$=\"-\" THEN IF IP$=\"\" THEN 1530 ELSE K1=VAL(IP$):PRINT \"-\";:GOTO 1520"
+          },
+          {
+            "match": "1550 IF ASC(Q$)=8 THEN IF IP$=\"\" THEN 1530 ELS\nE IP$=LEFT$(IP$,IP-1):PRINT Q$+\" \"+Q$;:GOTO 15",
+            "replacement": "1550 IF ASC(Q$)=8 THEN IF IP$=\"\" THEN 1530 ELSE IP$=LEFT$(IP$,IP-1):PRINT Q$+\" \"+Q$;:GOTO 15"
+          },
+          {
+            "match": "1550 IF ASC(Q$)=8 THEN IF IP$=\"\" THEN 1530 ELSE IP$=LEFT$(IP$,IP-1):PRINT Q$+\" \"+Q$;:GOTO 15\n30",
+            "replacement": "1550 IF ASC(Q$)=8 THEN IF IP$=\"\" THEN 1530 ELSE IP$=LEFT$(IP$,IP-1):PRINT Q$+\" \"+Q$;:GOTO 1530"
+          },
+          {
+            "match": "1600 IF IP>L THEN PRINT:PRINT CHR$(7);\"*** ERR\n1\":GOTO 1520",
+            "replacement": "1600 IF IP>L THEN PRINT:PRINT CHR$(7);\"*** ERR1\":GOTO 1520"
+          },
+          {
+            "match": "1630 GET Q$:IF ASC(Q$)=27 OR ASC(Q$)=13 THEN R\nETURN",
+            "replacement": "1630 GET Q$:IF ASC(Q$)=27 OR ASC(Q$)=13 THEN RETURN"
+          },
+          {
+            "match": "1635 IF ASC(Q$)=12 THEN PS=1:HTAB 38:PRINT \"\n\";:HTAB 38:GOTO 1630",
+            "replacement": "1635 IF ASC(Q$)=12 THEN PS=1:HTAB 38:PRINT \"\";:HTAB 38:GOTO 1630"
+          },
+          {
+            "match": "1640 IF ASC(Q$)=8 THEN IF IP$=\"\" THEN 1630 ELS\nE IP$=LEFT$(IP$,IP-1):PRINT Q$+\" \"+Q$;:GOTO 16",
+            "replacement": "1640 IF ASC(Q$)=8 THEN IF IP$=\"\" THEN 1630 ELSE IP$=LEFT$(IP$,IP-1):PRINT Q$+\" \"+Q$;:GOTO 16"
+          },
+          {
+            "match": "1640 IF ASC(Q$)=8 THEN IF IP$=\"\" THEN 1630 ELSE IP$=LEFT$(IP$,IP-1):PRINT Q$+\" \"+Q$;:GOTO 16\n30",
+            "replacement": "1640 IF ASC(Q$)=8 THEN IF IP$=\"\" THEN 1630 ELSE IP$=LEFT$(IP$,IP-1):PRINT Q$+\" \"+Q$;:GOTO 1630"
+          },
+          {
+            "match": "1660 IF LL=23 THEN IF ASC(Q$)<91 AND ASC(Q$)>6\n4 THEN Q$=CHR$(ASC(Q$)+32)",
+            "replacement": "1660 IF LL=23 THEN IF ASC(Q$)<91 AND ASC(Q$)>64 THEN Q$=CHR$(ASC(Q$)+32)"
+          },
+          {
+            "match": "1700 IF IP>LL THEN PRINT:PRINT CHR$(7);\"*** ER\nR1\":GOTO 1620",
+            "replacement": "1700 IF IP>LL THEN PRINT:PRINT CHR$(7);\"*** ERR1\":GOTO 1620"
+          },
+          {
+            "match": "1915 IF Q1<>4 THEN GET 1,1:GET 1,1:LAST=CVI(WD\n$):IF K2>LAST-1 THEN K2=LAST-1",
+            "replacement": "1915 IF Q1<>4 THEN GET 1,1:GET 1,1:LAST=CVI(WD$):IF K2>LAST-1 THEN K2=LAST-1"
+          },
+          {
+            "match": "1940 GET 1,S:LSET L2$=L2$:LSET M2$=M2$:LSET WD\n$=W1$:LSET SY$=SY$:LSET AY$=AY$",
+            "replacement": "1940 GET 1,S:LSET L2$=L2$:LSET M2$=M2$:LSET WD$=W1$:LSET SY$=SY$:LSET AY$=AY$"
+          }
+        ]
+      }
+    },
     "0044": {
       "method1": {
         "blocks": [
