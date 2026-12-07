@@ -1015,7 +1015,8 @@
             "match": "9000- A9 4C     LDA #$4C\n9002- 8D F5 03  STA $03F5\n9005- A9 12     LDA #$12\n9007- 8D F6 03  STA $03F6\n900A- A9 90     LDA #$90\n900C- 8D F7 03  STA $03F7\n900F- 4C 3C D4  JMP $D43C\n9012- 20 B7 00  JSR $00B7\n9015- C9 B9     CMP #$B9\n9017- F0 07     BEQ $9020\n9019- C9 50     CMP #$50\n901B- F0 03     BEQ $9020\n901D- 4C 4E 90  JMP $904E\n9020- 20 B1 00  JSR $00B1\n9023- 20 46 E7  JSR $E746\n9026- 8A        TXA\n9027- A0 00     LDY #$00\n9029- 91 50     STA ($50),Y\n902B- 20 B7 00  JSR $00B7\n902E- D0 01     BNE $9031\n9030- 60        RTS\n9031- C9 3B     CMP #$3B\n9033- F0 EB     BEQ $9020\n9035- E6 50     INC $50\n9037- D0 02     BNE $903B\n9039- E6 51     INC $51\n903B- C9 23     CMP #$23\n903D- D0 06     BNE $9045\n903F- 20 B1 00  JSR $00B1\n9042- 4C 2E 90  JMP $902E\n9045- 20 4C E7  JSR $E74C\n9048- 4C 26 90  JMP $9026\n904B- 20 B7 00  JSR $00B7\n904E- C9 BA     CMP #$BA\n9050- F0 03     BEQ $9055\n9052- 4C 77 90  JMP $9077\n9055- 20 B1 00  JSR $00B1\n9058- 20 E7 F7  JSR $F7E7\n905B- 20 BE DE  JSR $DEBE\n905E- 20 56 F2  JSR $F256\n9061- 20 B7 00  JSR $00B7\n9064- D0 01     BNE $9067\n9066- 60        RTS\n9067- C9 3B     CMP #$3B\n9069- F0 03     BEQ $906E\n906B- 4C C9 DE  JMP $DEC9\n906E- 20 B1 00  JSR $00B1\n9071- 4C D5 DA  JMP $DAD5\n9074- 20 B7 00  JSR $00B7\n9077- C9 BC     CMP #$BC\n9079- F0 07     BEQ $9082\n907B- C9 4C     CMP #$4C\n907D- F0 03     BEQ $9082\n907F- 4C C9 DE  JMP $DEC9\n9082- 20 B1 00  JSR $00B1\n9085- 90 0D     BCC $9094\n9087- F0 0B     BEQ $9094\n9089- C9 C9     CMP #$C9\n908B- F0 07     BEQ $9094\n908D- C9 2C     CMP #$2C\n908F- F0 03     BEQ $9094\n9091- 4C 96 D6  JMP $D696\n9094- 20 0C DA  JSR $DA0C\n9097- 20 1A D6  JSR $D61A\n909A- 20 B7 00  JSR $00B7\n909D- F0 16     BEQ $90B5\n909F- C9 C9     CMP #$C9\n90A1- F0 07     BEQ $90AA\n90A3- C9 2C     CMP #$2C\n90A5- F0 03     BEQ $90AA\n90A7- 4C 48 D6  JMP $D648\n90AA- 20 B1 00  JSR $00B1\n90AD- 20 0C DA  JSR $DA0C\n90B0- F0 03     BEQ $90B5\n90B2- 4C 96 D6  JMP $D696\n90B5- 68        PLA\n90B6- 68        PLA\n90B7- A5 50     LDA $50\n90B9- 05 51     ORA $51\n90BB- D0 06     BNE $90C3\n90BD- A9 FF     LDA #$FF\n90BF- 85 50     STA $50\n90C1- 85 51     STA $51\n90C3- A0 01     LDY #$01\n90C5- B1 9B     LDA ($9B),Y\n90C7- F0 44     BEQ $910D\n90C9- 20 58 D8  JSR $D858\n90CC- 20 FB DA  JSR $DAFB\n90CF- C8        INY\n90D0- B1 9B     LDA ($9B),Y\n90D2- AA        TAX\n90D3- C8        INY\n90D4- B1 9B     LDA ($9B),Y\n90D6- C5 51     CMP $51\n90D8- D0 04     BNE $90DE\n90DA- E4 50     CPX $50\n90DC- F0 02     BEQ $90E0\n90DE- B0 2D     BCS $910D\n90E0- 84 85     STY $85\n90E2- 20 24 ED  JSR $ED24\n90E5- A9 20     LDA #$20\n90E7- A4 85     LDY $85\n90E9- 29 7F     AND #$7F\n90EB- 20 5C DB  JSR $DB5C\n90EE- A5 24     LDA $24\n90F0- C9 28     CMP #$28\n90F2- 90 07     BCC $90FB\n90F4- 20 FB DA  JSR $DAFB\n90F7- A9 00     LDA #$00\n90F9- 85 24     STA $24\n90FB- C8        INY\n90FC- B1 9B     LDA ($9B),Y\n90FE- D0 1D     BNE $911D\n9100- A8        TAY\n9101- B1 9B     LDA ($9B),Y\n9103- AA        TAX\n9104- C8        INY\n9105- B1 9B     LDA ($9B),Y\n9107- 86 9B     STX $9B\n9109- 85 9C     STA $9C\n910B- D0 B6     BNE $90C3\n910D- A9 00     LDA #$00\n910F- 20 0F DB  JSR $DB0F\n9112- 4C D2 D7  JMP $D7D2\n9115- C8        INY\n9116- D0 02     BNE $911A\n9118- E6 9E     INC $9E\n911A- B1 9D     LDA ($9D),Y\n911C- 60        RTS\n911D- 10 CC     BPL $90EB\n911F- 38        SEC\n9120- E9 7F     SBC #$7F\n9122- AA        TAX\n9123- 84 85     STY $85\n9125- A0 D0     LDY #$D0\n9127- 84 9D     STY $9D\n9129- A0 CF     LDY #$CF\n912B- 84 9E     STY $9E\n912D- A0 FF     LDY #$FF\n912F- CA        DEX\n9130- F0 07     BEQ $9139\n9132- 20 2C D7  JSR $D72C\n9135- 10 FB     BPL $9132\n9137- 30 F6     BMI $912F\n9139- A9 82     LDA #$82\n913B- 20 5C DB  JSR $DB5C\n913E- 20 2C D7  JSR $D72C\n9141- 30 05     BMI $9148\n9143- 20 5C DB  JSR $DB5C\n9146- D0 F6     BNE $913E\n9148- 20 5C DB  JSR $DB5C\n914B- A9 82     LDA #$82\n914D- D0 98     BNE $90E7",
             "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From 9000 through the last row at 914D, each next address advances by the preceding instruction byte count."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 152 disassembly breaks. Each row carries an address, instruction bytes and mnemonic. Every next address matches the preceding instruction byte count, from 9000 through the last instruction at 914D."
       },
       "test-1": {
         "items": [
@@ -1799,7 +1800,8 @@
             "match": "7000- A9 00     LDA #$00\n7002- 8D 0D 70  STA $700D\n7005- A9 80     LDA #$80\n7007- 8D 0E 70  STA $700E\n700A- A9 EE     LDA #$EE\n700C- 8D 00 00  STA $0000\n700F- EE 0D 70  INC $700D\n7012- D0 F8     BNE $700C\n7014- EE 0E 70  INC $700E\n7017- AD 0E 70  LDA $700E\n701A- C9 90     CMP #$90\n701C- D0 EC     BNE $700A\n701E- 60        RTS",
             "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From 7000 through the last row at 701E, each next address advances by the preceding instruction byte count."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 12 disassembly breaks. Each row carries an address, instruction bytes and mnemonic. Every next address matches the preceding instruction byte count, from 7000 through the last instruction at 701E."
       },
       "ger-input": {
         "items": [
@@ -1936,7 +1938,8 @@
             "match": "8000- 20 09 80  JSR $8009\n8003- 20 17 80  JSR $8017\n8006- 4C 00 80  JMP $8000\n8009- A9 80     LDA #$80\n800B- A0 30     LDY #$30\n800D- 88        DEY\n800E- D0 FD     BNE $800D\n8010- EE 30 C0  INC $C030\n8013- 38        SEC\n8014- D0 F5     BNE $800B\n8016- 60        RTS\n8017- A9 B0     LDA #$B0\n8019- A0 26     LDY #$26\n801B- 88        DEY\n801C- D0 FD     BNE $801B\n801E- EE 30 C0  INC $C030\n8021- 38        SEC\n8022- E9 01     SBC #$01\n8024- D0 F3     BNE $8019\n8026- 60        RTS",
             "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From 8000 through the last row at 8026, each next address advances by the preceding instruction byte count."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 19 disassembly breaks. Each row carries an address, instruction bytes and mnemonic. Every next address matches the preceding instruction byte count, from 8000 through the last instruction at 8026."
       },
       "sweep-a": {
         "items": [
@@ -1962,7 +1965,8 @@
             "match": "8000- A2 00     LDX #$00\n8002- 8E 0D 80  STX $800D\n8005- 20 0C 80  JSR $800C\n8008- CA        DEX\n8009- D0 F7     BNE $8002\n800B- 60        RTS\n800C- A9 00     LDA #$00\n800E- 8D 12 80  STA $8012\n8011- A0 00     LDY #$00\n8013- 88        DEY\n8014- D0 FD     BNE $8013\n8016- CD 30 C0  CMP $C030\n8019- 38        SEC\n801A- E9 01     SBC #$01\n801C- D0 F0     BNE $800E\n801E- 60        RTS",
             "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From 8000 through the last row at 801E, each next address advances by the preceding instruction byte count."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 15 disassembly breaks. Each row carries an address, instruction bytes and mnemonic. Every next address matches the preceding instruction byte count, from 8000 through the last instruction at 801E."
       },
       "hex1": {
         "items": [

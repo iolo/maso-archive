@@ -790,7 +790,8 @@
             "match": "0320-  A0 00       LDY  #$00\n0322-  99 D0 C0    STA  $C0D0,Y\n0325-  EA          NOP\n0326-  EA          NOP\n0327-  EA          NOP\n0328-  EA          NOP\n0329-  EA          NOP\n032A-  EA          NOP\n032B-  EA          NOP\n032C-  AD D1 C0    LDA  $C0D1\n032F-  29 01       AND  #$01\n0331-  F0 F9       BEQ  $032C\n0333-  AD D0 C0    LDA  $C0D0\n0336-  99 00 03    STA  $0300,Y\n0339-  98          TYA\n033A-  C9 0F       CMP  #$0F\n033C-  F0 04       BEQ  $0342\n033E-  C8          INY\n033F-  4C 22 03    JMP  $0322\n0342-  60          RTS",
             "reason": "Each disassembly row has an address, instruction bytes and a mnemonic field. From 0320 through the last row at 0342, each next address advances by the preceding instruction byte count."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 19 disassembly breaks. Each row carries an address, instruction bytes and mnemonic. Every next address matches the preceding instruction byte count, from 0320 through the last instruction at 0342."
       },
       "basic-1": {
         "items": [

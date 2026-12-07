@@ -9824,3 +9824,9 @@ in five dumps with discontinuous addresses. April's article 0044 has
 four internally contiguous runs. July's paired memory displays both
 place F6C2 after the 8080 row. October's short second row retains the
 restored address 4010. All four reader exports matched their preceding builds.
+
+April, May and July–November 1985 disassembly pass. Recorded Keep for
+1,219 breaks in 24 listings. Each instruction row has its own address,
+bytes and mnemonic. Across each break the byte count exactly predicts
+the next address, including all 704 breaks in October's listing
+beginning at 0803. All seven reader exports matched the prior builds.

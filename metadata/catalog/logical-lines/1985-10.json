@@ -1746,7 +1746,8 @@
           "list3-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 19 disassembly breaks. Each row carries an address, instruction bytes and mnemonic. Every next address matches the preceding instruction byte count, from AE16 through the last instruction at AE42."
       },
       "list4-code": {
         "blocks": [
@@ -2686,7 +2687,8 @@
           "ram-copy-listing"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 22 disassembly breaks. Each row carries an address, instruction bytes and mnemonic. Every next address matches the preceding instruction byte count, from D000 through the last instruction at D036."
       },
       "command-editor": {
         "blocks": [
@@ -3012,7 +3014,8 @@
           "reset-assembly"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 4 disassembly breaks. Each row carries an address, instruction bytes and mnemonic. Every next address matches the preceding instruction byte count, from D300 through the last instruction at D30A."
       },
       "circle-basic": {
         "blocks": [
@@ -3041,7 +3044,8 @@
           "cmd-characters-assembly"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 5 disassembly breaks. Each row carries an address, instruction bytes and mnemonic. Every next address matches the preceding instruction byte count, from D000 through the last instruction at D00B."
       },
       "cmd-hook-pokes": {
         "blocks": [
@@ -3062,7 +3066,8 @@
           "cmd-fixed-assembly"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 10 disassembly breaks. Each row carries an address, instruction bytes and mnemonic. Every next address matches the preceding instruction byte count, from D000 through the last instruction at D011."
       },
       "cmda-command1": {
         "blocks": [
@@ -3097,21 +3102,24 @@
           "print-a-assembly"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 4 disassembly breaks. Each row carries an address, instruction bytes and mnemonic. Every next address matches the preceding instruction byte count, from D000 through the last instruction at D007."
       },
       "print-b-assembly": {
         "blocks": [
           "print-b-assembly"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 4 disassembly breaks. Each row carries an address, instruction bytes and mnemonic. Every next address matches the preceding instruction byte count, from D100 through the last instruction at D107."
       },
       "dispatcher-first": {
         "blocks": [
           "dispatcher-first"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 9 disassembly breaks. Each row carries an address, instruction bytes and mnemonic. Every next address matches the preceding instruction byte count, from D200 through the last instruction at D210."
       },
       "dispatcher-hook-pokes": {
         "blocks": [
@@ -3146,7 +3154,8 @@
           "register-save-assembly"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 13 disassembly breaks. Each row carries an address, instruction bytes and mnemonic. Every next address matches the preceding instruction byte count, from D300 through the last instruction at D318."
       },
       "base-command": {
         "blocks": [
@@ -3305,7 +3314,8 @@
           "listing1-opening"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 704 disassembly breaks. Each row carries an address, instruction bytes and mnemonic. Every next address matches the preceding instruction byte count, from 0803 through the last instruction at 0DDF."
       },
       "basic-demo": {
         "blocks": [

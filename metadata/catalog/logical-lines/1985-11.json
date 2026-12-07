@@ -948,7 +948,8 @@
           "p215-list2-right"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 27 disassembly breaks. Each row carries an address, instruction bytes and mnemonic. Every next address matches the preceding instruction byte count, from 0300 through the last instruction at 0343."
       }
     },
     "0008": {
@@ -2793,7 +2794,8 @@
           "assembly"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 1 disassembly breaks. Each row carries an address, instruction bytes and mnemonic. Every next address matches the preceding instruction byte count, from 407E through the last instruction at 407F."
       },
       "output5": {
         "blocks": [
@@ -3100,7 +3102,8 @@
           "code1"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 2 disassembly breaks. Each row carries an address, instruction bytes and mnemonic. Every next address matches the preceding instruction byte count, from 0300 through the last instruction at 0305."
       },
       "code2": {
         "blocks": [
