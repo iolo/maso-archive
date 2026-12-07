@@ -8674,3 +8674,11 @@ between records, including the page transition from Kerovnia to
 Kingdoms. Verified four fields in every exported row. Of 197 March
 reader entries only directory.tsv changed. Refreshed the collection
 reader projection and ran its inventory audit across 7,742 exports.
+
+March 1995 article 0041, six graphics and window setup excerpts.
+Recorded 29 Keep decisions and one Uncertain. Pages 429–430 group
+the BitBlt arguments by coordinate and by source or destination.
+On page 428 the final RoundRect radius occupies its own indented row.
+The full listing groups both radii but breaks the argument list
+elsewhere, leaving the intended excerpt boundary unclear. All 197
+March reader entries matched after regeneration.

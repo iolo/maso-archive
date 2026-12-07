@@ -1835,21 +1835,52 @@
           "a-example1"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "GetClientRect(hWnd, &rc);\nSetBkMode(hdc, TRANSPARENT);\nDrawText(hdc, \"Example of DrawText Fuction\", -1,\n  &rc, DT_CENTER | DT_SINGLELINE | DT_VCENTER);",
+            "reason": "Page 427 places the rectangle and alignment flags together on an indented row after the text and its length. The two setup calls each occupy a complete row."
+          }
+        ]
       },
       "a-example2": {
         "blocks": [
           "a-example2"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "hPen = CreatePen(PS_SOLID, 4, RGB(0, 0, 0xff));\nhBrush = CreateSolidBrush(RGB(0xff, 0xff, 0));\nhOldPen = SelectObject(hdc, hPen);\nhOldBrush = SelectObject(hdc, hBrush);\nRoundRect(hdc, rc.left, rc.top, rc.right, rc.bottom, 20,",
+            "reason": "Pen and brush creation and selection each have a separate statement before the drawing call."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "RoundRect(hdc, rc.left, rc.top, rc.right, rc.bottom, 20,\n  20);",
+            "reason": "On page 428 the first radius approaches the column edge and the second radius is indented on its own row. The longer listing groups both radii together but breaks the call elsewhere, so the intended break in this excerpt is unclear."
+          },
+          {
+            "decision": "Keep",
+            "match": "  20);\nSelectObject(hdc, hOldPen);\nSelectObject(hdc, hOldBrush);\nDeleteObject(hPen);\nDeleteObject(hBrush);",
+            "reason": "The completed drawing call precedes separate statements restoring both objects and deleting the pen and brush."
+          }
+        ]
       },
       "a-example3": {
         "blocks": [
           "a-example3"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "hBitmap = LoadBitmap(hInst, \"YURO\");\nGetObject(hBitmap, sizeof(BITMAP), &bm);\nhdcMem = CreateCompatibleDC(hdc);\nhOldBmp = SelectObject(hdcMem, hBitmap);\nGetClientRect(hWnd, &rc);\nBitBlt(hdc, (rc.right - rc.left - bm.bmWidth) / 2,\n  (rc.bottom - rc.top - bm.bmHeight) / 2,\n  bm.bmWidth, bm.bmHeight, hdcMem, 0, 0, SRCCOPY);\nSelectObject(hdcMem, hOldBmp);\nDeleteDC(hdcMem);\nDeleteObject(hBitmap);",
+            "reason": "Page 429 sets the vertical centering expression on its own indented row parallel to the horizontal expression, then groups the bitmap dimensions and source arguments. Setup and cleanup calls have separate rows."
+          }
+        ]
       },
       "a-bitmap-resource": {
         "blocks": [
@@ -1863,7 +1894,14 @@
           "a-bitblt-signature"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "BOOL BitBlt(hdcDest, nXDest, nYDest, nWidth, nHeight,\n  hdcSrc, nXSrc, nYSrc, dwRop)",
+            "reason": "Page 430 groups all destination parameters on the first row and starts the indented source parameter group with hdcSrc."
+          }
+        ]
       },
       "a-menu-script": {
         "blocks": [
@@ -1884,7 +1922,14 @@
           "a-register-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "WNDCLASS wc;\n  .\n  .\n  .\nwc.lpszMenuName = \"OUTPUT_MENU\";\n  .\n  .",
+            "reason": "The window-class declaration and menu-name assignment are separated by individual omission marks."
+          }
+        ]
       },
       "b-listing1": {
         "blocks": [
@@ -1906,7 +1951,14 @@
           "b-instance-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "GetModuleFileName(NULL, str, 128);\nhInstance = GetModuleHandle(str);",
+            "reason": "The first call obtains the module filename. The assignment on the next row uses that filename to obtain the handle."
+          }
+        ]
       }
     },
     "0044": {
