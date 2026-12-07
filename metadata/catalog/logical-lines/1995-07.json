@@ -2096,6 +2096,13 @@
             "match": "Declare Function SystemHeapInfo Lib \"toolhelp.dll\" (\n  shi As SYSHEAPINFO) As Integer",
             "replacement": "Declare Function SystemHeapInfo Lib \"toolhelp.dll\" ( shi As SYSHEAPINFO) As Integer"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Type SYSHEAPINFO\n  dwSize As Long\n  wUserFreePercent As Integer\n  wGDIFreePercent As Integer\n  hUserSegment As Integer\n  hGDISegment As Integer\nEnd Type",
+            "reason": "The standalone heap declaration confirms all five field boundaries."
+          }
         ]
       },
       "a-drawsysinfo": {
@@ -2228,6 +2235,13 @@
             "match": "Declare Function SystemHeapInfo Lib \"toolhelp.dll\" (\n  shi As SYSHEAPINFO) As Integer",
             "replacement": "Declare Function SystemHeapInfo Lib \"toolhelp.dll\" ( shi As SYSHEAPINFO) As Integer"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Type SYSHEAPINFO\n  dwSize As Long\n  wUserFreePercent As Integer\n  wGDIFreePercent As Integer\n  hUserSegment As Integer\n  hGDISegment As Integer\nEnd Type",
+            "reason": "The monitor declarations repeat this type with one field per row in the same order."
+          }
         ]
       },
       "a-exehdr-command": {
@@ -2273,21 +2287,42 @@
           "a-sysmon-init"
         ],
         "format": "bas",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "    UserPos.x = 0\n    UserPos.y = shi.wUserFreePercent\n    GDIPos.x = 0\n    GDIPos.y = shi.wGDIFreePercent",
+            "reason": "Each graph position receives its horizontal origin and vertical reading in separate parallel assignments."
+          }
+        ]
       },
       "a-getimemode-code": {
         "blocks": [
           "a-getimemode-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int FAR PASCAL\nGetImeMode\n(\n    HWND hWnd\n)",
+            "reason": "GetImeMode, SetImeMode and LibMain each place the function name and both parameter-list delimiters on separate rows."
+          }
+        ]
       },
       "joined-setimemode": {
         "blocks": [
           "joined-setimemode"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void FAR PASCAL\nSetImeMode\n(\n    HWND hWnd, BOOL bHangul\n)",
+            "reason": "The setter repeats the signature layout of the getter, with both parameters together between the delimiter rows."
+          }
+        ]
       },
       "b-listing1": {
         "blocks": [
@@ -2346,7 +2381,14 @@
           "b-libmain-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int FAR PASCAL\nLibMain\n(\n    HANDLE hModule,\n  WORD wDataSeg,\n  WORD cbHeapSize,\n  LPSTR lpszCmdLine\n)",
+            "reason": "LibMain repeats the getter and setter signature layout, listing each of its four parameters on a separate row."
+          }
+        ]
       },
       "b-def-code": {
         "blocks": [

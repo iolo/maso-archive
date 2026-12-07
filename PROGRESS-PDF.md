@@ -8080,3 +8080,11 @@ copies each occupy one row, and the search-word field has the longest
 name. Kept the DOS build commands, the two playback shutdown calls,
 and the three statements that replace the recordset filter. Compared
 the full July reader export with the preceding build plus the one join.
+
+July 1995 article 0053, system monitor and input-method examples.
+GetImeMode, SetImeMode and LibMain all print the function name and
+parameter-list delimiters on separate rows. The two SYSHEAPINFO
+declarations repeat all five field boundaries, and the initialization
+routine assigns each graph coordinate separately. Verified six Keep
+records and compared the full July reader export byte for byte with
+the preceding build.
