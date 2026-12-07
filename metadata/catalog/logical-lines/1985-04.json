@@ -181,7 +181,13 @@
         "scan_assembly_columns": {
           "prefix": "(?:[0-9A-F]{4}:(?:[0-9A-F]{2}(?: [0-9A-F]{2}){0,2})?)? +(?P<ordinal>\\d+) ",
           "first": 1,
-          "rows": 9
+          "rows": 9,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              8
+            ]
+          ]
         },
         "boundary_review": "Keep all breaks. The heading, origin and BELL definition each precede a separate series of instruction rows ending in RTS."
       },
@@ -194,7 +200,13 @@
           "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4} (?:[0-9A-F]{2}(?: [0-9A-F]{2}){0,2})?",
           "first": 1,
           "rows": 9,
-          "source_column": 20
+          "source_column": 20,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              8
+            ]
+          ]
         },
         "boundary_review": "Keep all breaks. The origin and BELL definition precede the labeled start and loop. Each instruction has its own row through RET."
       },
@@ -264,7 +276,13 @@
         "scan_assembly_columns": {
           "prefix": "(?P<ordinal>\\d+) ",
           "first": 1,
-          "rows": 6
+          "rows": 6,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              5
+            ]
+          ]
         },
         "boundary_review": "Keep all breaks. Two EQU declarations and ORG precede two JSR calls and RTS."
       },
@@ -296,7 +314,13 @@
           "first": 1,
           "rows": 32,
           "object_continuations": 2,
-          "continuation_pattern": "[0-9A-F]{4}:[0-9A-F]{2}(?: [0-9A-F]{2}){0,2}"
+          "continuation_pattern": "[0-9A-F]{4}:[0-9A-F]{2}(?: [0-9A-F]{2}){0,2}",
+          "keep_after_extracted_rows": [
+            [
+              1,
+              31
+            ]
+          ]
         },
         "boundary_review": "Keep all breaks. Each register load and store occupies a separate instruction row, including the four rows whose comments together describe setting the temporary address. MEMO ends with separate length and string directives."
       }
@@ -795,7 +819,13 @@
             427
           ],
           "object_continuations": 61,
-          "continuation_pattern": "[0-9A-F]{4}:[0-9A-F]{2}(?: [0-9A-F]{2}){0,2}"
+          "continuation_pattern": "[0-9A-F]{4}:[0-9A-F]{2}(?: [0-9A-F]{2}){0,2}",
+          "keep_after_extracted_rows": [
+            [
+              1,
+              112
+            ]
+          ]
         },
         "boundary_review": "Keep all breaks. The starred heading precedes the token table. Each DCI declaration has its own token name, and DFB 0 terminates the table."
       },
@@ -818,6 +848,12 @@
             1695,
             1696,
             1699
+          ],
+          "keep_after_extracted_rows": [
+            [
+              1,
+              14
+            ]
           ]
         },
         "boundary_review": "Keep all breaks. Each labeled or indented instruction occupies one row. A blank row separates the BREM branch from the BIFT target."
@@ -1499,7 +1535,13 @@
           "first": 0,
           "rows": 24,
           "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: [0-9A-F]{2,8}(?= |$))?",
-          "source_column": 19
+          "source_column": 19,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              23
+            ]
+          ]
         },
         "boundary_review": "Keep all breaks. Each register setup and CALL occupies its own instruction row, from the ORG directive through STOP."
       },
@@ -1525,7 +1567,13 @@
           "first": 0,
           "rows": 42,
           "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: [0-9A-F]{2,8}(?= |$))?",
-          "source_column": 19
+          "source_column": 19,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              41
+            ]
+          ]
         },
         "boundary_review": "Keep all breaks. Each DD or FD prefix is explicitly emitted by a separate DEFB directive. The instruction and diagnostic CALL that follow each prefix have their own rows."
       },
@@ -1606,7 +1654,13 @@
           "first": 1,
           "rows": 113,
           "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: [0-9A-F]{2,8}(?= |$))?",
-          "source_column": 17
+          "source_column": 17,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              112
+            ]
+          ]
         },
         "boundary_review": "Keep all breaks. The starred semicolon heading precedes individual labeled or unlabeled instructions. The left shift is an SLA instruction. END follows the final RET on its own row."
       },
@@ -1621,7 +1675,13 @@
           "first": 1,
           "rows": 115,
           "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: [0-9A-F]{2,8}(?= |$))?",
-          "source_column": 17
+          "source_column": 17,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              114
+            ]
+          ]
         },
         "boundary_review": "Keep all breaks. The commented heading precedes individual labeled or unlabeled instructions. The right shift is an SRL instruction. END follows the final RET on its own row."
       },

@@ -1115,7 +1115,13 @@
           "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: (?:[0-9A-F]{2}){1,4}(?= |$))?",
           "first": 0,
           "rows": 75,
-          "source_column": 17
+          "source_column": 17,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              74
+            ]
+          ]
         },
         "boundary_review": "Keep all breaks. The origin precedes the register saves. Instructions, labeled entries and data directives occupy separate rows, and END follows the final RET."
       },
@@ -1157,7 +1163,13 @@
           "prefix": "(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: (?:[0-9A-F]{2}){1,4}(?= |$))?",
           "first": 0,
           "rows": 42,
-          "source_column": 17
+          "source_column": 17,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              41
+            ]
+          ]
         },
         "boundary_review": "Keep all breaks. The origin precedes the register saves. Instructions, labeled entries and data directives occupy separate rows, and END follows the final RET."
       },
@@ -2091,7 +2103,13 @@
         "scan_assembly_columns": {
           "prefix": "[ 0-9A-F()]{18}(?P<ordinal>\\d{4}) ",
           "first": 1,
-          "rows": 48
+          "rows": 48,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              47
+            ]
+          ]
         },
         "boundary_review": "Keep all breaks. The opening heading uses separate semicolon comments. The return instruction precedes three separate storage declarations for the memory address, track and sector."
       },
@@ -2270,7 +2288,13 @@
           "first": 1,
           "rows": 83,
           "continuation_pattern": "[A-F0-9]{4}:[A-F0-9]{2}(?: [A-F0-9]{2}){0,2}",
-          "object_continuations": 16
+          "object_continuations": 16,
+          "keep_after_extracted_rows": [
+            [
+              1,
+              82
+            ]
+          ]
         },
         "boundary_review": "Keep all breaks. The heading is marked with stars. Each instruction or labeled entry starts a separate row, and successive DFB directives delimit the glyph data, including the two rows for the ampersand."
       }

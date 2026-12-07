@@ -7990,3 +7990,11 @@ asm-169-1-1 preserves the break from printed 165 to 167. In August
 p64-c1-1, 104 numbered source rows establish 103 boundaries, while
 120 additional rows carry object-code continuations. The full reader
 comparison passed for 7,756 paper exports.
+
+April–June 1985 assembly source review. Verified 3,214 previously
+reviewed Keep boundaries across 28 further exports. April contributed
+468 breaks in ten exports, May 244 in four, and June 2,502 in fourteen.
+June article 0039 supplies a direct comparison: the insertion example
+adds BEQ LOOP as a seventeenth source row, and deleting that row
+restores the sixteen-row layout. The reader audit replayed the source
+items and passed all 7,756 paper export comparisons.
