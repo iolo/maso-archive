@@ -2540,31 +2540,66 @@
         "items": [
           "memoInput"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": " 1:*This diskette has 5 files on it:\n 2:*FORECAST.PLN\n 3:*OPTION1.PLN\n 4:*OPTION2.PLN\n 5:*LETTER.DOC\n 6:*PROPOSAL.DOC\n 7:*〈Enter〉\n 8:*Please check the spreadsheets and print the\n 9:*documents to make sure they agree with our\n10:*assumptions.\n11:*〈Enter〉\n12:*Let's do this quickly, it's due Monday.\n13:*〈Ctrl-Break〉",
+            "reason": "Each numbered input prompt opens a new editor line, including the Enter and Ctrl-Break keystrokes."
+          }
+        ]
       },
       "memoList": {
         "items": [
           "memoList"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": " 1:This diskette has 5 files on it:\n 2:FORECAST.PLN\n 3:OPTION1.PLN\n 4:OPTION2.PLN\n 5:LETTER.DOC\n 6:PROPOSAL.DOC\n 7:\n 8:Please check the spreadsheets and print the\n 9:documents to make sure they agree with our\n10:assumptions.\n11:\n12:Let's do this quickly, it's due Monday.",
+            "reason": "Consecutive editor line numbers delimit the memo text, including blank lines and the sentence spanning lines 8 through 10."
+          }
+        ]
       },
       "fullMemo": {
         "items": [
           "fullMemo"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": " 1:Final Project Review -- 3/17/87\n 2:\n 3:To: Project team\n 4:\n 5:*This diskette has 5 files on it:\n 6:\n 7:FORECAST.PLN\n 8:OPTION1.PLN\n 9:OPTION2.PLN\n10:LETTER.DOC\n11:PROPOSAL.DOC\n12:\n13:Please check the spreadsheets and print the\n14:documents to make sure they agree with our\n15:assumptions.\n16:\n17:Let's do this quickly, it's due Monday.\n18:\n19:Tom\n*_",
+            "reason": "Numbered memo lines include the blank lines and the three lines of the spreadsheet request. The final asterisk is the editor prompt."
+          }
+        ]
       },
       "changes": {
         "items": [
           "changes"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "*1l\n 1:Final Project Review-- 3/17/87\n 2:\n 3:To:Project team\n 4:\n 5:This diskette has 5 files on it:\n 6:\n 7:FORECAST.DIF\n 8:OPTION1.PLN\n 9:*OPTION2.DIF\n10:LETTER.TXT\n11:PROPOSAL.TXT\n12:\n13:Please check the spreadsheets and print the\n14:documents to make sure they agree with our\n15:assumptions.\n16:\n17:Let's do this quickly, it's due Monday.\n18:\n19:Tom\n*_",
+            "reason": "The list command precedes numbered memo lines and the final editor prompt. Line 9 carries the current-line marker."
+          }
+        ]
       },
       "last": {
         "items": [
           "last"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "*e\nB>",
+            "reason": "The E command exits the editor and the DOS drive prompt returns."
+          }
+        ]
       },
       "drive": {
         "block": "d182",
@@ -2584,7 +2619,14 @@
       "new-file": {
         "block": "f182",
         "excerpt": "New file\n* _",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "New file\n* _",
+            "reason": "The new-file message precedes the editor prompt."
+          }
+        ]
       },
       "list-range": {
         "block": "f183",
@@ -2599,12 +2641,26 @@
       "abort": {
         "block": "i184",
         "excerpt": "Abort edit(Y/N) ? y\nB>",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Abort edit(Y/N) ? y\nB>",
+            "reason": "The affirmative abort response precedes the DOS drive prompt."
+          }
+        ]
       },
       "reopen": {
         "block": "i184",
         "excerpt": "B>edlin memo.txt\nEnd of input file\n*_",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "B>edlin memo.txt\nEnd of input file\n*_",
+            "reason": "The DOS command opens the memo. The end-of-input message precedes the editor prompt."
+          }
+        ]
       }
     },
     "0017": {

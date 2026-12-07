@@ -6953,3 +6953,10 @@ Keep 12 boundaries between headings, explanations and commands.
 The boundary before KEY is Uncertain. The scan places KEY below
 the field definition at the prompt margin without a second prompt.
 All 21 February reader projections matched.
+
+March 1987 article 0016, eight multiline EDLIN examples. Keep all
+67 boundaries. The same sentence occupies editor lines 8–10 in both
+the input and the first listing, then lines 13–15 in the expanded memo.
+The editor numbers establish these breaks. Commands, status messages
+and returning prompts occupy separate rows. All 16 March reader
+projections matched after regeneration.
