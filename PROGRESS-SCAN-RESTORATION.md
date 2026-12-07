@@ -8071,3 +8071,11 @@ coverage of all 274 internal breaks. These include the ten breaks in
 addint.s and 23 in z80test.anl, where the public declarations, routine
 labels and annotated instructions identify the source rows. Rebuilt the
 May exports and passed the reader comparison for all 7,756 paper exports.
+
+May 1985 article 0023, C examples embedded in prose. The eleven
+extracts include four single-row examples. The seven multiline examples
+have 14 internal Keep boundaries linked to their exact passages and
+archived prose row ranges. In encode-input the second encode test
+begins on an indented row after the first test's &&. The following
+error call occupies a separate row. Rebuilt the May exports and passed
+the reader comparison for all 7,756 paper exports.

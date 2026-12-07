@@ -1082,7 +1082,13 @@
           7
         ],
         "format": "c",
-        "boundary_review": "Keep all breaks. The indented declaration and omission mark sit within braces. A separate omission mark precedes the if header."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "    ⋮\nif (n == OK) {\n    int i;\n    ⋮\n}",
+            "reason": "Keep all breaks. The indented declaration and omission mark sit within braces. A separate omission mark precedes the if header."
+          }
+        ]
       },
       "allocate-node": {
         "block": "x158b1-0",
@@ -1107,7 +1113,13 @@
           9
         ],
         "format": "c",
-        "boundary_review": "Keep all breaks. One complete decode call precedes an if header and its indented assignment."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "decode(fmt2, fmtsize, \"%%%i %i b\\n\", width, prec);\nif (getfmt(fmt2, buf, &min) <= 0)\n    min=0;",
+            "reason": "Keep all breaks. One complete decode call precedes an if header and its indented assignment."
+          }
+        ]
       },
       "encode-input": {
         "block": "x159a0-0",
@@ -1116,7 +1128,13 @@
           17
         ],
         "format": "c",
-        "boundary_review": "Keep all breaks. The paired encode tests for x and y share a condition. The first ends in && and the second occupies its own indented row before the error call."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "while · ((n=getlin(buf, BUFSIZE)) >0)\n    if (encode(buf, n, \"x=%i\", &x) <=0 &&\n        encode(buf, n, \"y=%i\", &y) <=0)\n        errfmt(\"unknown %b\\n\", buf, n);",
+            "reason": "Keep all breaks. The paired encode tests for x and y share a condition. The first ends in && and the second occupies its own indented row before the error call."
+          }
+        ]
       },
       "create-file": {
         "block": "x159b1-0",
@@ -1125,7 +1143,13 @@
           11
         ],
         "format": "c",
-        "boundary_review": "Keep all breaks. A complete control header introduces its own indented statement on the following row."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "if ((fd=create(\"SUN\", WRITE, 1)) <0)\n    error(\"can't create file\");",
+            "reason": "Keep all breaks. A complete control header introduces its own indented statement on the following row."
+          }
+        ]
       },
       "open-file": {
         "block": "x159b1-0",
@@ -1134,7 +1158,13 @@
           18
         ],
         "format": "c",
-        "boundary_review": "Keep all breaks. A complete control header introduces its own indented statement on the following row."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "if ((fd=open(\"SUN\", WRITE, 1)) <0)\n    write(STDERR, \"can't open SUN\\n\", 16);",
+            "reason": "Keep all breaks. A complete control header introduces its own indented statement on the following row."
+          }
+        ]
       },
       "seek-read": {
         "block": "x159b1-0",
@@ -1143,7 +1173,13 @@
           30
         ],
         "format": "c",
-        "boundary_review": "Keep all breaks. A complete control header introduces its own indented statement on the following row."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "lseek(fd, 0L, 2);\nif ((n=read(fd, buf, n)) == ERROR)\n    error(\"reading error\");",
+            "reason": "Keep all breaks. A complete control header introduces its own indented statement on the following row."
+          }
+        ]
       },
       "putfmt-example": {
         "block": "x160b0-0",
@@ -1160,7 +1196,13 @@
           20
         ],
         "format": "c",
-        "boundary_review": "Keep all breaks. A complete control header introduces its own indented statement on the following row."
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "for (sun=; getfmt(\"%i\", &num) >0;)\n    sumt=num;",
+            "reason": "Keep all breaks. A complete control header introduces its own indented statement on the following row."
+          }
+        ]
       },
       "putch-loop": {
         "block": "x160b0-0",
