@@ -6077,3 +6077,12 @@ The EPS source ends immediately after the last terminate call.
 Validating a Keep record now preserves that end of file. The three
 existing newline-terminated September 1984 article 0020 BASIC exports
 declare their final newline in their recipes.
+
+December 1992 article 0001, pages 161–175, object-oriented programming
+examples. All 23 exports are accounted for. Fifteen multiline C++,
+Smalltalk and Eiffel listings retain 102 internal breaks. The other
+eight C++ excerpts occupy one row each. In Smalltalk the subclass
+definition spreads its keyword arguments over separate rows, while
+move: x1 and: y1 is a single method header. The employee class sketch
+has separate abbreviated method declarations, each ending in an
+ellipsis. Regeneration reproduced all 19 December reader projections.

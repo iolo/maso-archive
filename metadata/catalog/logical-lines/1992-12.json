@@ -7,7 +7,14 @@
           "a-p161-point-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "class POINT\n{\n    int xPosition :\n    int yPosition :\n    ColorType color :\n\npublic :\n    ...\n    void move(int x, int y) :\n    void setColor(ColorType x) :\n    ...\n}",
+            "reason": "Fields and public methods occupy separate rows. The omission marks each have a row."
+          }
+        ]
       },
       "b-p163-message-code": {
         "blocks": [
@@ -21,7 +28,14 @@
           "b-p163-employee-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "class employee\n{\n    char* name :\n    positionType position :\n    int salary :\n    phoneNumberType phoneNumber :\n    ...\npublic :\n    promote(...\n    increaseSalary(...\n    changePhoneNumber(...\n    ...\n}",
+            "reason": "Each abbreviated method begins its own row under public. The ellipses mark omitted material in the class sketch."
+          }
+        ]
       },
       "b-p164-instantiate-a": {
         "blocks": [
@@ -42,7 +56,14 @@
           "c-p170-location-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "class location\n{\n    int X, Y:\npublic:\n    location (int X0, int Y0):        // Constructor\n    ~location():                    // Destructor\n    int GetX():\n    int GetY():\n    void Move(int X1, int Y1):\n}:",
+            "reason": "Each constructor, destructor, accessor and Move declaration starts a separate row."
+          }
+        ]
       },
       "c-p170-instance-code": {
         "blocks": [
@@ -77,14 +98,28 @@
           "c-p171-constructors-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "location () :                 // use (0, 0) for default values\nlocation (int X0, int Y0) : // Caller supplies X0 and Y0.",
+            "reason": "The two constructor signatures each have their own explanatory comment."
+          }
+        ]
       },
       "c-p171-message-code": {
         "blocks": [
           "c-p171-message-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Xlocation = myLocation. GetX() :\nlocation = myLocation. GetY() :\nmyLocation.Move (5, 10) :",
+            "reason": "The two coordinate reads and the move call are separate statements."
+          }
+        ]
       },
       "c-p171-invalid-code": {
         "blocks": [
@@ -98,70 +133,140 @@
           "c-p172-point-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "class point: location\n{\n    boolean visible:\npublic:\n    void Show():\n    void Hide():\n    boolean Invisible():\n}:",
+            "reason": "The derived class declares one field followed by three separate public methods."
+          }
+        ]
       },
       "c-p172-point-messages": {
         "blocks": [
           "c-p172-point-messages"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "myPoint.Move (10, 20) :   // Move는 location에 정의된 함수\nmyPoint.Show() :         // Show는 point에 정의된 함수",
+            "reason": "Each call shares its row with a comment identifying the class that defines the method."
+          }
+        ]
       },
       "c-p172-location-code": {
         "blocks": [
           "c-p172-location-code"
         ],
         "format": "st",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Object subclass: #Location\n    instanceVariableNames: 'x y'\n    classVariableNames: ''\n    poolDictionaries: ''\n    category: ''\ninitialize\n    x := 0.\n    y := 0.\ngetX\n    ^x\ngetY\n    ^y\nmove: x1 and: y1\n    x := x1.\n    y := y1.",
+            "reason": "The subclass message places its keywords on separate rows. Method headers precede their indented bodies. Both keywords of the move method remain on its header row."
+          }
+        ]
       },
       "c-p173-instance-code": {
         "blocks": [
           "c-p173-instance-code"
         ],
         "format": "st",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "|myLocation|\nmyLocation := Location new.",
+            "reason": "The temporary-variable declaration precedes the assignment that creates the instance."
+          }
+        ]
       },
       "c-p173-message-code": {
         "blocks": [
           "c-p173-message-code"
         ],
         "format": "st",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "myLocation initialize.\nmyLocation getX.\nmyLocation move: 5 and: 10.",
+            "reason": "The initialize, getX and move messages are separate statements. Both move arguments remain on its row."
+          }
+        ]
       },
       "c-p173-point-code": {
         "blocks": [
           "c-p173-point-code"
         ],
         "format": "st",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Location subclass: #Point\n    instanceVariableNames: 'visible'\n    classVariableNames: ''\n    poolDictionaries: ''\n    category: ''\nshow\n    ...\nhide\n    ...\ninvisible\n    ...",
+            "reason": "The subclass definition is followed by three method headers, each with its own indented omission row."
+          }
+        ]
       },
       "d-p174-location-code": {
         "blocks": [
           "d-p174-location-code"
         ],
         "format": "e",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "class Location\nexport\n    getX, getY, move\n\nfeature\n    X, Y: INTEGER:\n\n    Create (X0, Y0: INTEGER) is\n      do\n        X := X0:\n        Y := Y0:\n      end:\n    getX is\n      do\n        Result := X:\n      end:\n    getY is\n      do\n        Result := Y:\n      end:\n    move (X1, Y1: INTEGER) is\n      do\n        X := X1:\n        Y := Y1:\n      end:",
+            "reason": "The export list and feature section precede the four routines. Each do body ends on a dedicated row."
+          }
+        ]
       },
       "d-p174-instance-code": {
         "blocks": [
           "d-p174-instance-code"
         ],
         "format": "e",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "myLocation : Location :\nmyLocation . Create (5, 10) :",
+            "reason": "The declaration and creation call are separate statements."
+          }
+        ]
       },
       "d-p174-message-code": {
         "blocks": [
           "d-p174-message-code"
         ],
         "format": "e",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "xValue : INTEGER :\nxValue := myLocation . getX :\nmyLocation . move (10, 10) :",
+            "reason": "The integer declaration, accessor assignment and move call occupy separate rows."
+          }
+        ]
       },
       "d-p175-point-code": {
         "blocks": [
           "d-p175-point-code"
         ],
         "format": "e",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "class Point\ninherit Location\nexport\n    show, hide, invisible\nfeature\n    ...",
+            "reason": "Class, inheritance, export and feature sections occupy distinct rows. The final ellipsis marks omitted features."
+          }
+        ]
       }
     },
     "0011": {
