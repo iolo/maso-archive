@@ -1,5 +1,25 @@
 # PDF restoration progress
 
+## March 1984 PDF logical listings · games and Korean-language interpreter
+
+The second pass brings coverage to 25 of 26 articles, with 71 exports
+and 1,053 joins across both passes. The interpreter dump continues from
+0CF0 to 0D00 in the next segment. The Korean BASIC demonstration has
+separate exports for the list command, the numbered program, and the
+session showing its output. In the word processor, rows beginning with
+a coordinate followed by TO continue the preceding HPLOT. Its surviving
+listing ends during a graphics statement.
+
+Uncertain breaks remain in the FC version of 추리력테스트 (0003) at
+2290 and the four hole labels in 올 인원 (0007) at 780, 1040, 1100 and
+1150. In 도형정의표의 정복 (0032), line 1270 lacks a clear operator
+before 256 and line 20020 contains display padding. The title display
+in 한글 워드 프로세서 프로그램 (0035) retains its break at 1050.
+터널 통과 게임 (0036) retains a blank row within the display sequence
+at 127. In the interpreter feature (0001), GRAPHICS BUFFER ADDRESS LOAD
+remains on its own row after assembly line 3250; its attachment as a
+comment is uncertain. Article 0023, 심층적 회귀분석, remains pending.
+
 ## March 1984 PDF logical listings · first pass
 
 The first pass covers 18 of the 26 articles with archived code blocks.
