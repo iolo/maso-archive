@@ -7637,7 +7637,7 @@
       }
     },
     "0008": {
-      "invader-84-lines-1000-2310": {
+      "invader-84": {
         "anchor": "inv-desc-1000",
         "format": "bas",
         "panels": [
@@ -7797,6 +7797,138 @@
               "2290 PRINT HS;",
               "2300 S = SB",
               "2310 HB = HS"
+            ]
+          },
+          {
+            "region": "inv-listing-p53-left",
+            "sha256": "2f419cef7b7a76f93b313c3676bb47acd0cf184cc47bccaff1cd272e010be6da",
+            "lines": [
+              "2320 G = 0",
+              "2330 IF S > 200 THEN E = 0",
+              "2340 IF S > 500 THEN V = 2",
+              "2350 IF S <= 1000 THEN RETURN",
+              "2360 YA = 12",
+              "2370 YB = 12",
+              "2380 YD = 4",
+              "2390 CONSOLE 1,13",
+              "2400 CLS",
+              "2410 CONSOLE 0,16",
+              "2420 RETURN",
+              "2430 XC = X * 16 + 6",
+              "2440 LINE (XC,166) - (XC,10),2",
+              "2450 LINE (XC,166) - (XC,10),3",
+              "2460 IF X <> XA THEN 2520",
+              "2470 G = 1",
+              "2480 SB = S + 50",
+              "2490 YA = YA - 1",
+              "2500 PLAY \"v14o3g32b64v8\"",
+              "2510 K = 1",
+              "2520 IFX <> XB THEN 2580",
+              "2530 G = 1",
+              "2540 SB = S + 50",
+              "2550 YB = YB - 1",
+              "2560 PLAY \"v14o3g32b64v8\"",
+              "2570 K = 1",
+              "2580 IFX <> XD THEN 2640",
+              "2590 G = 1",
+              "2600 SB = S + 10",
+              "2610 D = 0",
+              "2620 PLAY \"v13o2e32a32v8\"",
+              "2630 K = 1",
+              "2640 IF YA < 1 THEN YA = 1",
+              "2650 IF YB < 1 THEN YB = 1",
+              "2660 RETURN",
+              "2670 IF STICK (0) <> 3 THEN 2720",
+              "2680 X = X + 1",
+              "2690 LOCATE X - 1,14",
+              "2700 COLOR 3",
+              "2710 PRINT \"p\";",
+              "2720 IF STICK (0) <> 7 THEN 2770",
+              "2730 X = X - 1",
+              "2740 LOCATE X + 1,14",
+              "2750 COLOR 3",
+              "2760 PRINT \"p\";",
+              "2770 IF X > 15 THEN X = X - 1",
+              "2780 IF X < 0 THEN X = X + 1",
+              "2790 LOCATE X,14",
+              "2800 COLOR 2",
+              "2810 PRINT \"p\";",
+              "2820 RETURN",
+              "2830 XD = INT (( RND (1) + RND (1)) * 10",
+              "2840 YD = 0"
+            ]
+          },
+          {
+            "region": "inv-listing-p53-right",
+            "sha256": "1268a949035b76f11ed50e3f4409cbfd5eb562a5a399b7ca42bca6f7781ea76e",
+            "lines": [
+              "2850 D = 1",
+              "2860 IF XD > 15 THEN 2830",
+              {
+                "rows": [
+                  "2870 IF YD > 11 AND POINT (( XD* 16 + 8",
+                  ") = 2 THEN 3280"
+                ],
+                "separators": [
+                  "\n"
+                ]
+              },
+              "2880 YD = YD + V",
+              "2890 IF YD <> 2 THEN 2950",
+              "2900 LOCATE XD,1",
+              "2910 COLOR 3",
+              "2920 PRINT \"#\";",
+              "2930 LOCATE XD,1",
+              "2940 PRINT \"X\";",
+              "2950 COLOR 3",
+              "2960 IF YD <= 2 THEN 3010",
+              "2970 LOCATE XD,YD - V",
+              "2980 PRINT \"#\";",
+              "2990 LOCATE XD,YD - V",
+              "3000 PRINT \"X\";",
+              "3010 LOCATE XD,YD",
+              "3020 COLOR 2",
+              "3030 PRINT \"#\";",
+              "3040 LOCATE XD,YD",
+              "3050 PRINT \"X\";",
+              "3060 IF YD > 12 THEN 3090",
+              "3070 PLAY \"o6c64d64e64\"",
+              "3080 RETURN",
+              "3090 CLS",
+              "3100 COLOR 2",
+              "3110 YD = 0",
+              {
+                "rows": [
+                  "3120 PLAY \"o3a64b64c64d64e64f64g64r4g64\"",
+                  "64f64e64d64c64b64a64r4a64\""
+                ],
+                "separators": [
+                  "\n"
+                ]
+              },
+              "3130 COLOR 2",
+              "3140 PRINT",
+              "3150 PRINT \"    GAME OVER\"",
+              "3160 LOCATE 5,5",
+              "3170 PRINT \"SCORE:\" S",
+              "3180 PRINT",
+              "3190 PRINT \"  HI-SCORE:\" HS",
+              "3200 PRINT",
+              "3210 PRINT \"  TRY AGAIN ?\"",
+              "3220 PRINT",
+              "3230 PRINT \"  HIT [S] KEY\"",
+              "3240 IF INKEY$ = \"S\" THEN 1260",
+              "3250 S = 0",
+              "3260 SB = 0",
+              "3270 GOTO 3240",
+              "3280 LOCATE XD,YD + 1",
+              "3290 COLOR 3",
+              "3300 PRINT \"+\";",
+              "3310 COLOR 2",
+              "3320 K = 1",
+              "3330 D = 0",
+              "3340 PLAY \"v14o6c8v8\", \"v14o2a8v8\"",
+              "3350 GOTO 1830"
             ]
           }
         ]
