@@ -10359,6 +10359,6 @@ C preprocessor boundary review, December 1992 through July 1995.
 The December 1992 and March 1993 stdio examples put an empty
 #define _Cdecl between #if __STDC__ and #else. Each directive needs
 its own line. Header guards provide further examples in the restored
-C++ listings. Checked all 15 newly recognized boundaries in 11 exports
+C++ listings. Checked all 16 newly recognized boundaries in 11 exports
 against the neighboring directives. The inventory stores their row
 positions alongside the existing article, block and package references.
