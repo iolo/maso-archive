@@ -14773,7 +14773,7 @@
       }
     },
     "0032": {
-      "superleague-through-2570": {
+      "superleague-through-3850": {
         "anchor": "opening-explanation",
         "format": "bas",
         "joins": [],
@@ -15070,6 +15070,268 @@
                   ""
                 ]
               }
+            ]
+          },
+          {
+            "region": "sl218-code-left",
+            "segment": "opening",
+            "sha256": "1d3482fd0b911501b62ffbc2b8b0e0a54d7732e8766dbf99570c61359172ffed",
+            "lines": [
+              {
+                "rows": [
+                  "2580 OUT&HDF,&H87:OUT&HDF+&H800,",
+                  "8"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "2590 FORI=&HE0TO&H120STEP&H20",
+              "2600 J=I+&H1F",
+              "2610 OUTI,&H85:OUTI+&H800,8",
+              "2620 OUTJ,&H88:OUTJ+&H800,8",
+              "2630 NEXT",
+              {
+                "rows": [
+                  "2640 OUT&H140,&H86:OUT&H140+&H80",
+                  "0,8"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "2650 OUT&H15F,&H89:OUT&H15F+&H80",
+                  "0,8"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "2660 FORI=&H160TO&H1C0STEP&H20",
+              "2670 J=I+&H1F",
+              "2680 OUTI,&H83:OUTI+&H800,8",
+              "2690 OUTJ,&H83:OUTJ+&H800,8",
+              "2700 NEXT",
+              {
+                "rows": [
+                  "2710 OUT&H1E0,&H8C:OUT&H1E0+&H80",
+                  "0,8"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "2720 FORI=&H1E1TO&H1FE",
+              "2730 OUTI,&H82:OUTI+&H800,8",
+              "2740 NEXT",
+              {
+                "rows": [
+                  "2750 OUT&H1FF,&H8D:OUT&H1FF+&H80",
+                  "0,8"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "2760 RETURN",
+              "2770 REM && INIT ONE",
+              "2780 SCREEN0,0,0:CLS",
+              "2790 DIM C$(15),D$(15)",
+              {
+                "rows": [
+                  "2800 LINE(0,0)-(63,31),PSET,2,BF",
+                  ":BEEP:BEEP"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "2810 LINE(19,0)-(44,31),PSET,4,B",
+                  "F:BEEP:BEEP"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "2820 LOCATE9,1",
+              "2830 PRINT\"FOOT-BALL GAME\"",
+              "2840 FORJ=1TO6",
+              "2850 GOSUB3580",
+              "2860 NEXT",
+              "2870 FORI=1TO20:BEEP:NEXT",
+              {
+                "rows": [
+                  "2880 LINE(17,0)-(46,31),PSET,2,B",
+                  "F"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "2890 D$(1)=\"██████████████\"",
+              "2900 D$(2)=\"█████    █████\"",
+              "2910 D$(3)=\"███  █  █  ███\"",
+              "2920 D$(4)=\"██  █ ██ █  ██\"",
+              "2930 D$(5)=\"██ █ █  █ █ ██\"",
+              "2940 D$(6)=\"█ █ █ ██ █ █ █\"",
+              "2950 D$(7)=\"█  █ █  █ █  █\"",
+              "2960 D$(8)=D$(7)",
+              "2970 D$(9)=D$(6)",
+              "2980 D$(10)=D$(5)",
+              "2990 D$(11)=D$(4)",
+              "3000 D$(12)=D$(3)",
+              "3010 D$(13)=D$(2)",
+              "3020 D$(14)=D$(1)",
+              "3030 FORJ=1TO14",
+              "3040 LOCATE9,0:PRINTD$(J)",
+              "3050 GOSUB3580",
+              "3060 NEXT",
+              "3070 RESTORE3820",
+              "3080 P$=\"FOOTBALL\"",
+              "3090 M=2:N=1:GOSUB3660",
+              "3100 P$=\"GAME\"",
+              "3110 M=2:N=3:GOSUB3660",
+              "3120 P$=\"LEFT\"",
+              "3130 M=2:N=8:GOSUB3660",
+              "3140 P$=\"[W][S]\"",
+              "3150 M=2:N=10:GOSUB3660",
+              "3160 P$=\"CREATED\"",
+              "3170 M=30:N=1:GOSUB3740",
+              "3180 P$=\"BY Y.S\"",
+              "3190 M=30:N=3:GOSUB3740",
+              "3200 P$=\"LEE\"",
+              "3210 M=30:N=4:GOSUB3740"
+            ]
+          },
+          {
+            "region": "sl218-code-right",
+            "segment": "opening",
+            "sha256": "cbfe7086d37ecb72740188251207e1ae4585cf6c53b8b3e69d545b10f6108e4b",
+            "lines": [
+              "3220 P$=\"RIGHT\"",
+              "3230 M=30:N=8:GOSUB3740",
+              "3240 P$=\"[O][L]\"",
+              "3250 M=30:N=10:GOSUB3740",
+              "3260 P$=SCRN$(11,11,10)",
+              "3270 Q$=\"PUSH SPACE\"",
+              "3280 RESTORE3820",
+              "3290 FORI=1TO50",
+              "3300 LOCATE11,11:PRINTQ$",
+              "3310 READC$",
+              {
+                "rows": [
+                  "3320 IFC$=\"E\"RESTORE3820:GOTO331",
+                  "0"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "3330 PLAYC$",
+              "3340 GOSUB3530",
+              "3350 IFSP=1THEN3430",
+              "3360 LOCATE11,11:PRINTP$",
+              "3370 READC$",
+              {
+                "rows": [
+                  "3380 IFC$=\"E\"RESTORE3820:GOTO337",
+                  "0"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "3390 PLAYC$",
+              "3400 GOSUB3530",
+              "3410 IFSP=1THEN3430",
+              "3420 NEXT",
+              "3430 CLEAR",
+              "3440 LS=0:RS=0:EX=0",
+              "3450 PLAY200",
+              "3460 PLAY\"V10:V10:V10\"",
+              {
+                "rows": [
+                  "3470 PLAY\"O5R5F5F3E3E3D3C7-A3C6R",
+                  "5F5F3E3E3D3C7D3C6R5F5F3E3F3G3F7-",
+                  "A3C6R5F5F3E3F3G3F7F3F3F3G3G9F9:O",
+                  "5#A9F9#A9F9#A9F9#A9A9C9C9:F9F9F9",
+                  "F9F9F9F9C9C9C9\""
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              "3480 FORI=2TO0STEP-1",
+              "3490 LINE(0,0)-(63,31),PSET,I,BF",
+              "3500 BEEP",
+              "3510 NEXT",
+              "3520 RETURN",
+              "3530 FORJ=1TO70",
+              "3540 I$=INKEY$",
+              "3550 IFI$=\" \"THENSP=1:RETURN",
+              "3560 NEXT",
+              "3570 RETURN",
+              "3580 FORI=0TO14",
+              "3590 C$(I)=SCRN$(9,I,14)",
+              "3600 NEXT",
+              "3610 FORI=1TO15",
+              "3620 LOCATE9,0:PRINTC$(14)",
+              "3630 LOCATE9,I:PRINTC$(I-1);",
+              "3640 NEXT",
+              "3650 RETURN",
+              "3660 FORI=1TOLEN(P$)",
+              "3670 LOCATEM,N",
+              "3680 PRINTRIGHT$(P$,I)",
+              "3690 READC$",
+              {
+                "rows": [
+                  "3700 IFC$=\"E\"RESTORE3820:GOTO369",
+                  "0"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "3710 PLAYC$",
+              "3720 NEXT",
+              "3730 RETURN",
+              "3740 FORI=1TOLEN(P$)",
+              "3750 LOCATEM-I,N",
+              "3760 PRINTLEFT$(P$,I)",
+              "3770 READC$",
+              {
+                "rows": [
+                  "3780 IFC$=\"E\"RESTORE3820:GOTO377",
+                  "0"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "3790 PLAYC$",
+              "3800 NEXT",
+              "3810 RETURN",
+              {
+                "rows": [
+                  "3820 DATA \"E3\",\"G3\",\"C3\",\"G3\",\"E",
+                  "3\",\"G3\",\"C3\",\"G3\",\"D3\",\"G3\",\"-B3",
+                  "\",\"G3\",\"D3\",\"G3\",\"-B3\",\"G3\",E"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "3830 REM && INIT TWO",
+              "3840 COLOR0:CLS",
+              "3850 PLAY200"
             ]
           }
         ]
