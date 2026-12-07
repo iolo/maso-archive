@@ -1,5 +1,31 @@
 # PDF restoration progress
 
+## February 1984 PDF logical listings · final pass
+
+All 193 archived code blocks in 25 articles have a listing assignment.
+The 84 reader exports contain 1,007 reviewed joins. In the final six
+articles, the numbered lines in each BASIC program match the archived
+logical-line index in order, including repeated line numbers. The
+accounting article's 36 routine panels form one program. All 246
+numbered rows already have logical boundaries. The loader article's
+three POKE examples and optional shape-table commands have their own
+exports alongside the numbered loader.
+
+The following BASIC lines retain uncertain breaks in the final pass.
+The source references are the printed line numbers within each article.
+
+| Article | BASIC lines | Evidence |
+| --- | --- | --- |
+| FLIP-IT II (0004) | 1900 | The continuation starts with an exclamation mark inside a message. |
+| 마이크로텍스트 (0006) | 540, 1060, 2220 | Quoted blank fields and the spacing between menu options are unresolved. |
+| 로더란 무엇인가 (0028) | 140 | An indented exclamation mark begins the final fragment of the input prompt. |
+| SNAKY GAME (0034) | 160, 530, 550, 10040, 10110 | Display padding meets a prompt or a spacing placeholder. |
+| 지하괴물잡기 (0035) | 2140 | Two spacing placeholders meet inside the end screen message. |
+
+Earlier uncertainties in articles 0011 and 0019 remain documented
+below. Verification covers reproducible export, reader display, download
+and clipboard text. Execution of these programs remains unverified.
+
 ## February 1984 logical listings · games and mathematics
 
 Ten further articles bring coverage to 19 of 25 articles and 74
