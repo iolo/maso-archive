@@ -2611,7 +2611,14 @@
         "items": [
           "main"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "{ Main Program }\nprogram Main;\nconst\n  { Default setting by typed-constants                       }\n  {   -- This setting can be changed by the install program. }\n  A : integer    = 20;\n  B : boolean    = true;\n  C : string[12] = 'Install Test';\n  D : char       = 'Z';\n\nbegin\n  ClrScr;\n  writeln('Setting Value of A : ',A);\n  writeln('Setting Value of B : ',B);\n  writeln('Setting Value of C : ',C);\n  writeln('Setting Value of D : ',D);\n\n  { Next line should be delete when compile to .COM file }\n  writeln('Offset address of A in the .COM file: ',Ofs(A)-256);\nend.",
+            "reason": "Each typed constant has its own declaration and its own output statement. The offset diagnostic follows a separate comment."
+          }
+        ]
       },
       "install": {
         "items": [
@@ -2623,7 +2630,14 @@
         "items": [
           "combined"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "{ 자신을 수정하는 프로그램 }\nprogram Main;\nconst\n  { Default setting by typed-constants\n  A : integer    = 20;\n  B : boolean    = true;\n  C : string[12] = 'Install Test';\n  D : char       = 'Z';\nvar\n  Main : file of byte;\n  bb : char;\nbegin\n  ClrScr;\n  writeln('Install Module');\n  writeln;\n  write('Enter A (integer) : '); readln(A);\n  write('Enter B (Y/N)     : '); readln(bb);\n                                 if UpCase(bb)='N' then B:=false\n                                 else B:=true;\n  write('Enter C           : '); readln(C);\n  assign(Main,'MAIN.COM');\n  reset(Main);\n  seek(Main,Ofs(A)-256);\n  for i:=Ofs(A) to Ofs(D) do write(Main,Mem[Cseg:i]);\n  close(Main);\nend.",
+            "reason": "The four typed constants repeat the declarations in the main example. Each input prompt shares its row with readln. The Boolean conversion follows on indented IF and ELSE rows."
+          }
+        ]
       }
     },
     "0024": {

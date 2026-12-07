@@ -1466,7 +1466,14 @@
         "items": [
           "pascal"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "program hash(input, output);\n\nvar\n  isum, i, ilength, addr : integer;\n  item : array [1..20] of char;\n\nbegin\n  writeln('Input item name');\n  readln(item);\n  writeln('Input item length');\n  readln(ilength);\n  isum := 0;\n  for i := 1 to ilength do\n    begin\n      isum := isum + ord(item[i]);\n    end;\n  writeln(isum);\n  addr := isum mod 12;\n  writeln(addr);\nend.",
+            "reason": "The character sum is indented inside the loop. The modulus assignment and its output follow the loop on separate rows."
+          }
+        ]
       }
     },
     "0031": {

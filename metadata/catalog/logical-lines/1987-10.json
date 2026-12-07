@@ -710,13 +710,47 @@
         "items": [
           "proc"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "type\n  {String length of 66 instead of 64, in the hope that Borland fixes this",
+            "reason": "The type section starts before its explanatory comment."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "  {String length of 66 instead of 64, in the hope that Borland fixes this\n   (additional) anamoly in a future version of Turbo.}",
+            "reason": "Source page 52 indents the continuation under the comment text. Both an authored wrap and the print width fit the break before (additional)."
+          },
+          {
+            "decision": "Keep",
+            "match": "   (additional) anamoly in a future version of Turbo.}\n  FileName = string[66];\n\n{Opens \"f,\" with file name \"fn,\" for appending. Only for DOS versions of",
+            "reason": "The first comment closes before the FileName declaration. A blank row precedes the procedure comment."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "{Opens \"f,\" with file name \"fn,\" for appending. Only for DOS versions of\n Turbo.}",
+            "reason": "The final word Turbo appears beneath the start of the comment text. The page width and hanging indentation leave the intended break unclear."
+          },
+          {
+            "decision": "Keep",
+            "match": " Turbo.}\n\nprocedure OpenForAppend (var f: Text; fn: FileName);\nbegin\n  Assign(f, fn);\n  {$I-} Reset(f); {$I+}\n  if IOresult <> 0 then Rewrite(f)\n  else if Eof(f) then\n    begin\n      Close(f);\n      Rewrite(f)\n    end\n  else\n    begin\n      Close(f);\n      Append(f)\n    end\nend {OpenForAppend};",
+            "reason": "The closed comment precedes the procedure. The reset directives share a row, and each conditional block retains its statement rows."
+          }
+        ]
       },
       "demo": {
         "items": [
           "demo"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "var\n  f: Text;\n  s: string[80];\nbegin\n  {First, create the file, with a text line in it}\n  Assign(f, 'APPEND.TST');\n  Rewrite(f);\n  Writeln(f, 'This is the first line of the file');\n  Close(f);\n\n  {Now, reopen the file, and append to it}\n  Write('String to append: ');\n  Readln(s);\n  OpenForAppend(f, 'APPEND.TST');\n  Writeln(f, s);\n  Close(f)\nend.",
+            "reason": "The create and append sections each begin with a comment and end with a close call."
+          }
+        ]
       }
     },
     "0012": {
@@ -2524,7 +2558,14 @@
         "items": [
           "types"
         ],
-        "format": "pas"
+        "format": "pas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "type\n  DATE = record\n          yr : integer; { 0..9999 }\n          mo : integer; { 1..12   }\n          dy : integer; { 1..31   }\n        end;\n  DATESTRING = string[10]; { 'MM/DD/YYYY' }\n  JULDATE = record\n             yr  : integer; { 0..9999 }\n             day : integer; { 1..366  }\n           end;\n\n  JULDATESTRING = string[8]; { 'YYYY/DDD' }\n\nconst\n  NULL_DATE     : date       = (yr:0; mo:0; dy:0);\n  NULL_DATE_STR : datestring = 'MM/DD/YYYY';",
+            "reason": "Each calendar or Julian record field occupies its own annotated row. The two null constants align by name, type and value."
+          }
+        ]
       },
       "p207l": {
         "items": [

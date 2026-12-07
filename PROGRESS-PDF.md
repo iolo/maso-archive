@@ -6435,3 +6435,11 @@ same two-row declaration pattern for strings and integers. February
 downheap call together on the next. July's MSBOX header preserves
 its framed comment. All 182 reader article projections regenerated
 exactly.
+
+March, July and October 1987, six Pascal listings. Keep 116 breaks.
+Two remain Uncertain in the comments preceding OpenForAppend in
+October article 0009, source page 52. Both comments run close to
+the same right margin and resume under their opening text. The scan
+supports either author formatting or paper wrapping. The exported
+comments preserve both breaks. All 60 reader article projections
+regenerated exactly.
