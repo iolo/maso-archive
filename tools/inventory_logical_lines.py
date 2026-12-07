@@ -201,6 +201,7 @@ NUMBERED_BASIC = re.compile(
     r'RETURN|READ|RESTORE|ON|CALL|DEF|GET|PUT|OPEN|CLOSE|CLEAR|LPRINT|'
     r'LOCATE|VTAB|HTAB|CLS|SCREEN|TEXT|NORMAL|INVERSE|COLOR|PLOT|HPLOT|HGR|'
     r'LABEL|PATTERN|LSET|RSET|FIELD|CURSOR|ONERR|OUT|SPRITE|GR|BLOAD|DEFINT|VPOKE|PRESET|STOP|SWAP|'
+    r'KEY|CONSOLE|WIDTH|HGR2|COPY|LIST|RUN|'
     r'LINE|CIRCLE|PSET|PAINT|DRAW|XDRAW|HLIN|VLIN|PUTSPRITE|PLAY|SOUND|BEEP)\b|'
     r'(?:설명|문장|화면지움|넣기|줄주기|입력|칸주기|쓰기|반복|다음|만일|끝|다녀오기|돌아감|배열|화면|위치|변화|청소|조건|가기|연주|자료|정의|표시)(?=[ \t:]|$)|'
     r'프린트(?=[ \t:"]|$)|(?:반환점|참고)(?=[ \t:]|$)|점프[ \t]+(?=[0-9])|'
@@ -210,6 +211,7 @@ NUMBERED_BASIC = re.compile(
     r'IF(?=(?:LEN|PEEK|SGN|VAL|INP|INT|ASC|PLAY|SCRN\$|MID\$)\()|'
     r'PRINT(?=(?:TAB|USR|(?:LEFT|MID|RIGHT|CHR|STRING|SPACE|HEX)\$)\()|'
     r'(?:LOCATE|DATA|SCREEN|COLOR|SOUND|CURSOR|RESTORE|POKE|PUTSPRITE|PLAY)(?=[0-9])|'
+    r'HIMEM[ \t]*:|SET[ \t]*\(|'
     r'PR[ \t]*#[ \t]*(?:[0-7]|[A-Z])(?=[ \t]*(?:$|:))|'
     r'NEXT[A-Z](?=[ \t]*(?:,|:|$))|'
     r"['?]|(?:GOTO|GOSUB)(?=[0-9])|"

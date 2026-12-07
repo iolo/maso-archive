@@ -8289,3 +8289,12 @@ on successive numbered lines. The reader audit now recognizes this
 spacing for ten attested commands, including DATA, RESTORE and POKE.
 The audit checked 7,741 paper exports and identified 2,691 additional
 Keep boundaries across 120 exports, retaining all prior numbered spans.
+
+Collection numbered BASIC review, graphics, console and program commands.
+In March 1984 scan article 0008, lines 440 and 450 each draw a point
+with SET. September 1987 article 0025 places 4 LIST between a numbered
+remark and the assignments on line 10. Recognized these forms along
+with KEY, CONSOLE, WIDTH, HGR2, COPY, RUN and HIMEM followed by a colon.
+Comparing the reader inventories across 7,741 paper exports confirmed
+384 additional Keep boundaries in 129 exports and retained all previous
+numbered boundaries.
