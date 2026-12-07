@@ -6648,3 +6648,9 @@ August 1987 article 0035, sheets 1–4. Keep all 51 boundaries.
 The four column headers precede consecutive numbered worksheet rows
 ending at 13, 19, 7 and 12 respectively. Empty numbered rows also
 preserve cell addresses. All 20 August reader projections matched.
+
+December 1983 article 0015, tootle-23 and tune-40. Keep the prompt
+and output rows. Every disassembly address follows the preceding row's
+byte count, even where the mnemonic reads ???. The tune dump covers
+0340 through 03BF in sixteen eight-byte rows. The December reader
+article projections regenerated exactly.

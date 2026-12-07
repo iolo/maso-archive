@@ -176,13 +176,27 @@
         "items": [
           "tootle-23"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "]CALL-151\n*30ALL\n030A- AD 06 03  LDA $0306\n030D- 8D 07 03  STA $0307\n0310- CE 07 03  DEC $0307\n0313- EE 07 03  INC $0307\n0316- CE 07 03  DEC $0307\n0319- D0 F5     BNE $0310\n031B- AD 30 C0  LDA $C030\n031E- CE 05 03  DEC $0305\n0321- 10 E7     BPL $030A\n0323- 60        RTS\n0324- 00        BRK\n0325- 00        BRK\n0326- A0 00     LDY #$00\n0328- B1 06     LDA ($06),Y\n032A- F0 10     BEQ $033C\n032C- 8D 06 03  STA $0306\n032F- C8        INY\n0330- B1 06     LDA ($06),Y\n0332- 8D 05 03  STA $0305\n0335- C8        INY\n0336- 20 0A 03  JSR $030A\n0339- 4C 28 03  JMP $0328\n033C- 60        RTS\n033D- 00        BRK\n033E- 00        BRK\n033F- 00        BRK\n0340- B6 1A     LDX $1A,Y\n0342- B6 1A     LDX $1A,Y\n0344- B6 1A     LDX $1A,Y\n0346- B6 1A     LDX $1A,Y\n0348- B6 1A     LDX $1A,Y\n034A- 00        BRK\n034B- 6C 2C 60  JMP ($602C)\n034E- 32        ???\n034F- 5B        ???\n0350- 24 51     BIT $51\n0352- 3B        ???\n0353- 00        BRK\n0354- 88        DEY\n0355- 23        ???",
+            "reason": "CALL-151 and the monitor list command occupy separate prompt rows. Each following address advances by the byte count of the preceding disassembly row, including rows with unknown mnemonics."
+          }
+        ]
       },
       "tune-40": {
         "items": [
           "tune-40"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "*340.3BF\n0340- B6 1A B6 1A B6 1A B6 1A\n0348- B6 1A 00 6C 2C 60 32 5B\n0350- 24 51 3B 00 88 23 88 23\n0358- 88 23 88 23 6C 2C 5B 34\n0360- 1A B6 1A 79 4E 88 23 88\n0368- 1A B6 1A 79 27 79 27 6C\n0370- 2C 6C 2C 79 4E 88 23 88\n0378- 23 90 21 90 21 A2 1D A2\n0380- 1D B6 34 00 B6 1A B6 1A\n0388- A2 1D 90 21 B6 1A A2 1D\n0390- A2 3A B6 1A B6 1A A2 1D\n0398- 90 21 B6 34 C0 32 B6 1A\n03A0- B6 1A A2 1D 90 21 88 23\n03A8- 90 21 A2 1D B6 1A C0 19\n03B0- F3 14 D8 16 C0 19 B6 34\n03B8- B6 34 00 00 00 00 00 00",
+            "reason": "The monitor range command precedes sixteen eight-byte rows. Each successive address advances by eight, covering the requested range through 03BF."
+          }
+        ]
       },
       "game-a-51": {
         "items": [
