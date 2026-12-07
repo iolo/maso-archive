@@ -996,7 +996,14 @@
           "a-p251-ftok-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <sys/types.h>\n#include <sys/ipc.h>\nkey_t ftok(char *pathname, char proj);",
+            "reason": "Each header inclusion and the function declaration occupy separate rows."
+          }
+        ]
       },
       "ipc-perm": {
         "blocks": [
@@ -1004,28 +1011,56 @@
           "a-p251-ipc-perm-right"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct ipc_perm {\n    unsigned short uid;    /* 소유자의 사용자 ID */\n    unsigned short gid;    /* 소유자의 그룹 ID */\n    unsigned short cuid;    /* 생성자의 사용자 ID */\n    unsigned short cgid;    /* 생성자의 그룹 ID */\n    unsigned short mode;    /* 액세스 모드 */\n    unsigned short seq;    /* 슬롯 사용 일련번호\n                          (slot usage sequence number) */\n    key_t key;    /* 키 */\n};",
+            "reason": "Each field starts a new declaration. The continuation of the field comment aligns under the first comment row."
+          }
+        ]
       },
       "a-p251-xxxget-code": {
         "blocks": [
           "a-p251-xxxget-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <sys/types.h>\n#include <sys/ipc.h>\n\nint XXXget(key_t key, int flags);\n    /* XXX == msg, sem, shm */",
+            "reason": "Each header inclusion and the function declaration occupy separate rows."
+          }
+        ]
       },
       "a-p252-message-queue-struct": {
         "blocks": [
           "a-p252-message-queue-struct"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <sys/types.h>\n#include <sys/ipc.h>\n#include <sys/msg.h>\n\nstruct msqid_ds {\n    struct ipc_perm msg_perm;    /* ipc_perm 구조체 */\n    struct msg *msg_first;    /* 가장 처음의 메시지 포인터 */\n    struct msg *msg_last;    /* 가장 끝의 메시지 포인터 */\n    unsigned short msg_cbytes;    /* 큐에 들어 있는 자료의 크기 */\n    unsigned short msg_qnum;    /* 큐에 들어 있는 메시지 수 */\n    unsigned short msg_qbytes;    /* 큐가 허용하는 최대 자료 크기 */\n    unsigned short msg_lspid;    /* 최종 메시지 송신 프로세스 ID */\n    unsigned short msg_lrpid;    /* 최종 메시지 수신 프로세스 ID */\n    time_t msg_stime;    /* 최종 메시지 송신 시각 */\n    time_t msg_rtime;    /* 최종 메시지 수신 시각 */\n    time_t msg_ctime;    /* 최종 msgctl()을 부른 시각 */\n};",
+            "reason": "Each field declaration has its own row within the structure or union."
+          }
+        ]
       },
       "a-p252-msgget-code": {
         "blocks": [
           "a-p252-msgget-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <sys/types.h>\n#include <sys/ipc.h>\n#include <sys/msg.h>\n\nint msgget(key_t key, int msgflag);",
+            "reason": "Each header inclusion and the function declaration occupy separate rows."
+          }
+        ]
       },
       "a-p252-msgsnd-code": {
         "blocks": [
@@ -1039,21 +1074,42 @@
           "a-p252-msgbuf-struct"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct msgbuf {\n    long mtype;\n    char mtext[1];\n};",
+            "reason": "Each field declaration has its own row within the structure or union."
+          }
+        ]
       },
       "a-p253-mymessage-struct": {
         "blocks": [
           "a-p253-mymessage-struct"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct mymessage {\n    long mtype;\n    char char_message[64];\n    long long_message;\n    int int_message;\n};",
+            "reason": "Each field declaration has its own row within the structure or union."
+          }
+        ]
       },
       "a-p253-msgrcv-code": {
         "blocks": [
           "a-p253-msgrcv-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int msgrcv(int msqid, struct msgbuf *ptr,\n           int length, long msgtype, int flag);",
+            "reason": "The trailing parameters align beneath the first parameter in the msgrcv prototype."
+          }
+        ]
       },
       "a-p253-msgtype-zero": {
         "blocks": [
@@ -1081,7 +1137,14 @@
           "a-p254-msgctl-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <sys/types.h>\n#include <sys/ipc.h>\n#include <sys/msg.h>\n\nint msgctl(int msqid, int cmd, struct msqid_ds *buff);",
+            "reason": "Each header inclusion and the function declaration occupy separate rows."
+          }
+        ]
       },
       "a-p254-ipc-stat-code": {
         "blocks": [
@@ -1102,7 +1165,14 @@
           "a-p254-message-field-list"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "msg_perm.uid(소유자의 사용자 ID)\nmsg_perm.gid(소유자의 그룹 ID)\nmsg_perm.mode(허용 모드)\nmsg_qbytes(메시지 큐의 최대 크기)",
+            "reason": "Each row names one writable field and explains it in parentheses."
+          }
+        ]
       },
       "a-p254-ipc-rmid-code": {
         "blocks": [
@@ -1116,21 +1186,42 @@
           "a-p254-semaphore-data-struct"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <sys/types.h>\n#include <sys/ipc.h>\n#include <sys/shm.h>\n\nstruct semid_ds {\n    struct ipc_perm sem_perm;    /* ipc_perm 구조체 */\n    struct sem *sem_base;    /* 세마포어 항목에 대한 포인터 */\n    unsigned short sem_nsems;    /* 세마포어 항목 개수 */\n    time_t sem_otime;    /* 최종 semop()을 부른 시각 */\n    time_t sem_ctime;    /* 최종 semctl()을 부른 시각 */\n};",
+            "reason": "Each field declaration has its own row within the structure or union."
+          }
+        ]
       },
       "a-p255-semget-code": {
         "blocks": [
           "a-p255-semget-code"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <sys/types.h>\n#include <sys/ipc.h>\n#include <sys/sem.h>\n\nint semget(key_t key, int nsems, int semflag);",
+            "reason": "Each header inclusion and the function declaration occupy separate rows."
+          }
+        ]
       },
       "a-p255-sembuf-struct": {
         "blocks": [
           "a-p255-sembuf-struct"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct sembuf {\n    unsigned short sem_num;    /* 세마포어 번호 */\n    short sem_op;    /* 세마포어값 변경 사항 */\n    short sem_flg;    /* 변경 옵션 */\n};",
+            "reason": "Each field declaration has its own row within the structure or union."
+          }
+        ]
       },
       "a-p255-semop-code": {
         "blocks": [
@@ -1144,7 +1235,14 @@
           "a-p255-sem-struct"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct sem {\n    unsigned short semval;    /* 세마포어값 */\n    short sempid;    /* 최종 semop()를 부른 프로세스 ID */\n    unsigned short semncnt;    /* semval > cval이 되기를\n                             기다리는 프로세스의 수 */\n    unsigned short semzcnt;    /* semval=0을 기다리는 프로세스의\n                             개수 */\n};",
+            "reason": "Each field starts a new declaration. The continuation of the field comment aligns under the first comment row."
+          }
+        ]
       },
       "a-p255-semop-positive": {
         "blocks": [
@@ -1180,7 +1278,14 @@
           "b-p256-semun-tail"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "union semun {\n    int val;    /* SETVAL */\n    struct semid_ds *buff;    /* IPC_STAT, IPC_SET */\n    unsigned short *array; /* IPC_GETALL, IPC_SETALL */\n};",
+            "reason": "Each field declaration has its own row within the structure or union."
+          }
+        ]
       },
       "shmid": {
         "blocks": [
@@ -1188,7 +1293,14 @@
           "b-p256-shmid-struct"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <sys/types.h>\n#include <sys/ipc.h>\n#include <sys/shm.h>\nstruct shmid_ds {\n    struct ipc_perm shm_perm;    /* ipc_perm 구조체 */\n    int shm_segsz;    /* 세그먼트 크기 */\n    unsigned short shm_lpid;    /* 최종 조작 프로세스 ID */\n    unsigned short shm_cpid;    /* 생성자 ID */\n    unsigned short shm_nattach;    /* attached된 프로세스 수 */\n    unsigned short shm_cnattach; /* in-core attached 된\n                                    프로세스 수 */\n    time_t shm_atime;    /* 최종 attach 시각 */\n    time_t shm_dtime;    /* 최종 detach 시각 */\n    time_t shm_ctime;    /* 최종 change 시각 */\n};",
+            "reason": "Each field starts a new declaration. The continuation of the field comment aligns under the first comment row."
+          }
+        ]
       },
       "b-p256-shmget-code": {
         "blocks": [

@@ -7851,3 +7851,11 @@ place two calls and the intervening push at the same three offsets.
 The segment arithmetic uses three rows for the operands and sum. Two
 DEBUG transcripts already carry decisions and eight entries are single
 lines. All 185 March reader exports matched the preceding build.
+
+March 1993 article 0017, interprocess communication examples. Recorded
+Keep for 94 boundaries in API declarations, field descriptions and data
+structures. The msgrcv prototype aligns its remaining parameters beneath
+the first one. Listings 1 and 2 have separately numbered command, source
+and session ranges. Listing 1 prints one sequence number per iteration,
+matching the ten output rows numbered 32 through 41 by the program.
+All 185 March exports matched the preceding build byte for byte.
