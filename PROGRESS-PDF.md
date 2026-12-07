@@ -10220,3 +10220,12 @@ between the twenty source panels on pages 190–195. The range check
 starts a new instruction after the FR assignment. The final panel begins
 with the ERRMSG label after the preceding heading. Kept these boundaries
 and verified the two existing string joins in the reader build.
+
+October and November 1985 catalog coverage check. Matched all 261 October
+and 151 November catalog entries to reader exports in both directions.
+Each of the 191 October and 105 November multiline entries has a
+boundary decision or review note. The remaining exports have one row.
+Rebuilt the collection volunteer reader and ran the reader inventory
+audit across 7,742 exports, 12,830 figure records, eight reviewed tables
+and fifteen addressed prose records. This checks reader coverage and
+text agreement; individual boundary evidence remains in the catalogs.
