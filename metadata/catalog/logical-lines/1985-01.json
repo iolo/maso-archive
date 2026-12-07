@@ -627,6 +627,496 @@
         ],
         "format": "txt"
       }
+    },
+    "0001": {
+      "sound-printout": {
+        "items": [
+          "f-list1-open-text",
+          "f-z80-011-text",
+          "f-z80-061-text",
+          "f-z80-111-text",
+          "f-z80-161-text",
+          "f-z80-211-text",
+          "f-z80-261-text",
+          "f-z80-311-text",
+          "f-z80-361-text",
+          "f-z80-411-text"
+        ],
+        "format": "txt"
+      },
+      "sound-demo": {
+        "items": [
+          "f-demo-a-text",
+          "f-demo-b-text"
+        ],
+        "format": "bas"
+      },
+      "search-loop": {
+        "items": [
+          "f-example-text"
+        ],
+        "format": "bas"
+      },
+      "search-printout": {
+        "items": [
+          "f-search-174-a-text",
+          "f-search-174-b-text",
+          "f-search-175-a-text",
+          "f-search-175-b-text",
+          "f-search-176-a-text",
+          "f-search-176-b-text",
+          "f-search-177-a-text",
+          "f-search-177-b-text",
+          "f-search-178-a-text",
+          "f-search-178-b-text",
+          "f-search-179-a-text",
+          "f-search-179-b-text",
+          "f-search-180-a-text",
+          "f-search-180-b-text",
+          "f-search-181-a-text"
+        ],
+        "format": "txt"
+      },
+      "search-demo": {
+        "items": [
+          "f-search-181-b-text"
+        ],
+        "format": "bas"
+      }
+    },
+    "0002": {
+      "fire": {
+        "items": [
+          "ap-fire-code-text"
+        ],
+        "format": "asm"
+      },
+      "l1": {
+        "items": [
+          "ap-l1-a-text",
+          "ap-l1-b-text",
+          "ap-l1-c-text"
+        ],
+        "format": "txt"
+      },
+      "l2": {
+        "items": [
+          "ap-l2-a-text",
+          "ap-l2-b-text"
+        ],
+        "format": "txt"
+      },
+      "l3": {
+        "items": [
+          "ap-l3-a-text",
+          "ap-l3-b-text",
+          "ap-l3-c-text"
+        ],
+        "format": "txt"
+      },
+      "l4": {
+        "items": [
+          "ap-l4-a-text",
+          "ap-l4-b-text",
+          "ap-l4-c-text",
+          "ap-l4-d-text",
+          "ap-l4-e-text",
+          "ap-l4-f-text",
+          "ap-l4-g-text",
+          "ap-l4-h-text"
+        ],
+        "format": "txt"
+      },
+      "l5": {
+        "items": [
+          "ap-l5-text"
+        ],
+        "format": "bas"
+      }
+    },
+    "0003": {
+      "p38-list": {
+        "items": [
+          "p38-list-1"
+        ],
+        "format": "bas"
+      },
+      "p39-list": {
+        "items": [
+          "p39-list-1"
+        ],
+        "format": "bas"
+      },
+      "p40-go": {
+        "items": [
+          "p40-go-1"
+        ],
+        "format": "bas"
+      },
+      "p40-on": {
+        "items": [
+          "p40-on-1"
+        ],
+        "format": "bas"
+      },
+      "p40-amp": {
+        "items": [
+          "p40-amp-1"
+        ],
+        "format": "bas"
+      },
+      "p40-goto": {
+        "items": [
+          "p40-goto-1"
+        ],
+        "format": "bas"
+      },
+      "p40-goto-demo": {
+        "items": [
+          "p40-goto-demo-1"
+        ],
+        "format": "bas"
+      },
+      "p40-prompt": {
+        "items": [
+          "p40-prompt-1"
+        ],
+        "format": "txt"
+      },
+      "p40-gosub": {
+        "items": [
+          "p40-gosub-1"
+        ],
+        "format": "bas"
+      },
+      "p40-gosub-demo": {
+        "items": [
+          "p40-gosub-demo-1"
+        ],
+        "format": "bas"
+      },
+      "p40-delete-list": {
+        "items": [
+          "p40-delete-list-1"
+        ],
+        "format": "bas"
+      },
+      "p41-mole-list": {
+        "items": [
+          "p41-mole-list-1"
+        ],
+        "format": "bas"
+      },
+      "p41-shape-list": {
+        "items": [
+          "p41-shape-list-1"
+        ],
+        "format": "bas"
+      },
+      "p41-sort-list": {
+        "items": [
+          "p41-sort-list-1"
+        ],
+        "format": "bas"
+      },
+      "p42-people-list": {
+        "items": [
+          "p42-people-list-1"
+        ],
+        "format": "bas"
+      },
+      "p42-fourier-list": {
+        "items": [
+          "p42-fourier-list-1"
+        ],
+        "format": "bas"
+      },
+      "p42-baseball-list": {
+        "items": [
+          "p42-baseball-list-1"
+        ],
+        "format": "bas"
+      },
+      "p43-if-list": {
+        "items": [
+          "p43-if-list-1"
+        ],
+        "format": "bas"
+      },
+      "p43-scope-list": {
+        "items": [
+          "p43-scope-list-1"
+        ],
+        "format": "bas"
+      },
+      "p43-apple-list": {
+        "items": [
+          "p43-apple-list-1"
+        ],
+        "format": "bas"
+      },
+      "p44-triangle-list": {
+        "items": [
+          "p44-triangle-list-1"
+        ],
+        "format": "bas"
+      },
+      "p44-farmer-list": {
+        "items": [
+          "p44-farmer-list-1"
+        ],
+        "format": "bas"
+      },
+      "p44-organ-list": {
+        "items": [
+          "p44-organ-list-1"
+        ],
+        "format": "bas"
+      },
+      "p45-organ-asm": {
+        "items": [
+          "p45-organ-asm-1"
+        ],
+        "format": "txt"
+      },
+      "p45-graphics-list": {
+        "items": [
+          "p45-graphics-list-1"
+        ],
+        "format": "bas"
+      },
+      "p45-surface-list": {
+        "items": [
+          "p45-surface-list-1"
+        ],
+        "format": "bas"
+      },
+      "p45-letter-list": {
+        "items": [
+          "p45-letter-list-1"
+        ],
+        "format": "bas"
+      },
+      "p46-line-form": {
+        "items": [
+          "p46-line-form-1"
+        ],
+        "format": "txt"
+      },
+      "p46-line-short": {
+        "items": [
+          "p46-line-short-1"
+        ],
+        "format": "txt"
+      },
+      "p46-curve-list": {
+        "items": [
+          "p46-curve-list-1"
+        ],
+        "format": "bas"
+      },
+      "p47-festival-list": {
+        "items": [
+          "p47-festival-list-1"
+        ],
+        "format": "bas"
+      },
+      "p47-calc-list": {
+        "items": [
+          "p47-calc-list-1"
+        ],
+        "format": "bas"
+      },
+      "p48-beep-list": {
+        "items": [
+          "p48-beep-list-1"
+        ],
+        "format": "bas"
+      },
+      "p48-glyph-list": {
+        "items": [
+          "p48-glyph-list-1"
+        ],
+        "format": "bas"
+      },
+      "p48-alpha-list": {
+        "items": [
+          "p48-alpha-list-1"
+        ],
+        "format": "bas"
+      },
+      "p48-organ-list": {
+        "items": [
+          "p48-organ-list-1"
+        ],
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Join",
+            "match": "1 CLS:CALL2879:BEEP:MEM$(4891,48\n)=\"i     dso      bn      a     ",
+            "replacement": "1 CLS:CALL2879:BEEP:MEM$(4891,48)=\"i     dso      bn      a     ",
+            "reason": "The 32-column display continues the same numbered statement. Preserve all literal spaces."
+          },
+          {
+            "decision": "Join",
+            "match": ")=\"i     dso      bn      a     \n  gl    c fk      e\":LOCATE9,6:P",
+            "replacement": ")=\"i     dso      bn      a       gl    c fk      e\":LOCATE9,6:P",
+            "reason": "The 32-column display continues the same numbered statement. Preserve all literal spaces."
+          },
+          {
+            "decision": "Join",
+            "match": "  gl    c fk      e\":LOCATE9,6:P\nRINT\"S D   G H J\",,,\"Z X C V B N",
+            "replacement": "  gl    c fk      e\":LOCATE9,6:PRINT\"S D   G H J\",,,\"Z X C V B N",
+            "reason": "The 32-column display continues the same numbered statement. Preserve all literal spaces."
+          },
+          {
+            "decision": "Join",
+            "match": "RINT\"S D   G H J\",,,\"Z X C V B N\n M ,\":LABEL\"S\":A$=INKEY$:SOUND8,",
+            "replacement": "RINT\"S D   G H J\",,,\"Z X C V B N M ,\":LABEL\"S\":A$=INKEY$:SOUND8,",
+            "reason": "The 32-column display continues the same numbered statement. Preserve all literal spaces."
+          },
+          {
+            "decision": "Join",
+            "match": " M ,\":LABEL\"S\":A$=INKEY$:SOUND8,\nL:IFA$=\"\"L=L+(L>0)+.9:GOTO\"S\"ELS",
+            "replacement": " M ,\":LABEL\"S\":A$=INKEY$:SOUND8,L:IFA$=\"\"L=L+(L>0)+.9:GOTO\"S\"ELS",
+            "reason": "The 32-column display continues the same numbered statement. Preserve all literal spaces."
+          },
+          {
+            "decision": "Join",
+            "match": "L:IFA$=\"\"L=L+(L>0)+.9:GOTO\"S\"ELS\nEBEEPASC(A$):L=15:GOTO\"S\"",
+            "replacement": "L:IFA$=\"\"L=L+(L>0)+.9:GOTO\"S\"ELSEBEEPASC(A$):L=15:GOTO\"S\"",
+            "reason": "The 32-column display continues the same numbered statement. Preserve all literal spaces."
+          }
+        ]
+      },
+      "p49-base-example": {
+        "items": [
+          "p49-base-example-1"
+        ],
+        "format": "txt"
+      },
+      "p49-base-list": {
+        "items": [
+          "p49-base-list-1"
+        ],
+        "format": "bas"
+      },
+      "p49-piano-list": {
+        "items": [
+          "p49-piano-list-1"
+        ],
+        "format": "bas"
+      },
+      "p49-dragon-list": {
+        "items": [
+          "p49-dragon-list-1"
+        ],
+        "format": "bas"
+      },
+      "p49-invert-list": {
+        "items": [
+          "p49-invert-list-1"
+        ],
+        "format": "bas"
+      },
+      "p50-check-list": {
+        "items": [
+          "p50-check-list-1"
+        ],
+        "format": "bas"
+      },
+      "p50-drive-list": {
+        "items": [
+          "p50-drive-list-1"
+        ],
+        "format": "bas"
+      },
+      "p50-race-list": {
+        "items": [
+          "p50-race-list-1"
+        ],
+        "format": "bas"
+      },
+      "p50-disks-list": {
+        "items": [
+          "p50-disks-list-1"
+        ],
+        "format": "bas"
+      },
+      "p51-sort-list": {
+        "items": [
+          "p51-sort-list-1"
+        ],
+        "format": "bas"
+      },
+      "p51-band-list": {
+        "items": [
+          "p51-band-list-1"
+        ],
+        "format": "bas"
+      },
+      "p51-start-list": {
+        "items": [
+          "p51-start-list-1"
+        ],
+        "format": "bas"
+      },
+      "p51-star-list": {
+        "items": [
+          "p51-star-list-1"
+        ],
+        "format": "bas"
+      },
+      "p51-gift-list": {
+        "items": [
+          "p51-gift-list-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0004": {
+      "settings": {
+        "items": [
+          "g-def-basic-1"
+        ],
+        "format": "bas"
+      },
+      "spas-extra": {
+        "items": [
+          "g-list66-1",
+          "g-list67-init-1",
+          "g-list67-io-1",
+          "g-list67-print-1",
+          "g-list67-bands-1",
+          "g-list67-weights-1",
+          "g-list67-menu-1",
+          "g-list68-menu-1",
+          "g-list68-data-1",
+          "g-list68-names-1",
+          "g-list68-subjects-1",
+          "g-list68-scores-1",
+          "g-list69-keys-1",
+          "g-list69-totals-1",
+          "g-list69-rank-1",
+          "g-list69-deviation-1",
+          "g-list69-output-1",
+          "g-list70-menu-1",
+          "g-list70-grades-1",
+          "g-list70-ranks-1",
+          "g-list70-words-1",
+          "g-list71-words-1",
+          "g-list71-dist-1",
+          "g-list71-graph-1",
+          "g-list72-menu-1",
+          "g-list72-names-1",
+          "g-list72-scores-1",
+          "g-list72-card-1",
+          "g-list73-card-1",
+          "g-list73-menu-1",
+          "g-list73-data-1"
+        ],
+        "format": "bas"
+      }
     }
   }
 }

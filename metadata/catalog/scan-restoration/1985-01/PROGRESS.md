@@ -257,3 +257,15 @@ onto a second paper row. Joining those fragments restores one 16-byte record.
 The two-line register example beginning 0000=H remains Uncertain. Both lines
 and their indentation are retained. The exported dump rows each contain 16
 printed byte fields, and all 37 files matched their reader text byte for byte.
+
+### January 1985 · mapped code coverage
+
+The two feature articles, one-line contest and grade-processing article now
+have exports. In the contest organ entry on p. 48, each of the first six
+display rows ends at column 32. Reading directly across those boundaries
+restores PRINT and ELSE and preserves every space in the keyboard strings.
+The settings excerpt and the 414-line SPAS-EXTRA program have separate
+downloads. The assembler printouts retain their address and byte columns.
+All articles with mapped code regions have export recipes, and every local
+download matched its generated reader text. Embedded examples and browser
+clipboard verification remain open.
