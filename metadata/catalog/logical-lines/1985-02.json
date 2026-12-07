@@ -2005,6 +2005,556 @@
           }
         ]
       }
+    },
+    "0055": {
+      "list1": {
+        "blocks": [
+          "list-a",
+          "list-b",
+          "list-c",
+          "list-d",
+          "list-e",
+          "list-f",
+          "list-g",
+          "list-h",
+          "list-i"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "1160 DATA 03, 0F, 1F, 1F, FF, 0A, 05, 0A, 01,\n00, 00, 00, 00, 00, 0E, 1E",
+            "replacement": "1160 DATA 03, 0F, 1F, 1F, FF, 0A, 05, 0A, 01, 00, 00, 00, 00, 00, 0E, 1E"
+          },
+          {
+            "match": "1170 DATA C0, B0, D8, D8, FF, A0, 50, A0, 40,\n00, 00, 00, 00, 00, 70, 78",
+            "replacement": "1170 DATA C0, B0, D8, D8, FF, A0, 50, A0, 40, 00, 00, 00, 00, 00, 70, 78"
+          },
+          {
+            "match": "1190 DATA 00, 00, 00, 00, 00, 15, 1A, 35, AE,\nF3, 7F, 3F, 0F, 0F, 00, 00",
+            "replacement": "1190 DATA 00, 00, 00, 00, 00, 15, 1A, 35, AE, F3, 7F, 3F, 0F, 0F, 00, 00"
+          },
+          {
+            "match": "1200 DATA 00, 00, 00, 00, 00, 58, A8, 5A, B5,\nCF, FE, FC, F0, F0, 00, 00",
+            "replacement": "1200 DATA 00, 00, 00, 00, 00, 58, A8, 5A, B5, CF, FE, FC, F0, F0, 00, 00"
+          },
+          {
+            "match": "1220 DATA 02, 36, 66, CC, CC, EC, 66, 31, 0E,\n0D, 09, 07, 03, 05, 05, 03",
+            "replacement": "1220 DATA 02, 36, 66, CC, CC, EC, 66, 31, 0E, 0D, 09, 07, 03, 05, 05, 03"
+          },
+          {
+            "match": "1230 DATA 40, 6C, 66, 33, 33, 37, 66, 8C, 70,\nB0, 96, E2, C6, 9E, FC, F0",
+            "replacement": "1230 DATA 40, 6C, 66, 33, 33, 37, 66, 8C, 70, B0, 96, E2, C6, 9E, FC, F0"
+          },
+          {
+            "match": "1250 DATA 01, 1B, 3B, 72, 66, 76, 33, 19, 0E,\n09, 6B, 47, 63, 79, 3F, 0F",
+            "replacement": "1250 DATA 01, 1B, 3B, 72, 66, 76, 33, 19, 0E, 09, 6B, 47, 63, 79, 3F, 0F"
+          },
+          {
+            "match": "1260 DATA 80, D8, DC, 4E, 66, 6E, CC, 98, 70,\n90, D0, E0, C0, A0, A0, C0",
+            "replacement": "1260 DATA 80, D8, DC, 4E, 66, 6E, CC, 98, 70, 90, D0, E0, C0, A0, A0, C0"
+          },
+          {
+            "match": "1280 DATA 00, 00, 00, 00, 03, 07, 0F, 1E, 3D,\n3A, 74, 68, 30, 00, 00, 00",
+            "replacement": "1280 DATA 00, 00, 00, 00, 03, 07, 0F, 1E, 3D, 3A, 74, 68, 30, 00, 00, 00"
+          },
+          {
+            "match": "1290 DATA 00, 00, 00, E0, F8, F4, 7A, 9A, 0C,\n00, 00, 00, 00, 00, 00, 00",
+            "replacement": "1290 DATA 00, 00, 00, E0, F8, F4, 7A, 9A, 0C, 00, 00, 00, 00, 00, 00, 00"
+          },
+          {
+            "match": "1310 DATA 00, 00, 00, 00, 00, 00, 00, 30, 59,\n5E, 2F, 1F, 07, 00, 00, 00",
+            "replacement": "1310 DATA 00, 00, 00, 00, 00, 00, 00, 30, 59, 5E, 2F, 1F, 07, 00, 00, 00"
+          },
+          {
+            "match": "1320 DATA 00, 00, 00, 0C, 16, 2E, 5C, BC, 78,\nF0, E0, C0, 00, 00, 00, 00",
+            "replacement": "1320 DATA 00, 00, 00, 0C, 16, 2E, 5C, BC, 78, F0, E0, C0, 00, 00, 00, 00"
+          },
+          {
+            "match": "1340 DATA 03, 03, 07, 04, 0E, 07, 01, 47, 6F,\n3B, 1B, 03, 03, 0E, 1C, 18",
+            "replacement": "1340 DATA 03, 03, 07, 04, 0E, 07, 01, 47, 6F, 3B, 1B, 03, 03, 0E, 1C, 18"
+          },
+          {
+            "match": "1350 DATA C0, C0, E0, E6, E6, CE, 9C, F8, F0,\nE0, C0, C0, F8, 7C, 1C, 0C",
+            "replacement": "1350 DATA C0, C0, E0, E6, E6, CE, 9C, F8, F0, E0, C0, C0, F8, 7C, 1C, 0C"
+          },
+          {
+            "match": "1370 DATA 03, 03, 07, 67, 67, 73, 39, 1F, 0F,\n07, 03, 03, 1F, 3E, 38, 30",
+            "replacement": "1370 DATA 03, 03, 07, 67, 67, 73, 39, 1F, 0F, 07, 03, 03, 1F, 3E, 38, 30"
+          },
+          {
+            "match": "1380 DATA C0, C0, A0, 20, F0, E0, 80, E2, F6,\nDC, D8, C0, C0, 70, 38, 18",
+            "replacement": "1380 DATA C0, C0, A0, 20, F0, E0, 80, E2, F6, DC, D8, C0, C0, 70, 38, 18"
+          },
+          {
+            "match": "1400 DATA 80, 25, 48, 84, 52, 10, 05, 48, 12,\n40, 24, 0A, 21, 88, 42, 01",
+            "replacement": "1400 DATA 80, 25, 48, 84, 52, 10, 05, 48, 12, 40, 24, 0A, 21, 88, 42, 01"
+          },
+          {
+            "match": "1410 DATA 40, 04, 52, 84, 28, 05, 40, 8A, 20,\n04, 80, 29, 02, C9, 12, 02",
+            "replacement": "1410 DATA 40, 04, 52, 84, 28, 05, 40, 8A, 20, 04, 80, 29, 02, C9, 12, 02"
+          },
+          {
+            "match": "1430 DATA 00, 00, 00, 11, 04, 00, 0A, 11, 04,\n0A, 01, 04, 00, 00, 00, 00",
+            "replacement": "1430 DATA 00, 00, 00, 11, 04, 00, 0A, 11, 04, 0A, 01, 04, 00, 00, 00, 00"
+          },
+          {
+            "match": "1440 DATA 00, 00, 40, 00, 80, 20, 80, 10, 40,\n00, 28, 40, 00, 00, 00, 00",
+            "replacement": "1440 DATA 00, 00, 40, 00, 80, 20, 80, 10, 40, 00, 28, 40, 00, 00, 00, 00"
+          },
+          {
+            "match": "1460 DATA 00, 00, 00, 07, 04, 0C, 18, 7F, 5C,\n78, 58, 7F, 63, 00, 00, 00",
+            "replacement": "1460 DATA 00, 00, 00, 07, 04, 0C, 18, 7F, 5C, 78, 58, 7F, 63, 00, 00, 00"
+          },
+          {
+            "match": "1470 DATA 00, 00, 00, C0, C0, C0, FF, FF, EB,\nFF, EB, FF, C0, 00, 00, 00",
+            "replacement": "1470 DATA 00, 00, 00, C0, C0, C0, FF, FF, EB, FF, EB, FF, C0, 00, 00, 00"
+          },
+          {
+            "match": "1490 DATA 00, 00, 00, 00, 02, 02, 04, 00, 83,\n87, 87, 80, 9C, 36, 36, 1C",
+            "replacement": "1490 DATA 00, 00, 00, 00, 02, 02, 04, 00, 83, 87, 87, 80, 9C, 36, 36, 1C"
+          },
+          {
+            "match": "1500 DATA 00, 00, 00, 00, 20, 20, 00, 00, 14,\n08, 14, 00, 38, 6C, 6C, 38",
+            "replacement": "1500 DATA 00, 00, 00, 00, 20, 20, 00, 00, 14, 08, 14, 00, 38, 6C, 6C, 38"
+          },
+          {
+            "match": "1520 DATA 08, 0C, 14, 5A, 76, 5D, BB, D7, EE,\n57, 35, 2F, 7D, 3B, 0F, 02",
+            "replacement": "1520 DATA 08, 0C, 14, 5A, 76, 5D, BB, D7, EE, 57, 35, 2F, 7D, 3B, 0F, 02"
+          },
+          {
+            "match": "1530 DATA 04, 84, 25, 98, A4, F8, A8, FE, AE,\n76, EA, DC, EC, 58, B2, 10",
+            "replacement": "1530 DATA 04, 84, 25, 98, A4, F8, A8, FE, AE, 76, EA, DC, EC, 58, B2, 10"
+          },
+          {
+            "match": "2490 IF ( X > 0 ) AND ( JY = 7 ) THEN X = X -\n1 ELSE IF ( X < 30 ) AND ( JY = 3 ) THEN X = X",
+            "replacement": "2490 IF ( X > 0 ) AND ( JY = 7 ) THEN X = X - 1 ELSE IF ( X < 30 ) AND ( JY = 3 ) THEN X = X"
+          },
+          {
+            "match": "1 ELSE IF ( X < 30 ) AND ( JY = 3 ) THEN X = X\n+ 1",
+            "replacement": "1 ELSE IF ( X < 30 ) AND ( JY = 3 ) THEN X = X + 1"
+          },
+          {
+            "match": "2520 IF ( STRIG ( 0 )) AND ( VE = 0 ) THEN VE\n= 1 : VZ = 4 : VX = X : VY = 18",
+            "replacement": "2520 IF ( STRIG ( 0 )) AND ( VE = 0 ) THEN VE = 1 : VZ = 4 : VX = X : VY = 18"
+          },
+          {
+            "match": "2580 PUT SPRITE 5, (( 120 + INT ( RND ( 1 ) *\n17 ) - 8 ), 160 + INT ( RND ( 1 ) * 9 ) - 8 ),",
+            "replacement": "2580 PUT SPRITE 5, (( 120 + INT ( RND ( 1 ) * 17 ) - 8 ), 160 + INT ( RND ( 1 ) * 9 ) - 8 ),"
+          },
+          {
+            "match": "17 ) - 8 ), 160 + INT ( RND ( 1 ) * 9 ) - 8 ),\n9, 12",
+            "replacement": "17 ) - 8 ), 160 + INT ( RND ( 1 ) * 9 ) - 8 ), 9, 12"
+          },
+          {
+            "match": "2670 IF ( TY ( U ) > 3 ) AND ( TY ( U ) < 15 )\nTHEN IF ( TX ( U ) > 13 ) AND ( TX ( U ) < 18",
+            "replacement": "2670 IF ( TY ( U ) > 3 ) AND ( TY ( U ) < 15 ) THEN IF ( TX ( U ) > 13 ) AND ( TX ( U ) < 18"
+          },
+          {
+            "match": "THEN IF ( TX ( U ) > 13 ) AND ( TX ( U ) < 18\n) THEN TY ( U ) = TY ( U ) + SGN ( MY - TY (",
+            "replacement": "THEN IF ( TX ( U ) > 13 ) AND ( TX ( U ) < 18 ) THEN TY ( U ) = TY ( U ) + SGN ( MY - TY ("
+          },
+          {
+            "match": ") THEN TY ( U ) = TY ( U ) + SGN ( MY - TY (\nU )) ELSE TY ( U ) = TY ( U ) + INT ( RND ( 1",
+            "replacement": ") THEN TY ( U ) = TY ( U ) + SGN ( MY - TY ( U )) ELSE TY ( U ) = TY ( U ) + INT ( RND ( 1"
+          },
+          {
+            "match": "U )) ELSE TY ( U ) = TY ( U ) + INT ( RND ( 1\n) * 3 ) - 1",
+            "replacement": "U )) ELSE TY ( U ) = TY ( U ) + INT ( RND ( 1 ) * 3 ) - 1"
+          },
+          {
+            "match": "2680 PUT SPRITE U, (( TX ( U ) * 8 ), TY ( U )\n* 8 ), 1, JP",
+            "replacement": "2680 PUT SPRITE U, (( TX ( U ) * 8 ), TY ( U ) * 8 ), 1, JP"
+          },
+          {
+            "match": "2690 IF ( TX ( U ) > 30 ) OR ( TX ( U ) < 0 )\nTHEN Q ( U ) = 0",
+            "replacement": "2690 IF ( TX ( U ) > 30 ) OR ( TX ( U ) < 0 ) THEN Q ( U ) = 0"
+          },
+          {
+            "match": "2700 IF ( VX > = TX ( U ) - 1 ) AND⟦small low mark⟧( VX < = T\nX ( U ) + 1 ) AND ( VY > = TY ( U ) - 1 ) AND",
+            "replacement": "2700 IF ( VX > = TX ( U ) - 1 ) AND⟦small low mark⟧( VX < = TX ( U ) + 1 ) AND ( VY > = TY ( U ) - 1 ) AND"
+          },
+          {
+            "match": "X ( U ) + 1 ) AND ( VY > = TY ( U ) - 1 ) AND\n( VY < = TY ( U ) + 1 ) THEN GOSUB 2750",
+            "replacement": "X ( U ) + 1 ) AND ( VY > = TY ( U ) - 1 ) AND ( VY < = TY ( U ) + 1 ) THEN GOSUB 2750"
+          },
+          {
+            "match": "2710 IF ( TX ( U ) > = 14 ) AND ( TX ( U ) < =\n16 ) AND ( MY > = TY ( U ) - 1 ) AND ( MY < =",
+            "replacement": "2710 IF ( TX ( U ) > = 14 ) AND ( TX ( U ) < = 16 ) AND ( MY > = TY ( U ) - 1 ) AND ( MY < ="
+          },
+          {
+            "match": "16 ) AND ( MY > = TY ( U ) - 1 ) AND ( MY < =\nTY ( U ) + 1 ) THEN 3820",
+            "replacement": "16 ) AND ( MY > = TY ( U ) - 1 ) AND ( MY < = TY ( U ) + 1 ) THEN 3820"
+          },
+          {
+            "match": "2770 PUT SPRITE U, (( TX ( U ) * 8 ), TY ( U )\n* 8 ), 1, 8",
+            "replacement": "2770 PUT SPRITE U, (( TX ( U ) * 8 ), TY ( U ) * 8 ), 1, 8"
+          },
+          {
+            "match": "2800 PUT SPRITE U, (( TX ( U ) * 8 ), TY ( U )\n* 8 ), 1, 9",
+            "replacement": "2800 PUT SPRITE U, (( TX ( U ) * 8 ), TY ( U ) * 8 ), 1, 9"
+          },
+          {
+            "match": "3000 IF VZ = 4 THEN VY = VY - 2 ELSE VY = VY +\n2",
+            "replacement": "3000 IF VZ = 4 THEN VY = VY - 2 ELSE VY = VY + 2"
+          },
+          {
+            "match": "3010 PUT SPRITE 2, (( VX * 8 ), VY * 8 ), 13,\nVZ",
+            "replacement": "3010 PUT SPRITE 2, (( VX * 8 ), VY * 8 ), 13, VZ"
+          },
+          {
+            "match": "3020 IF VY = 2 THEN VX = VX - 2 : VZ = 5 ELSE\nIF VY = 18 THEN VE = 0 : PUT SPRITE 2, ( 0, 20",
+            "replacement": "3020 IF VY = 2 THEN VX = VX - 2 : VZ = 5 ELSE IF VY = 18 THEN VE = 0 : PUT SPRITE 2, ( 0, 20"
+          },
+          {
+            "match": "IF VY = 18 THEN VE = 0 : PUT SPRITE 2, ( 0, 20\n9 )",
+            "replacement": "IF VY = 18 THEN VE = 0 : PUT SPRITE 2, ( 0, 209 )"
+          },
+          {
+            "match": "3500 PRINT \"STAGE \" RIGHT$ ( \"00\" + RIGHT$ ( S\nTR$ ( RU ), LEN ( STR$ ( RU )) - 1 ), 3 ) \" CL",
+            "replacement": "3500 PRINT \"STAGE \" RIGHT$ ( \"00\" + RIGHT$ ( STR$ ( RU ), LEN ( STR$ ( RU )) - 1 ), 3 ) \" CL"
+          },
+          {
+            "match": "TR$ ( RU ), LEN ( STR$ ( RU )) - 1 ), 3 ) \" CL\nEAR !\"",
+            "replacement": "TR$ ( RU ), LEN ( STR$ ( RU )) - 1 ), 3 ) \" CLEAR !\""
+          },
+          {
+            "match": "3650 PRINT \"  BONUS \" RIGHT$ ( \"000\" + RIGHT$\n( STR$ ( BN ), LEN ( STR$ ( BN )) - 1 ), 4 ) \"",
+            "replacement": "3650 PRINT \"  BONUS \" RIGHT$ ( \"000\" + RIGHT$ ( STR$ ( BN ), LEN ( STR$ ( BN )) - 1 ), 4 ) \""
+          },
+          {
+            "match": "( STR$ ( BN ), LEN ( STR$ ( BN )) - 1 ), 4 ) \"\n  \"",
+            "replacement": "( STR$ ( BN ), LEN ( STR$ ( BN )) - 1 ), 4 ) \"  \""
+          },
+          {
+            "match": "4100 IF INKEY$ = CHR$ ( 13 ) GOTO 1560 ELSE 41\n00",
+            "replacement": "4100 IF INKEY$ = CHR$ ( 13 ) GOTO 1560 ELSE 4100"
+          },
+          {
+            "match": "4180 PRINT#1, RIGHT$ ( \"0000\" + RIGHT$ ( STR$\n( S ), LEN ( STR$ ( S )) - 1 ), 5 )",
+            "replacement": "4180 PRINT#1, RIGHT$ ( \"0000\" + RIGHT$ ( STR$ ( S ), LEN ( STR$ ( S )) - 1 ), 5 )"
+          },
+          {
+            "match": "4200 PRINT#1, RIGHT$ ( \"0\" + RIGHT$ ( STR$ ( M\nS ), LEN ( STR$ ( MS )) - 1 ), 2 )",
+            "replacement": "4200 PRINT#1, RIGHT$ ( \"0\" + RIGHT$ ( STR$ ( MS ), LEN ( STR$ ( MS )) - 1 ), 2 )"
+          },
+          {
+            "match": "4220 PRINT#1, RIGHT$ ( \"0000\" + RIGHT$ ( STR$\n( H ), LEN ( STR$ ( H )) - 1 ), 5 )",
+            "replacement": "4220 PRINT#1, RIGHT$ ( \"0000\" + RIGHT$ ( STR$ ( H ), LEN ( STR$ ( H )) - 1 ), 5 )"
+          },
+          {
+            "match": "4240 PRINT#1, RIGHT$ ( \"00\" + RIGHT$ ( STR$ (\nRU ), LEN ( STR$ ( RU )) - 1 ), 3 )",
+            "replacement": "4240 PRINT#1, RIGHT$ ( \"00\" + RIGHT$ ( STR$ ( RU ), LEN ( STR$ ( RU )) - 1 ), 3 )"
+          },
+          {
+            "match": "4320 PRINT#1, RIGHT$ ( \"0\" + RIGHT$ ( STR$ ( M\nE ), LEN ( STR$ ( ME )) - 1 ), 2 )",
+            "replacement": "4320 PRINT#1, RIGHT$ ( \"0\" + RIGHT$ ( STR$ ( ME ), LEN ( STR$ ( ME )) - 1 ), 2 )"
+          },
+          {
+            "match": "4680 PLAY \"V13O4L3DEDF10L4F6E10\", \"V12O3L3FEF6\n1OL4GAF10\"",
+            "replacement": "4680 PLAY \"V13O4L3DEDF10L4F6E10\", \"V12O3L3FEF61OL4GAF10\""
+          }
+        ]
+      }
+    },
+    "0053": {
+      "list1": {
+        "blocks": [
+          "list-a",
+          "list-b",
+          "list-c",
+          "list-d",
+          "list-e",
+          "list-f",
+          "list-g"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "1040 IF INT (NG% * RND (1) + 1) < =\nLE% THEN 1090",
+            "replacement": "1040 IF INT (NG% * RND (1) + 1) < = LE% THEN 1090"
+          },
+          {
+            "match": "1050 IF MH%(L) < HP% THEN MH%(L) = MH%\n(L) + IN%: GOTO 1140",
+            "replacement": "1050 IF MH%(L) < HP% THEN MH%(L) = MH%(L) + IN%: GOTO 1140"
+          },
+          {
+            "match": "1060 IF MH%(L) > HP% THEN MH%(L) = MH%\n(L) - IN%: GOTO 1140",
+            "replacement": "1060 IF MH%(L) > HP% THEN MH%(L) = MH%(L) - IN%: GOTO 1140"
+          },
+          {
+            "match": "1070 IF MV%(L) < VP% THEN MV%(L) = MV%\n(L) + IN%: GOTO 1140",
+            "replacement": "1070 IF MV%(L) < VP% THEN MV%(L) = MV%(L) + IN%: GOTO 1140"
+          },
+          {
+            "match": "1080 IF MV%(L) > VP% THEN MV%(L) = MV%\n(L) - IN%: GOTO 1140",
+            "replacement": "1080 IF MV%(L) > VP% THEN MV%(L) = MV%(L) - IN%: GOTO 1140"
+          },
+          {
+            "match": "1100 IF R1% = 1 AND MH%(L) > 9 THEN MH\n%(L) = MH%(L) - IN%: GOTO 1140",
+            "replacement": "1100 IF R1% = 1 AND MH%(L) > 9 THEN MH%(L) = MH%(L) - IN%: GOTO 1140"
+          },
+          {
+            "match": "1110 IF R1% = 2 AND MH%(L) < 270 THEN\nMH%(L) = MH%(L) + IN%: GOTO 1140",
+            "replacement": "1110 IF R1% = 2 AND MH%(L) < 270 THEN MH%(L) = MH%(L) + IN%: GOTO 1140"
+          },
+          {
+            "match": "1120 IF R1% = 3 AND MV%(L) > 9 THEN MV\n%(L) = MV%(L) - IN%: GOTO 1140",
+            "replacement": "1120 IF R1% = 3 AND MV%(L) > 9 THEN MV%(L) = MV%(L) - IN%: GOTO 1140"
+          },
+          {
+            "match": "1130 IF R1% = 4 AND MV%(L) < 144 THEN\nMV%(L) = MV%(L) + IN%",
+            "replacement": "1130 IF R1% = 4 AND MV%(L) < 144 THEN MV%(L) = MV%(L) + IN%"
+          },
+          {
+            "match": "1170 IF MH%(L) = HP% AND MV%(L) = VP% THEN\n1690",
+            "replacement": "1170 IF MH%(L) = HP% AND MV%(L) = VP% THEN 1690"
+          },
+          {
+            "match": "1180 IF CL% = 25 THEN XDRAW MT% AT MH\n%(L),MV%(L): GOTO 1210",
+            "replacement": "1180 IF CL% = 25 THEN XDRAW MT% AT MH%(L),MV%(L): GOTO 1210"
+          },
+          {
+            "match": "1190 IF CL% = 21 THEN HCOLOR= 0: DRAW\nSG% AT MH%(L),MV%(L): DRAW MT% AT M",
+            "replacement": "1190 IF CL% = 21 THEN HCOLOR= 0: DRAW SG% AT MH%(L),MV%(L): DRAW MT% AT M"
+          },
+          {
+            "match": "SG% AT MH%(L),MV%(L): DRAW MT% AT M\nH%(L),MV%(L): HCOLOR= 3:GE% = GE% +",
+            "replacement": "SG% AT MH%(L),MV%(L): DRAW MT% AT MH%(L),MV%(L): HCOLOR= 3:GE% = GE% +"
+          },
+          {
+            "match": "1190 IF CL% = 21 THEN HCOLOR= 0: DRAW SG% AT MH%(L),MV%(L): DRAW MT% AT MH%(L),MV%(L): HCOLOR= 3:GE% = GE% +\n1: GOSUB 1890: GOTO 1140",
+            "replacement": "1190 IF CL% = 21 THEN HCOLOR= 0: DRAW SG% AT MH%(L),MV%(L): DRAW MT% AT MH%(L),MV%(L): HCOLOR= 3:GE% = GE% + 1: GOSUB 1890: GOTO 1140"
+          },
+          {
+            "match": "1200 IF CL% = 5 THEN HCOLOR= 0: DRAW\nGP% AT MH%(L),MV%(L): DRAW MT% AT M",
+            "replacement": "1200 IF CL% = 5 THEN HCOLOR= 0: DRAW GP% AT MH%(L),MV%(L): DRAW MT% AT M"
+          },
+          {
+            "match": "GP% AT MH%(L),MV%(L): DRAW MT% AT M\nH%(L),MV%(L): HCOLOR= 3:GE% = GE% +",
+            "replacement": "GP% AT MH%(L),MV%(L): DRAW MT% AT MH%(L),MV%(L): HCOLOR= 3:GE% = GE% +"
+          },
+          {
+            "match": "H%(L),MV%(L): HCOLOR= 3:GE% = GE% +\n1: GOSUB 1890: GOTO 1140",
+            "replacement": "H%(L),MV%(L): HCOLOR= 3:GE% = GE% + 1: GOSUB 1890: GOTO 1140"
+          },
+          {
+            "match": "1220 IF PEEK ( - 16384) < 128 THEN 10\n20",
+            "replacement": "1220 IF PEEK ( - 16384) < 128 THEN 1020"
+          },
+          {
+            "match": "1260 IF KY% = 149 AND HP% < 270 THEN R\nT% = 0:HP% = HP% + IN%: GOTO 1310",
+            "replacement": "1260 IF KY% = 149 AND HP% < 270 THEN RT% = 0:HP% = HP% + IN%: GOTO 1310"
+          },
+          {
+            "match": "1270 IF KY% = 193 AND VP% > 9 THEN RT%\n= 48:VP% = VP% - IN%: GOTO 1310",
+            "replacement": "1270 IF KY% = 193 AND VP% > 9 THEN RT% = 48:VP% = VP% - IN%: GOTO 1310"
+          },
+          {
+            "match": "1280 IF KY% = 136 AND HP% > 9 THEN RT%\n= 32:HP% = HP% - IN%: GOTO 1310",
+            "replacement": "1280 IF KY% = 136 AND HP% > 9 THEN RT% = 32:HP% = HP% - IN%: GOTO 1310"
+          },
+          {
+            "match": "1290 IF KY% = 218 AND VP% < 144 THEN R\nT% = 16:VP% = VP% + IN%: GOTO 1310",
+            "replacement": "1290 IF KY% = 218 AND VP% < 144 THEN RT% = 16:VP% = VP% + IN%: GOTO 1310"
+          },
+          {
+            "match": "1300 IF (KY% = 149 AND HP% = 270 AND V\nP% = 72) OR (KY% = 136 AND HP% = 9 AND",
+            "replacement": "1300 IF (KY% = 149 AND HP% = 270 AND VP% = 72) OR (KY% = 136 AND HP% = 9 AND"
+          },
+          {
+            "match": "P% = 72) OR (KY% = 136 AND HP% = 9 AND\nVP% = 72) OR (KY% = 193 AND HP% = 1",
+            "replacement": "P% = 72) OR (KY% = 136 AND HP% = 9 AND VP% = 72) OR (KY% = 193 AND HP% = 1"
+          },
+          {
+            "match": "VP% = 72) OR (KY% = 193 AND HP% = 1\n35 AND VP% = 9) OR (KY% = 218 AND H",
+            "replacement": "VP% = 72) OR (KY% = 193 AND HP% = 135 AND VP% = 9) OR (KY% = 218 AND H"
+          },
+          {
+            "match": "35 AND VP% = 9) OR (KY% = 218 AND H\nP% = 135 AND VP% = 144) THEN 1610",
+            "replacement": "35 AND VP% = 9) OR (KY% = 218 AND HP% = 135 AND VP% = 144) THEN 1610"
+          },
+          {
+            "match": "1450 IF CL% = 5 THEN POKE 768,50: POKE\n769,10: CALL 770:SC% = SC% + LE%:GE",
+            "replacement": "1450 IF CL% = 5 THEN POKE 768,50: POKE 769,10: CALL 770:SC% = SC% + LE%:GE"
+          },
+          {
+            "match": "769,10: CALL 770:SC% = SC% + LE%:GE\n% = GE% + 1: GOSUB 1890: GOTO 1310",
+            "replacement": "769,10: CALL 770:SC% = SC% + LE%:GE% = GE% + 1: GOSUB 1890: GOTO 1310"
+          },
+          {
+            "match": "1460 IF CL% = 13 THEN FOR L = 20 TO 3\n0: POKE 768,L: POKE 769,2: CALL 770",
+            "replacement": "1460 IF CL% = 13 THEN FOR L = 20 TO 30: POKE 768,L: POKE 769,2: CALL 770"
+          },
+          {
+            "match": "0: POKE 768,L: POKE 769,2: CALL 770\n: NEXT L:SC% = SC% + (10 * LE%):GE%",
+            "replacement": "0: POKE 768,L: POKE 769,2: CALL 770: NEXT L:SC% = SC% + (10 * LE%):GE%"
+          },
+          {
+            "match": ": NEXT L:SC% = SC% + (10 * LE%):GE%\n= GE% + 1:SE% = SE% + 1: GOSUB 189",
+            "replacement": ": NEXT L:SC% = SC% + (10 * LE%):GE% = GE% + 1:SE% = SE% + 1: GOSUB 189"
+          },
+          {
+            "match": "= GE% + 1:SE% = SE% + 1: GOSUB 189\n0: GOTO 1310",
+            "replacement": "= GE% + 1:SE% = SE% + 1: GOSUB 1890: GOTO 1310"
+          },
+          {
+            "match": "1520 IF SE% = NS% AND NS% > 0 THEN VTAB\n22: PRINT \"ALL SOUR GRAPES GOBBLED.",
+            "replacement": "1520 IF SE% = NS% AND NS% > 0 THEN VTAB 22: PRINT \"ALL SOUR GRAPES GOBBLED."
+          },
+          {
+            "match": "22: PRINT \"ALL SOUR GRAPES GOBBLED.\nBONUS: 10 X \";NS%:SC% = SC% + (10 *",
+            "replacement": "22: PRINT \"ALL SOUR GRAPES GOBBLED. BONUS: 10 X \";NS%:SC% = SC% + (10 *"
+          },
+          {
+            "match": "BONUS: 10 X \";NS%:SC% = SC% + (10 *\nNS%)",
+            "replacement": "BONUS: 10 X \";NS%:SC% = SC% + (10 * NS%)"
+          },
+          {
+            "match": "1620 IF R1% = 1 THEN RT% = 0:HP% = 9:V\nP% = 72: GOTO 1310",
+            "replacement": "1620 IF R1% = 1 THEN RT% = 0:HP% = 9:VP% = 72: GOTO 1310"
+          },
+          {
+            "match": "1630 IF R1% = 2 THEN RT% = 48:HP% = 13\n5:VP% = 144: GOTO 1310",
+            "replacement": "1630 IF R1% = 2 THEN RT% = 48:HP% = 135:VP% = 144: GOTO 1310"
+          },
+          {
+            "match": "1640 IF R1% = 3 THEN RT% = 32:HP% = 27\n0:VP% = 72: GOTO 1310",
+            "replacement": "1640 IF R1% = 3 THEN RT% = 32:HP% = 270:VP% = 72: GOTO 1310"
+          },
+          {
+            "match": "1830 IF A$ = \"N\" THEN TEXT : HOME : VTAB\n22: END",
+            "replacement": "1830 IF A$ = \"N\" THEN TEXT : HOME : VTAB 22: END"
+          },
+          {
+            "match": "2030 IF GE% = NG% THEN POP : GOTO 147\n0",
+            "replacement": "2030 IF GE% = NG% THEN POP : GOTO 1470"
+          },
+          {
+            "match": "2130 HPLOT 130,3 TO 130,0 TO 0,0 TO 0,\n67 TO 3,67 TO 3,3 TO 130,3",
+            "replacement": "2130 HPLOT 130,3 TO 130,0 TO 0,0 TO 0,67 TO 3,67 TO 3,3 TO 130,3"
+          },
+          {
+            "match": "2140 HPLOT 3,77 TO 0,77 TO 0,153 TO 13\n0,153 TO 130,150 TO 3,150 TO 3,77",
+            "replacement": "2140 HPLOT 3,77 TO 0,77 TO 0,153 TO 130,153 TO 130,150 TO 3,150 TO 3,77"
+          },
+          {
+            "match": "2150 HPLOT 140,3 TO 140,0 TO 279,0 TO\n279,67 TO 276,67 TO 276,3 TO 140,3",
+            "replacement": "2150 HPLOT 140,3 TO 140,0 TO 279,0 TO 279,67 TO 276,67 TO 276,3 TO 140,3"
+          },
+          {
+            "match": "2160 HPLOT 140,150 TO 140,153 TO 279,1\n53 TO 279,77 TO 276,77 TO 276,150 TO",
+            "replacement": "2160 HPLOT 140,150 TO 140,153 TO 279,153 TO 279,77 TO 276,77 TO 276,150 TO"
+          },
+          {
+            "match": "53 TO 279,77 TO 276,77 TO 276,150 TO\n140,150",
+            "replacement": "53 TO 279,77 TO 276,77 TO 276,150 TO 140,150"
+          },
+          {
+            "match": "2200 R1% = 9 * ( INT (30 * RND (1) + 1\n))",
+            "replacement": "2200 R1% = 9 * ( INT (30 * RND (1) + 1))"
+          },
+          {
+            "match": "2210 R2% = 9 * ( INT (16 * RND (1) + 1\n ))",
+            "replacement": "2210 R2% = 9 * ( INT (16 * RND (1) + 1 ))"
+          },
+          {
+            "match": "2220 IF (R1% = 135 AND R2% = 72) OR (R\n1% = 9 AND R2% = 72) OR (R1% = 270 AND",
+            "replacement": "2220 IF (R1% = 135 AND R2% = 72) OR (R1% = 9 AND R2% = 72) OR (R1% = 270 AND"
+          },
+          {
+            "match": "1% = 9 AND R2% = 72) OR (R1% = 270 AND\nR2% = 72) OR (R1% = 135 AND R2% = 9",
+            "replacement": "1% = 9 AND R2% = 72) OR (R1% = 270 AND R2% = 72) OR (R1% = 135 AND R2% = 9"
+          },
+          {
+            "match": "R2% = 72) OR (R1% = 135 AND R2% = 9\n) OR (R1% = 135 AND R2% = 144) THEN",
+            "replacement": "R2% = 72) OR (R1% = 135 AND R2% = 9) OR (R1% = 135 AND R2% = 144) THEN"
+          },
+          {
+            "match": ") OR (R1% = 135 AND R2% = 144) THEN\n2200",
+            "replacement": ") OR (R1% = 135 AND R2% = 144) THEN 2200"
+          },
+          {
+            "match": "2240 IF GH%(L2) = R1% AND GV%(L2) = R2\n% THEN 2200",
+            "replacement": "2240 IF GH%(L2) = R1% AND GV%(L2) = R2% THEN 2200"
+          },
+          {
+            "match": "2280 IF INT (10 * RND (1) + 1) = 5 THEN\nNS% = NS% + 1: DRAW SG% AT R1%,R2%:",
+            "replacement": "2280 IF INT (10 * RND (1) + 1) = 5 THEN NS% = NS% + 1: DRAW SG% AT R1%,R2%:"
+          },
+          {
+            "match": "NS% = NS% + 1: DRAW SG% AT R1%,R2%:\nGOTO 2300",
+            "replacement": "NS% = NS% + 1: DRAW SG% AT R1%,R2%: GOTO 2300"
+          },
+          {
+            "match": "2800 DATA 174,0,3,173,48,192,136,208,5\n,206,1,3,240,9,202,208,245,174,0,3,",
+            "replacement": "2800 DATA 174,0,3,173,48,192,136,208,5,206,1,3,240,9,202,208,245,174,0,3,"
+          },
+          {
+            "match": ",206,1,3,240,9,202,208,245,174,0,3,\n76,5,3,96",
+            "replacement": ",206,1,3,240,9,202,208,245,174,0,3,76,5,3,96"
+          },
+          {
+            "match": "2810 DATA 4,0,10,0,32,0,55,0,155,0,146\n,10,63,28,28,28,36,197,41,40,40,45,",
+            "replacement": "2810 DATA 4,0,10,0,32,0,55,0,155,0,146,10,63,28,28,28,36,197,41,40,40,45,"
+          },
+          {
+            "match": ",10,63,28,28,28,36,197,41,40,40,45,\n21,30,30,30,21,21,21,30,4,0,146,57,",
+            "replacement": ",10,63,28,28,28,36,197,41,40,40,45,21,30,30,30,21,21,21,30,4,0,146,57,"
+          },
+          {
+            "match": "21,30,30,30,21,21,21,30,4,0,146,57,\n231,45,45,12,63,63,63,44,45,45,37,6",
+            "replacement": "21,30,30,30,21,21,21,30,4,0,146,57,231,45,45,12,63,63,63,44,45,45,37,6"
+          },
+          {
+            "match": "231,45,45,12,63,63,63,44,45,45,37,6\n3,63,63,12,45,45,28",
+            "replacement": "231,45,45,12,63,63,63,44,45,45,37,63,63,63,12,45,45,28"
+          },
+          {
+            "match": "2820 DATA 63,7,0,146,10,63,28,28,28,36\n,197,41,40,40,173,21,21,54,30,30,19",
+            "replacement": "2820 DATA 63,7,0,146,10,63,28,28,28,36,197,41,40,40,173,21,21,54,30,30,19"
+          },
+          {
+            "match": ",197,41,40,40,173,21,21,54,30,30,19\n9,193,57,39,104,6,0,0,12,0,146,57,2",
+            "replacement": ",197,41,40,40,173,21,21,54,30,30,199,193,57,39,104,6,0,0,12,0,146,57,2"
+          },
+          {
+            "match": "9,193,57,39,104,6,0,0,12,0,146,57,2\n31,28,36,12,12,45,21,14,54,30,255,2",
+            "replacement": "9,193,57,39,104,6,0,0,12,0,146,57,231,28,36,12,12,45,21,14,54,30,255,2"
+          },
+          {
+            "match": "31,28,36,12,12,45,21,14,54,30,255,2\n8,45,45,28,31,199,41,45,229",
+            "replacement": "31,28,36,12,12,45,21,14,54,30,255,28,45,45,28,31,199,41,45,229"
+          },
+          {
+            "match": "2830 DATA 31,7,0,255,255,12,12,45,21,1\n4,54,30,255,28,45,45,28,31,199,41,4",
+            "replacement": "2830 DATA 31,7,0,255,255,12,12,45,21,14,54,30,255,28,45,45,28,31,199,41,4"
+          },
+          {
+            "match": "4,54,30,255,28,45,45,28,31,199,41,4\n5,229,31,7,0,255,255,231,28,36,12,1",
+            "replacement": "4,54,30,255,28,45,45,28,31,199,41,45,229,31,7,0,255,255,231,28,36,12,1"
+          },
+          {
+            "match": "5,229,31,7,0,255,255,231,28,36,12,1\n2,45,21,14,54,30,255,28,45,45,28,31",
+            "replacement": "5,229,31,7,0,255,255,231,28,36,12,12,45,21,14,54,30,255,28,45,45,28,31"
+          },
+          {
+            "match": "2,45,21,14,54,30,255,28,45,45,28,31\n,199,41,45,229,31,7,0,255",
+            "replacement": "2,45,21,14,54,30,255,28,45,45,28,31,199,41,45,229,31,7,0,255"
+          },
+          {
+            "match": "2840 DATA 146,10,63,28,28,28,36,12,12,\n12,45,21,14,14,54,30,30,31,199,105,",
+            "replacement": "2840 DATA 146,10,63,28,28,28,36,12,12,12,45,21,14,14,54,30,30,31,199,105,"
+          },
+          {
+            "match": "12,45,21,14,14,54,30,30,31,199,105,\n197,249,31,199,105,13,13,28,31,31,1",
+            "replacement": "12,45,21,14,14,54,30,30,31,199,105,197,249,31,199,105,13,13,28,31,31,1"
+          },
+          {
+            "match": "197,249,31,199,105,13,13,28,31,31,1\n2,13,28,7,0,255,255",
+            "replacement": "197,249,31,199,105,13,13,28,31,31,12,13,28,7,0,255,255"
+          }
+        ]
+      }
     }
   }
 }
