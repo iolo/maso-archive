@@ -215,7 +215,14 @@
           "printed_ordinals": {
             "68": 67
           }
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "67         //윈도우 소멸자\n67         ~TWINDOW();\n69     };",
+            "reason": "The printer repeats 67 on the destructor declaration. The preceding row is its // comment, so the declaration needs a separate line."
+          }
+        ]
       },
       "listing2": {
         "blocks": [
@@ -300,6 +307,13 @@
         },
         "split_before": [
           "int TMenuCheckHotkey( int *mh, int *mv, MENUTYP *m[], int key )"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "31     MVcur[MENUMAX]={ 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1 },\n32\n33     MHmax,                   //주메뉴 최대값\n34     MVmax[MENUMAX],          //주메뉴별 부메뉴 최대값",
+            "reason": "The numbered blank after the submenu initializer separates it from the following maximum-value declarations."
+          }
         ]
       },
       "listing3": {
@@ -356,7 +370,14 @@
           "prefix": "^(?P<ordinal>\\d+)(?: |$)",
           "first": 1,
           "rows": 198
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "25 static int Quit();        //프로그램 끝\n26\n27 static int Prog1();\n28 static int Prog2();\n29",
+            "reason": "Each menu-handler prototype has a separate numbered row, with blank rows separating the handler groups."
+          }
+        ]
       },
       "a-p211-overload-example": {
         "blocks": [

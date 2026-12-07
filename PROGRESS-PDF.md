@@ -7830,3 +7830,10 @@ Keep for 104 boundaries. The TWINDOW declaration aligns member names
 beneath their types and gives each print method its own declaration,
 confirming the separate rows in the API excerpt. Each braced menu entry
 has its own row. All 185 March reader exports matched the preceding build.
+
+March 1993 article 0014, listings 1–3. Verified the numbered source
+rows (345, 431 and 198) and the existing split before TMenuCheckHotkey
+that produces 432 reader rows in listing 2. Recorded Keep at the
+repeated 67 in listing 1: the first row comments on the destructor and
+the next declares it. Numbered blank rows also separate menu state and
+handler declarations. All 185 March exports matched the previous build.
