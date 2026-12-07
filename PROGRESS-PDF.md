@@ -9080,3 +9080,10 @@ all 336 breaks between addressed records. Segment 2DD8 stays fixed
 while the offsets advance by sixteen from 0100 through 0FF0 and 0710,
 respectively. Rebuilt both volumes and checked all 516 downloads and
 reader entries against the collection projection.
+
+January 1987 article 0013, Forth definitions and interpreter sessions.
+Recorded 101 Keep boundaries across eight multiline definitions and
+thirteen session transcripts. Matched each definition to the archived
+F and C input prompts and each test session to its compiler report,
+input and stack output. All 206 rebuilt volume entries matched the
+collection reader.

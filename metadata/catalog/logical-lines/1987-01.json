@@ -687,6 +687,13 @@
         "item_rows": [
           3,
           7
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Compiled 0E14-0E20\nF 'AB' CO2  ← 실행시킨다.\nAB\nStack dump: EMPTY",
+            "reason": "The compiler report precedes the F prompt. Each test input, displayed result and stack report retains its transcript row."
+          }
         ]
       },
       "digit-heading": {
@@ -718,6 +725,13 @@
         "item_rows": [
           3,
           10
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Compiled 0E14-0E2D\nF '1' ?0-9  ← 문자 1을 입력한다.\n\nStack dump:0001  ← 참\nF 'A' ?0-9  ← 문자 A를 입력한다.\n\nStack dump:0000  ← 거짓",
+            "reason": "The compiler report precedes the F prompt. Each test input, displayed result and stack report retains its transcript row."
+          }
         ]
       },
       "two-or-five-test-heading": {
@@ -749,6 +763,13 @@
         "item_rows": [
           3,
           13
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Compiled 0E2E-0E47\nF 2 ?2OR5  ← 2를 입력한다.\n\nStack dump:0001  ← 참\nF 5 ?2OR5  ← 5를 입력한다.\n\nStack dump:0001  ← 참\nF 6 ?2OR5  ← 6을 입력한다.\n\nStack dump:0000  ← 거짓",
+            "reason": "The compiler report precedes the F prompt. Each test input, displayed result and stack report retains its transcript row."
+          }
         ]
       },
       "check-true-heading": {
@@ -770,7 +791,14 @@
           2,
           6
         ],
-        "forth_definition": true
+        "forth_definition": true,
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "F : CHECK_TRUE\nC   IF \"TRUE\"\nC   ELSE \"FALSE\"\nC   THEN\nC   SPRINT ;",
+            "reason": "The initial F prompt starts the definition. Each C prompt records a separate input line through the closing semicolon."
+          }
+        ]
       },
       "check-true-session": {
         "items": [
@@ -780,6 +808,13 @@
         "item_rows": [
           7,
           14
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Compiled 0E14-0E2F\nF 3 CHECK_TRUE  ← 실행시킨다.\nTRUE\nStack dump: EMPTY\nF 0 CHECK_TRUE  ← 실행시킨다.\nFALSE\nStack dump: EMPTY",
+            "reason": "The compiler report precedes the F prompt. Each test input, displayed result and stack report retains its transcript row."
+          }
         ]
       },
       "range-one-heading": {
@@ -811,6 +846,13 @@
         "item_rows": [
           3,
           10
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Compiled 0E14-0E2D\nF 2 ?1-100  ← 실행시킨다\n\nStack dump:0001  ← 참값(1~100사이의 숫자임)\nF 101 ?1-100  ← 실행시킨다.\n\nStack dump:0000  ← 거짓임(1~100이외의 숫자임)",
+            "reason": "The compiler report precedes the F prompt. Each test input, displayed result and stack report retains its transcript row."
+          }
         ]
       },
       "range-two-heading": {
@@ -832,7 +874,14 @@
           2,
           9
         ],
-        "forth_definition": true
+        "forth_definition": true,
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "F : ?1-100\nC   DUP 0 >\nC       IF 101 <\nC          IF 1\nC          ELSE 0\nC          THEN\nC       ELSE DROP 0\nC       THEN ;",
+            "reason": "The initial F prompt starts the definition. Each C prompt records a separate input line through the closing semicolon."
+          }
+        ]
       },
       "range-two-session": {
         "items": [
@@ -842,6 +891,13 @@
         "item_rows": [
           10,
           17
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Compiled 0E14-0E47\nF 1 ?1-100  ← 실행시킨다.\n\nStack dump:0001  ← 참\nF 200 ?1-100  ← 실행시킨다.\n\nStack dump:0000  ← 거짓",
+            "reason": "The compiler report precedes the F prompt. Each test input, displayed result and stack report retains its transcript row."
+          }
         ]
       },
       "range-three-heading": {
@@ -863,7 +919,14 @@
           2,
           6
         ],
-        "forth_definition": true
+        "forth_definition": true,
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "F : ?1-100\nC   DUP 0 >\nC       IF 101 <\nC       ELSE DROP 0\nC       THEN ;",
+            "reason": "The initial F prompt starts the definition. Each C prompt records a separate input line through the closing semicolon."
+          }
+        ]
       },
       "range-three-session": {
         "items": [
@@ -873,6 +936,13 @@
         "item_rows": [
           7,
           12
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Compiled 0E14-0E36\nF 3 ?1-100  ← 실행시킨다.\nStack dump:0001  ← 참\nF 0 ?1-100  ← 실행시킨다.\nStack dump:0000  ← 거짓",
+            "reason": "The compiler report precedes the F prompt. Each test input, displayed result and stack report retains its transcript row."
+          }
         ]
       },
       "range-four-heading": {
@@ -894,7 +964,14 @@
           2,
           8
         ],
-        "forth_definition": true
+        "forth_definition": true,
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "F : ?1-100\nC   >R  ← 데이터를 리턴 스택으로 옮긴다.\nC   I 0 >  ← 그 값이 0보다 큰가.\nC     IF I 101 <  ← 그러면 101보다 작은가.\nC     ELSE 0  ← 그렇지 않으면 0\nC     THEN\nC   RDROP ;  ← 리턴 스택의 값을 제거한다.",
+            "reason": "The initial F prompt starts the definition. Each C prompt records a separate input line through the closing semicolon."
+          }
+        ]
       },
       "range-four-session": {
         "items": [
@@ -904,6 +981,13 @@
         "item_rows": [
           9,
           16
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Compiled 0E14-0E3C\nF 50 ?1-100  ← 실행시킨다.\n\nStack dump:0001  ← 참\nF 110 ?1-100  ← 실행시킨다.\n\nStack dump:0000  ← 거짓",
+            "reason": "The compiler report precedes the F prompt. Each test input, displayed result and stack report retains its transcript row."
+          }
         ]
       },
       "display-counter": {
@@ -915,7 +999,14 @@
           1,
           4
         ],
-        "forth_definition": true
+        "forth_definition": true,
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "F : DISPLAY_0-4\nC   5 DO\nC     I NPRINT SPACE\nC   LOOP ;",
+            "reason": "The initial F prompt starts the definition. Each C prompt records a separate input line through the closing semicolon."
+          }
+        ]
       },
       "display-counter-session": {
         "items": [
@@ -925,6 +1016,13 @@
         "item_rows": [
           5,
           9
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Compiled 0E14-0E2A\nF DISPLAY_0-4  ← 실행시킨다.\n0 1 2 3 4\nStack dump: EMPTY",
+            "reason": "The compiler report precedes the F prompt. Each test input, displayed result and stack report retains its transcript row."
+          }
         ]
       },
       "print-z-heading": {
@@ -946,7 +1044,14 @@
           2,
           5
         ],
-        "forth_definition": true
+        "forth_definition": true,
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "F : PRINT_MANY\nC   DO\nC     'Z' CO\nC   LOOP ;",
+            "reason": "The initial F prompt starts the definition. Each C prompt records a separate input line through the closing semicolon."
+          }
+        ]
       },
       "print-z-session": {
         "items": [
@@ -956,6 +1061,13 @@
         "item_rows": [
           6,
           13
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Compiled 0E2B-0E3B\nF 5 PRINT_MANY  ← 실행시킨다.\nZZZZZ\nStack dump: EMPTY\nF 40 PRINT_MANY  ← 실행시킨다.\nZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZ\nStack dump: EMPTY",
+            "reason": "The compiler report precedes the F prompt. Each test input, displayed result and stack report retains its transcript row."
+          }
         ]
       },
       "sum-heading": {
@@ -977,7 +1089,14 @@
           2,
           7
         ],
-        "forth_definition": true
+        "forth_definition": true,
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "F : 1+2+..N\nC   VAR1 0!\nC   DO\nC     I 1+ VAR1 +!\nC   LOOP\nC   VAR1 @ ;",
+            "reason": "The initial F prompt starts the definition. Each C prompt records a separate input line through the closing semicolon."
+          }
+        ]
       },
       "sum-session": {
         "items": [
@@ -987,6 +1106,13 @@
         "item_rows": [
           8,
           12
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Compiled 0E3C-0E62\nF 3 1+2+..N  ← 실행시킨다.\n\nStack dump:0006  ← 1+2+3의 합",
+            "reason": "The compiler report precedes the F prompt. Each test input, displayed result and stack report retains its transcript row."
+          }
         ]
       },
       "echo": {
@@ -998,7 +1124,14 @@
           1,
           5
         ],
-        "forth_definition": true
+        "forth_definition": true,
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "F : ECHO\nC   BEGIN\nC     CI DUP CO\nC     'Z' =\nC   UNTIL ;",
+            "reason": "The initial F prompt starts the definition. Each C prompt records a separate input line through the closing semicolon."
+          }
+        ]
       },
       "echo-session": {
         "items": [
@@ -1008,6 +1141,13 @@
         "item_rows": [
           6,
           10
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Compiled 0E63-0E79\nF ECHO  ← 실행시킨다.\nAABBCCDDEEFFGG11223344..,,ZZ\nStack dump: EMPTY",
+            "reason": "The compiler report precedes the F prompt. Each test input, displayed result and stack report retains its transcript row."
+          }
         ]
       },
       "test-return-heading": {
@@ -1039,6 +1179,13 @@
         "item_rows": [
           3,
           8
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Compiled 0E14-0E35\nF TESTRET\n\nStack dump:0001 0002 0003\n‘4 5 6’부분은 실행되지 않았다.",
+            "reason": "The compiler report precedes the F prompt. Each test input, displayed result and stack report retains its transcript row."
+          }
         ]
       },
       "negative-if-syntax": {
