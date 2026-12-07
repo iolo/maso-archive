@@ -7983,3 +7983,10 @@ Kept those four boundaries, the numbered continuations in the sprite
 allocator's subscript, assignment and return cast, and the OLE class
 identifier macro argument. All eight Keep records matched the numbered
 source. The March reader export matched the preceding build byte for byte.
+
+July 1995 articles 0061, 0062 and 0065. The CCC/Manager delta's two
+.I2 directives each introduce two rows that match the original or
+edited sample. Kept the sample and delta records, the debugger example's
+directive boundaries and the parallel five-row 16-bit and 32-bit command
+examples. Verified all six Keep records against the July reader export,
+which matched the previous build byte for byte.

@@ -2757,21 +2757,42 @@
           "a-demo-original"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1. This is sample program.\n2. CCC/Manager delta file demo program.",
+            "reason": "The numbered sample records also appear as the two payload rows after the first .I2 directive."
+          }
+        ]
       },
       "a-demo-changed": {
         "blocks": [
           "a-demo-changed"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "1. This is sample program. .\n2. CCC/Manager delta demo program.\n3. Deleted file from the above line. // changed this line",
+            "reason": "The last two numbered rows recur as separate payload records after the second .I2 directive."
+          }
+        ]
       },
       "a-delta-example": {
         "blocks": [
           "a-delta-example"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "① .Wt,04000 DEMO.C 9-Jun-94,19:50:00, `admin’ CHANGE=DEMO\n② .NDEmo.c\n③ .I2\n④ 1. This is sample program.\n⑤ 2. CCC/Manager delta file demo program.\n⑥ .W_,,2 DEMO.C 9-Jun-94,19:53:26, `admin’ CHANGE=DEMO\n⑦ .Ndemo1\n⑧ .C1\n⑨ .I2\n⑩ 2. CCC/Manager delta demo program.\n⑪ 3. Deleted file from the above line. // changed this line",
+            "reason": "The circled ordinals identify eleven records. Each .I2 directive introduces two payload rows that match the corresponding sample."
+          }
+        ]
       }
     },
     "0062": {
@@ -2780,7 +2801,14 @@
           "debug-example"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#ifdef _DEBUG\n  __asm int 3;\n#endif",
+            "reason": "The two preprocessor directives delimit the inline assembly statement on its own row."
+          }
+        ]
       }
     },
     "0063": {
@@ -2847,14 +2875,28 @@
           "a-code16"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "case WM_COMMAND:\n  switch(wParam){\n    case ID_EXAMPLE:\n    if ((HIWORD(lParam)==EN_CHANGE)\n      ......",
+            "reason": "The 16-bit and 32-bit examples have matching switch, case, condition and omission rows."
+          }
+        ]
       },
       "a-code32": {
         "blocks": [
           "a-code32"
         ],
         "format": "c",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "case WM_COMMAND:\n  switch(LOWORD(wParam)){\n    case ID_EXAMPLE:\n    if ((HIWORD(wParam)==EN_CHANGE)\n      ......",
+            "reason": "The 32-bit example parallels the five rows of the 16-bit example, changing the extraction of the command and notification."
+          }
+        ]
       }
     },
     "0066": {
