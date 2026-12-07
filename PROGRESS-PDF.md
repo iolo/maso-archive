@@ -6727,3 +6727,9 @@ BASIC transcripts. Keep the separate prompts and responses. In article
 0001 the dump rows advance by eight while search results each start
 with a match address. In article 0026 KEY LIST returns ten key strings,
 one per row. All 29 April reader article projections matched.
+
+April 1985 article 0047, seven exam question listings. Keep the answer
+choices and their separately numbered BASIC statements. In high-school
+question 4, vertical ellipses occupy their own rows between statements.
+Middle-school question 16 ends with a row of four candidate operators.
+All 29 April reader article projections matched.

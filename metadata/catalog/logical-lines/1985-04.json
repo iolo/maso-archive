@@ -2316,7 +2316,14 @@
         "items": [
           "middle-q16-listing"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A) 10 IF 0.999>X THEN 50\n   20 IF 1.001<X THEN 50\n   30 …………\nB) 10 IF ABS(X-1) □ 0.001 THEN 30\n   20 GOTO 50\n   30 …………\n(1) > (2) >= (3) < (4) <=",
+            "reason": "A and B each introduce a separately numbered BASIC example. The final row gives four candidate operators for the blank in B."
+          }
+        ]
       },
       "middle-q20-program": {
         "items": [
@@ -2342,7 +2349,14 @@
         "items": [
           "middle-q24-listing"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(1) 10 IF A>B THEN A=A+1\n    20 …………\n(2) 10 IF A=<B THEN 30\n    20 A=A+1\n    30 …………\n(3) 10 IF A<B THEN 30\n    20 A=A+1\n    30 …………\n(4) 10 IF B>=A THEN 30\n    20 A=A+1\n    30 …………",
+            "reason": "Answer-choice markers separate independent BASIC examples. Each statement within a choice starts with its own line number."
+          }
+        ]
       },
       "middle-q25-program": {
         "items": [
@@ -2368,7 +2382,14 @@
         "items": [
           "middle-q26-listing"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(1)\n10 IF X>Y THEN 50\n20 IF Z>W THEN STOP\n30 X=X+1\n40 Z=Z+1\n50 IF Z>W THEN K=K+1\n60 G=G+1\n70 …………\n(2)\n10 IF X>Y THEN 50\n20 IF Z>W THEN STOP\n30 X=X+1\n40 Z=Z+1\n50 IF Z>W THEN K=K+1:GOTO 70\n60 G=G-1\n70 …………\n(3)\n10 IF X>Y THEN 60\n20 IF Z>W THEN STOP\n30 X=X+1\n40 Z=Z+1\n50 GOTO 80\n60 IF Z>W THEN K=K+1:GOTO 80\n70 G=G-1\n80 …………\n(4)\n10 IF X>Y THEN 70\n20 Z>W IF THEN STOP\n30 X=X+1\n40 Z=Z+1\n50 GOTO 80\n60 IF Z>W THEN80\n70 G=G-1\n80 K=K+1\n90 …………",
+            "reason": "Answer-choice markers separate independent BASIC examples. Each statement within a choice starts with its own line number."
+          }
+        ]
       },
       "middle-q27-program": {
         "items": [
@@ -2474,7 +2495,14 @@
         "items": [
           "high-q04-listing"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(1) 30 IF A>B THEN GOTO 70\n(2) 100 FOR I=1 TO 10\n    200 FOR J=1 TO 5\n    300 PRINT I,J\n    400 NEXT I\n    500 NEXT J\n(3) 50 ON N GOSUB 100,200\n    ⋮\n    90 END\n    100 REM SUB1\n    ⋮\n    190 RETURN\n    200 REM SUB2\n    ⋮\n    290 RETURN\n(4) 100 A=X*Y:Z=A*B\n    200 REM THAT IS AN EXERCISE",
+            "reason": "Answer-choice markers separate independent BASIC examples. Each statement within a choice starts with its own line number. The three vertical ellipses stand on separate rows to indicate omitted statements."
+          }
+        ]
       },
       "high-q07-program": {
         "items": [
@@ -2520,7 +2548,14 @@
         "items": [
           "high-q11-listing"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(1)\n10 SUM=0\n20 FOR I=1 TO 10\n30 IF I>7 THEN 100\n40 SUM=SUM+1\n50 NEXT I\n100 PRINT SUM\n(2)\n10 SUM=0\n20 I=1\n30 IF I>7 THEN 100\n40 SUM=SUM+I\n50 I=I+1\n60 GOTO 30\n100 PRINT SUM\n(3)\n10 SUM=0\n20 I=1\n30 SUM=SUM+I\n40 I=I+1\n50 IF I>7 THEN 100\n60 GOTO 30\n100 PRINT SUM\n(4)\n10 SUM=0\n20 I=1\n30 SUM=SUM+I\n40 IF I>7 THEN 100\n50 I=I+1\n60 GOTO 30\n100 PRINT SUM",
+            "reason": "Answer-choice markers separate independent BASIC examples. Each statement within a choice starts with its own line number."
+          }
+        ]
       },
       "high-q18-program": {
         "items": [
@@ -2686,7 +2721,14 @@
         "items": [
           "high-q31-listing"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(1) 10 IF CHR$(I)=A THEN 80\n(2) 10 IF I=3 THEN PRINT LEFT$(I,A$)\n(3) 10 IF VAL(X$)=4 THEN PRINT X$\n(4) 10 A$=AB$+C$-D$",
+            "reason": "Answer-choice markers separate independent BASIC examples. Each statement within a choice starts with its own line number."
+          }
+        ]
       },
       "high-q33-program": {
         "items": [
@@ -2772,7 +2814,14 @@
         "items": [
           "open-q10-listing"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "(1)\n10 MAX=B\n20 IF A>=B THEN MAX=A\n30 PRINT MAX\n(2)\n10 IF A>=B THEN MAX=A\n20 IF A<B THEN MAX=B\n30 PRINT MAX\n(3)\n10 IF A>=B THEN GOTO 40\n20 MAX=B\n30 GOTO 50\n40 MAX=A\n50 PRINT MAX\n(4)\n10 IF A>=B THEN GOTO 30\n20 MAX=B\n30 MAX=A\n40 PRINT MAX",
+            "reason": "Answer-choice markers separate independent BASIC examples. Each statement within a choice starts with its own line number."
+          }
+        ]
       },
       "open-q13-input": {
         "items": [
