@@ -14773,7 +14773,7 @@
       }
     },
     "0032": {
-      "superleague-through-1870": {
+      "superleague-through-2570": {
         "anchor": "opening-explanation",
         "format": "bas",
         "joins": [],
@@ -14961,6 +14961,115 @@
               "1850 FORI=1TO3",
               "1860 LOCATE5,6:PRINT\"GOAL-IN\"",
               "1870 PLAY\"O5D5-D5D5-D5O4\""
+            ]
+          },
+          {
+            "region": "sl217-code-right",
+            "segment": "opening",
+            "sha256": "37d609b1744a94d7a6d5b330a23c821d9022b66bb9d6257dc1e2f18dee12336f",
+            "lines": [
+              "1880 LOCATE5,6:PRINT\"       \"",
+              "1890 PLAY\"D5-D5D5-D5O5\"",
+              "1900 NEXT",
+              "1910 FORI=1TO200",
+              "1920 X=INT(RND(1)*27+2)",
+              "1930 Y=INT(RND(1)*25+4)",
+              "1940 M=INT(RND(1)*120)",
+              "1950 C=INT(RND(1)*7+1)",
+              "1960 PSET(X,Y,C):BEEPM",
+              "1970 NEXT",
+              "1980 IFPT>0THENRETURN",
+              "1990 LS=1:SL=SL+1",
+              "2000 BEEP",
+              "2010 FORI=2TO0STEP-1",
+              "2020 LINE(2,4)-(61,29),PSET,I,BF",
+              "2030 BEEP:NEXT",
+              "2040 FORI=2TO14",
+              "2050 LOCATE1,I",
+              {
+                "rows": [
+                  "2060 PRINT\"                     ",
+                  "        \""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "2070 NEXT",
+              "2080 GOTO1170",
+              "2090 REM && BALL PRINT TWO",
+              "2100 T=T-1",
+              "2110 IFT<0THEN4680",
+              "2120 LOCATEBX,BY:PRINT\" \";",
+              "2130 BX=BW:BY=BZ",
+              "2140 LOCATEBX,BY:PRINT\"○\";",
+              "2150 GOTO1250",
+              "2160 REM && BALL PRINT ONE",
+              "2170 LOCATEBX,BY",
+              "2180 PRINT\"○\"",
+              "2190 RETURN",
+              "2200 REM && KICK OFF",
+              "2210 FORI=1TO3",
+              "2220 LOCATE12,5:PRINT\"KICK OFF\"",
+              "2230 PLAY\"O5E5-E5E5\"",
+              "2240 LOCATE12,5:PRINT\"        \"",
+              "2250 PLAY\"O4-E5E5-E5O5\"",
+              "2260 NEXT",
+              "2270 RETURN",
+              "2280 REM && PADDLE PRINT",
+              "2290 LOCATE5,L:PRINTL$",
+              "2300 LOCATE10,R:PRINTR$",
+              "2310 RETURN",
+              "2320 REM && N.S.T.PRINT",
+              "2330 LOCATE0,0",
+              "2340 PRINTN1$",
+              "2350 LOCATE6,0",
+              "2360 PRINT\"vs\"",
+              "2370 LOCATE9,0",
+              "2380 PRINTN2$",
+              "2390 LOCATE15,0",
+              "2400 PRINT\"○Score\"",
+              "2410 LOCATE25,0",
+              "2420 PRINT\"TM\"",
+              "2430 RETURN",
+              "2440 REM && SCREEN DESIGN",
+              "2450 IFPT>0THEN2470",
+              "2460 COLOR0:CLS",
+              {
+                "rows": [
+                  "2470 OUT&H20,&H8A:OUT&H20+&H800,",
+                  "8"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "2480 FORI=&H21TO&H3E",
+              "2490 OUTI,&H82:OUTI+&H800,8",
+              "2500 NEXT",
+              {
+                "rows": [
+                  "2510 OUT&H3F,&H8B:OUT&H3F+&H800,",
+                  "8"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "2520 FORI=&H40TO&HA0STEP&H20",
+              "2530 J=I+&H1F",
+              "2540 OUTI,&H83:OUTI+&H800,8",
+              "2550 OUTJ,&H83:OUTJ+&H800,8",
+              "2560 NEXT",
+              {
+                "rows": [
+                  "2570 OUT&HC0,&H84:OUT&HC0+&H800,",
+                  "8"
+                ],
+                "separators": [
+                  ""
+                ]
+              }
             ]
           }
         ]
