@@ -8515,3 +8515,11 @@ The chase routine repeats one direction and two velocity assignments
 per branch. The constructor arrays group two directions on each value
 row, and each script asset or frame cue has its own annotated entry.
 Rebuilt all 322 July reader entries with exact collection agreement.
+
+July 1995 article 0045, enemy, player-control and display routines.
+Compared their mapped column and page regions with the restored text.
+Recorded 109 Keep and 14 Uncertain boundaries after existing joins.
+The sprite-display range test crosses a page inside its arguments.
+Its remaining expression breaks have no decisive indication of source
+formatting. Preserved those rows and the six existing display joins.
+All 322 regenerated July reader entries matched the collection build.

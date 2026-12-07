@@ -1401,6 +1401,33 @@
             "match": "character_list[crashsp].\n      other",
             "replacement": "character_list[crashsp].other"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void ProcessEnemy(struct General huge *target)\n[\nint direction,old_direction,crashsp;\nstatic int count = FIRE_TIME + 30;\nstruct General huge* tmp;\n\nrandomize();\n((struct enemyinfo huge*)target->other)->count--;\nif (((struct enemyinfo huge*)target->other)->count == 0)[\n    ((struct enemyinfo huge*)target->other)->count =",
+            "reason": "Declarations, timer branches, collision cases and callbacks occupy distinct statement rows. The frame-index calculation has a hanging indent."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "    ((struct enemyinfo huge*)target->other)->count =\n    random(300);",
+            "reason": "The mapped print rows divide an expression or call between tokens. The layout permits both source formatting and column wrapping."
+          },
+          {
+            "decision": "Keep",
+            "match": "    random(300);\n  tmp = ConstBullet(target,1);\n  if (target->id == 4 || target->id == 5)[\n    if (target->current_direction == S_RIGHT) tmp->x += 12;\n    if (target->current_direction == S_DOWN) tmp->y += 12;\n  ]\n]\n\nrandomize();\nold_direction = target->current_direction;\n\nif (target->energy < 0)[\n  enemy_count--;\n  target->destruct(target);\n  PlayVoice(3);\n  ConstDeath(target);\n]\nelse if (target->timer == 0)[\n  target->oldx = target->x;\n  target->oldy = target->y;\n  target->x += target->dx;\n  target->y += target->dy;\n  target->current_image++;\n  target->current_image =\n    (target->current_image > target->max_image) ? 0 : target->current_image;\n  target->timer = ENEMY_TIME;\n]\nelse [\n  target->timer--;\n]\n\nif (IsCrash(target->listnum))[\n  ChangeDirection(target);\n]\n\nif ((crashsp = IsCrashSprite(target->listnum)) != -1) [\n  switch (character_list[crashsp].id) [\n    case 0,2,3,4,5:\n    target->x = target->oldx;\n    target->y = target->oldy;\n  break;\n  ]\n  switch (character_list[crashsp].id) [\n  case 1:\n  case 9:\n  if (((struct bulletinfo huge*)character_list[crashsp].other)->whose == 0)\n    if (character_list[crashsp].id == 1) target->energy--;\n    else target->energy -= 2;\n    character_list[crashsp].destruct(&",
+            "reason": "Declarations, timer branches, collision cases and callbacks occupy distinct statement rows. The frame-index calculation has a hanging indent."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "    character_list[crashsp].destruct(&\n        character_list[crashsp]);",
+            "reason": "The mapped print rows divide an expression or call between tokens. The layout permits both source formatting and column wrapping."
+          },
+          {
+            "decision": "Keep",
+            "match": "        character_list[crashsp]);\n    break;\n  case 2,3,4,5:\n    ChangeDirection(target);\n    ChangeDirection(&character_list[crashsp]);\n    break;\n  ]\n]\n]",
+            "reason": "Declarations, timer branches, collision cases and callbacks occupy distinct statement rows. The frame-index calculation has a hanging indent."
+          }
         ]
       },
       "a-script-code": {
@@ -1469,6 +1496,23 @@
             "match": "Center_Sprite->\n          current_image;",
             "replacement": "Center_Sprite->current_image;"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "while (esc) [\n  if (!Center_Sprite->timer).[\n        Center_Sprite->oldx = Center_Sprite->x;\n    // 이전 좌표를 기억한다.\n    Center_Sprite->oldy = Center_Sprite->y;\n    if (up&&prime_key==UP) [ // 화살표중 위키를 눌렀을 경우\n      Center_Sprite->y -= Center_Sprite->dy;\n        // 실제로 좌표를 바꿔 준다.\n      if (!lalt) // 두 개 이상의 키입력 처리\n        Center_Sprite->current_direction = S_UP;\n      if (!lshift)\n        speed = 1;\n        Center_Sprite->current_image++;\n        Center_Sprite->current_image =\n          (Center_Sprite->current_image >=",
+            "reason": "The coordinate updates, input tests, two panel branches and their sprite and sound calls form distinct rows. The frame-index assignment indents its expression."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "          (Center_Sprite->current_image >=\n          Center_Sprite->max_image) ? 0 : Center_Sprite->current_image;",
+            "reason": "The mapped print rows divide an expression or call between tokens. The layout permits both source formatting and column wrapping."
+          },
+          {
+            "decision": "Keep",
+            "match": "          Center_Sprite->max_image) ? 0 : Center_Sprite->current_image;\n    ]\n    if (ctrl)[ // 발사키 처리\n      if (prevctrl && (first_arm > 0 && second_arm > 0))[\n        if (panelindex == 0)[\n          bullet_count = first_arm--;\n          ConstBullet(Center_Sprite,1); // 총알 생성\n          PlayVoice(0);\n        ]\n        else [\n          bullet_count = second_arm--;\n          ConstBullet(Center_Sprite,9); // 다른 무기의 총알 생성\n          PlayVoice(4);\n        ]\n        prevctrl = 0;\n      ]\n    ]\n...",
+            "reason": "The coordinate updates, input tests, two panel branches and their sprite and sound calls form distinct rows. The frame-index assignment indents its expression."
+          }
         ]
       },
       "a-process-code": {
@@ -1514,6 +1558,43 @@
           {
             "match": "imagetable[index]->\n    buffer",
             "replacement": "imagetable[index]->buffer"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void DisplaySprite(int mx, int my)\n[ int i;\n  int index;\n\n  for (i = 0; i < MAX_SPRITE; i++) [\n    if (character_list[i].id != -1) [\n      index =",
+            "reason": "Declarations, loop headers, the separator and closing delimiters have independent rows. The drawing call follows the completed range test."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "      index =\n      character_list[i].aninum*character_list[i].current_direction+*(character_list[i].ani\n        +(character_list[i].current_direction*\n        character_list[i].aninum)\n        +character_list[i].current_image);",
+            "reason": "The mapped print rows divide an expression or call between tokens. The layout permits both source formatting and column wrapping."
+          },
+          {
+            "decision": "Keep",
+            "match": "        +character_list[i].current_image);\n\n      if ((XINRANGE(character_list[i].x,",
+            "reason": "Declarations, loop headers, the separator and closing delimiters have independent rows. The drawing call follows the completed range test."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "      if ((XINRANGE(character_list[i].x,\n          mx)&&YINRANGE(character_list[i].y,\n      my))||(XINRANGE(character_list[i].x+\n      character_list[i].image->imagetable[index]->sx-1,\n      mx)&&YINRANGE(character_list[i].y+\n      character_list[i].image->imagetable[index]->sy-1, my))) [",
+            "reason": "The mapped print rows divide an expression or call between tokens. The layout permits both source formatting and column wrapping."
+          },
+          {
+            "decision": "Keep",
+            "match": "      character_list[i].image->imagetable[index]->sy-1, my))) [\n  PutBlSprite(character_list[i].x-vpx*32,",
+            "reason": "Declarations, loop headers, the separator and closing delimiters have independent rows. The drawing call follows the completed range test."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "  PutBlSprite(character_list[i].x-vpx*32,\n    character_list[i].y-vpy*32, character_list[i].image->imagetable[index]->sx, character_list[i].image->imagetable[index]->sy, ground,\n    character_list[i].image->imagetable[index]->buffer, SCREEN_WIDTH);",
+            "reason": "The mapped print rows divide an expression or call between tokens. The layout permits both source formatting and column wrapping."
+          },
+          {
+            "decision": "Keep",
+            "match": "    character_list[i].image->imagetable[index]->buffer, SCREEN_WIDTH);\n    ]\n  ]\n ]\n]",
+            "reason": "Declarations, loop headers, the separator and closing delimiters have independent rows. The drawing call follows the completed range test."
           }
         ]
       },
