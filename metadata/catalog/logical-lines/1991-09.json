@@ -415,7 +415,14 @@
           "a-p268-project-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "SAMPLE(SAMPLE.C, BTREE.C)\nBTREE(BTREE.H, BTREE.C)",
+            "reason": "Each row names a separate build target followed by its parenthesized source files."
+          }
+        ]
       },
       "a-p268-table1-code": {
         "blocks": [
@@ -961,7 +968,14 @@
           "a-p341-dos"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "A>dkby ⏎\nA>m ⏎",
+            "reason": "Each command starts at an A drive prompt and ends with a printed return."
+          }
+        ]
       },
       "a-p342-config": {
         "blocks": [
@@ -982,7 +996,14 @@
           "b-p346-shell-example"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "☞ Type EXIT to return to M\nD:\\MEMBER>",
+            "reason": "The instruction to type EXIT is followed by the shell prompt on its own row."
+          }
+        ]
       },
       "b-p347-plink-command": {
         "blocks": [

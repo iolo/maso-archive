@@ -7584,3 +7584,9 @@ boundary records. The other 40 have at most one line. Eight exports
 changed during the review. Applying the recorded joins to the
 pre-review reader removed 18 physical breaks and reproduced the
 complete regenerated reader, including the retained uncertain breaks.
+
+September 1991 articles 0012 and 0019, project definitions on page
+268 and DOS examples on pages 341 and 346. Keep the break between
+the two named build targets, the break between the two prompted
+commands and the break before the shell prompt following the EXIT
+instruction. All 129 regenerated exports matched the September baseline.
