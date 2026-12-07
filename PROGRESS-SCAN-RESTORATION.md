@@ -7844,3 +7844,13 @@ operand and comment columns match the addressed printout on every
 row, including comment-only rows sharing an address. The collection
 reader audit verified 7,725 exports after this and the companion
 August 1984 and March 1985 PDF additions.
+
+January 1985 articles 0001 and 0024. The interrupt synthesizer and
+the up and down routines now have assembly source exports. The
+synthesizer runs from source row 0000 through 0440 across ten
+restored blocks. The up routine runs through 0124 across four blocks,
+and the down routine through 0110 across three. Keep every numbered
+boundary, including comment rows and block transitions. Each of the
+677 exported rows matches the statement column of the corresponding
+archived printout. All three retain the printout's reader anchors.
+The collection reader audit verified 7,734 exports.

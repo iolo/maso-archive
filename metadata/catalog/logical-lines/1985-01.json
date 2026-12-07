@@ -199,6 +199,26 @@
           "test-program-1"
         ],
         "format": "bas"
+      },
+      "up-source": {
+        "format": "asm",
+        "assembly_printout": "up-printout.txt",
+        "scan_assembly_columns": {
+          "first": 0,
+          "prefix": "^(?P<ordinal>\\d{4}) [0-9A-F]{4} (?:[0-9A-F]{2}){0,4}",
+          "source_column": 20,
+          "rows": 125
+        }
+      },
+      "down-source": {
+        "format": "asm",
+        "assembly_printout": "down-printout.txt",
+        "scan_assembly_columns": {
+          "first": 0,
+          "prefix": "^(?P<ordinal>\\d{4}) [0-9A-F]{4} (?:[0-9A-F]{2}){0,4}",
+          "source_column": 20,
+          "rows": 111
+        }
       }
     },
     "0027": {
@@ -760,6 +780,16 @@
           "f-search-181-b-text"
         ],
         "format": "bas"
+      },
+      "sound-source": {
+        "format": "asm",
+        "assembly_printout": "sound-printout.txt",
+        "scan_assembly_columns": {
+          "first": 0,
+          "prefix": "^(?P<ordinal>\\d{4}) [0-9A-F]{4} (?:[0-9A-F]{2}){0,4}",
+          "source_column": 19,
+          "rows": 441
+        }
       }
     },
     "0002": {

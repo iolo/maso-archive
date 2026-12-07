@@ -554,6 +554,10 @@ def export_reading_items(plan, output, reader):
                         raise ValueError(f'{key}/{group}: correction target missing or ambiguous')
                     framed = framed.replace(before, after)
                 text = framed[1:]
+            elif 'assembly_printout' in spec:
+                original, = (entry for entry in entries if entry['file'] == spec['assembly_printout'])
+                ids = original['blocks']
+                text = scan_assembly_source(original['text'], spec['scan_assembly_columns'])
             elif 'copy_con' in spec:
                 session, = (entry for entry in entries if entry['file'] == spec['session'])
                 ids = session['blocks']
