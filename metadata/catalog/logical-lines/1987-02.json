@@ -1580,7 +1580,24 @@
         "items": [
           "rbref"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "2. R : BASE 5000\n(1) 작성\n테이블 정의모드에서 필드마다 다음과 같이 설정한다.\nD＞ 〈필드명〉 〈타입, 길이〉",
+            "reason": "The product heading, creation heading, introductory sentence and prompted field example are distinct entries."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "D＞ 〈필드명〉 〈타입, 길이〉\nKEY",
+            "reason": "Page 189 prints KEY on a separate row aligned with the D prompt. It has no prompt of its own. The example does not establish whether KEY is a field modifier continued from the preceding row or a separate entry."
+          },
+          {
+            "decision": "Keep",
+            "match": "KEY\n(2) 갱신\n인덱스 지정/삭제명령을 사용한다.\nBUILD KEY FOR 〈필드〉 IN 〈테이블〉\nDELETE KEY FOR 〈필드〉 IN 〈테이블〉\n(3) 보수\n인덱스의 삭제/지정을 반복하든지, 백업 작성명령을 사용한다.\nRELOAD 〈새로운 데이터베이스〉\n(4) 사용\n인덱스를 의식하지 않고 있어도 테이블 정의시에 선언한 것이 자동적으로 사용된다. 사용되는 방법은 실제로 사용되는 명령에 대응해서 가장 적당한 인덱스가 사용된다.",
+            "reason": "Numbered sections separate creation, update, maintenance and use. BUILD KEY, DELETE KEY and RELOAD are distinct commands below their explanatory sentences."
+          }
+        ]
       },
       "ifxref": {
         "items": [

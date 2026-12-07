@@ -6947,3 +6947,9 @@ Keep all 381 internal boundaries. At 7CC0 and 7CC3 the comment
 splits “garbage” across two independently addressed instructions.
 The transfer routine has numbered source rows, including standalone
 branch labels. All 21 February reader projections matched.
+
+February 1987 article 0032, R:BASE 5000 reference on page 189.
+Keep 12 boundaries between headings, explanations and commands.
+The boundary before KEY is Uncertain. The scan places KEY below
+the field definition at the prompt margin without a second prompt.
+All 21 February reader projections matched.
