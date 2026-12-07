@@ -9108,7 +9108,7 @@
       }
     },
     "0020": {
-      "unit-conversion-lines-10-520": {
+      "unit-conversion-lines-10-1030": {
         "anchor": "opening-program-instructions",
         "format": "bas",
         "panels": [
@@ -9295,8 +9295,183 @@
             "region": "cv122-list-right",
             "segment": "opening",
             "sha256": "733b31cef0db671109cd8d509714e4e2338c72dedb23b942af7d075c4cfe2725",
-            "transcript": [
+            "heading": [
               "EP:GOTO 500"
+            ],
+            "lines": [
+              "530 CLS",
+              "540 LINE(1,0)-(30,0),\"─\",1",
+              "550 LINE(1,14)-(30,14),\"─\",1",
+              "560 LINE(1,0)-(1,14),\"│\",1",
+              "570 LINE(30,1)-(30,14),\"│\",1",
+              "580 LOCATE 1,0:PRINT \"┌\"",
+              "590 LOCATE30,0:PRINT \"┐\"",
+              "600 LOCATE 1,14:PRINT \"└\"",
+              "610 LOCATE30,14:PRINT \"┘\"",
+              {
+                "rows": [
+                  "620 LOCATE10,0:PRINT \"[ 환 산 종 류",
+                  "]\""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "630 LOCATE12,2:PRINT\"1. 길이\"",
+              "640 LOCATE12,4:PRINT\"2. 무게\"",
+              "650 LOCATE12,6:PRINT\"3. 부피\"",
+              "660 LOCATE12,8:PRINT\"4. 넓이\"",
+              "670 LOCATE12,10:PRINT\"5. END\"",
+              {
+                "rows": [
+                  "680 LOCATE 9,13:COLOR 2:PRINT \"번",
+                  "호를 선택하세요?(1~5)\":COLOR 0"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "690 Y$=INKEY$",
+              {
+                "rows": [
+                  "700 IF Y$=>\"1\" OR Y$<=\"5\" ON VAL",
+                  "(Y$) GOTO 720,1720,2190,2660,485",
+                  "0"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "710 IF Y$=\"\" THEN 690 ELSE BEEP:",
+                  "GOTO 690"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "720 CLS:GOSUB 730:GOTO 900",
+              "730 LINE(1,0)-(30,0),\"─\",1",
+              "740 LINE(1,14)-(30,14),\"─\",1",
+              "750 LINE(1,0)-(1,14),\"│\",1",
+              "760 LINE(30,1)-(30,14),\"│\",1",
+              "770 LOCATE 1,0:PRINT \"┌\"",
+              "780 LOCATE30,0:PRINT \"┐\"",
+              "790 LOCATE 1,14:PRINT \"└\"",
+              "800 LOCATE30,14:PRINT \"┘\"",
+              "810 LINE(2,4)-(29,4),\"─\",1",
+              "820 LINE(2,8)-(29,8),\"─\",1",
+              "830 LINE(2,12)-(29,12),\"─\",1",
+              "840 LOCATE 1,4:PRINT \"├\"",
+              "850 LOCATE30,4:PRINT \"┤\"",
+              "860 LOCATE 1,8:PRINT \"├\"",
+              "870 LOCATE30,8:PRINT \"┤\"",
+              "880 LOCATE 1,12:PRINT \"├\"",
+              "890 LOCATE30,12:PRINT \"┤\":RETURN",
+              "900 LOCATE 2,0:PRINT \"1.길이 \"",
+              {
+                "rows": [
+                  "910 LOCATE 2,2:PRINT \" 1.자(尺) 2.",
+                  "간(間) 3.정(町) 4.리(里)\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "920 LOCATE 3,3:PRINT \"5.\":GOSUB",
+                  "930:GOTO 950"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "930 LOCATE 5,3:PRINT \"되 돌아감\":RET",
+                  "URN"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "940 LOCATE 7,3:PRINT \"되 돌아감\":RET",
+                  "URN"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "950 GOSUB 960:GOTO 990",
+              {
+                "rows": [
+                  "960 LOCATE 13,6:COLOR 2:PRINT \"번",
+                  "호를 선택하세요?(1~5)\":COLOR 0:RETURN"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "970 LOCATE 15,3:PRINT \"되 돌아감\":RE",
+                  "TURN"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "980 LOCATE 10,5:PRINT \"되 돌아감\":RE",
+                  "TURN"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "990 GOSUB 1010:GOTO 1020",
+              {
+                "rows": [
+                  "1000 LOCATE 9,5:PRINT \"되 돌아감\":RE",
+                  "TURN"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1010 LOCATE 3,6:PRINT \"입력\":RETUR",
+                  "N"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1020 LOCATE 5,6:INPUT A$",
+              {
+                "rows": [
+                  "1030 IF A$=>\"1\" OR A$<=\"5\" ON VA",
+                  "L(A$) GOTO 1050,1050,1050,1050,5"
+                ],
+                "separators": [
+                  ""
+                ]
+              }
+            ]
+          },
+          {
+            "segment": "opening",
+            "region": "cv123-list-left",
+            "sha256": "8f76c3f1ab9a320907883c53c8d6cc177e1204a319871e7cd728f905c10f37c4",
+            "transcript": [
+              "30"
             ]
           }
         ],
@@ -9304,6 +9479,10 @@
           {
             "match": "ELSE BE\nEP:GOTO 500",
             "replacement": "ELSE BEEP:GOTO 500"
+          },
+          {
+            "match": "1050,1050,1050,1050,5\n30",
+            "replacement": "1050,1050,1050,1050,530"
           }
         ]
       }
