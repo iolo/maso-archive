@@ -1104,32 +1104,74 @@
       "loops-syntax": {
         "block": "loops",
         "excerpt": "n DO\n  반복처리\nLOOP",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "n DO\n  반복처리\nLOOP",
+            "reason": "The loop opener, body steps and closing keyword each occupy separate rows."
+          }
+        ]
       },
       "until-form-syntax": {
         "block": "until-form",
         "excerpt": "BEGIN\n  ⋮\n  반복처리\n  ⋮\n  조건값 발생처리\n  ⋮\nUNTIL",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "BEGIN\n  ⋮\n  반복처리\n  ⋮\n  조건값 발생처리\n  ⋮\nUNTIL",
+            "reason": "The loop opener, body steps and closing keyword each occupy separate rows."
+          }
+        ]
       },
       "unconditional-loop": {
         "block": "until-form",
         "excerpt": "BEGIN\n  ⋮\n  반복처리\n  0  ← 강제적으로 0을 넣는다.\nUNTIL",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "BEGIN\n  ⋮\n  반복처리\n  0  ← 강제적으로 0을 넣는다.\nUNTIL",
+            "reason": "The loop opener, body steps and closing keyword each occupy separate rows."
+          }
+        ]
       },
       "repeat-syntax": {
         "block": "repeat",
         "excerpt": "BEGIN\n  ⋮\n  반복처리 1\n⋮\n조건값 발생처리\n⋮\nIF 반복처리 2\nREPEAT",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "BEGIN\n  ⋮\n  반복처리 1\n⋮\n조건값 발생처리\n⋮\nIF 반복처리 2\nREPEAT",
+            "reason": "The loop opener, body steps and closing keyword each occupy separate rows."
+          }
+        ]
       },
       "execute-alternatives": {
         "block": "exec-intro",
         "excerpt": "XYZ ; XYZ은 포쓰 워드로 평가된다.\n(XYZ) EXECUTE ; XYZ은 값으로써 평가된다. 이때 XYZ워드의 주소가 스택에 놓이고, EXECUTE에 의해서 실행된다.\n1000H EXECUTE ; XYZ워드의 주소가 1000H라면 ‘(XYZ) EXECUTE’문과 같다.",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "XYZ ; XYZ은 포쓰 워드로 평가된다.\n(XYZ) EXECUTE ; XYZ은 값으로써 평가된다. 이때 XYZ워드의 주소가 스택에 놓이고, EXECUTE에 의해서 실행된다.\n1000H EXECUTE ; XYZ워드의 주소가 1000H라면 ‘(XYZ) EXECUTE’문과 같다.",
+            "reason": "Each row pairs one expression with its own explanation."
+          }
+        ]
       },
       "comparison-forms": {
         "block": "operators",
         "excerpt": "5 > : 5보다 큰가\n5 < : 5보다 작은가\n5 = : 5와 같은가\n5 <> : 5와 다른가",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "5 > : 5보다 큰가\n5 < : 5보다 작은가\n5 = : 5와 같은가\n5 <> : 5와 다른가",
+            "reason": "Each row pairs one expression with its own explanation."
+          }
+        ]
       }
     },
     "0014": {
@@ -1472,19 +1514,40 @@
         "items": [
           "pwd"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "%pwd\n/ usr2 / Blue Sky / jane",
+            "reason": "Percent prompts introduce separate commands, and each response begins on its own row."
+          }
+        ]
       },
       "ls": {
         "items": [
           "ls"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "%ls\ndata1 data2 data3 test",
+            "reason": "Percent prompts introduce separate commands, and each response begins on its own row."
+          }
+        ]
       },
       "long-list": {
         "items": [
           "long-list"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "%ls -l\n-rwxr-x--x 1 goodman   130 may 5 data1\n-rwxrwxrwx 1 goodman 23650 may 3 data2\n-rwxr-xr-x 1 young    2344 jan 5 data3\ndrwxr-x--x 4 root       64 may 5 test",
+            "reason": "The ls command precedes four directory entries. Each entry begins with a permissions field and ends with a filename."
+          }
+        ]
       },
       "one-file": {
         "items": [
@@ -1502,7 +1565,14 @@
         "items": [
           "ls-f"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "%ls -F\ndata1 data2 data3 test /",
+            "reason": "Percent prompts introduce separate commands, and each response begins on its own row."
+          }
+        ]
       },
       "cd-parent": {
         "items": [
@@ -1514,19 +1584,40 @@
         "items": [
           "parent"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "%pwd\n/ usr1 / BlueSky",
+            "reason": "Percent prompts introduce separate commands, and each response begins on its own row."
+          }
+        ]
       },
       "ls-parent": {
         "items": [
           "ls-parent"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "% ls\nagnnes jane mary",
+            "reason": "Percent prompts introduce separate commands, and each response begins on its own row."
+          }
+        ]
       },
       "sibling": {
         "items": [
           "sibling"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "% cd.. / asp\n% pwd\n/ usr1 / asp",
+            "reason": "Percent prompts introduce separate commands, and each response begins on its own row."
+          }
+        ]
       },
       "root": {
         "items": [
@@ -1538,7 +1629,14 @@
         "items": [
           "home"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "% cd usr1 / BlueSky / jane\n% pwd\nusr1 / BlueSky / jane",
+            "reason": "Percent prompts introduce separate commands, and each response begins on its own row."
+          }
+        ]
       },
       "make": {
         "items": [
@@ -1550,7 +1648,14 @@
         "items": [
           "remove"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "% rmdir test2\n% ls -F\ndata1 data2 data3 test /",
+            "reason": "Percent prompts introduce separate commands, and each response begins on its own row."
+          }
+        ]
       },
       "rename": {
         "items": [
@@ -1562,19 +1667,40 @@
         "items": [
           "renamed"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "% ls -F\ndata11 data2 data3 test /",
+            "reason": "Percent prompts introduce separate commands, and each response begins on its own row."
+          }
+        ]
       },
       "move-to-test": {
         "items": [
           "move-to-test"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "% mv data11 test\n% ls -F\ndata2 data3 test /\n% ls test\ndata11 pop test1 wahaha xon",
+            "reason": "Percent prompts introduce separate commands, and each response begins on its own row."
+          }
+        ]
       },
       "copy": {
         "items": [
           "copy"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "% cp data2 data1\n% ls\ndata1 data2 data3 test",
+            "reason": "Percent prompts introduce separate commands, and each response begins on its own row."
+          }
+        ]
       },
       "copy-all": {
         "items": [
@@ -1586,7 +1712,14 @@
         "items": [
           "cat-first"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "% cat ttt1\nabcde\n%",
+            "reason": "The shell prompt introduces the command. Each file contributes its own text row, as the separate and combined cat examples demonstrate."
+          }
+        ]
       },
       "cat-input": {
         "items": [
@@ -1604,13 +1737,27 @@
         "items": [
           "read-file"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "% cat ttt2\nfghij",
+            "reason": "The shell prompt introduces the command. Each file contributes its own text row, as the separate and combined cat examples demonstrate."
+          }
+        ]
       },
       "concat": {
         "items": [
           "concat"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "% cat ttt1 ttt2\nabcde\nfghij",
+            "reason": "The shell prompt introduces the command. Each file contributes its own text row, as the separate and combined cat examples demonstrate."
+          }
+        ]
       },
       "combine": {
         "items": [
@@ -1622,19 +1769,40 @@
         "items": [
           "check"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "% cat ttt3\nabcde\nfghij",
+            "reason": "The shell prompt introduces the command. Each file contributes its own text row, as the separate and combined cat examples demonstrate."
+          }
+        ]
       },
       "unsorted": {
         "items": [
           "unsorted"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "% cat ttt2 ttt1\nfghij\nabcde",
+            "reason": "The shell prompt introduces the command. Each file contributes its own text row, as the separate and combined cat examples demonstrate."
+          }
+        ]
       },
       "sorted": {
         "items": [
           "sorted"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "% cat ttt2 ttt1 | sort\nabcde\nfghij",
+            "reason": "The shell prompt introduces the command. Each file contributes its own text row, as the separate and combined cat examples demonstrate."
+          }
+        ]
       },
       "vi": {
         "items": [
@@ -1652,7 +1820,14 @@
         "items": [
           "message"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "% write goodman\nGood Morning, Miss Mail",
+            "reason": "The write command selects the recipient, followed by a separate message text row."
+          }
+        ]
       }
     },
     "0028": {

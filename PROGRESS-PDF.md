@@ -6868,3 +6868,9 @@ Keep the separate Lisp expressions and aligned COND clauses, stack
 commands and responses, and indented control structures. In return-zero
 the final annotations align beneath the return paths in main. All
 January reader article projections matched.
+
+January 1987 articles 0013 and 0019, Forth syntax and Unix shell
+examples. Keep the loop and comparison rows, separately prompted shell
+commands and their responses. The separate cat examples show that
+abcde and fghij belong to different file lines, also visible in reverse
+order before sorting. All 20 January reader article projections matched.
