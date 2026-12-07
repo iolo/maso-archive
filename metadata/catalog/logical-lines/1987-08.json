@@ -882,49 +882,105 @@
         "items": [
           "one"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "' Turbo Basic and Quick Basic Benchmark Test - 1\n'\nStartTimer# = Timer\nTotal! = 0\nCls : Beep\nPrint \"Benchmark - 1 Starting.....\"\nFor i = 1 To 10000\n    Total! = Total! + i\nNext\n\nStopTimer# = Timer\nTotalTimer# = StopTimer# - StartTimer#\n\nPrint \"Benchmark Time is : \";TotalTimer#\nEnd",
+            "reason": "Comment rows introduce the test. The loop body, timer assignments and output are distinct statements with blank rows separating sections."
+          }
+        ]
       },
       "two": {
         "items": [
           "two"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "'\n' Turbo Basic and Quick Basic Benchmark Test - 2\n'\nStartTimer# = Timer\nCls : Beep\nPrint \"Benchmark - 2 Starting.....\"\nFor i = 1 To 1000\n    Locate (i Mod 22) + 3 , 20\n    Print \"Benchmark Test - 2 ............ \"\nNext\n\nStopTimer# = Timer\nTotalTimer# = StopTimer# - StartTimer#\n\nLocate 2,1\nPrint \"Benchmark Time is : \";TotalTimer#\nEnd",
+            "reason": "Comment rows introduce the test. The loop body, timer assignments and output are distinct statements with blank rows separating sections."
+          }
+        ]
       },
       "three": {
         "items": [
           "three"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "'\n' Turbo Basic and Quick Basic Benchmark Test - 3\n'\nStartTimer# = Timer\nCls : Beep\nTotal! = 0\nPrint \"Benchmark - 3 Starting.....\"\nFor i = 1 To 10000\n    Total! = Total! + i\n    Locate 10,20\n    Print Using \"Benchmark Test  #####,###\";Total!\nNext\n\nStopTimer# = Timer\nTotalTimer# = StopTimer# - StartTimer#\n\nLocate 2,1\nPrint \"Benchmark Time is : \";TotalTimer#\nEnd",
+            "reason": "Comment rows introduce the test. The loop body, timer assignments and output are distinct statements with blank rows separating sections."
+          }
+        ]
       },
       "QBMAIN": {
         "items": [
           "fourmain"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "'\n' Turbo Basic Benchmark Test - 4\n'       Turbo - Main File\nClear\nCls : Beep\nPrint \"Enter any key  then Call Sub Program .. \"\nWhile a$ = \"\"\n    a$ = Inkey$\nWend\nPrint \"Call  Sub Program ...\"\nRun \"TBSUB\"\nEnd",
+            "reason": "Apostrophes introduce the heading rows. The input loop and subsequent commands have separate statement rows."
+          }
+        ]
       },
       "QBSUB": {
         "items": [
           "foursub"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "'\n' Turbo Basic Benchmark Test - 4\n'       Turbo - Sub File\nBeep\nPrint \"Sub Program Ok.. \"\nWhile a$ = \"\"\n    a$ = Inkey$\nWend\nPrint \" End Of Job !!!  \"\nEnd",
+            "reason": "Apostrophes introduce the heading rows. The input loop and subsequent commands have separate statement rows."
+          }
+        ]
       },
       "five": {
         "items": [
           "five"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "%ColorScreen = 1\n\n$IF %ColorScreen       ' Not Zero  \"TURE\"\n  Def Seg = &hB800     ' Address of Graphics Screen Memory\n\n$ELSE                  ' Zero Then  \"FALES\"\n  Def Seg = &hB000     ' Address of Monochrome Screen Memory\n$ENDIF\n\nCls : Beep\nFor i% = 0 To 4000 Step 2\n  Poke i%,Asc(\"A\")     ' Fill Screen with A's\nNext i%\n\nEnd",
+            "reason": "Conditional directives enclose separate segment assignments. The POKE loop follows on its own rows."
+          }
+        ]
       },
       "six": {
         "items": [
           "six"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Cls : Beep\nPrint String$(70,\"-\")\nPrint \"  Test Option \" Tab(31) \"Static \" Tab(45) \"Local \" Tab (58) \"Stack\"\nPrint String$(70,\"-\") : Print\nPrint \"First Free Space           = \";\nPrint Fre(\"String Space\"),Fre(-1),Fre(-2)\nPrint\nPrint \"Dynamic Variable Array  1  = \";\nDim Dynamic Array$(16380)\nPrint Fre(\"String Space\"),Fre(-1),Fre(-2)\nPrint\nPrint \"Dynamic Variable Array  2  = \";\nDim Dynamic Big.Array$(16380)\nPrint Fre(\"String Space\"),Fre(-1),Fre(-2)\nPrint\nPrint \"Static  Variable Memory    = \";\nDim S.Array$(2000)\nPrint Fre(\"String Space\"),Fre(-1),Fre(-2)\nPrint String$(70,\"-\")\nColor 24,7 : Print \"   End of Job !!!   \" : Color 2,0\nEnd",
+            "reason": "Each PRINT or DIM begins a statement row. A final semicolon on a PRINT controls display spacing between outputs."
+          }
+        ]
       },
       "inline": {
         "items": [
           "inline"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "SUB Test.ASM INLINE\n    $INLINE \"ABC.BIN\"\nEND SUB",
+            "reason": "The inline binary directive occupies its own row between the SUB header and END SUB."
+          }
+        ]
       },
       "HANGULE": {
         "items": [
@@ -954,7 +1010,14 @@
         "items": [
           "eleven"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "$Include \"B:hangule.inc\"\n\nCls : Beep\nCall Hangule.Display(\"이것은 한글 입니다.\",7,10,7)\nHan$=FnHangule.Inp$(9,10,30)\nCall Hangule.Display(Han$,11,10,246)\nEnd",
+            "reason": "The include is followed by a blank row and distinct display and input statements."
+          }
+        ]
       }
     },
     "0038": {

@@ -6268,3 +6268,11 @@ comments, colon separators, ampersand extensions and Korean commands.
 The Korean example in December 1983 article 0049 gives each command
 its own number. All 406 affected reader article projections regenerated
 exactly.
+
+March, April, July and August 1987, unnumbered BASIC examples. All
+138 breaks in 19 excerpts are Keep. In April article 0003 the printed
+underscore explicitly continues the IF onto the next row. In August
+article 0036 a semicolon at the end of PRINT controls output while
+the next source row begins a distinct statement. The benchmark also
+retains its conditional directives, comment rows and section breaks.
+All 81 reader article projections regenerated exactly.

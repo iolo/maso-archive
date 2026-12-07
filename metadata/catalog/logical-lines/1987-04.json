@@ -119,7 +119,14 @@
         "items": [
           "quick-str"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Def FnUp2$(X$)\n    Static X, Temp$\n    For X = 1 to Len(X$)\n        Temp$ = Mid$(X$, X, 1)\n        If Temp$=>\"a\" and Temp$<=\"z\" then _\n        Mid$(X$, X, 1) = Chr$(Asc(Temp$) - 32)\n    Next\n    FnUp2$ = X$\nEnd Def",
+            "reason": "The underscore explicitly continues the IF onto the assignment row. The surrounding definition, loop, and return assignment follow the source indentation."
+          }
+        ]
       },
       "call-max": {
         "items": [
@@ -131,7 +138,14 @@
         "items": [
           "get-max"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Sub Get.Max(Temp(1), T) Static\n    Static X\n    T = 0\n    For X = LBound(Temp) to UBound(Temp)\n        If Temp(X) > T then T = Temp(X)\n    Next\nEnd Sub",
+            "reason": "The declaration, initialization, loop test and assignment, NEXT and END SUB occupy distinct statement rows."
+          }
+        ]
       },
       "absolute": {
         "items": [
@@ -174,7 +188,14 @@
         "items": [
           "cmd-file"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "File.Name$=COMMAND$\nOpen File.Name$ For...",
+            "reason": "The assignment obtains the command argument. The next row opens that file."
+          }
+        ]
       },
       "env-path": {
         "items": [
@@ -204,7 +225,14 @@
         "items": [
           "base"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "OPTION BASE 1980\nDim History.Year% (20)",
+            "reason": "The array base directive precedes the separate dimension statement."
+          }
+        ]
       }
     },
     "0005": {
@@ -2065,7 +2093,14 @@
       "count-loop": {
         "block": "p192x3",
         "excerpt": "FOR I = 1 TO N/2\n    X = X + 1\nNEXT I",
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "FOR I = 1 TO N/2\n    X = X + 1\nNEXT I",
+            "reason": "The indented increment lies between the FOR and NEXT rows."
+          }
+        ]
       },
       "iterate": {
         "block": "p192x4",

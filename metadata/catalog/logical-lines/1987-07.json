@@ -74,7 +74,14 @@
         "items": [
           "loop"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "FOR I=1 TO 100\n  S=S+I\nNEXT",
+            "reason": "The indented sum lies between the FOR and NEXT rows."
+          }
+        ]
       },
       "single": {
         "items": [
@@ -1455,13 +1462,27 @@
         "items": [
           "ctl"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PRINT CHR$(27); \"h\"\nPRINT CHR$(27); CHR$(120); CHR$(1);",
+            "reason": "Each row begins a separate PRINT command that sends a control sequence."
+          }
+        ]
       },
       "short": {
         "items": [
           "short"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PRINT CHR$(27); \"h\"\nPRINT CHR$(27); \"x1\"",
+            "reason": "Each row begins a separate PRINT command that sends a control sequence."
+          }
+        ]
       }
     }
   },

@@ -853,13 +853,27 @@
         "items": [
           "ex1-repeated"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "PRINT \"TEST\"\nPRINT \"TEST\"\nPRINT \"TEST\"\nPRINT \"TEST\"\nPRINT \"TEST\"",
+            "reason": "Each PRINT is a complete statement. The loop example also places FOR and NEXT on separate rows."
+          }
+        ]
       },
       "ex1-loop": {
         "items": [
           "ex1-loop"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "FOR I = 1 TO 5\nPRINT \"TEST\"\nNEXT I",
+            "reason": "Each PRINT is a complete statement. The loop example also places FOR and NEXT on separate rows."
+          }
+        ]
       },
       "sum-code": {
         "items": [
