@@ -1,0 +1,2960 @@
+{
+  "volume": "1995-07",
+  "articles": {
+    "0017": {
+      "gnu-directory": {
+        "blocks": [
+          "b-dir-305-c1-rows",
+          "b-dir-305-c2-rows",
+          "b-dir-305-c3-rows",
+          "b-dir-305-c4-rows",
+          "b-dir-306-c1-rows",
+          "b-dir-306-c2-rows",
+          "b-dir-306-c3-rows",
+          "b-dir-306-c4-rows",
+          "b-dir-307-c1-rows",
+          "b-dir-307-c2-rows",
+          "b-dir-307-c3-rows",
+          "b-dir-307-c4-rows",
+          "b-dir-308-c1-rows",
+          "b-dir-308-c2-rows",
+          "b-dir-308-c3-rows",
+          "b-dir-308-c4-rows",
+          "c-dir-309-c1-rows",
+          "c-dir-309-c2-rows",
+          "c-dir-309-c3-rows",
+          "c-dir-309-c4-rows",
+          "c-dir-310-c1-rows",
+          "c-dir-310-c2-rows",
+          "c-dir-310-c3-rows",
+          "c-dir-310-c4-rows"
+        ],
+        "format": "tsv",
+        "joins": []
+      },
+      "c-step1-command": {
+        "blocks": [
+          "c-step1-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "c-step1-code": {
+        "blocks": [
+          "c-step1-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "d-bison-run": {
+        "blocks": [
+          "d-bison-run"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "d-calc-code": {
+        "blocks": [
+          "d-calc-code"
+        ],
+        "format": "y",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+):",
+          "first": 1,
+          "rows": 54
+        }
+      },
+      "d-step2-command": {
+        "blocks": [
+          "d-step2-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "d-step3-command": {
+        "blocks": [
+          "d-step3-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "d-gdb-mode-command": {
+        "blocks": [
+          "d-gdb-mode-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "d-gdb-mode-session": {
+        "blocks": [
+          "d-gdb-mode-session"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "d-autoconf-command": {
+        "blocks": [
+          "d-autoconf-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "d-make-code": {
+        "blocks": [
+          "d-make-code"
+        ],
+        "format": "mak",
+        "joins": []
+      },
+      "d-flex-code": {
+        "blocks": [
+          "d-flex-code"
+        ],
+        "format": "l",
+        "joins": []
+      },
+      "d-flex-run": {
+        "blocks": [
+          "d-flex-run"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "d-diff-command": {
+        "blocks": [
+          "d-diff-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "d-patch-command": {
+        "blocks": [
+          "d-patch-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "e-gmp-code": {
+        "blocks": [
+          "e-gmp-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "e-gawk-code": {
+        "blocks": [
+          "e-gawk-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "e-box-tar-syntax": {
+        "blocks": [
+          "e-box-tar-syntax"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "e-box-tar-create": {
+        "blocks": [
+          "e-box-tar-create"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "e-box-tar-extract": {
+        "blocks": [
+          "e-box-tar-extract"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "e-box-ispell-command": {
+        "blocks": [
+          "e-box-ispell-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "e-box-grep-command": {
+        "blocks": [
+          "e-box-grep-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "e-download-sites": {
+        "blocks": [
+          "e-download-sites"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "f-cc-syntax": {
+        "blocks": [
+          "f-cc-syntax"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "f-cc-option-c": {
+        "blocks": [
+          "f-cc-option-c"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "f-cc-option-g": {
+        "blocks": [
+          "f-cc-option-g"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "f-cc-option-o": {
+        "blocks": [
+          "f-cc-option-o"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "f-cc-option-p": {
+        "blocks": [
+          "f-cc-option-p"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "f-cc-option-O": {
+        "blocks": [
+          "f-cc-option-O"
+        ],
+        "format": "txt",
+        "joins": [],
+        "basename": "cc-option-uppercase-O"
+      },
+      "f-cc-option-P": {
+        "blocks": [
+          "f-cc-option-P"
+        ],
+        "format": "txt",
+        "joins": [],
+        "basename": "cc-option-uppercase-P"
+      },
+      "f-cc-option-S": {
+        "blocks": [
+          "f-cc-option-S"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "f-cc-option-E": {
+        "blocks": [
+          "f-cc-option-E"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "f-cc-option-l": {
+        "blocks": [
+          "f-cc-option-l"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "f-make-command": {
+        "blocks": [
+          "f-make-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "f-make-repeat-session": {
+        "blocks": [
+          "f-make-repeat-session"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "f-make-build-code": {
+        "blocks": [
+          "f-make-build-code"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "f-gcc-syntax": {
+        "blocks": [
+          "f-gcc-syntax"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "f-makefile-code": {
+        "blocks": [
+          "f-makefile-code"
+        ],
+        "format": "mak",
+        "joins": []
+      },
+      "f-dos-gcc-syntax": {
+        "blocks": [
+          "f-dos-gcc-syntax"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0028": {
+      "listing": {
+        "blocks": [
+          "listing"
+        ],
+        "format": "h",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 85
+        }
+      }
+    },
+    "0032": {
+      "joined-calculator": {
+        "blocks": [
+          "joined-calculator"
+        ],
+        "format": "frm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 335
+        }
+      },
+      "a-beep-code": {
+        "blocks": [
+          "a-beep-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "a-array-code": {
+        "blocks": [
+          "a-array-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "a-filter-syntax": {
+        "blocks": [
+          "a-filter-syntax"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-filter-code": {
+        "blocks": [
+          "a-filter-code"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "CMDialog1.Filter = \"Text Files (*.TXT)¦*.TXT¦\n  Doc Files (*.DOC)¦*.DOC\"",
+            "replacement": "CMDialog1.Filter = \"Text Files (*.TXT)¦*.TXT¦Doc Files (*.DOC)¦*.DOC\""
+          }
+        ]
+      },
+      "a-inputbox-code": {
+        "blocks": [
+          "a-inputbox-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "a-msgbox-command-code": {
+        "blocks": [
+          "a-msgbox-command-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "a-msgbox-function-code": {
+        "blocks": [
+          "a-msgbox-function-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "b-listing2": {
+        "blocks": [
+          "b-listing2"
+        ],
+        "format": "frm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 47
+        }
+      },
+      "b-listing3": {
+        "blocks": [
+          "b-listing3"
+        ],
+        "format": "frm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 149
+        }
+      },
+      "b-listing4": {
+        "blocks": [
+          "b-listing4"
+        ],
+        "format": "frm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 55
+        },
+        "logical_joins": [
+          {
+            "match": "  CMDialog1.Filter = \"\n    All Files (*.*)¦*.*¦Text Files (*.txt)¦",
+            "replacement": "  CMDialog1.Filter = \"All Files (*.*)¦*.*¦Text Files (*.txt)¦"
+          },
+          {
+            "match": "  CMDialog1.Filter = \"All Files (*.*)¦*.*¦Text Files (*.txt)¦\n    *.txt¦Batch Files (*.bat)¦*.bat\"",
+            "replacement": "  CMDialog1.Filter = \"All Files (*.*)¦*.*¦Text Files (*.txt)¦*.txt¦Batch Files (*.bat)¦*.bat\""
+          }
+        ]
+      }
+    },
+    "0034": {
+      "background-code": {
+        "blocks": [
+          "background-code"
+        ],
+        "format": "html",
+        "joins": []
+      },
+      "background-image-code": {
+        "blocks": [
+          "background-image-code"
+        ],
+        "format": "html",
+        "joins": []
+      },
+      "text-colors-code": {
+        "blocks": [
+          "text-colors-code"
+        ],
+        "format": "html",
+        "joins": []
+      },
+      "items-code": {
+        "blocks": [
+          "items-code"
+        ],
+        "format": "html",
+        "joins": []
+      },
+      "thumbnail-code": {
+        "blocks": [
+          "thumbnail-code"
+        ],
+        "format": "html",
+        "joins": []
+      },
+      "frame-code": {
+        "blocks": [
+          "frame-code"
+        ],
+        "format": "html",
+        "joins": []
+      },
+      "long-code": {
+        "blocks": [
+          "long-code"
+        ],
+        "format": "html",
+        "joins": []
+      },
+      "font-code1": {
+        "blocks": [
+          "font-code1"
+        ],
+        "format": "html",
+        "joins": []
+      },
+      "font-code2": {
+        "blocks": [
+          "font-code2"
+        ],
+        "format": "html",
+        "joins": []
+      },
+      "hr-code": {
+        "blocks": [
+          "hr-code"
+        ],
+        "format": "html",
+        "joins": []
+      },
+      "voice-code": {
+        "blocks": [
+          "voice-code"
+        ],
+        "format": "html",
+        "joins": []
+      },
+      "four-images-code": {
+        "blocks": [
+          "four-images-code"
+        ],
+        "format": "html",
+        "joins": []
+      },
+      "padding-code": {
+        "blocks": [
+          "padding-code"
+        ],
+        "format": "html",
+        "joins": []
+      },
+      "install-code": {
+        "blocks": [
+          "install-code"
+        ],
+        "format": "html",
+        "joins": []
+      }
+    },
+    "0035": {
+      "lostfocus-code": {
+        "blocks": [
+          "lostfocus-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "get-code": {
+        "blocks": [
+          "get-code"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "Function get_grid_val(grd As Grid, ByVal Row As Integer,\n  ByVal Col As Integer) As String",
+            "replacement": "Function get_grid_val(grd As Grid, ByVal Row As Integer, ByVal Col As Integer) As String"
+          }
+        ]
+      },
+      "globals-code": {
+        "blocks": [
+          "globals-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "click-code": {
+        "blocks": [
+          "click-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "grid-gotfocus-code": {
+        "blocks": [
+          "grid-gotfocus-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "keypress-code": {
+        "blocks": [
+          "keypress-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "text-focus-code": {
+        "blocks": [
+          "text-focus-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "keydown-code": {
+        "blocks": [
+          "keydown-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "init-code": {
+        "blocks": [
+          "init-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "set-code": {
+        "blocks": [
+          "set-code"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "Sub set_grid_val(ByVal gval As String, grd As Grid,\n    ByVal Row As Integer, ByVal Col As Integer)",
+            "replacement": "Sub set_grid_val(ByVal gval As String, grd As Grid, ByVal Row As Integer, ByVal Col As Integer)"
+          }
+        ]
+      },
+      "pop-code": {
+        "blocks": [
+          "pop-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "push-code": {
+        "blocks": [
+          "push-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "formload-code": {
+        "blocks": [
+          "formload-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "test-click-code": {
+        "blocks": [
+          "test-click-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "test-keypress-code": {
+        "blocks": [
+          "test-keypress-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "test-focus-code": {
+        "blocks": [
+          "test-focus-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "test-keydown-code": {
+        "blocks": [
+          "test-keydown-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "test-textkeypress-code": {
+        "blocks": [
+          "test-textkeypress-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "test-lostfocus-code": {
+        "blocks": [
+          "test-lostfocus-code"
+        ],
+        "format": "bas",
+        "joins": []
+      }
+    },
+    "0037": {
+      "q1-error": {
+        "blocks": [
+          "q1-error"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0038": {
+      "q1-delete-code": {
+        "blocks": [
+          "q1-delete-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "q4-brush-code": {
+        "blocks": [
+          "q4-brush-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "q1-question-code": {
+        "blocks": [
+          "q1-question-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "q1-select-code": {
+        "blocks": [
+          "q1-select-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "q3-declarations": {
+        "blocks": [
+          "q3-declarations"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "q3-message-map": {
+        "blocks": [
+          "q3-message-map"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "q3-paint-code": {
+        "blocks": [
+          "q3-paint-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "q3-erase-code": {
+        "blocks": [
+          "q3-erase-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "q3-drag-code": {
+        "blocks": [
+          "q3-drag-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "q4-mfc-code": {
+        "blocks": [
+          "q4-mfc-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "q4-ext-code": {
+        "blocks": [
+          "q4-ext-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "ext-code": {
+        "blocks": [
+          "ext-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      }
+    },
+    "0039": {
+      "q1-question-code": {
+        "blocks": [
+          "q1-question-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "q1-event-code": {
+        "blocks": [
+          "q1-event-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "q1-imports-code": {
+        "blocks": [
+          "q1-imports-code"
+        ],
+        "format": "def",
+        "joins": []
+      },
+      "q3-question-code": {
+        "blocks": [
+          "q3-question-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      }
+    },
+    "0040": {
+      "q4-code": {
+        "blocks": [
+          "q4-code"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "q1-command1": {
+        "blocks": [
+          "q1-command1"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "q1-command2": {
+        "blocks": [
+          "q1-command2"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "q3-command1": {
+        "blocks": [
+          "q3-command1"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "q3-command2": {
+        "blocks": [
+          "q3-command2"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "q3-command3": {
+        "blocks": [
+          "q3-command3"
+        ],
+        "format": "prg",
+        "joins": []
+      }
+    },
+    "0041": {
+      "q7-command1": {
+        "blocks": [
+          "q7-command1"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "q7-command2": {
+        "blocks": [
+          "q7-command2"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0045": {
+      "a-create-code": {
+        "blocks": [
+          "a-create-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-enemy-code": {
+        "blocks": [
+          "a-enemy-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-script-code": {
+        "blocks": [
+          "a-script-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-visual-code": {
+        "blocks": [
+          "a-visual-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-general-code": {
+        "blocks": [
+          "a-general-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-destroy-code": {
+        "blocks": [
+          "a-destroy-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-hero-code": {
+        "blocks": [
+          "a-hero-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-process-code": {
+        "blocks": [
+          "a-process-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "joined-display": {
+        "blocks": [
+          "joined-display"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-direction-code": {
+        "blocks": [
+          "b-direction-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-chase-code": {
+        "blocks": [
+          "b-chase-code"
+        ],
+        "format": "c",
+        "joins": []
+      }
+    },
+    "0047": {
+      "a-prototype-code": {
+        "blocks": [
+          "a-prototype-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-server-code": {
+        "blocks": [
+          "a-server-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-client-code": {
+        "blocks": [
+          "a-client-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-sockaddr-code": {
+        "blocks": [
+          "a-sockaddr-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-sockaddr-in-code": {
+        "blocks": [
+          "a-sockaddr-in-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-in-addr-code": {
+        "blocks": [
+          "a-in-addr-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-hostent-code": {
+        "blocks": [
+          "a-hostent-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-protoent-code": {
+        "blocks": [
+          "a-protoent-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-servent-code": {
+        "blocks": [
+          "a-servent-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-wsadata-code": {
+        "blocks": [
+          "a-wsadata-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-startup-code": {
+        "blocks": [
+          "a-startup-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "joined-datagram": {
+        "blocks": [
+          "joined-datagram"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-listing1": {
+        "blocks": [
+          "b-listing1"
+        ],
+        "format": "c",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 141
+        },
+        "logical_joins": [
+          {
+            "match": "   wsprintf(szMsg, \"socket() failed,\n      errno=%d\",",
+            "replacement": "   wsprintf(szMsg, \"socket() failed, errno=%d\","
+          }
+        ]
+      },
+      "b-listing2": {
+        "blocks": [
+          "b-listing2"
+        ],
+        "format": "c",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 143,
+          "printed_ordinals": {
+            "69": 67
+          }
+        }
+      },
+      "b-datagram-client-code": {
+        "blocks": [
+          "b-datagram-client-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-send-code": {
+        "blocks": [
+          "b-send-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-recv-code": {
+        "blocks": [
+          "b-recv-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-echo-code": {
+        "blocks": [
+          "b-echo-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-shutdown-code": {
+        "blocks": [
+          "b-shutdown-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-linger-code": {
+        "blocks": [
+          "b-linger-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-status-code": {
+        "blocks": [
+          "b-status-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-error-code": {
+        "blocks": [
+          "b-error-code"
+        ],
+        "format": "c",
+        "joins": []
+      }
+    },
+    "0048": {
+      "a-paint-code": {
+        "blocks": [
+          "a-paint-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-palette-create-code": {
+        "blocks": [
+          "a-palette-create-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-bitmap-create-code": {
+        "blocks": [
+          "a-bitmap-create-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-timer-code": {
+        "blocks": [
+          "a-timer-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-api-getcolor-prototype": {
+        "blocks": [
+          "b-api-getcolor-prototype"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-api-bitblt-prototype": {
+        "blocks": [
+          "b-api-bitblt-prototype"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-listing1": {
+        "blocks": [
+          "b-listing1"
+        ],
+        "format": "c",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 217
+        }
+      },
+      "joined-listing2": {
+        "blocks": [
+          "joined-listing2"
+        ],
+        "format": "c",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 252,
+          "restart_at_row": {
+            "186": 184
+          }
+        }
+      },
+      "b-api-dc-prototype": {
+        "blocks": [
+          "b-api-dc-prototype"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-api-bitmap-prototype": {
+        "blocks": [
+          "b-api-bitmap-prototype"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-api-pointer-prototype": {
+        "blocks": [
+          "b-api-pointer-prototype"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-api-recommend-prototype": {
+        "blocks": [
+          "b-api-recommend-prototype"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-api-setcolor-prototype": {
+        "blocks": [
+          "b-api-setcolor-prototype"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-api-stretch-prototype": {
+        "blocks": [
+          "b-api-stretch-prototype"
+        ],
+        "format": "c",
+        "joins": []
+      }
+    },
+    "0049": {
+      "a-listing1": {
+        "blocks": [
+          "a-listing1"
+        ],
+        "format": "ps",
+        "joins": []
+      },
+      "b-listing2-cone": {
+        "blocks": [
+          "b-listing2-cone"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-listing2-pyramid": {
+        "blocks": [
+          "b-listing2-pyramid"
+        ],
+        "format": "c",
+        "joins": []
+      }
+    },
+    "0050": {
+      "a-jpeg-build": {
+        "blocks": [
+          "a-jpeg-build"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-jpeg-command": {
+        "blocks": [
+          "a-jpeg-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-jpeg-winexec": {
+        "blocks": [
+          "a-jpeg-winexec"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-tip2-code": {
+        "blocks": [
+          "a-tip2-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-record-members": {
+        "blocks": [
+          "a-record-members"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-record-controls": {
+        "blocks": [
+          "a-record-controls"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-view-init": {
+        "blocks": [
+          "b-view-init"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-filter-menu": {
+        "blocks": [
+          "b-filter-menu"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-record-add": {
+        "blocks": [
+          "b-record-add"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-record-ok": {
+        "blocks": [
+          "b-record-ok"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-filename-combo": {
+        "blocks": [
+          "b-filename-combo"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-filter-expression": {
+        "blocks": [
+          "b-filter-expression"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-filter-members": {
+        "blocks": [
+          "b-filter-members"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-filter-controls": {
+        "blocks": [
+          "b-filter-controls"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-sort-members": {
+        "blocks": [
+          "b-sort-members"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-sort-controls": {
+        "blocks": [
+          "b-sort-controls"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-list-members": {
+        "blocks": [
+          "b-list-members"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-record-view-code": {
+        "blocks": [
+          "b-record-view-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-tip3-code": {
+        "blocks": [
+          "b-tip3-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-move-code": {
+        "blocks": [
+          "b-move-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-record-constructor": {
+        "blocks": [
+          "b-record-constructor"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-auxiliary-code": {
+        "blocks": [
+          "b-auxiliary-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-filter-constructor": {
+        "blocks": [
+          "b-filter-constructor"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-filter-create-code": {
+        "blocks": [
+          "b-filter-create-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-sort-processing-code": {
+        "blocks": [
+          "b-sort-processing-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-avi-signature": {
+        "blocks": [
+          "b-avi-signature"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-avi-call": {
+        "blocks": [
+          "b-avi-call"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-avi-mci-code": {
+        "blocks": [
+          "b-avi-mci-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-wav-signature": {
+        "blocks": [
+          "b-wav-signature"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-wav-call": {
+        "blocks": [
+          "b-wav-call"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-wav-stop-code": {
+        "blocks": [
+          "b-wav-stop-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-bitmap-paint-signature": {
+        "blocks": [
+          "b-bitmap-paint-signature"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-bitmap-read-signature": {
+        "blocks": [
+          "b-bitmap-read-signature"
+        ],
+        "format": "cpp",
+        "joins": []
+      }
+    },
+    "0053": {
+      "a-ini-declarations": {
+        "blocks": [
+          "a-ini-declarations"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "Declare Function GetProfileInt Lib \"Kernel\" (\n  ByVal lpAppName As String, ByVal lpKeyName As String,",
+            "replacement": "Declare Function GetProfileInt Lib \"Kernel\" ( ByVal lpAppName As String, ByVal lpKeyName As String,"
+          },
+          {
+            "match": "Declare Function GetProfileInt Lib \"Kernel\" ( ByVal lpAppName As String, ByVal lpKeyName As String,\n    ByVal nDefault As Integer) As Integer",
+            "replacement": "Declare Function GetProfileInt Lib \"Kernel\" ( ByVal lpAppName As String, ByVal lpKeyName As String, ByVal nDefault As Integer) As Integer"
+          },
+          {
+            "match": "Declare Function GetProfileString Lib \"Kernel\" (\n  ByVal lpAppName As String, lpKeyName As Any,",
+            "replacement": "Declare Function GetProfileString Lib \"Kernel\" ( ByVal lpAppName As String, lpKeyName As Any,"
+          },
+          {
+            "match": "Declare Function GetProfileString Lib \"Kernel\" ( ByVal lpAppName As String, lpKeyName As Any,\n  ByVal lpDefault As String,",
+            "replacement": "Declare Function GetProfileString Lib \"Kernel\" ( ByVal lpAppName As String, lpKeyName As Any, ByVal lpDefault As String,"
+          },
+          {
+            "match": "Declare Function GetProfileString Lib \"Kernel\" ( ByVal lpAppName As String, lpKeyName As Any, ByVal lpDefault As String,\n  ByVal lpReturnedString As String,",
+            "replacement": "Declare Function GetProfileString Lib \"Kernel\" ( ByVal lpAppName As String, lpKeyName As Any, ByVal lpDefault As String, ByVal lpReturnedString As String,"
+          },
+          {
+            "match": "Declare Function GetProfileString Lib \"Kernel\" ( ByVal lpAppName As String, lpKeyName As Any, ByVal lpDefault As String, ByVal lpReturnedString As String,\n  ByVal nSize As Integer) As Integer",
+            "replacement": "Declare Function GetProfileString Lib \"Kernel\" ( ByVal lpAppName As String, lpKeyName As Any, ByVal lpDefault As String, ByVal lpReturnedString As String, ByVal nSize As Integer) As Integer"
+          },
+          {
+            "match": "Declare Function WriteProfileString Lib \"Kernel\" (\n  ByVal lpApplicationName As String, lpKeyName As Any,",
+            "replacement": "Declare Function WriteProfileString Lib \"Kernel\" ( ByVal lpApplicationName As String, lpKeyName As Any,"
+          },
+          {
+            "match": "Declare Function WriteProfileString Lib \"Kernel\" ( ByVal lpApplicationName As String, lpKeyName As Any,\n  lpString As Any) As Integer",
+            "replacement": "Declare Function WriteProfileString Lib \"Kernel\" ( ByVal lpApplicationName As String, lpKeyName As Any, lpString As Any) As Integer"
+          },
+          {
+            "match": "Declare Function GetPrivateProfileInt Lib \"Kernel\" (\n  ByVal lpApplicationName As String,",
+            "replacement": "Declare Function GetPrivateProfileInt Lib \"Kernel\" ( ByVal lpApplicationName As String,"
+          },
+          {
+            "match": "Declare Function GetPrivateProfileInt Lib \"Kernel\" ( ByVal lpApplicationName As String,\n  ByVal lpKeyName As String,",
+            "replacement": "Declare Function GetPrivateProfileInt Lib \"Kernel\" ( ByVal lpApplicationName As String, ByVal lpKeyName As String,"
+          },
+          {
+            "match": "Declare Function GetPrivateProfileInt Lib \"Kernel\" ( ByVal lpApplicationName As String, ByVal lpKeyName As String,\n  ByVal nDefault As Integer,",
+            "replacement": "Declare Function GetPrivateProfileInt Lib \"Kernel\" ( ByVal lpApplicationName As String, ByVal lpKeyName As String, ByVal nDefault As Integer,"
+          },
+          {
+            "match": "Declare Function GetPrivateProfileInt Lib \"Kernel\" ( ByVal lpApplicationName As String, ByVal lpKeyName As String, ByVal nDefault As Integer,\n  ByVal lpFilename As String) As Integer",
+            "replacement": "Declare Function GetPrivateProfileInt Lib \"Kernel\" ( ByVal lpApplicationName As String, ByVal lpKeyName As String, ByVal nDefault As Integer, ByVal lpFilename As String) As Integer"
+          },
+          {
+            "match": "Declare Function GetPrivateProfileString Lib \"Kernel\" (\n  ByVal lpApplicationName As String,",
+            "replacement": "Declare Function GetPrivateProfileString Lib \"Kernel\" ( ByVal lpApplicationName As String,"
+          },
+          {
+            "match": "Declare Function GetPrivateProfileString Lib \"Kernel\" ( ByVal lpApplicationName As String,\n  lpKeyName As Any, ByVal lpDefault As String,",
+            "replacement": "Declare Function GetPrivateProfileString Lib \"Kernel\" ( ByVal lpApplicationName As String, lpKeyName As Any, ByVal lpDefault As String,"
+          },
+          {
+            "match": "Declare Function GetPrivateProfileString Lib \"Kernel\" ( ByVal lpApplicationName As String, lpKeyName As Any, ByVal lpDefault As String,\n  ByVal lpReturnedString As String,",
+            "replacement": "Declare Function GetPrivateProfileString Lib \"Kernel\" ( ByVal lpApplicationName As String, lpKeyName As Any, ByVal lpDefault As String, ByVal lpReturnedString As String,"
+          },
+          {
+            "match": "Declare Function GetPrivateProfileString Lib \"Kernel\" ( ByVal lpApplicationName As String, lpKeyName As Any, ByVal lpDefault As String, ByVal lpReturnedString As String,\n  ByVal nSize As Integer,",
+            "replacement": "Declare Function GetPrivateProfileString Lib \"Kernel\" ( ByVal lpApplicationName As String, lpKeyName As Any, ByVal lpDefault As String, ByVal lpReturnedString As String, ByVal nSize As Integer,"
+          },
+          {
+            "match": "Declare Function GetPrivateProfileString Lib \"Kernel\" ( ByVal lpApplicationName As String, lpKeyName As Any, ByVal lpDefault As String, ByVal lpReturnedString As String, ByVal nSize As Integer,\n  ByVal lpFilename As String) As Integer",
+            "replacement": "Declare Function GetPrivateProfileString Lib \"Kernel\" ( ByVal lpApplicationName As String, lpKeyName As Any, ByVal lpDefault As String, ByVal lpReturnedString As String, ByVal nSize As Integer, ByVal lpFilename As String) As Integer"
+          },
+          {
+            "match": "Declare Function WritePrivateProfileString Lib \"Kernel\" (\n  ByVal lpApplicationName As String,",
+            "replacement": "Declare Function WritePrivateProfileString Lib \"Kernel\" ( ByVal lpApplicationName As String,"
+          },
+          {
+            "match": "Declare Function WritePrivateProfileString Lib \"Kernel\" ( ByVal lpApplicationName As String,\n  lpKeyName As Any, lpString As Any,",
+            "replacement": "Declare Function WritePrivateProfileString Lib \"Kernel\" ( ByVal lpApplicationName As String, lpKeyName As Any, lpString As Any,"
+          },
+          {
+            "match": "Declare Function WritePrivateProfileString Lib \"Kernel\" ( ByVal lpApplicationName As String, lpKeyName As Any, lpString As Any,\n  ByVal lplFileName As String) As Integer",
+            "replacement": "Declare Function WritePrivateProfileString Lib \"Kernel\" ( ByVal lpApplicationName As String, lpKeyName As Any, lpString As Any, ByVal lplFileName As String) As Integer"
+          }
+        ]
+      },
+      "a-showresources": {
+        "blocks": [
+          "a-showresources"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "  If status And WF_STANDARD Then msg = msg &\n    \"Standard Mode\" + nl",
+            "replacement": "  If status And WF_STANDARD Then msg = msg & \"Standard Mode\" + nl"
+          },
+          {
+            "match": "  If status And WF_ENHANCED Then msg = msg &\n    \"Standard Mode\" + nl",
+            "replacement": "  If status And WF_ENHANCED Then msg = msg & \"Standard Mode\" + nl"
+          },
+          {
+            "match": "  msg = msg + Format$(memory \\ 1024, \"###,###,###\") +\n    \"Kb\" + nl",
+            "replacement": "  msg = msg + Format$(memory \\ 1024, \"###,###,###\") + \"Kb\" + nl",
+            "occurrences": 2
+          },
+          {
+            "match": "      msg = msg + \"User: \" + Format$(\n        shi.wUserFreePercent) +",
+            "replacement": "      msg = msg + \"User: \" + Format$( shi.wUserFreePercent) +"
+          },
+          {
+            "match": "      msg = msg + \"User: \" + Format$( shi.wUserFreePercent) +\n        \"%\" + Space$(9) + \"GDI: \" + Format$(",
+            "replacement": "      msg = msg + \"User: \" + Format$( shi.wUserFreePercent) + \"%\" + Space$(9) + \"GDI: \" + Format$("
+          },
+          {
+            "match": "      msg = msg + \"User: \" + Format$( shi.wUserFreePercent) + \"%\" + Space$(9) + \"GDI: \" + Format$(\n        shi.wGDIFreePercent) + \"%\"",
+            "replacement": "      msg = msg + \"User: \" + Format$( shi.wUserFreePercent) + \"%\" + Space$(9) + \"GDI: \" + Format$( shi.wGDIFreePercent) + \"%\""
+          }
+        ]
+      },
+      "a-sysmon-declarations": {
+        "blocks": [
+          "a-sysmon-declarations"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "Declare Function SystemHeapInfo Lib \"toolhelp.dll\" (\n  shi As SYSHEAPINFO) As Integer",
+            "replacement": "Declare Function SystemHeapInfo Lib \"toolhelp.dll\" ( shi As SYSHEAPINFO) As Integer"
+          }
+        ]
+      },
+      "a-drawsysinfo": {
+        "blocks": [
+          "a-drawsysinfo"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "Sub DrowSysInfo (UserFreePercent As Integer, GDIFreePercent\nAs Integer)",
+            "replacement": "Sub DrowSysInfo (UserFreePercent As Integer, GDIFreePercent As Integer)"
+          },
+          {
+            "match": "  sysmon.Graphboard.Line (UserPos.x, UserPos.y)-\n      (UserPos.x + TimeGap, UserFreePercent)",
+            "replacement": "  sysmon.Graphboard.Line (UserPos.x, UserPos.y)- (UserPos.x + TimeGap, UserFreePercent)"
+          },
+          {
+            "match": "  sysmon.Graphboard.Line (GDIPos.x, GDIPos.y)-(GDIPos.x +\n      TimeGap, GDIFreePercent)",
+            "replacement": "  sysmon.Graphboard.Line (GDIPos.x, GDIPos.y)-(GDIPos.x + TimeGap, GDIFreePercent)"
+          }
+        ]
+      },
+      "a-ini-example": {
+        "blocks": [
+          "a-ini-example"
+        ],
+        "format": "ini",
+        "joins": []
+      },
+      "a-ini-system-code": {
+        "blocks": [
+          "a-ini-system-code"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "result = GetPrivateProfileString(\"HASANG\", \"HostName\", \"\",\n  HostName, 20, \"CTRL_PC.INI\")",
+            "replacement": "result = GetPrivateProfileString(\"HASANG\", \"HostName\", \"\", HostName, 20, \"CTRL_PC.INI\")"
+          },
+          {
+            "match": "PortNo = GetPrivateProfileInt(\"HASANG\", \"PortNo\", 0,\n  \"CTRL_PC.INI\")",
+            "replacement": "PortNo = GetPrivateProfileInt(\"HASANG\", \"PortNo\", 0, \"CTRL_PC.INI\")"
+          },
+          {
+            "match": "  result = GetPrivateProfileString(\"COMMON\", \"NewID\", \"\",\n    newidstr, 20, \"CTRL_PC.INI\")",
+            "replacement": "  result = GetPrivateProfileString(\"COMMON\", \"NewID\", \"\", newidstr, 20, \"CTRL_PC.INI\")"
+          },
+          {
+            "match": "  result = WritePrivateProfileString(\"COMMON\", \"NewID\",\n    readbuf, \"CTRL_PC.INI\")",
+            "replacement": "  result = WritePrivateProfileString(\"COMMON\", \"NewID\", readbuf, \"CTRL_PC.INI\")"
+          }
+        ]
+      },
+      "a-ini-step1-code": {
+        "blocks": [
+          "a-ini-step1-code"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "하나. result = GetPrivateProfileString(\"HASANG\", \"HostName\",\n\"\", HostName, 20, \"CTRL_PC.INI\")",
+            "replacement": "하나. result = GetPrivateProfileString(\"HASANG\", \"HostName\", \"\", HostName, 20, \"CTRL_PC.INI\")"
+          }
+        ]
+      },
+      "a-ini-step2-code": {
+        "blocks": [
+          "a-ini-step2-code"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "둘. PortNo = GetPrivateProfileInt(\"HASANG\", \"PortNo\", 0,\n\"CTRL_PC.INI\")",
+            "replacement": "둘. PortNo = GetPrivateProfileInt(\"HASANG\", \"PortNo\", 0, \"CTRL_PC.INI\")"
+          }
+        ]
+      },
+      "a-ini-step3-code": {
+        "blocks": [
+          "a-ini-step3-code"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "셋. result = GetPrivateProfileString(\"COMMON\", \"NewID\", \"\",\nnewidstr, 20, \"CTRL_PC.INI\")",
+            "replacement": "셋. result = GetPrivateProfileString(\"COMMON\", \"NewID\", \"\", newidstr, 20, \"CTRL_PC.INI\")"
+          }
+        ]
+      },
+      "a-ini-step4-code": {
+        "blocks": [
+          "a-ini-step4-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "a-ini-step5-code": {
+        "blocks": [
+          "a-ini-step5-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "a-ini-step6-code": {
+        "blocks": [
+          "a-ini-step6-code"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "여섯. result = WritePrivateProfileString(\"COMMON\", \"NewID\",\nnewidstr, \"CTRL_PC.INI\")",
+            "replacement": "여섯. result = WritePrivateProfileString(\"COMMON\", \"NewID\", newidstr, \"CTRL_PC.INI\")"
+          }
+        ]
+      },
+      "a-sysheap-declarations": {
+        "blocks": [
+          "a-sysheap-declarations"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "Declare Function SystemHeapInfo Lib \"toolhelp.dll\" (\n  shi As SYSHEAPINFO) As Integer",
+            "replacement": "Declare Function SystemHeapInfo Lib \"toolhelp.dll\" ( shi As SYSHEAPINFO) As Integer"
+          }
+        ]
+      },
+      "a-exehdr-command": {
+        "blocks": [
+          "a-exehdr-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-exehdr-output": {
+        "blocks": [
+          "a-exehdr-output"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-control3d-code": {
+        "blocks": [
+          "a-control3d-code"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "    f.Line (c.Left - 1, c.Top - 1)-(c.Left + c.Width + 1,\n      c.Top - 1), DARKGRAY",
+            "replacement": "    f.Line (c.Left - 1, c.Top - 1)-(c.Left + c.Width + 1, c.Top - 1), DARKGRAY"
+          },
+          {
+            "match": "    f.Line (c.Left - 1, c.Top - 1)-(c.Left - 1,\n      c.Top + c.Height + 1), DARKGRAY",
+            "replacement": "    f.Line (c.Left - 1, c.Top - 1)-(c.Left - 1, c.Top + c.Height + 1), DARKGRAY"
+          },
+          {
+            "match": "    f.Line (c.Left + c.Width + 1, c.Top + 1)-(c.Left +\n      c.Width + 1, c.Top + c.Height + 1), WHITE",
+            "replacement": "    f.Line (c.Left + c.Width + 1, c.Top + 1)-(c.Left + c.Width + 1, c.Top + c.Height + 1), WHITE"
+          },
+          {
+            "match": "    f.Line (c.Left + 1, c.Top + c.Height + 1)-(c.Left +\n      c.Width + 1, c.Top + c.Height + 1), WHITE",
+            "replacement": "    f.Line (c.Left + 1, c.Top + c.Height + 1)-(c.Left + c.Width + 1, c.Top + c.Height + 1), WHITE"
+          }
+        ]
+      },
+      "a-sysmon-init": {
+        "blocks": [
+          "a-sysmon-init"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "a-getimemode-code": {
+        "blocks": [
+          "a-getimemode-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "joined-setimemode": {
+        "blocks": [
+          "joined-setimemode"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-listing1": {
+        "blocks": [
+          "b-listing1"
+        ],
+        "format": "frm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+):",
+          "first": 1,
+          "rows": 60
+        }
+      },
+      "b-listing2": {
+        "blocks": [
+          "b-listing2"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-listing3": {
+        "blocks": [
+          "b-listing3"
+        ],
+        "format": "frm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+):",
+          "first": 1,
+          "rows": 142,
+          "restart_at_row": {
+            "133": 132
+          }
+        },
+        "logical_joins": [
+          {
+            "match": "  DrowSysInfo shi.wUserFreePercent,\n      shi.wGDIFreePercent",
+            "replacement": "  DrowSysInfo shi.wUserFreePercent, shi.wGDIFreePercent"
+          }
+        ]
+      },
+      "b-listing4": {
+        "blocks": [
+          "b-listing4"
+        ],
+        "format": "frm",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+):",
+          "first": 1,
+          "rows": 101
+        }
+      },
+      "b-libmain-code": {
+        "blocks": [
+          "b-libmain-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-def-code": {
+        "blocks": [
+          "b-def-code"
+        ],
+        "format": "def",
+        "joins": []
+      },
+      "b-implib-command": {
+        "blocks": [
+          "b-implib-command"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "b-vb-declarations": {
+        "blocks": [
+          "b-vb-declarations"
+        ],
+        "format": "bas",
+        "joins": [
+          {
+            "match": "Declare Function GetImeMode Lib \"VBCTOOLS.DLL\" (\n  ByVal hWnd As Integer) As Integer",
+            "replacement": "Declare Function GetImeMode Lib \"VBCTOOLS.DLL\" ( ByVal hWnd As Integer) As Integer"
+          },
+          {
+            "match": "Declare Sub SetImeMode Lib \"VBCTOOLS.DLL\" (\n  ByVal hWnd As Integer, ByVal bHangul As Integer)",
+            "replacement": "Declare Sub SetImeMode Lib \"VBCTOOLS.DLL\" ( ByVal hWnd As Integer, ByVal bHangul As Integer)"
+          }
+        ]
+      },
+      "b-formload-code": {
+        "blocks": [
+          "b-formload-code"
+        ],
+        "format": "bas",
+        "joins": []
+      },
+      "b-options-code": {
+        "blocks": [
+          "b-options-code"
+        ],
+        "format": "bas",
+        "joins": []
+      }
+    },
+    "0054": {
+      "a-tasks-code": {
+        "blocks": [
+          "a-tasks-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-switch-prototype": {
+        "blocks": [
+          "a-switch-prototype"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-cascade-prototype": {
+        "blocks": [
+          "a-cascade-prototype"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-tile-prototype": {
+        "blocks": [
+          "a-tile-prototype"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-getselection-code": {
+        "blocks": [
+          "a-getselection-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-listing1": {
+        "blocks": [
+          "b-listing1"
+        ],
+        "format": "c",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+):",
+          "first": 1,
+          "rows": 176
+        }
+      },
+      "b-listing2": {
+        "blocks": [
+          "b-listing2"
+        ],
+        "format": "rc",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+):",
+          "first": 1,
+          "rows": 65
+        }
+      },
+      "b-listing3": {
+        "blocks": [
+          "b-listing3"
+        ],
+        "format": "mak",
+        "joins": [],
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+):",
+          "first": 1,
+          "rows": 12
+        },
+        "logical_joins": [
+          {
+            "match": " cl -nologo -c -D_X86_ -D_DEBUG -DWIN32 -DDEBUG -J\n    -W3 -Z7 -Zp1 taskman.c",
+            "replacement": " cl -nologo -c -D_X86_ -D_DEBUG -DWIN32 -DDEBUG -J -W3 -Z7 -Zp1 taskman.c"
+          },
+          {
+            "match": " link -NOLOGO -DEBUG -DEBUGTYPE:cv -SUBSYSTEM:windows\n    taskman.obj taskman.res",
+            "replacement": " link -NOLOGO -DEBUG -DEBUGTYPE:cv -SUBSYSTEM:windows taskman.obj taskman.res"
+          }
+        ]
+      },
+      "b-tasklist-send": {
+        "blocks": [
+          "b-tasklist-send"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "b-setitem-send": {
+        "blocks": [
+          "b-setitem-send"
+        ],
+        "format": "c",
+        "joins": []
+      }
+    },
+    "0055": {
+      "a-editkey-code": {
+        "blocks": [
+          "a-editkey-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-find-class-code": {
+        "blocks": [
+          "a-find-class-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-find-open-code": {
+        "blocks": [
+          "a-find-open-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-find-response-code": {
+        "blocks": [
+          "a-find-response-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-find-next-code": {
+        "blocks": [
+          "a-find-next-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-input-code": {
+        "blocks": [
+          "a-input-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-clipboard-put-code": {
+        "blocks": [
+          "a-clipboard-put-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-clipboard-get-code": {
+        "blocks": [
+          "a-clipboard-get-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-memory-copy-code": {
+        "blocks": [
+          "a-memory-copy-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-bitmap-put-code": {
+        "blocks": [
+          "a-bitmap-put-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-bitmap-get-code": {
+        "blocks": [
+          "a-bitmap-get-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-metafile-code": {
+        "blocks": [
+          "a-metafile-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-strstr-code": {
+        "blocks": [
+          "b-strstr-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-deleteline-prototype": {
+        "blocks": [
+          "b-deleteline-prototype"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-deleteselection-prototype": {
+        "blocks": [
+          "b-deleteselection-prototype"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-deletesubtext-prototype": {
+        "blocks": [
+          "b-deletesubtext-prototype"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-deleteword-prototype": {
+        "blocks": [
+          "b-deleteword-prototype"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-strentab-prototype": {
+        "blocks": [
+          "b-strentab-prototype"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-strdetab-prototype": {
+        "blocks": [
+          "b-strdetab-prototype"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-strsub-prototype": {
+        "blocks": [
+          "b-strsub-prototype"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-strstr-prototype": {
+        "blocks": [
+          "b-strstr-prototype"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-block-structure-code": {
+        "blocks": [
+          "b-block-structure-code"
+        ],
+        "format": "cpp",
+        "joins": []
+      }
+    },
+    "0056": {
+      "close-code": {
+        "blocks": [
+          "close-code"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0057": {
+      "a-error-declaration": {
+        "blocks": [
+          "a-error-declaration"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-tableptr-declaration": {
+        "blocks": [
+          "a-tableptr-declaration"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-color-declaration": {
+        "blocks": [
+          "a-color-declaration"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-gaps-declaration": {
+        "blocks": [
+          "a-gaps-declaration"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-tap-declaration": {
+        "blocks": [
+          "a-tap-declaration"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-writer-constructor": {
+        "blocks": [
+          "a-writer-constructor"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-writer-destructor": {
+        "blocks": [
+          "a-writer-destructor"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-writer-class-functions": {
+        "blocks": [
+          "a-writer-class-functions"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-tableptr-prototype": {
+        "blocks": [
+          "a-tableptr-prototype"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-change-table-prototype": {
+        "blocks": [
+          "a-change-table-prototype"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-color-prototype": {
+        "blocks": [
+          "a-color-prototype"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-change-color-prototype": {
+        "blocks": [
+          "a-change-color-prototype"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-row-prototype": {
+        "blocks": [
+          "a-row-prototype"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-change-row-prototype": {
+        "blocks": [
+          "a-change-row-prototype"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-column-prototype": {
+        "blocks": [
+          "a-column-prototype"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-change-column-prototype": {
+        "blocks": [
+          "a-change-column-prototype"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-tap-prototype": {
+        "blocks": [
+          "a-tap-prototype"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-change-tap-prototype": {
+        "blocks": [
+          "a-change-tap-prototype"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-write-prototype": {
+        "blocks": [
+          "a-write-prototype"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-writer-struct": {
+        "blocks": [
+          "a-writer-struct"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-frame-struct": {
+        "blocks": [
+          "a-frame-struct"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-framenode-struct": {
+        "blocks": [
+          "a-framenode-struct"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "a-invalid-macro": {
+        "blocks": [
+          "a-invalid-macro"
+        ],
+        "format": "cpp",
+        "joins": [
+          {
+            "match": "INVALID_END_CURSOR_POSITION(\n   startCursorPosition",
+            "replacement": "INVALID_END_CURSOR_POSITION(startCursorPosition"
+          }
+        ]
+      },
+      "b-error-declaration": {
+        "blocks": [
+          "b-error-declaration"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-textptr-declaration": {
+        "blocks": [
+          "b-textptr-declaration"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-start-declaration": {
+        "blocks": [
+          "b-start-declaration"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-end-declaration": {
+        "blocks": [
+          "b-end-declaration"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-writer-declaration": {
+        "blocks": [
+          "b-writer-declaration"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-numframe-declaration": {
+        "blocks": [
+          "b-numframe-declaration"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-framenode-declaration": {
+        "blocks": [
+          "b-framenode-declaration"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-textimage-constructor": {
+        "blocks": [
+          "b-textimage-constructor"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-textimage-destructor": {
+        "blocks": [
+          "b-textimage-destructor"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-class-functions": {
+        "blocks": [
+          "b-class-functions"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-size-functions": {
+        "blocks": [
+          "b-size-functions"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-textptr-prototype": {
+        "blocks": [
+          "b-textptr-prototype"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-change-text-prototype": {
+        "blocks": [
+          "b-change-text-prototype"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-start-prototype": {
+        "blocks": [
+          "b-start-prototype"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-change-start-prototype": {
+        "blocks": [
+          "b-change-start-prototype"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-end-prototype": {
+        "blocks": [
+          "b-end-prototype"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-writer-prototype": {
+        "blocks": [
+          "b-writer-prototype"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-change-writer-prototype": {
+        "blocks": [
+          "b-change-writer-prototype"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-change-writer-alternatives": {
+        "blocks": [
+          "b-change-writer-alternatives"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-numframe-prototype": {
+        "blocks": [
+          "b-numframe-prototype"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-framenode-prototype": {
+        "blocks": [
+          "b-framenode-prototype"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-append-prototype": {
+        "blocks": [
+          "b-append-prototype"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-remove-prototype": {
+        "blocks": [
+          "b-remove-prototype"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-copy-prototype": {
+        "blocks": [
+          "b-copy-prototype"
+        ],
+        "format": "cpp",
+        "joins": []
+      },
+      "b-copy-alternatives": {
+        "blocks": [
+          "b-copy-alternatives"
+        ],
+        "format": "cpp",
+        "joins": []
+      }
+    },
+    "0058": {
+      "a-paradox-code": {
+        "blocks": [
+          "a-paradox-code"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "a-vfp-code": {
+        "blocks": [
+          "a-vfp-code"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "b-vfp-append": {
+        "blocks": [
+          "b-vfp-append"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "b-preform-code": {
+        "blocks": [
+          "b-preform-code"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "b-replace-code": {
+        "blocks": [
+          "b-replace-code"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "b-newitem-code": {
+        "blocks": [
+          "b-newitem-code"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "b-wrong-assignment": {
+        "blocks": [
+          "b-wrong-assignment"
+        ],
+        "format": "prg",
+        "joins": []
+      },
+      "b-notify-code": {
+        "blocks": [
+          "b-notify-code"
+        ],
+        "format": "prg",
+        "joins": []
+      }
+    },
+    "0061": {
+      "a-demo-original": {
+        "blocks": [
+          "a-demo-original"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-demo-changed": {
+        "blocks": [
+          "a-demo-changed"
+        ],
+        "format": "txt",
+        "joins": []
+      },
+      "a-delta-example": {
+        "blocks": [
+          "a-delta-example"
+        ],
+        "format": "txt",
+        "joins": []
+      }
+    },
+    "0062": {
+      "debug-example": {
+        "blocks": [
+          "debug-example"
+        ],
+        "format": "c",
+        "joins": []
+      }
+    },
+    "0063": {
+      "a-node-template": {
+        "blocks": [
+          "a-node-template"
+        ],
+        "format": "wrl",
+        "joins": []
+      },
+      "a-scene-code": {
+        "blocks": [
+          "a-scene-code"
+        ],
+        "format": "wrl",
+        "joins": []
+      },
+      "a-anchor-template": {
+        "blocks": [
+          "a-anchor-template"
+        ],
+        "format": "wrl",
+        "joins": []
+      },
+      "b-inline-template": {
+        "blocks": [
+          "b-inline-template"
+        ],
+        "format": "wrl",
+        "joins": []
+      }
+    },
+    "0065": {
+      "a-dosbox-code": {
+        "blocks": [
+          "a-dosbox-code"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-code16": {
+        "blocks": [
+          "a-code16"
+        ],
+        "format": "c",
+        "joins": []
+      },
+      "a-code32": {
+        "blocks": [
+          "a-code32"
+        ],
+        "format": "c",
+        "joins": []
+      }
+    },
+    "0066": {
+      "gltest": {
+        "blocks": [
+          "b-nt-code01",
+          "b-nt-code02",
+          "b-nt-code03",
+          "b-nt-code04",
+          "b-nt-code05",
+          "b-nt-code06"
+        ],
+        "format": "c",
+        "joins": [],
+        "repeated_panel_rows": {
+          "b-nt-code05": "136:  glEnable(GL_DEPTH_TEST);\n137:  glEnable(GL_CULL_FACE);\n138:\n139:  //조명\n140:  glLightfv(GL_LIGHT0, GL_AMBIENT, glfLightAmbient);\n"
+        },
+        "scan_assembly_columns": {
+          "prefix": "^(?P<ordinal>\\d+): ?",
+          "first": 1,
+          "rows": 213
+        }
+      }
+    }
+  },
+  "reference_block_order": {
+    "0017": [
+      "b-dir-305-c1-rows",
+      "b-dir-305-c2-rows",
+      "b-dir-305-c3-rows",
+      "b-dir-305-c4-rows",
+      "b-dir-306-c1-rows",
+      "b-dir-306-c2-rows",
+      "b-dir-306-c3-rows",
+      "b-dir-306-c4-rows",
+      "b-dir-307-c1-rows",
+      "b-dir-307-c2-rows",
+      "b-dir-307-c3-rows",
+      "b-dir-307-c4-rows",
+      "b-dir-308-c1-rows",
+      "b-dir-308-c2-rows",
+      "b-dir-308-c3-rows",
+      "b-dir-308-c4-rows",
+      "c-dir-309-c1-rows",
+      "c-dir-309-c2-rows",
+      "c-dir-309-c3-rows",
+      "c-dir-309-c4-rows",
+      "c-dir-310-c1-rows",
+      "c-dir-310-c2-rows",
+      "c-dir-310-c3-rows",
+      "c-dir-310-c4-rows",
+      "c-step1-command",
+      "c-step1-code",
+      "d-step2-command",
+      "d-step3-command",
+      "d-gdb-mode-command",
+      "d-gdb-mode-session",
+      "d-autoconf-command",
+      "d-make-code",
+      "d-flex-code",
+      "d-flex-run",
+      "d-bison-run",
+      "d-calc-code",
+      "d-diff-command",
+      "d-patch-command",
+      "e-gmp-code",
+      "e-gawk-code",
+      "e-box-tar-syntax",
+      "e-box-tar-create",
+      "e-box-tar-extract",
+      "e-box-ispell-command",
+      "e-box-grep-command",
+      "e-download-sites",
+      "f-cc-syntax",
+      "f-cc-option-c",
+      "f-cc-option-g",
+      "f-cc-option-o",
+      "f-cc-option-p",
+      "f-cc-option-O",
+      "f-cc-option-P",
+      "f-cc-option-S",
+      "f-cc-option-E",
+      "f-cc-option-l",
+      "f-make-command",
+      "f-make-repeat-session",
+      "f-make-build-code",
+      "f-gcc-syntax",
+      "f-makefile-code",
+      "f-dos-gcc-syntax"
+    ],
+    "0032": [
+      "a-beep-code",
+      "a-array-code",
+      "a-filter-syntax",
+      "a-filter-code",
+      "a-inputbox-code",
+      "a-msgbox-command-code",
+      "a-msgbox-function-code",
+      "joined-calculator",
+      "b-listing2",
+      "b-listing3",
+      "b-listing4"
+    ],
+    "0035": [
+      "globals-code",
+      "click-code",
+      "grid-gotfocus-code",
+      "keypress-code",
+      "text-focus-code",
+      "keydown-code",
+      "lostfocus-code",
+      "init-code",
+      "get-code",
+      "set-code",
+      "pop-code",
+      "push-code",
+      "formload-code",
+      "test-click-code",
+      "test-keypress-code",
+      "test-focus-code",
+      "test-keydown-code",
+      "test-textkeypress-code",
+      "test-lostfocus-code"
+    ],
+    "0038": [
+      "q1-question-code",
+      "q1-select-code",
+      "q1-delete-code",
+      "q3-declarations",
+      "q3-message-map",
+      "q3-paint-code",
+      "q3-erase-code",
+      "q3-drag-code",
+      "q4-brush-code",
+      "q4-mfc-code",
+      "q4-ext-code",
+      "ext-code"
+    ],
+    "0040": [
+      "q1-command1",
+      "q1-command2",
+      "q3-command1",
+      "q3-command2",
+      "q3-command3",
+      "q4-code"
+    ],
+    "0045": [
+      "a-script-code",
+      "a-visual-code",
+      "a-general-code",
+      "a-create-code",
+      "a-enemy-code",
+      "a-destroy-code",
+      "a-hero-code",
+      "a-process-code",
+      "joined-display",
+      "b-direction-code",
+      "b-chase-code"
+    ],
+    "0047": [
+      "a-sockaddr-code",
+      "a-sockaddr-in-code",
+      "a-in-addr-code",
+      "a-hostent-code",
+      "a-protoent-code",
+      "a-servent-code",
+      "a-prototype-code",
+      "a-wsadata-code",
+      "a-startup-code",
+      "a-server-code",
+      "a-client-code",
+      "joined-datagram",
+      "b-datagram-client-code",
+      "b-send-code",
+      "b-recv-code",
+      "b-echo-code",
+      "b-shutdown-code",
+      "b-linger-code",
+      "b-status-code",
+      "b-error-code",
+      "b-listing1",
+      "b-listing2"
+    ],
+    "0048": [
+      "a-palette-create-code",
+      "a-paint-code",
+      "a-bitmap-create-code",
+      "a-timer-code",
+      "b-api-dc-prototype",
+      "b-api-bitmap-prototype",
+      "b-api-pointer-prototype",
+      "b-api-recommend-prototype",
+      "b-api-getcolor-prototype",
+      "b-api-setcolor-prototype",
+      "b-api-bitblt-prototype",
+      "b-api-stretch-prototype",
+      "b-listing1",
+      "joined-listing2"
+    ],
+    "0050": [
+      "a-jpeg-build",
+      "a-jpeg-command",
+      "a-jpeg-winexec",
+      "a-tip2-code",
+      "a-record-members",
+      "a-record-controls",
+      "b-filter-members",
+      "b-filter-controls",
+      "b-sort-members",
+      "b-sort-controls",
+      "b-list-members",
+      "b-view-init",
+      "b-record-view-code",
+      "b-filter-menu",
+      "b-tip3-code",
+      "b-move-code",
+      "b-record-constructor",
+      "b-record-add",
+      "b-record-ok",
+      "b-auxiliary-code",
+      "b-filter-constructor",
+      "b-filter-create-code",
+      "b-filename-combo",
+      "b-filter-expression",
+      "b-sort-processing-code",
+      "b-avi-signature",
+      "b-avi-call",
+      "b-avi-mci-code",
+      "b-wav-signature",
+      "b-wav-call",
+      "b-wav-stop-code",
+      "b-bitmap-paint-signature",
+      "b-bitmap-read-signature"
+    ],
+    "0053": [
+      "a-ini-example",
+      "a-ini-declarations",
+      "a-ini-system-code",
+      "a-ini-step1-code",
+      "a-ini-step2-code",
+      "a-ini-step3-code",
+      "a-ini-step4-code",
+      "a-ini-step5-code",
+      "a-ini-step6-code",
+      "a-sysheap-declarations",
+      "a-exehdr-command",
+      "a-exehdr-output",
+      "a-control3d-code",
+      "a-showresources",
+      "a-sysmon-declarations",
+      "a-sysmon-init",
+      "a-drawsysinfo",
+      "a-getimemode-code",
+      "joined-setimemode",
+      "b-libmain-code",
+      "b-def-code",
+      "b-implib-command",
+      "b-vb-declarations",
+      "b-formload-code",
+      "b-options-code",
+      "b-listing1",
+      "b-listing2",
+      "b-listing3",
+      "b-listing4"
+    ],
+    "0054": [
+      "a-switch-prototype",
+      "a-cascade-prototype",
+      "a-tile-prototype",
+      "a-tasks-code",
+      "a-getselection-code",
+      "b-tasklist-send",
+      "b-setitem-send",
+      "b-listing1",
+      "b-listing2",
+      "b-listing3"
+    ],
+    "0055": [
+      "a-find-class-code",
+      "a-find-open-code",
+      "a-find-response-code",
+      "a-find-next-code",
+      "a-input-code",
+      "a-clipboard-put-code",
+      "a-clipboard-get-code",
+      "a-memory-copy-code",
+      "a-bitmap-put-code",
+      "a-bitmap-get-code",
+      "a-metafile-code",
+      "a-editkey-code",
+      "b-deleteline-prototype",
+      "b-deleteselection-prototype",
+      "b-deletesubtext-prototype",
+      "b-deleteword-prototype",
+      "b-strentab-prototype",
+      "b-strdetab-prototype",
+      "b-strsub-prototype",
+      "b-strstr-prototype",
+      "b-strstr-code",
+      "b-block-structure-code"
+    ]
+  }
+}

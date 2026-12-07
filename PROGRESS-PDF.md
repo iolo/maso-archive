@@ -1,5 +1,26 @@
 # PDF restoration progress
 
+## July 1995 logical listings · 2026-12-07
+
+The pass covers 350 code blocks across 26 articles and produces 322
+exports with 56 joined boundaries. The GNU directory spans 24 printed
+columns. Its tab-separated export retains the package associated with
+each entry. In article 0035 the two grid accessors each have a wrapped
+Visual Basic signature. Article 0053 also splits API declarations and
+expressions across physical rows. The dialog example in article 0032
+breaks the file filter after a separator. The export rejoins it without
+inserting spaces into the filter patterns.
+
+The OpenGL example in article 0066 repeats ordinals 136–140 at the
+boundary between two panels. The exporter checks that the five rows
+match exactly and emits them once, leaving 213 source rows. The WinG
+listing in article 0048 repeats ordinals 184–185 with different text,
+which the export retains. In article 0054 the compiler and linker
+arguments each continue on a second numbered row in the makefile.
+The recipe joins the arguments to their respective commands.
+All 322 reader displays, clipboard copies and downloads matched the
+export files at a 320-pixel viewport. Execution remains unverified.
+
 ## March 1995 logical listings · 2026-12-07
 
 All 208 archived code blocks across 19 articles contribute to 197

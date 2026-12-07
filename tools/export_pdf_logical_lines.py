@@ -440,6 +440,7 @@ def scan_assembly_source(text, layout):
             actual = int(prefix['ordinal'])
             if actual >= ordinal:
                 ordinal = actual
+        ordinal = layout.get('restart_at_row', {}).get(str(source_rows + 1), ordinal)
         expected = layout.get('printed_ordinals', {}).get(str(ordinal), ordinal)
         if prefix is None or (expected is not None and int(prefix['ordinal']) != expected):
             raise ValueError(f'Unexpected assembly columns at ordinal {ordinal}: {row}')
@@ -695,6 +696,11 @@ def export(plan, output, reader=None):
                         parts = [excerpt]
                 else:
                     parts = [blocks[block_id] for block_id in ids]
+                for block_id, overlap in spec.get('repeated_panel_rows', {}).items():
+                    index = ids.index(block_id)
+                    if index == 0 or not overlap or not parts[index - 1].endswith(overlap) or not parts[index].startswith(overlap):
+                        raise ValueError(f'Repeated panel rows differ: {block_id}')
+                    parts[index] = parts[index][len(overlap):]
                 if spec.get('block_rows'):
                     text = '\n'.join(part.removesuffix('\n') for part in parts) + '\n'
                 else:
