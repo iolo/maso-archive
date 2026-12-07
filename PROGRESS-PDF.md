@@ -8933,3 +8933,10 @@ makefile rules. The printed endings of the C, assembly, definition and
 makefile excerpts show space before the panel edge or prose. The four
 trailing blanks remain Uncertain and are preserved. All 129 September
 reader entries matched after regeneration.
+
+September 1991 articles 0010, 0021, 0024 and 0026, eight listing
+endings. The four Hangul input listings end above panel borders.
+The configuration example and two command examples end before prose,
+and USECOM.C ends inside a shaded panel. None of the eight endings
+identifies a final source blank. Preserved the archived blank rows as
+Uncertain. All 129 September reader entries matched after regeneration.
