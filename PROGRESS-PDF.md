@@ -8879,3 +8879,11 @@ Each panel explicitly numbers the blank row following its closing
 delimiter. Keep rows 74, 89 and 126 respectively. The next listing
 starts beneath a separate caption and restarts its numbering. All 237
 December reader entries matched after regeneration.
+
+December 1992 article 0012, stroke analysis Listings 3 and 5. Matched
+all 156 exported rows individually to their archived printed labels,
+ignoring layout whitespace during comparison. Listing 3 has label 15
+embedded in the indexed excerpt for 14. Splitting at that label
+reproduces the fourth coordinate argument. Listing 5 preserves labels
+34–37 within one assignment. Verified all 154 surviving boundaries as
+Keep and reproduced all 237 December reader entries.

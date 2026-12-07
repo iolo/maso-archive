@@ -652,7 +652,8 @@
         ],
         "annotation_suffixes": [
           "15:"
-        ]
+        ],
+        "boundary_review": "Keep all 95 boundaries between printed labels 1 through 96 after the recorded joins. Each exported row matches its indexed transcription apart from layout whitespace. The index includes label 15 within the excerpt for 14. Both labels are retained as separate source rows."
       },
       "list6": {
         "blocks": [
@@ -818,7 +819,8 @@
             "match": "direct_con[r->result[k].number +\nj] =\ns->stroke[i].direct[\nj];",
             "reason": "Printed labels 34 through 37 each start a distinct source row, including the two array-index continuations."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 59 boundaries between printed labels 1 through 60 after the recorded joins. Each exported row matches its indexed transcription apart from layout whitespace. Labels 34 through 37 retain the separate rows of the indexed assignment."
       }
     },
     "0013": {
