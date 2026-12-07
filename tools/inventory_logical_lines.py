@@ -352,6 +352,17 @@ def native_basic_inventory(folder, volume, article, archive, recipes, correction
             continue
         path = folder / volume / article / (spec.get('basename', name) + '.bas')
         lines = path.read_text().splitlines()
+        joined = {}
+        for i, row in enumerate(rows):
+            if not i or not row.get('opening_in_prior_native') or expected[i] != expected[i - 1]:
+                continue
+            fragments = rows[i - 1]['fragments'] + row['fragments']
+            physical = '\n'.join(part['transcription_excerpt'] for part in fragments)
+            position = i - 1 - len(joined)
+            if position < len(lines) and any(j['match'] == physical and j['replacement'] == lines[position]
+                                             for j in spec.get('joins', [])):
+                joined[i] = row['printed_line_number']
+        expected = [label for i, label in enumerate(expected) if i not in joined]
         actual = [int(m[1]) if (m := re.match(r'^\s*([0-9]+)', line)) else None for line in lines]
         mismatch = next((i for i, (a, b) in enumerate(zip(expected, actual), 1) if a != b), None)
         if mismatch is None and len(expected) != len(actual):
@@ -360,7 +371,8 @@ def native_basic_inventory(folder, volume, article, archive, recipes, correction
                    indexed_groups=list(dict.fromkeys(row['group_id'] for row in rows)),
                    index='basic_logical_line_index', archive=str(archive.relative_to(ROOT)),
                    export=str(path.relative_to(ROOT)), indexed_rows=len(expected), export_rows=len(lines),
-                   first_different_row=mismatch, kind='label-difference' if mismatch else 'matching-labels')
+                   joined_segment_labels=list(joined.values()), first_different_row=mismatch,
+                   kind='label-difference' if mismatch else 'matching-labels')
 
 
 def indexed_basic_inventory(folder):

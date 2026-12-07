@@ -5515,3 +5515,10 @@ Across six articles it supplies 23 additional comparisons. Seventeen
 exports match all 927 indexed statement labels in order. Six differ,
 including the piano program's seven retained keyboard diagram rows.
 The generated inventory identifies the first differing row for each.
+
+October 1985 article 0038, Listing 3. The last statement on page 227
+and the opening fragment on page 228 both index line 94. The latter has
+no printed label and explicitly points to the prior segment. Their
+archived texts match the reviewed join at FN IN(HHEX), and the entire
+joined statement matches the exported row. Counting it once gives all
+79 exported labels in order. Five native BASIC comparisons still differ.
