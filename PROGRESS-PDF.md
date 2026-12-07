@@ -10085,3 +10085,9 @@ The seven candidate curves have separate result rows. The selected curve
 has one detail row per input pair. Both BASIC and FORTRAN show three
 indexed coefficients for degree two and four for degree three. The
 reader export matched the preceding October build.
+
+October 1985 article 0002. Reviewed seven sound-chip instruction examples
+and the 1,025-entry assembly listing on pages 243–249. The exporter
+matched the numbered entries to their physical fragments, including
+space-bearing wraps at entries 86 and 87. The reader export matched the
+preceding build.

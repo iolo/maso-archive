@@ -228,7 +228,8 @@
           "presence-example236"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the instruction boundaries. The comparison and the two alternative branch instructions each have their own row."
       },
       "init-example236": {
         "blocks": [
@@ -240,7 +241,8 @@
             "match": "LDA #$07 : ‘00000111’=PB0-\n           PB2만 출력모드",
             "replacement": "LDA #$07 : ‘00000111’=PB0-PB2만 출력모드"
           }
-        ]
+        ],
+        "boundary_review": "Keep the instruction boundaries. The loads select direction masks and the four separate stores identify their register operands."
       },
       "write-data237": {
         "blocks": [
@@ -332,7 +334,8 @@
             "match": "데이터를 출\n           력했는가?",
             "replacement": "데이터를 출력했는가?"
           }
-        ]
+        ],
+        "boundary_review": "Keep the instruction boundaries. LOOP labels the STY instruction. The subsequent load/store pairs and the final INY, CPY, BNE and RTS each occupy individual instruction rows."
       },
       "read-example237": {
         "blocks": [
@@ -356,7 +359,8 @@
             "match": "STA $C400 : 위 내용을 인액티브\n            시킨다.",
             "replacement": "STA $C400 : 위 내용을 인액티브 시킨다."
           }
-        ]
+        ],
+        "boundary_review": "Keep the instruction boundaries. The port setup, latch, read and return each consist of complete instructions with inline annotations."
       },
       "reset-example237": {
         "blocks": [
@@ -372,7 +376,8 @@
             "match": "LDA #$04 : 위 내용을 인액티브\n           시킨다.",
             "replacement": "LDA #$04 : 위 내용을 인액티브 시킨다."
           }
-        ]
+        ],
+        "boundary_review": "Keep the instruction boundaries. Two LDA/STA pairs precede the final RTS."
       },
       "interrupt-init238": {
         "blocks": [
@@ -404,7 +409,8 @@
             "match": "LDA #$FF : 인터럽트 주기를 결\n           정한다.",
             "replacement": "LDA #$FF : 인터럽트 주기를 결정한다."
           }
-        ]
+        ],
+        "boundary_review": "Keep the instruction boundaries. SEI opens the setup. Each register load and store has its own row, followed by separate CLI and RTS instructions."
       },
       "interrupt-example": {
         "blocks": [
@@ -425,7 +431,8 @@
             "match": "PLA : X, Y레지스터 내용\n      복구",
             "replacement": "PLA : X, Y레지스터 내용 복구"
           }
-        ]
+        ],
+        "boundary_review": "Keep the instruction boundaries. Register saves and restores occupy individual instruction rows, ending with LDA and RTI."
       },
       "save-command": {
         "blocks": [
@@ -497,7 +504,8 @@
         "space_at_wrap": [
           "86",
           "87"
-        ]
+        ],
+        "boundary_review": "Keep the boundaries between the 1,025 indexed source entries across pages 243–249. Join the physical fragments within each numbered entry using the archived fragment index. Entries 86 and 87 use a separating space at the wrap."
       }
     },
     "0003": {
