@@ -10740,3 +10740,12 @@ compiler invocation and rows 11–12 form the linker invocation. Nine
 other breaks survive, including the blank rows separating targets.
 The checked ranges identify each retained break by its preceding
 physical row. The full reader audit passed for 7,756 paper exports.
+
+July 1995 numbered listing verification, articles 0017, 0028, 0032,
+0047, 0048 and 0053. Replayed the archived rows for 13 more exports.
+The listing decisions account for 1,758 Keep, four Join and six
+Uncertain boundaries. Article 0048 retains the six breaks between
+function names and opening parentheses, with their physical row
+numbers recorded separately from Keep. In article 0053 the two
+arguments of DrowSysInfo join after physical row 140, printed as 139.
+The collection reader audit passed all 7,756 export comparisons.

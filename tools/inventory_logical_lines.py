@@ -509,9 +509,12 @@ def reader_inventory(data, projection):
                 replay = apply_tracked_joins(physical, origins, recipe.get('logical_joins', []))
                 spans = layout['keep_after_physical_rows']
                 expected = [i for first, last in spans for i in range(first, last + 1)]
-                if replay != listing['text'] or expected != [rows[-1] for rows in origins[:-1]]:
+                uncertain = layout.get('uncertain_after_physical_rows', [])
+                if replay != listing['text'] or sorted(expected + uncertain) != [rows[-1] for rows in origins[:-1]]:
                     raise ValueError(f'{article_id}/{filename}: numbered source boundary mismatch')
                 record['keep_after_physical_rows'] = spans
+                if uncertain:
+                    record['uncertain_after_physical_rows'] = uncertain
             if any(panel.get('joins') for panel in recipe.get('figure_panels', [])):
                 record['catalog_panel_joins'] = panel_join_locations(recipe, listing['text'])
             panels = recipe.get('figure_panels') or recipe.get('panels')
