@@ -7106,3 +7106,10 @@ and worksheet examples. Keep 37 boundaries. The worksheet article
 places /wcs, the width text and Return in three separate cells
 (C4–C6). The debugger echoes a faulty input on a separate row before
 the user enters its correction. All 20 June reader outputs matched.
+
+June 1987 articles 0008, 0011, 0012 and 0042, eight listings and
+examples. Keep 299 boundaries. The MSX arithmetic and move routines
+use separate comment headings between addressed instructions. The
+paired dumps advance by eight and sixteen bytes respectively, and
+the GOTO diagram aligns a separate byte row beneath its characters.
+All 20 June reader outputs matched after regeneration.

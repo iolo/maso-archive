@@ -570,7 +570,14 @@
       "for-intro-example-2": {
         "block": "for-intro",
         "excerpt": "for (첨자 변수 초기화 문;경계 조건문;첨자 변수 수정문)\n    순환몸체",
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "for (첨자 변수 초기화 문;경계 조건문;첨자 변수 수정문)\n    순환몸체",
+            "reason": "The loop body is indented beneath the completed parenthesized header."
+          }
+        ]
       },
       "include-forms": {
         "block": "include-body",
@@ -786,7 +793,14 @@
           "10 DATA 1, 2, 3",
           "20 DATA 4, 5, 6 : REM TEST"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 DATA 1, 2, 3\n20 DATA 4, 5, 6 : REM TEST",
+            "reason": "The separate DATA statements start at BASIC lines 10 and 20."
+          }
+        ]
       },
       "goto-token-bytes": {
         "region": "fig3",
@@ -794,7 +808,14 @@
           "GOTO 5 4 3 A B C",
           "     35 34 33 41 42 43 00"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "GOTO 5 4 3 A B C\n     35 34 33 41 42 43 00",
+            "reason": "The byte values align beneath the characters they encode. They form a separate diagram row."
+          }
+        ]
       },
       "goto-token-scan": {
         "region": "fig6",
@@ -809,7 +830,14 @@
         "items": [
           "dump"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "0800-00 17 08 0A 00 42 D0 31\n0808-32 33 34 35 36 37 2E 38\n0810-39 39 39 39 39 39 00 1E\n0818-08 14 00 BA 42 00 00 00\n0820-42 00 95 16 B4 3F 33 43\n\n8000:0011800A 0042EF1F 47123456 78999999\n8010:00198014 009D2042 00000000 42004712\n8020:34567899 99990800 00000000 00000000",
+            "reason": "The first dump advances eight bytes per row from 0800. The second starts at 8000 and advances sixteen bytes per row."
+          }
+        ]
       },
       "subsample": {
         "items": [
@@ -828,13 +856,27 @@
         "items": [
           "l1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ";MSX_BASIC_INTERPRETER LIST 6-1\n;REC/JCYMBT 87.05.06:05.07\n;==============================\n;\n;for \"REAL WARFARE MSX\" 6th analysis\n;\n;Integer MULT. subroutine (DE=BC*DE)\n;-----------------------------------\n;\n314A E5       PUSH HL        ;save HL\n314B 21 00 00 LD HL,0000H    ;clear HL\n314E 78       LD A,B\n314F B1       OR C\n3150 28 12    JR Z,$-3164    ;so,skip.\n3152 3E 10    LD A,10H       ;counter\n3154 29       ADD HL,HL\n3155 DA 1D 60 JP C,601DH     ;(overflow)\n3158 EB       EX DE,HL\n3159 29       ADD HL,HL      ;(DE=DE*2)\n315A EB       EX DE,HL\n315B 30 04    JR NC,$-3161   ;if no carry,\n315D 09       ADD HL,BC\n315E DA 1D 60 JP C,601DH     ;(overflow)\n3161 3D       DEC A          ;count.\n3162 20 F0    JR NZ,$-3154   ;repeat loop\n3164 EB       EX DE,HL\n3165 E1       POP HL\n3166 C9       RET\n;\n;Integer SUB. subroutine (HL=DE-HL)\n;----------------------------------\n;\n3167 7C       LD A,H\n3168 17       RLA            ;rotate <=\n3169 9F       SBC A\n316A 47       LD B,A\n316B CD 21 32 CALL 3221H\n316E 79       LD A,C\n316F 98       SBC B          ;A=C-B-cy\n3170 18 03    JR $-3175\n;\n;Integer ADD. subroutine (HL=DE+HL)\n;----------------------------------\n;\n3172 7C       LD A,H\n3173 17       RLA\n3174 9F       SBC A\n3175 47       LD B,A\n3176 E5       PUSH HL\n3177 7A       LD A,D\n3178 17       RLA\n3179 9F       SBC A\n317A 19       ADD HL,DE\n317B 88       ADC B\n317C 0F       RRCA\n317D AC       XOR H\n317E F2 AF 2F JP P,2FAFH\n3181 C5       PUSH BC\n3182 EB       EX DE,HL\n3183 CD CB 2F CALL 2FCBH\n3186 F1       POP AF\n3187 E1       POP HL\n3188 CD B1 2E CALL 2EB1H     ;PUSHF\n318B CD CB 2F CALL 2FCBH     ;(DAC=>[SP])\n318E C1       POP BC\n318F D1       POP DE\n3190 C3 4E 32 JP 324EH\n;\n;Integer MULT. subroutine (HL=DE*HL)\n;-----------------------------------\n;\n3193 7C       LD A,H\n3194 B5       OR L\n3195 CA 99 2F JP Z,2F99H     ;check 0?\n3198 E5       PUSH HL\n3199 D5       PUSH DE\n319A CD 15 32 CALL 3215H\n319D C5       PUSH BC\n319E 44       LD B,H\n319F 4D       LD C,L\n31A0 21 00 00 LD HL,0000H\n31A3 3E 10    LD A,10H;\n31A5 29       ADD HL,HL\n31A6 38 1F    JR C,$-31C7\n31A8 EB       EX DE,HL\n31A9 29       ADD HL,HL\n31AA EB       EX DE,HL\n31AB 30 03    JR NC,$-31B0\n31AD 09       ADD HL,BC\n31AE 38 17    JR C,$-31C7\n31B0 3D       DEC A\n31B1 20 F2    JR NZ,$-31A5\n31B3 C1       POP BC\n31B4 D1       POP DE\n31B5 7C       LD A,H\n31B6 B7       OR A\n31B7 FA BF 31 JP M,31BFH\n31BA D1       POP DE\n31BB 78       LD A,B\n31BC C3 1D 32 JP 321DH\n31BF EE 80    XOR 80H\n31C1 B5       OR L\n31C2 28 14    JR Z,$-31D8\n31C4 EB       EX DE,HL\n31C5 18 02    JR $-31C9\n31C7 C1       POP BC\n31C8 E1       POP HL\n31C9 CD CB 2F CALL 2FCBH\n31CC E1       POP HL\n31CD CD B1 2E CALL 2EB1H     ;DAC=>[SP]\n31D0 CD CB 2F CALL 2FCBH\n31D3 C1       POP BC\n31D4 D1       POP DE\n31D5 C3 5C 32 JP 325CH\n31D8 78       LD A,B\n31D9 B7       OR A\n31DA C1       POP BC\n31DB FA 99 2F JP M,2F99H\n31DE D5       PUSH DE\n31DF CD CB 2F CALL 2FCBH\n31E2 D1       POP DE\n31E3 C3 8D 2E JP 2E8DH\n;\n;Integer DIV. subroutine (HL=DE/HL)\n;----------------------------------\n;\n31E6 7C       LD A,H\n31E7 B5       OR L\n31E8 CA 58 40 JP Z,4058H\n31EB CD 15 32 CALL 3215H\n31EE C5       PUSH BC\n31EF EB       EX DE,HL\n31F0 CD 21 32 CALL 3221H\n31F3 44       LD B,H\n31F4 4D       LD C,L\n31F5 21 00 00 LD HL,0000H\n31F8 3E 11    LD A,11H;\n31FA B7       OR A\n31FB 18 09    JR $-3206\n31FD E5       PUSH HL\n31FE 09       ADD HL,BC\n31FF 30 04    JR NC,$-3205\n3201 33       INC SP\n3202 33       INC SP\n3203 37       SCF\n3204 30 E1    JR NC,$-31E7\n3206 CB 13    RL E\n3208 CB 12    RL D\n320A ED 6A    ADC HL,HL\n320C 3D       DEC A\n320D 20 EE    JR NZ,$-31FD\n320F EB       EX DE,HL\n3210 C1       POP BC\n3211 D5       PUSH DE\n3212 C3 B5 31 JP 31B5H\n3215 7C       LD A,H\n3216 AA       XOR D\n3217 47       LD B,A\n3218 CD 1C 32 CALL 321CH\n321B EB       EX DE,HL\n321C 7C       LD A,H\n321D B7       OR A\n321E F2 99 2F JP P,2F99H\n3221 AF       XOR A\n3222 4F       LD C,A\n3223 95       SUB L\n3224 6F       LD L,A         ;L=C-L\n3225 79       LD A,C\n3226 9C       SBC H\n3227 67       LD H,A         ;H=C-H\n3228 C3 99 2F JP 2F99H\n;\n322B 2A F8 F7 LD HL,(F7F8H)  ;DAC+2\n322E CD 21 32 CALL 3221H\n3231 7C       LD A.H\n3232 EE 80    XOR 80H        ;10000000(mask)\n3234 B5       OR L\n3235 C0       RET NZ\n3236 AF       XOR A\n3237 C3 CC 2F JP 2FCCH\n;\n;Integer MOD. subroutine\n;-----------------------\n;\n323A D5       PUSH DE\n323B CD E6 31 CALL 31E6H     ;HL=DE/HL\n323E AF       XOR A\n323F 82       ADD D          ;A=D\n3240 1F       RRA            ;rotate =>\n3241 67       LD H,A         ;save to H\n3242 7B       LD A,E         ;E,too\n3243 1F       RRA\n3244 6F       LD L,A\n3245 CD 9C 2F CALL 2F9CH     ;save to L\n3248 F1       POP AF         ;AF<=DE\n3249 18 D2    JR $-321D\n324B CD DF 2E CALL 2EDFH     ;MOVRM\n324E CD 80 32 CALL 3280H     ;(BCDE)<=[HL]\n3251 CD 42 30 CALL 3042H\n3254 C3 9A 26 JP 269AH       ;to DECADD.\n3257 CD 8D 2E CALL 2E8DH\n325A 18 F2    JR $-324E\n325C CD 80 32 CALL 3280H\n325F CD 42 30 CALL 3042H\n3262 C3 E6 27 JP 27E6H       ;to DECMUL.\n;\n;MSX_BASIC_INTERPRETER LIST 6-1 end.\n;(C) 1987 by Jeong,ChanYong MBT\n;",
+            "reason": "Each instruction has its own address. Standalone semicolon rows introduce and separate the arithmetic subroutines."
+          }
+        ]
       },
       "l2": {
         "items": [
           "l2"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": ";MSX_BASIC_INTERPRETER LIST 6-2\n;REC/JCYMBT 87.05.07:05.07\n;==============================\n;\n;for \"REAL WARFARE MSX\" of Micro SoftWare\n;\n;VMOVAM:ARG <= [HL]\n;\n2EEF 11 47 F8 LD DE,F847H\n;\n;MOVVFM:[DE]<=[HL]\n;\n2EF2 EB       EX DE,HL\n;\n;VMOVE: [HL]<=[DE]\n;\n2EF3 3A 63 F6 LD A,(F663H)\n2EF6 47       LD B,A\n2EF7 1A       LD A,(DE)\n2EF8 77       LD (HL),A\n2EF9 13       INC DE\n2EFA 23       INC HL\n2EFB 10 FA    DJNZ $-2EF7\n2EFD C9       RET\n2EFE 1A       LD A,(DE)\n2EFF 77       LD (HL),A\n2F00 1B       DEC DE\n2F01 2B       DEC HL\n2F02 10 FA    DJNZ $-2EFE\n2F04 C9       RET\n;\n;VMOVFA:DAC<=ARG\n;\n2F05 21 47 F8 LD HL,F847H\n;\n;VMOVFM:DAC<=[HL]\n;\n2F08 11 F2 2E LD DE,2EF2H\n2F0B 18 06    JR $-2F13\n;\n;VMOVAF:ARG<=DAC\n;\n2F0D 21 47 F8 LD HL,F847H\n;\n;VMOVMF:[HL]<=DAC\n;\n2F10 11 F3 2E LD DE,2EF3H\n2F13 D5       PUSH DE\n2F14 11 F6 F7 LD DE,F7F6H\n2F17 3A 63 F6 LD A,(F663H)\n2F1A FE 04    CP 04H;\n2F1C D0       RET NC\n2F1D 11 F8 F7 LD DE,F7F8H\n2F20 C9       RET\n;\n;MSX_BASIC_INTERPRETER LIST 6-2 end.\n;(C) 1987 by Jeong,ChanYong MBT",
+            "reason": "Addressed instructions are separated by comment blocks identifying the individual move routines and their operands."
+          }
+        ]
       },
       "cos": {
         "items": [
@@ -930,7 +972,14 @@
         "items": [
           "l61"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 'D000:CD3A3021 1CD011F6 F7CDF22E 3EA80605 '.:0!........>...'\n20 'D010:0E0CCD26 341124D0 CDF22EC9 41230258 '...&4.$.....A#.X'\n30 'D020:50929940 2A2A2A2B 322E3330 00000000 'P..@***+2.30....'",
+            "reason": "The three BASIC comment rows have separate line numbers and dump addresses D000, D010 and D020."
+          }
+        ]
       }
     },
     "0013": {
@@ -2218,7 +2267,14 @@
         "items": [
           "list1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "*300L\n0300- A9 30     LDA #$30\n0302- 85 B8     STA $B8\n0304- A9 03     LDA #$03\n0306- 85 B9     STA $B9      ← 텍스트 포인터를 설정한다.\n0308- 20 7B DD  JSR $DD7B    ← OPCALC 루틴을 호출한다.\n030B- A9 00     LDA #$00\n030D- A0 01     LDY #$01\n030F- 20 43 ED  JSR $ED34    ← $100번지에 연산된 내용을 아스키 문자로 바꾸어 저장한다.\n0312- 00        BRK\n0313- 00        BRK\n0314- 00        BRK\n0315- 00        BRK\n0316- 00        BRK\n0317- 00        BRK\n0318- 00        BRK\n0319- 00        BRK\n031A- 00        BRK\n031B- 00        BRK\n031C- 00        BRK\n031D- 00        BRK\n*330:32 30 30 30 CB 31 30 00 ← ‘2000/10’의 아스키 코드를 입력한다.\n*300G",
+            "reason": "The monitor list command precedes separately addressed instructions, including each one-byte BRK. The deposit at 330 and run command each have a new monitor prompt."
+          }
+        ]
       },
       "list2": {
         "items": [
