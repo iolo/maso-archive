@@ -1138,21 +1138,24 @@
           "fn24-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 2 breaks. Each address advances by the encoded length of the preceding LD, CALL or RST instruction."
       },
       "fn25-code": {
         "blocks": [
           "fn25-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 2 breaks. Each address advances by the encoded length of the preceding LD, CALL or RST instruction."
       },
       "fn27-code": {
         "blocks": [
           "fn27-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 7 breaks. Each address advances by the encoded length of the preceding LD, CALL or RST instruction. The final bare address is the next debugger prompt."
       },
       "allocation105-master": {
         "blocks": [
@@ -1164,7 +1167,8 @@
             "match": "FFB0: FF 83 FC 00 00 01 FF FF FF FF FF FF FE\n      FF F0 C0 ⟦dot band; count unknown⟧",
             "replacement": "FFB0: FF 83 FC 00 00 01 FF FF FF FF FF FF FE FF F0 C0 ⟦dot band; count unknown⟧"
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. Two separately addressed allocation records start at FF7D and FFB0. Each has its own trailing dot field."
       },
       "allocation105-empty": {
         "blocks": [
@@ -1176,42 +1180,48 @@
             "match": "FF90: 00 00 00 00 00 00 00 00 00 00 00 00 00\n      00 00 00 ⟦dot band; count unknown⟧",
             "replacement": "FF90: 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 ⟦dot band; count unknown⟧"
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The one-byte record at FF8F leads directly into the sixteen-byte record at FF90."
       },
       "fn28-code": {
         "blocks": [
           "fn28-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 6 breaks. Each address advances by the encoded length of the preceding LD, CALL or RST instruction."
       },
       "fn29-code": {
         "blocks": [
           "fn29-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 3 breaks. Each address advances by the encoded length of the preceding LD, CALL or RST instruction. The final bare address is the next debugger prompt."
       },
       "fn28b-code": {
         "blocks": [
           "fn28b-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 2 breaks. Each address advances by the encoded length of the preceding LD, CALL or RST instruction."
       },
       "fn30-code": {
         "blocks": [
           "fn30-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 3 breaks. Each address advances by the encoded length of the preceding LD, CALL or RST instruction."
       },
       "fn31-code": {
         "blocks": [
           "fn31-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 2 breaks. Each address advances by the encoded length of the preceding LD, CALL or RST instruction."
       },
       "dpb106-dump": {
         "blocks": [
@@ -1223,14 +1233,16 @@
             "match": "FA73: 20 00 03 07 00 8B 00 2F 00 C0 00 0C 00\n      ⟦dot band; count unknown⟧/⟦dot band; count unknown⟧",
             "replacement": "FA73: 20 00 03 07 00 8B 00 2F 00 C0 00 0C 00 ⟦dot band; count unknown⟧/⟦dot band; count unknown⟧"
           }
-        ]
+        ],
+        "boundary_review": "Keep all breaks. The D command requests FA73 through FA82. Thirteen bytes at FA73 lead into the three-byte endpoint record at FA80."
       },
       "stat107-output": {
         "blocks": [
           "stat107-output"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The heading introduces eight individually labeled drive characteristics."
       },
       "fn32-code": {
         "blocks": [
@@ -1238,7 +1250,8 @@
           "fn32-code-right"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 3 breaks. Each address advances by the encoded length of the preceding LD, CALL or RST instruction."
       },
       "make107-basic": {
         "blocks": [
@@ -1260,21 +1273,24 @@
           "fn20-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 6 breaks. Each address advances by the encoded length of the preceding LD, CALL or RST instruction."
       },
       "fn22-21-16-code": {
         "blocks": [
           "fn22-21-16-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 9 breaks. Each address advances by the encoded length of the preceding LD, CALL or RST instruction."
       },
       "fn33-code": {
         "blocks": [
           "fn33-code"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 6 breaks. Each address advances by the encoded length of the preceding LD, CALL or RST instruction."
       },
       "debugger-entry": {
         "block": "body104-left1",
@@ -1283,7 +1299,8 @@
           10
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The shell command ends with RETURN and the assembler command starts at the debugger prompt."
       },
       "drive-status": {
         "block": "body107-left1",

@@ -9856,3 +9856,9 @@ separates its redirected output from four console writes, matching
 the four results in its transcript. Every multi-line reader entry in
 article 0038 now has a boundary review. The February export matched
 the preceding reader build.
+
+February 1985 article 0039, CP/M functions and disk displays. Checked
+instruction lengths against every successive address in twelve BDOS
+examples. The bare final addresses in the function 27 and 29 examples
+are debugger prompts. Recorded Keep there and in five disk-display
+and command examples. The February reader matched its preceding build.
