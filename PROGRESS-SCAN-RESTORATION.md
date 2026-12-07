@@ -7914,3 +7914,14 @@ In December article 0028, page 217 figure 6, Keep all fifteen breaks
 from 0000 through 00F0. Each row begins at the next sixteen-byte offset
 and has separate checksum and character fields. These decisions use the
 restored captions and concern row boundaries only.
+
+1987 command examples in restored figure captions. Keep the separate
+input, numbered text and echoed listing rows of January article 0003,
+figure edlin. The *i, *l and *q prompts delimit editing operations.
+April article 0016, figure p115x10, has three table columns. Keep the
+last two rows: one batch invocation expands to separate copy commands
+for memo and rept. In December article 0001, figure p032-04, Keep the
+twelve simulation event rows, including consecutive events at time
+30.000 for different buses. December article 0002, figure p039-04,
+separates the FABS banner and FSEG result from the following GW-BASIC
+invocation. The existing captions retain these boundaries.
