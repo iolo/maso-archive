@@ -7603,3 +7603,11 @@ Joined eleven layout breaks in the existing transcription, including
 three calls split between the function name and its opening parenthesis.
 Checked all 129 volume exports against the previous reader with only
 those eleven substitutions applied.
+
+September 1991 article 0008, C++ examples through page 240. Reviewed
+all 24 exports. Five are single lines. Recorded Keep for 131 boundaries
+in the other nineteen, including the paired base-constructor initializer
+examples and the aligned comment rows with repeated // delimiters.
+The lifecycle transcript establishes the separate func() call following
+the pointer declaration. Preserved its printed punctuation. All 129
+September reader exports matched the preceding build byte for byte.

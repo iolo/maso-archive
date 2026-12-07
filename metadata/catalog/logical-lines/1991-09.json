@@ -23,35 +23,70 @@
           "a-example"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void example(void) {\nint autoVar; // int형의 생성\n    ...\n}",
+            "reason": "The declaration and omission marker occupy separate rows inside the function."
+          }
+        ]
       },
       "a-constexam": {
         "blocks": [
           "a-constexam"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <iostream.h>\nclass ConstExam {\n  private:\n    int memInt;\nchar* memChar;\n  public:\n    ConstExam() { // 생성자 (1)\n      memInt=0;\n      memChar=(char*)0; // (char*)0==NULL\n      cout<<\"Default Constructor is called...\\n\";\n    }\n    ConstExam(int i,char* s); // 생성자 (2)\n};\n\nConstExam::ConstExam(int i,char* s) {\n  memInt=i;\n  memChar=s;\n  cout<<memChar<<\" Constructor is called...\\n\"); // stream출력\n}",
+            "reason": "Class members, constructor bodies and the out-of-class definition follow distinct source rows."
+          }
+        ]
       },
       "a-block-scope-example": {
         "blocks": [
           "a-block-scope-example"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "{ // 블럭의 시작\nBuild AutobClass(5,\"AutobClass\"); // 생성자 호출\n  ....\n} // 블럭의 끝, 소멸자 호출",
+            "reason": "The braces delimit the lifetime illustrated by the declaration and omission marker."
+          }
+        ]
       },
       "a-p235-constexam-usage": {
         "blocks": [
           "a-p235-constexam-usage"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "ConstExam GlobClass1; // → ①\nConstExam GlobClass2(0,\"GlobClass2\");\nvoid main(void) {\n  ConstExam AutoClass(1,\"AutoClass\"); // → ②\n  ConstExam* PtrClass=new ConstExam(2,\"PtrClass\"); // — ③\n  ....\n}",
+            "reason": "Global declarations precede the separate rows inside main."
+          }
+        ]
       },
       "a-p236-inheritance": {
         "blocks": [
           "a-p236-inheritance"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "class BaseClass {\n  private:\n    int BaseInt;\n  public:\n    BaseClass() { BaseInt=0; }\n    BaseClass(int i) { BaseInt=i; }\n};\nclass DerivedClass : public BaseClass {\n  private:\n    int DerivedInt;\n  public:\n    DerivedClass() :\n    BaseClass() { DerivedInt=0; }\n    DerivedClass(int i,int j) :\n      BaseClass(i) { DerivedInt=j; }\n};",
+            "reason": "Both derived constructors place the base initializer on the row after the colon."
+          }
+        ]
       },
       "a-p236-int-initializer": {
         "blocks": [
@@ -72,42 +107,84 @@
           "a-p236-out-of-line"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "DerivedClass(int i,int j) : BaseClass(1) {\n  DerivedInt=j;\n}",
+            "reason": "The constructor body separates its assignment and closing brace."
+          }
+        ]
       },
       "a-p236-build": {
         "blocks": [
           "a-p236-build"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "class Build {\n  private:\n    int memInt;\n    char* memChar;\n  public:\n    Build();\n    Build(int i,char* s);\n    ~Build();\n};\nBuild::Build() { // 인자없는 생성자\n  memInt=0;\n  memChar=(char*)0;\n  cout<<\"Default Constructor is called.\\n\";\n}\nBuild::Build(int i,char* s) { // 인자있는 생성자\n  memInt=i;\n  memChar=s;\n  cout<<memChar<<\" Constructor is called.\\n\";\n}\nBuild::~Build() { // 소멸자\n  cout<<memChar<<\" Destructor is called.\\n\";\n}",
+            "reason": "Each member declaration and each statement in the three definitions has its own row."
+          }
+        ]
       },
       "a-p237-lifecycle": {
         "blocks": [
           "a-p237-lifecycle"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "#include <iostream.h>\nBuild GlobClass(0,\"GlobClass\");\nvoid func(void) {\n  cout<<\"Start of func.\\n\";\n  Build AutofClass(1,\"AutofClass\");\n}\nvoid main(void) {\n  cout<<\"Start of main\\n\";\n  Build AutomClass(2,\"AutomClass\");\n  Build* PtrClass=new Build(3,\"PtrClass\"),\n  func();\n  cout<<\"End of func.\\n\";\n  delete PtrClass;\n  cout<<\"End of main.\\n\";\n}",
+            "reason": "The execution transcript confirms that func() begins a separate call after construction of PtrClass, despite the printed comma."
+          }
+        ]
       },
       "a-p237-lifecycle-output": {
         "blocks": [
           "a-p237-lifecycle-output"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "GlobClass Constructor is called.\nStart of main.\nAutomClass Constructor is called.\nPtrClass Constructor is called.\nStart of func.\nAutofClass Constructor is called.\nAutofClass Destructor is called.\nEnd of func.\nPtrClass Destructor is called.\nEnd of main.\nAutomClass Destructor is called.\nGlobClass Destructor is called.",
+            "reason": "Each row is one emitted message in construction and destruction order."
+          }
+        ]
       },
       "a-p237-malloc": {
         "blocks": [
           "a-p237-malloc"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int iarray[10]; // 정적 할당 (static allocation) : 정적\n                // 데이타 영역에 생성\nint* iptr;      // 동적 할당된 메모리의 선두번지를\n                // 저장할 포인터\niptr=(int*) malloc(10*sizeof(int)); // 동적 할당\nfree(iptr); // 동적 할당된 메모리를 해제",
+            "reason": "The aligned continuation comments each carry their own // delimiter. The allocation and release are separate statements."
+          }
+        ]
       },
       "a-p238-new-delete": {
         "blocks": [
           "a-p238-new-delete"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int* isingle=new int; // int형의 할당\nint* iarray=new int[10]; // int 10크기의 배열 할당\ndelete isingle; // 해제\ndelete[10] iarray; // 해제",
+            "reason": "Two allocations are followed by their respective release statements."
+          }
+        ]
       },
       "a-p238-delete-array-template": {
         "blocks": [
@@ -121,49 +198,98 @@
           "a-p238-reference"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int gInt=1; // 일반 변수\nint* IntPtr=&gInt; // 포인터\nint& IntRef=gInt; // 참조형\n*IntPtr=2; // gInt=2로 바꾼다.\nIntRef=3; // gInt=3으로 바꾼다.",
+            "reason": "Separate declarations precede the two assignments through the pointer and reference."
+          }
+        ]
       },
       "a-p239-swap-pointer": {
         "blocks": [
           "a-p239-swap-pointer"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void swapPtr(int* x,int* y) {\n  int temp;\n  temp=*x;\n  *x=*y;\n  *y=temp;\n}",
+            "reason": "The three assignments are successive steps of the pointer swap."
+          }
+        ]
       },
       "a-p239-swap-reference": {
         "blocks": [
           "a-p239-swap-reference"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void swapRef(int& x,int& y) {\n  int temp;\n  temp=x;\n  x=y;\n  y=temp;\n}",
+            "reason": "The three assignments are successive steps of the reference swap."
+          }
+        ]
       },
       "a-p239-swap-call": {
         "blocks": [
           "a-p239-swap-call"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int first=0, second=1;\nswapPtr(&first,&second); // 만약 &를 뺀다고\n                         // 생각해 보라!\nswapRef(first,second);",
+            "reason": "The aligned second comment row starts with its own // delimiter between two calls."
+          }
+        ]
       },
       "a-p239-scanf": {
         "blocks": [
           "a-p239-scanf"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int i;\nscanf(\"%d\",i);",
+            "reason": "The declaration precedes the scanf call."
+          }
+        ]
       },
       "b-p240-reftest": {
         "blocks": [
           "b-p240-reftest"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void RefTest(int x,int& y) {\n  y=x*2;\n}\nvoid main(void) {\n  int input=3, output;\n  RefTest(input,output); // 얼마나 간결한가! 두\n                         // 방식의 호출이 같다.\n}",
+            "reason": "The two functions have distinct bodies and the second comment row carries its own // delimiter."
+          }
+        ]
       },
       "b-p240-parameter-bindings": {
         "blocks": [
           "b-p240-parameter-bindings"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int x=input;\nint& y=output;",
+            "reason": "The value parameter and reference parameter each have a binding declaration."
+          }
+        ]
       },
       "b-p240-dynamic-reference": {
         "blocks": [
@@ -177,7 +303,14 @@
           "b-p240-initialization"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "int I;\nint* IPtr; // 일단 정의하고\nIptr=&I; // 나중에 초기화 할 수 있다\nint& IRef; // 에러!, 정의와 초기화가 동시에 되어야 한다\nint& IRef=I // 이렇게 해야 맞다",
+            "reason": "Declarations and assignments illustrate successive initialization cases, including the annotated error."
+          }
+        ]
       },
       "b-p240-const-prototype": {
         "blocks": [
