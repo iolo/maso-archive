@@ -12127,7 +12127,7 @@
           }
         ]
       },
-      "address-book-main-through-415": {
+      "address-book-main-through-745": {
         "anchor": "listings-main-listing-caption",
         "format": "bas",
         "panels": [
@@ -12470,12 +12470,520 @@
             "heading": [
               "4"
             ]
+          },
+          {
+            "region": "ab159-list-right",
+            "segment": "listings",
+            "sha256": "771e9be0c756895ac292a5fb70c91bdfbce6651db18b48ea3ef9d518ec4be1da",
+            "lines": [
+              "420 NORMAL",
+              {
+                "rows": [
+                  "425 VTAB 3: HTAB 7: PRINT \"1)",
+                  "자료 입력\""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "430 VTAB 4: HTAB 7: PRINT \"2)",
+                  "자료 삭제\""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "435 VTAB 5: HTAB 7: PRINT \"3)",
+                  "자료 수정\""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "440 VTAB 6: HTAB 7: PRINT \"4)",
+                  "자료 검색\""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "445 VTAB 7: HTAB 7: PRINT \"5) Pr",
+                  "inter에 출력\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "450 VTAB 8: HTAB 7: PRINT \"6)",
+                  "끝 냄\""
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "455 VTAB 10: HTAB 10: PRINT \" 선",
+                  "택 : \";"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "460 GET A$",
+              {
+                "rows": [
+                  "465 IF A$ < \"1\" OR A$ > \"6\" THEN",
+                  "PRINT BL$;BL$;: GOTO 460"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "470 IF A$ = \"6\" THEN 500",
+              "475 A = VAL (A$)",
+              {
+                "rows": [
+                  "480 ON A GOSUB 1000,2000,3000,40",
+                  "00,5000"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "485 GOTO 410",
+              "500 PRINT HC$",
+              "505 PRINT D$: PRINT CL$",
+              "510 PRINT \" 수고 했읍니다.\"",
+              "515 POKE 44452,24: POKE 44605,23",
+              {
+                "rows": [
+                  "520 PRINT D$: PRINT D$ + \"LOCK\" +",
+                  "DF$"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "530 END",
+              "600 REM",
+              "601 REM 이름 code 생성",
+              "602 REM",
+              "610 C = 0:NC$ = \"\"",
+              "611 FOR I = 1 TO LEN (NA$)",
+              "612 T$ = MID$ (NA$,I,1)",
+              "613 IF T$ = \" \" THEN 615",
+              {
+                "rows": [
+                  "614 C = C + 1:A$(C) = T$: GOSUB 6",
+                  "50"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "615 NEXT I",
+              "616 NN = 0:NS = 1:NE = 0",
+              "617 FOR I = 1 TO C",
+              "618 T$ = C$(I)",
+              "619 IF T$ < \"P\" THEN 624",
+              {
+                "rows": [
+                  "620 IF C$(I - 1) > = \"P\" THEN 6",
+                  "24"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "621 NN = NN + 1",
+              "622 IF NN = 1 THEN 624",
+              {
+                "rows": [
+                  "623 NE = I - 2: GOSUB 640:NS = I -",
+                  "1"
+                ],
+                "separators": [
+                  " "
+                ]
+              }
+            ]
+          },
+          {
+            "region": "ab160-list-left",
+            "segment": "listings",
+            "sha256": "6dfc6a9a32057463bb67f9134cd7c69cadd5e632472e1e99ba07fa99f623e117",
+            "lines": [
+              "624 NEXT I",
+              "625 NE = C: GOSUB 640",
+              "626 L = LEN (NC$)",
+              "627 IF L = 12 THEN 630",
+              {
+                "rows": [
+                  "628 IF L > 12 THEN NC$ = LEFT$",
+                  "(NC$,12): GOTO 630"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "629 FOR I = L + 1 TO 12:NC$ = NC",
+                  "$ + \"<\": NEXT I"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "630 T = VAL ( RIGHT$ (NA$,1))",
+              "631 IF T = 0 THEN RETURN",
+              "632 T$ = RIGHT$ (NC$,1)",
+              "633 T$ = CHR$ ( ASC (T$) + T)",
+              "634 NC$ = LEFT$ (NC$,11) + T$",
+              "635 RETURN",
+              "640 NL = NE - NS + 1",
+              "641 FOR KK = NS TO NE",
+              "642 NC$ = NC$ + C$(KK)",
+              "643 NEXT KK",
+              "644 IF NL = 4 THEN RETURN",
+              "645 FOR KK = NL + 1 TO 4",
+              "646 NC$ = NC$ + \"<\"",
+              "647 NEXT KK",
+              "648 RETURN",
+              "650 C$(C) = \"<\"",
+              {
+                "rows": [
+                  "651 IF A$(C) = \"R\" THEN C$(C) =",
+                  "\"=\": RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "652 IF A$(C) = CHR$ (18) THEN C",
+                  "$(C) = \">\": RETURN"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "653 IF A$(C) = \"S\" THEN C$(C) =",
+                  "\"?\": RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "654 IF A$(C) = \"E\" THEN C$(C) =",
+                  "\"@\": RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "655 IF A$(C) = CHR$ (5) THEN C$",
+                  "(C) = \"A\": RETURN"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "656 IF A$(C) = \"F\" THEN C$(C) =",
+                  "\"B\": RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "657 IF A$(C) = \"A\" THEN C$(C) =",
+                  "\"C\": RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "658 IF A$(C) = \"Q\" THEN C$(C) =",
+                  "\"D\": RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "659 IF A$(C) = CHR$ (17) THEN C",
+                  "$(C) = \"E\": RETURN"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "660 IF A$(C) = \"T\" THEN C$(C) =",
+                  "\"F\": RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "661 IF A$(C) = CHR$ (20) THEN C",
+                  "$(C) = \"G\": RETURN"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "662 IF A$(C) = \"D\" THEN C$(C) =",
+                  "\"H\": RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "663 IF A$(C) = \"W\" THEN C$(C) =",
+                  "\"I\": RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "664 IF A$(C) = CHR$ (23) THEN C"
+            ]
+          },
+          {
+            "region": "ab160-list-right",
+            "segment": "listings",
+            "sha256": "d4abc1a1ca47c1877e79bcdc4c0ed3e465af4d39f964090a5e8ce70aa3397c8f",
+            "lines": [
+              {
+                "rows": [
+                  "665 IF A$(C) = \"C\" THEN C$(C) =",
+                  "\"K\": RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "666 IF A$(C) = \"Z\" THEN C$(C) =",
+                  "\"L\": RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "667 IF A$(C) = \"X\" THEN C$(C) =",
+                  "\"M\": RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "668 IF A$(C) = \"V\" THEN C$(C) =",
+                  "\"N\": RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "669 IF A$(C) = \"G\" THEN C$(C) =",
+                  "\"O\": RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "670 IF A$(C) = \"K\" THEN C$(C) =",
+                  "\"P\": RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "671 IF A$(C) = \"O\" THEN C$(C) =",
+                  "\"Q\": RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "672 IF A$(C) = \"I\" THEN C$(C) =",
+                  "\"R\": RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "673 :",
+              {
+                "rows": [
+                  "674 IF A$(C) = \"J\" THEN C$(C) =",
+                  "\"T\": RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "675 IF A$(C) = \"P\" THEN C$(C) =",
+                  "\"U\": RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "676 IF A$(C) = \"U\" THEN C$(C) =",
+                  "\"V\": RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "677 :",
+              {
+                "rows": [
+                  "678 IF A$(C) = \"H\" THEN C$(C) =",
+                  "\"X\": RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "679 IF A$(C) = \"Y\" THEN C$(C) =",
+                  "\"Y\": RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "680 IF A$(C) = \"N\" THEN C$(C) =",
+                  "\"Z\": RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "681 IF A$(C) = \"B\" THEN C$(C) =",
+                  "CHR$ (91): RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "682 IF A$(C) = \"M\" THEN C$(C) =",
+                  "CHR$ (92): RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              {
+                "rows": [
+                  "683 IF A$(C) = \"L\" THEN C$(C) =",
+                  "\"]\": RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "684 RETURN",
+              "700 REM",
+              "701 REM name search routine",
+              "702 REM",
+              {
+                "rows": [
+                  "710 HR = ASC ( LEFT$ (NC$,1)) -",
+                  "60"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "715 OI = HR",
+              "720 PRINT D$: PRINT RG$;HR",
+              "725 INPUT PI",
+              {
+                "rows": [
+                  "730 IF PI = 0 THEN RN = 0: PRINT",
+                  "D$: RETURN"
+                ],
+                "separators": [
+                  " "
+                ]
+              },
+              "735 PRINT RG$;PI",
+              "740 INPUT NI: INPUT T$: INPUT RN",
+              "745 IF T$ = NC$ THEN PRINT D$: RETURN"
+            ],
+            "heading": [
+              "$(C) = \"J\": RETURN"
+            ]
           }
         ],
         "joins": [
           {
             "match": "POKE 35,10: VTAB\n4",
             "replacement": "POKE 35,10: VTAB 4"
+          },
+          {
+            "match": "CHR$ (23) THEN C\n$(C)",
+            "replacement": "CHR$ (23) THEN C$(C)"
           }
         ]
       }
