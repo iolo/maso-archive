@@ -10959,3 +10959,11 @@ range. The sector headings, monitor commands, group separators and SUM
 rows retain their own lines. October article 0016 separates the 8000
 and B000 memory ranges with a blank row. Rebuilt both volumes' exports
 and passed all 7,756 reader comparisons.
+
+October 1985 articles 0001–0003, 0016 and 0018. Reconciled 1,655 Keep
+breaks and one Uncertain across twenty exports. The rebuild checked the
+1,025 indexed assembly entries on pages 243–249 and the fixed-form
+POLFIT records. The COPY transcript on page 99 preserves its uncertain
+break inside the disk-change instruction, with separate lines for the
+invocation, copy count and returning prompt. All 7,756 reader
+comparisons passed.

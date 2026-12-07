@@ -136,7 +136,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the break. A000 starts a sixteen-byte record and 4010 is printed as the address of the four-byte record that follows. The address discrepancy does not obscure the row boundary."
+        "boundary_review": "Keep one internal break. Keep the break. A000 starts a sixteen-byte record and 4010 is printed as the address of the four-byte record that follows. The address discrepancy does not obscure the row boundary."
       },
       "sector200": {
         "blocks": [
@@ -181,6 +181,16 @@
             "decision": "Uncertain",
             "match": "  Insert diskett for drive B:\n    and strike a key when ready",
             "reason": "On page 99 the second part of the prompt starts farther to the right, with room remaining in the column. Both rows form one instruction. The printed layout does not establish whether the original program emitted a newline here."
+          },
+          {
+            "decision": "Keep",
+            "match": "A〉COPY COMMAND.COM B:\n  Insert diskett for drive B:",
+            "reason": "The COPY invocation, disk-change instruction, copy count and returning prompt are distinct terminal records."
+          },
+          {
+            "decision": "Keep",
+            "match": "    and strike a key when ready\n  1file(s) copyed\nA〉-",
+            "reason": "The COPY invocation, disk-change instruction, copy count and returning prompt are distinct terminal records."
           }
         ],
         "boundary_review": "Keep the COPY command, copy count and returning drive prompt on distinct rows. Preserve the uncertain break within the disk-change instruction."
@@ -192,7 +202,7 @@
         "format": "asm",
         "joins": [],
         "indexed_assembly_fields": true,
-        "boundary_review": "Keep the 137 restored source rows identified by the archived assembly fields. The closing CHAR equate, comment, DEFM string and END directive each occupy a separate row."
+        "boundary_review": "Keep all 136 internal breaks. Keep the 137 restored source rows identified by the archived assembly fields. The closing CHAR equate, comment, DEFM string and END directive each occupy a separate row."
       },
       "boot-new-dump": {
         "blocks": [
@@ -245,7 +255,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the instruction boundaries. The comparison and the two alternative branch instructions each have their own row."
+        "boundary_review": "Keep all 4 internal breaks. Keep the instruction boundaries. The comparison and the two alternative branch instructions each have their own row."
       },
       "init-example236": {
         "blocks": [
@@ -258,7 +268,7 @@
             "replacement": "LDA #$07 : ‘00000111’=PB0-PB2만 출력모드"
           }
         ],
-        "boundary_review": "Keep the instruction boundaries. The loads select direction masks and the four separate stores identify their register operands."
+        "boundary_review": "Keep all 5 internal breaks. Keep the instruction boundaries. The loads select direction masks and the four separate stores identify their register operands."
       },
       "write-data237": {
         "blocks": [
@@ -266,7 +276,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the two rows of seven values. Page 237 places the address outside one box and aligns the values in seven columns within it. The prose describes sixteen register values, but the box shows fourteen. Preserve the displayed grid."
+        "boundary_review": "Keep one internal break. Keep the two rows of seven values. Page 237 places the address outside one box and aligns the values in seven columns within it. The prose describes sixteen register values, but the box shows fourteen. Preserve the displayed grid."
       },
       "write-example": {
         "blocks": [
@@ -352,7 +362,7 @@
             "replacement": "데이터를 출력했는가?"
           }
         ],
-        "boundary_review": "Keep the instruction boundaries. LOOP labels the STY instruction. The subsequent load/store pairs and the final INY, CPY, BNE and RTS each occupy individual instruction rows."
+        "boundary_review": "Keep all 15 internal breaks. Keep the instruction boundaries. LOOP labels the STY instruction. The subsequent load/store pairs and the final INY, CPY, BNE and RTS each occupy individual instruction rows."
       },
       "read-example237": {
         "blocks": [
@@ -377,7 +387,7 @@
             "replacement": "STA $C400 : 위 내용을 인액티브 시킨다."
           }
         ],
-        "boundary_review": "Keep the instruction boundaries. The port setup, latch, read and return each consist of complete instructions with inline annotations."
+        "boundary_review": "Keep all 17 internal breaks. Keep the instruction boundaries. The port setup, latch, read and return each consist of complete instructions with inline annotations."
       },
       "reset-example237": {
         "blocks": [
@@ -394,7 +404,7 @@
             "replacement": "LDA #$04 : 위 내용을 인액티브 시킨다."
           }
         ],
-        "boundary_review": "Keep the instruction boundaries. Two LDA/STA pairs precede the final RTS."
+        "boundary_review": "Keep all 4 internal breaks. Keep the instruction boundaries. Two LDA/STA pairs precede the final RTS."
       },
       "interrupt-init238": {
         "blocks": [
@@ -427,7 +437,7 @@
             "replacement": "LDA #$FF : 인터럽트 주기를 결정한다."
           }
         ],
-        "boundary_review": "Keep the instruction boundaries. SEI opens the setup. Each register load and store has its own row, followed by separate CLI and RTS instructions."
+        "boundary_review": "Keep all 14 internal breaks. Keep the instruction boundaries. SEI opens the setup. Each register load and store has its own row, followed by separate CLI and RTS instructions."
       },
       "interrupt-example": {
         "blocks": [
@@ -449,7 +459,7 @@
             "replacement": "PLA : X, Y레지스터 내용 복구"
           }
         ],
-        "boundary_review": "Keep the instruction boundaries. Register saves and restores occupy individual instruction rows, ending with LDA and RTI."
+        "boundary_review": "Keep all 13 internal breaks. Keep the instruction boundaries. Register saves and restores occupy individual instruction rows, ending with LDA and RTI."
       },
       "save-command": {
         "blocks": [
@@ -522,7 +532,7 @@
           "86",
           "87"
         ],
-        "boundary_review": "Keep the boundaries between the 1,025 indexed source entries across pages 243–249. Join the physical fragments within each numbered entry using the archived fragment index. Entries 86 and 87 use a separating space at the wrap."
+        "boundary_review": "Keep all 1024 internal breaks. Keep the boundaries between the 1,025 indexed source entries across pages 243–249. Join the physical fragments within each numbered entry using the archived fragment index. Entries 86 and 87 use a separating space at the wrap."
       }
     },
     "0003": {
@@ -532,7 +542,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the five indexed input prompts, seven curve comparisons and five detail rows. The headings and horizontal rules separate the two tables."
+        "boundary_review": "Keep all 30 internal breaks. Keep the five indexed input prompts, seven curve comparisons and five detail rows. The headings and horizontal rules separate the two tables."
       },
       "basic-curfit": {
         "blocks": [
@@ -583,7 +593,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the coefficient table rows. Each of the 3 coefficients has a separate index. The determination index follows the closing rule and blank row."
+        "boundary_review": "Keep all 8 internal breaks. Keep the coefficient table rows. Each of the 3 coefficients has a separate index. The determination index follows the closing rule and blank row."
       },
       "basic-output-m3": {
         "blocks": [
@@ -591,7 +601,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the coefficient table rows. Each of the 4 coefficients has a separate index. The determination index follows the closing rule and blank row."
+        "boundary_review": "Keep all 9 internal breaks. Keep the coefficient table rows. Each of the 4 coefficients has a separate index. The determination index follows the closing rule and blank row."
       },
       "fortran-output-m2": {
         "blocks": [
@@ -599,7 +609,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the six indexed data-pair prompts and the coefficient table rows. Each of the 3 coefficients has a separate index. The determination index follows the closing rule and blank row."
+        "boundary_review": "Keep all 16 internal breaks. Keep the six indexed data-pair prompts and the coefficient table rows. Each of the 3 coefficients has a separate index. The determination index follows the closing rule and blank row."
       },
       "fortran-output-m3": {
         "blocks": [
@@ -607,7 +617,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the six indexed data-pair prompts and the coefficient table rows. Each of the 4 coefficients has a separate index. The determination index follows the closing rule and blank row."
+        "boundary_review": "Keep all 17 internal breaks. Keep the six indexed data-pair prompts and the coefficient table rows. Each of the 4 coefficients has a separate index. The determination index follows the closing rule and blank row."
       },
       "polfit-basic-a": {
         "blocks": [
@@ -624,7 +634,7 @@
         "format": "f",
         "joins": [],
         "indexed_fortran": true,
-        "boundary_review": "Keep the fixed-form source records identified by the FORTRAN index. Each C in column one starts a separate comment record, including the three-row explanation of forward and backward substitution."
+        "boundary_review": "Keep all 212 internal breaks. Keep the fixed-form source records identified by the FORTRAN index. Each C in column one starts a separate comment record, including the three-row explanation of forward and backward substitution."
       }
     },
     "0004": {
@@ -3275,7 +3285,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the ten addressed instruction rows. The crossed-out and handwritten instructions at D20D are alternate readings at the same address. D20E begins RET."
+        "boundary_review": "Keep all 9 internal breaks. Keep the ten addressed instruction rows. The crossed-out and handwritten instructions at D20D are alternate readings at the same address. D20E begins RET."
       },
       "register-save-assembly": {
         "blocks": [
@@ -3406,7 +3416,7 @@
         ],
         "format": "txt",
         "joins": [],
-        "boundary_review": "Keep the 118 numbered assembly remarks, from the origin at 1000 through END at 4999."
+        "boundary_review": "Keep all 117 internal breaks. Keep the 118 numbered assembly remarks, from the origin at 1000 through END at 4999."
       }
     },
     "0019": {
