@@ -7145,3 +7145,10 @@ the following three blocks as invocation examples. In the last two,
 the right column shows the invoked batch file alongside the caller.
 Its separate ECHO and FIND rows agree with the standalone batch
 listings. All 20 July reader outputs matched after regeneration.
+
+July 1987 articles 0007 and 0011, 21 BASIC, arithmetic and trace
+examples. Keep 128 boundaries. Shifted partial products occupy
+separate rows in the binary multiplication example. The decimal
+parser trace compares two sets of flags beside the same instructions.
+The character-definition examples each supply their own operands.
+All 20 July reader outputs matched after regeneration.

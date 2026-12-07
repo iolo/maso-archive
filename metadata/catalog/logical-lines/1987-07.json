@@ -425,7 +425,14 @@
         "items": [
           "calc"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "]? 1*1.00000011\n1.00000006",
+            "reason": "The bracket prompt introduces the expression and the following row displays its result."
+          }
+        ]
       },
       "loop": {
         "items": [
@@ -444,7 +451,14 @@
         "items": [
           "binary"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "   100\n   101\n------\n   100\n  000\n 100\n------\n 10100",
+            "reason": "The multiplication operands, shifted partial products and final result are vertically aligned across horizontal rules."
+          }
+        ]
       },
       "dispatch": {
         "items": [
@@ -463,31 +477,66 @@
         "items": [
           "first"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "E9B0- D0 03     BNE $E9B5\nE9B2- 4C DA E8  JMP $E8DA\nE8DA-\n  :\n                                 A=0   C=1\nE8F0- 69 08     ADC #$08         A=9   C=0\nE8F2- 30 E8     BMI $E8DC        분기안됨\nE8F4- F0 E6     BEQ $E8DC        분기안됨\nE8F6- E9 08     SBC #$08         A=0   C=1\nE8F8- A8        TAY\nE8F9- A5 AC     LDA $AC\nE8FB- B0 14     BCS $E911        분기됨\nE911- 18        CLC              C=0\nE912- 60        RTS",
+            "reason": "Each disassembled instruction has a distinct address. Headings, initial register values and omission markers occupy separate trace rows where present."
+          }
+        ]
       },
       "second": {
         "items": [
           "second"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "                                 A=0   C=0\nE8F0- 69 08     ADC #$08         A=8   C=0\nE8F2- 30 E8     BMI $E8DC        분기안됨\nE8F4- F0 E6     BEQ $E8DC        분기안됨\nE8F6- E9 08     SBC #$08         A=FF  C=0\nE8F8- A8        TAY\nE8F9- A5 AC     LDA $AC\nE8FB- B0 14     BCS $E911        분기안됨\nE8FD- 16 01     ASL $01,X",
+            "reason": "Each disassembled instruction has a distinct address. Headings, initial register values and omission markers occupy separate trace rows where present."
+          }
+        ]
       },
       "correct": {
         "items": [
           "correct"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "신텍스에러를 발생할 때의 진행\nD981- 4C C9 DE  JMP $DEC9\nDEC9- A2 10     LDX #$10\nDECB- 4C 12 D4  JMP $D412",
+            "reason": "Each disassembled instruction has a distinct address. Headings, initial register values and omission markers occupy separate trace rows where present."
+          }
+        ]
       },
       "decimal": {
         "items": [
           "decimal"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "]? 1.2.2\n1.2.2",
+            "reason": "The bracket prompt introduces the expression and the following row displays its result."
+          }
+        ]
       },
       "decimalasm": {
         "items": [
           "decimalasm"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "EC4A- A0 00     LDY #$00\nEC4C- A2 0A     LDX #$0A\nEC4E- 94 99     STY $99,X\nEC50- CA        DEX\nEC51- 10 FB     BPL $EC4E\nEC53- 90 0F     BCC $EC64\nEC55- C9 2D     CMP #$2D\nEC57- D0 04     BNE $EC5D\nEC59- 86 A3     STX $A3\nEC5B- F0 04     BEQ $EC61\nEC5D- C9 2B     CMP #$2B\nEC5F- D0 05     BNE $EC66\nEC61- 20 B1 00  JSR $00B1\nEC64- 90 5B     BCC $ECC1\nEC66- C9 2E     CMP #$2E\nEC68- F0 2E     BEQ $EC98\n                            첫번째 소숫점      두번째 소숫점\n                            C=1  $9B=#$00      C=1  $9B=#$80\nEC98- 66 9B     ROR $9B     C=0  $9B=#$80      C=0  $9B=#$C0\nEC9A- 24 9B     BIT $9B     M=1  V=0           M=1  V=1\nEC9C- 50 C3     BVC $EC61   분기됨              분기안됨",
+            "reason": "Each disassembled instruction has a distinct address. Headings, initial register values and omission markers occupy separate trace rows where present."
+          }
+        ]
       },
       "onerr": {
         "items": [
@@ -497,6 +546,13 @@
         "item_rows": [
           1,
           3
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 ONERR GOTO 100: PRINT \"TEST\n20 END\n100 STOP",
+            "reason": "Line numbers 10, 20 and 100 identify separate BASIC statements."
+          }
         ]
       },
       "onerr-session": {
@@ -507,7 +563,14 @@
           4,
           13
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "]RUN                         출력문이 찍히지 않았다.\n]CALL-151\n*D000<D000.FFFFM             램카드 사용\n*C083\nC083- A0\n*F2E4:A3                     JSR $D9A6을 JSR $D9A3으로\n*                            〈CTRL-C〉입력\n]RUN\nTEST                         출력문이 찍혔다.",
+            "reason": "BASIC and monitor prompts mark commands. Results and errors, including repeated errors, occupy separate output rows."
+          }
+        ]
       },
       "get": {
         "items": [
@@ -527,13 +590,27 @@
           2,
           12
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "]RUN                         문자 X를 입력시켰다.\n?SYNTAX ERROR\n]CALL-151\n*D000<D000.FFFFM             램카드 사용\n*C083\nC083- A0\n*DB77:4C 76 DD               에러 처리루틴 변경\n*                            〈CTRL-C〉입력\n]RUN                         문자 X를 입력시켰다.\n?TYPE MISMATCH ERROR IN 10",
+            "reason": "BASIC and monitor prompts mark commands. Results and errors, including repeated errors, occupy separate output rows."
+          }
+        ]
       },
       "fixed": {
         "items": [
           "fixed"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "]RUN\nERROR #163 IN LINE 20        문자를 여러번 입력해도 괜찮았다.\nERROR #163 IN LINE 20\nERROR #163 IN LINE 20\nERROR #163 IN LINE 20\nERROR #163 IN LINE 20\nERROR #163 IN LINE 20\nERROR #163 IN LINE 20",
+            "reason": "BASIC and monitor prompts mark commands. Results and errors, including repeated errors, occupy separate output rows."
+          }
+        ]
       }
     },
     "0008": {
@@ -590,6 +667,13 @@
         "format": "bas",
         "omit_rows": [
           "예제 1"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 & H1 : REM 1 PAGE CLEAR\n20 ?: ? TAB(11) \"1 페이지\"\n30 HCOLOR= 3: HPLOT 65,4 TO 130,4 TO 130,24 TO 65,24 TO 65,4\n40 & H2 : REM 2 PAGE CLEAR\n50 VTAB 10: HTAB 10: ? \"2 페이지\"\n60 P=2\n70 FOR I=1 TO 10\n80 P= 3-P : &SP\n90 FOR TIME=1 TO 500: NEXT TI,I",
+            "reason": "Distinct BASIC line numbers delimit the statements, including quoted text and inline commands."
+          }
         ]
       },
       "ex3": {
@@ -599,6 +683,13 @@
         "format": "bas",
         "omit_rows": [
           "예제 3"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 & H1 : & R\n20 & T (5,10,18,25,30,35)\n30 FOR I = 1 TO 6\n40 PRINT CHR$(20)\"TAB\"I;\n50 NEXT I\n60 END",
+            "reason": "Distinct BASIC line numbers delimit the statements, including quoted text and inline commands."
+          }
         ]
       },
       "ex4": {
@@ -608,6 +699,13 @@
         "format": "bas",
         "omit_rows": [
           "예제 4"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 &H1: PRINT TAB(15)\"타자 연습\"\n20 PRINT : PRINT \"다음 문자열을 타이프 하시오.\"\n30 HCOLOR= 3: HPLOT 108,68 TO 108,84 TO 150,84 TO 150,68 TO 108,68: &M : PRINT CHR$(19)\n40 DEF FN R(X) = RND(1) * 26 + 65\n100 P$ = CHR$( FN R(0)) + CHR$( FN R(0)) + CHR$( FN R(0)) + CHR$( FN R(0)) + CHR$( FN R(0))\n110 VTAB 10: HTAB 17: PRINT P$\n120 VTAB 20: HTAB 16: PRINT CHR$(5);: INPUT A$\n130 IF P$=A$ THEN &M: GOTO 100\n140 &B: &B: &B: GOTO 100: REM BELL IF INCORRECT",
+            "reason": "Distinct BASIC line numbers delimit the statements, including quoted text and inline commands."
+          }
         ]
       },
       "ex5": {
@@ -617,6 +715,13 @@
         "format": "bas",
         "omit_rows": [
           "예제 5"
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "20 & H1 : &V : REM SYLLABLE TYPE\n30 & I : REM INVERSE MODE\n40 PRINT \"반전문자와\";\n50 PRINT CHR$(14);: REM NORMAL MODE - EQU TO &N\n60 PRINT \"정상문자로\"CHR$(9)\"보기 좋다\"\n70 & N : & F : REM PHONEMN TYPE\n80 PRINT : PRINT \"풀어쓰기로도 되고\"\n90 & V : REM SYLLABLE TYPE\n100 PRINT : PRINT \"모아쓰기로도 쓸 수 있다.\"",
+            "reason": "Distinct BASIC line numbers delimit the statements, including quoted text and inline commands."
+          }
         ]
       },
       "ex6": {
@@ -626,31 +731,66 @@
         "format": "txt",
         "omit_rows": [
           "예제 6 다음 명령들은 모두 그림 7에서 도안된 문자를 아스키값 $41에 할당한다."
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "&C \"A\" DEF CHR$(28) +CHR$(34) +CHR$(34) +CHR$(28) +CHR$(8) +CHR$(62) +CHR$(8) +CHR$(0)\n&C CHR$(65) DEF CHR$(28) +CHR$(34) +CHR$(34) +CHR$(28) +CHR$(8) +CHR$(62) +CHR$(8) +CHR$(0)\n&C \"APPLE\" DEF CHR$(28) +CHR$(34) +CHR$(34) +CHR$(28) +CHR$(8) +CHR$(62) +CHR$(8) +CHR$(0)\n&C \"A\" DEF CHR$(28) +CHR$(34) +CHR$(34) +CHR$(28) +CHR$(8) +\">\" +CHR$(8) +CHR$(0)\nA$ = \"A\": B$ = CHR$(28) +CHR$(34) +CHR$(34) +CHR$(28) +CHR$(8) +CHR$(62) +CHR$(8) +CHR$(0)\n&C A$ DEF B$",
+            "reason": "Each character definition has its own operands. The final definition uses the variables assigned on the preceding row."
+          }
         ]
       },
       "charseteg": {
         "items": [
           "charseteg"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "&C SAVE \"CHARSET\"\n&C SAVE \"TEST, D1, S6, V10\"\n&C LOAD \"EXAM, D2\"",
+            "reason": "Each row is a complete command. SAVE and LOAD take their own filenames."
+          }
+        ]
       },
       "new": {
         "items": [
           "new"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "] &C SAVE \"NEW\"\n] &A : FP\n] LOAD MHG2.0\n] &C LOAD \"NEW\"\n] SAVE MHG2.0",
+            "reason": "Each row is a complete command. SAVE and LOAD take their own filenames."
+          }
+        ]
       },
       "fneg": {
         "items": [
           "fneg"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "&K \"C\" DEF \"CATALOG\"+CHR$(13)\n&K \"CA\" DEF \"CATALOG\"+CHR$(13)\n&K CHR$(67) DEF \"CATALOG\"+CHR$(13)\nA$=\"C\": M$=CHR$(13): &K A$ DEF \"CATALOG\"+M$\nA$=\"C\": B$=\"CATALOG\"+CHR$(13): &K A$ DEF B$",
+            "reason": "Each example starts a fresh command or variable setup, with its own arguments."
+          }
+        ]
       },
       "replace": {
         "items": [
           "replace"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "&E \"PRINT\", \"EXAM\"\n&E \"PRINT\"; \"TEST\"\n&E 100-\"EXAM\", \"PRINT\"\n&E -500 \"TEST\"; \"PRINT\"\n&E 100-200 \"AM$\", \"PM$\"",
+            "reason": "Each example starts a fresh command or variable setup, with its own arguments."
+          }
+        ]
       },
       "dump1": {
         "items": [
@@ -758,7 +898,14 @@
         "input_evidence": {
           "block": "cursor",
           "excerpt": "다음에서 20번 행은 10번 행의 각 문자 앞에 〈CTRL-P〉를 입력시켜 특수문자를 출력한 것이다."
-        }
+        },
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 PRINT \"12345\n20 PRINT \"〈CTRL-P〉1〈CTRL-P〉2〈CTRL-P〉3〈CTRL-P〉4〈CTRL-P〉5",
+            "reason": "Distinct BASIC line numbers delimit the statements, including quoted text and inline commands."
+          }
+        ]
       }
     },
     "0012": {
