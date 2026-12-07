@@ -10253,3 +10253,10 @@ March 1984 PDF articles 0001, 0023 and 0032. Added the exact passages
 for four previously reported Uncertain cases to the PDF catalog. They
 cover assembly line 3250, regression line 831 and shape editor lines
 1270 and 20020. The PDF reader export matched the collection build.
+
+May–August 1984 indexed BASIC verification after the collection reader
+rebuild. All 292 comparisons have recorded outcomes: 98 in May, 58 in
+June, 44 in July and 92 in August. Of these, 242 match their ordered
+labels directly, 42 include reviewed continuations, six include reviewed
+blank rows, and two June exports match indexed sections. The regenerated
+collection inventory has 478 comparisons with archive and export paths.
