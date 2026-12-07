@@ -4338,6 +4338,16 @@
             ]
           }
         ]
+      },
+      "editor-source": {
+        "numbered_panels_from": "editor-assembly-report",
+        "format": "asm",
+        "scan_assembly_columns": {
+          "first": 0,
+          "prefix": "^(?P<ordinal>\\d{4}) [0-9A-F]{4}(?: (?:[0-9A-F]{2}){0,4})?",
+          "source_column": 19,
+          "rows": 173
+        }
       }
     },
     "0007": {

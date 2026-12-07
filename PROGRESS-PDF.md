@@ -5837,3 +5837,11 @@ The 21 unnumbered rows contain only addresses and object bytes from
 the preceding directives. The addressed printout preserves those
 rows. Every row of printer-master-source.asm matches its numbered
 source field. The collection reader audit verified 7,735 exports.
+
+October 1984 article 0028, text editor assembly, pages 203–205.
+The five panels contain source rows 0000 through 0172. Keep the two
+numbered blank source rows, 0012 and 0033. The END directive at 0172
+closes the listing before the assembler totals and symbol table.
+The 173-row assembly export matches each numbered source field.
+It uses the same pinned panels as the full report. The collection
+reader audit verified 7,736 exports.

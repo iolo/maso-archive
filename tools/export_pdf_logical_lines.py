@@ -391,7 +391,8 @@ def project_numbered_panels(spec, corrections, folder):
         if numbers is None:
             numbers = range(source['first_printed_number'], source['last_printed_number'] + 1,
                             source['printed_number_step'])
-        output.extend(panel.get('heading', []))
+        if 'scan_assembly_columns' not in spec:
+            output.extend(panel.get('heading', []))
         for number, entry in zip(numbers, panel['lines'], strict=True):
             if isinstance(entry, str):
                 line = entry
@@ -405,7 +406,8 @@ def project_numbered_panels(spec, corrections, folder):
             if not label.isascii() or not label.isdigit() or int(label) != number:
                 raise ValueError(f'Expected line {number} in {panel["region"]}')
             output.append(line)
-        output.extend(panel.get('trailer', []))
+        if 'scan_assembly_columns' not in spec:
+            output.extend(panel.get('trailer', []))
     text = '\n'.join(output) + '\n'
     if spec.get('joins'):
         text = apply_joins(text, spec, spec['anchor'])
@@ -705,6 +707,8 @@ def export(plan, output, reader=None):
             if 'pdf_wraps' in joins:
                 reference = pdf_witness[key][joins['pdf_wraps']]
                 joins = {**joins, 'joins': reference['joins']}
+            if 'numbered_panels_from' in joins:
+                joins = {**groups[joins['numbered_panels_from']], **joins}
             spec = joins
             if spec.get('projection') == 'reviewed-row-text':
                 ids = source_groups[group]['block_ids']
@@ -739,6 +743,9 @@ def export(plan, output, reader=None):
                 if spec['anchor'] not in {b['id'] for b in article['blocks']}:
                     raise ValueError(f'Missing reader anchor: {group}')
                 text, count = project_numbered_panels(spec, corrections, folder)
+                if 'scan_assembly_columns' in spec:
+                    text = scan_assembly_source(text, spec['scan_assembly_columns'])
+                    count = len(text.splitlines())
                 extension = spec['format']
             elif 'blocks' in spec:
                 ids = spec['blocks']
