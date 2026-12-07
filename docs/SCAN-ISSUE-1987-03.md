@@ -126,3 +126,18 @@ of nine scan regions. The two keyboard examples are separate programs.
 All 119 exports across twelve articles matched their generated reader
 entries. Articles 0004, 0005, 0012 and 0014 remain, along with the
 volume-wide figure and prose review and browser copy check.
+
+Articles 0012 and 0014 bring the March pass to 202 exports across
+fourteen articles. The FDT example defines TEST1 on one line. Its
+definition has a Forth download, and the compilation address, invocation,
+ten printed A characters and stack report form a separate transcript.
+The multi-line definition template retains the C continuation prompts.
+
+The Hercules display driver has sixteen numbered listings. Each export
+follows its listing across the mapped columns and pages. Listings 12
+and 13 are font dumps with 240 and 98 successive 16-byte address rows,
+respectively. On page 155 the standalone wording 옛한글. labels the
+first mapping table in Listing 6. The assembly download begins that
+table with eoh_map. All 202 files matched their reader entries.
+Articles 0004 and 0005, the figure and prose review, and the browser
+clipboard check remain.

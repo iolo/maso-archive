@@ -451,6 +451,473 @@
         "format": "pro"
       }
     },
+    "0012": {
+      "start-fdt": {
+        "items": [
+          "start-fdt"
+        ],
+        "format": "txt"
+      },
+      "start-syntax": {
+        "items": [
+          "start-syntax"
+        ],
+        "format": "txt"
+      },
+      "start-screen": {
+        "items": [
+          "start-screen"
+        ],
+        "format": "txt"
+      },
+      "load-screen": {
+        "items": [
+          "load-screen"
+        ],
+        "format": "txt"
+      },
+      "asm-form": {
+        "items": [
+          "asm-form"
+        ],
+        "format": "txt"
+      },
+      "forth-form": {
+        "items": [
+          "forth-form"
+        ],
+        "format": "txt"
+      },
+      "i-form": {
+        "items": [
+          "i-form"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "〈형식〉"
+        ]
+      },
+      "i-ex": {
+        "items": [
+          "i-ex"
+        ],
+        "format": "txt"
+      },
+      "r-form": {
+        "items": [
+          "r-form"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "〈형식〉"
+        ]
+      },
+      "r-eg": {
+        "items": [
+          "r-eg"
+        ],
+        "format": "txt"
+      },
+      "t-form": {
+        "items": [
+          "t-form"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "〈형식〉"
+        ]
+      },
+      "z-form": {
+        "items": [
+          "z-form"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "〈형식〉"
+        ]
+      },
+      "z-eg": {
+        "items": [
+          "z-eg"
+        ],
+        "format": "txt"
+      },
+      "dot-form": {
+        "items": [
+          "dot-form"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "〈형식〉"
+        ]
+      },
+      "dot-eg": {
+        "items": [
+          "dot-eg"
+        ],
+        "format": "txt"
+      },
+      "s-form": {
+        "items": [
+          "s-form"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "〈형식〉"
+        ]
+      },
+      "s-eg": {
+        "items": [
+          "s-eg"
+        ],
+        "format": "txt"
+      },
+      "w-form": {
+        "items": [
+          "w-form"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "〈형식〉"
+        ]
+      },
+      "w-eg": {
+        "items": [
+          "w-eg"
+        ],
+        "format": "txt"
+      },
+      "sw-eg": {
+        "items": [
+          "sw-eg"
+        ],
+        "format": "txt"
+      },
+      "sj-eg": {
+        "items": [
+          "sj-eg"
+        ],
+        "format": "txt"
+      },
+      "step-eg": {
+        "items": [
+          "step-eg"
+        ],
+        "format": "txt"
+      },
+      "io-form": {
+        "items": [
+          "io-form"
+        ],
+        "format": "txt"
+      },
+      "io-eg": {
+        "items": [
+          "io-eg"
+        ],
+        "format": "txt"
+      },
+      "io-repeat-eg": {
+        "items": [
+          "io-repeat-eg"
+        ],
+        "format": "txt"
+      },
+      "io-mem-eg": {
+        "items": [
+          "io-mem-eg"
+        ],
+        "format": "txt"
+      },
+      "dump-form": {
+        "items": [
+          "dump-form"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "〈형식〉"
+        ]
+      },
+      "dump-eg": {
+        "items": [
+          "dump-eg"
+        ],
+        "format": "txt"
+      },
+      "fill-form": {
+        "items": [
+          "fill-form"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "〈형식〉"
+        ]
+      },
+      "fill-eg": {
+        "items": [
+          "fill-eg"
+        ],
+        "format": "txt"
+      },
+      "move-form": {
+        "items": [
+          "move-form"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "〈형식〉"
+        ]
+      },
+      "move-eg": {
+        "items": [
+          "move-eg"
+        ],
+        "format": "txt"
+      },
+      "jump-form": {
+        "items": [
+          "jump-form"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "〈형식〉"
+        ]
+      },
+      "break-form": {
+        "items": [
+          "break-form"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "〈형식〉"
+        ]
+      },
+      "break-msg": {
+        "items": [
+          "break-msg"
+        ],
+        "format": "txt"
+      },
+      "resume-form": {
+        "items": [
+          "resume-form"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "〈형식〉"
+        ]
+      },
+      "g-break-form": {
+        "items": [
+          "g-break-form"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "〈형식〉"
+        ]
+      },
+      "call-form": {
+        "items": [
+          "call-form"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "〈형식〉"
+        ]
+      },
+      "return-msg": {
+        "items": [
+          "return-msg"
+        ],
+        "format": "txt"
+      },
+      "x-form": {
+        "items": [
+          "x-form"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "〈형식〉"
+        ]
+      },
+      "x-eg": {
+        "items": [
+          "x-eg"
+        ],
+        "format": "txt"
+      },
+      "x-alt-form": {
+        "items": [
+          "x-alt-form"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "〈형식〉"
+        ]
+      },
+      "x-flag-form": {
+        "items": [
+          "x-flag-form"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "〈형식〉"
+        ]
+      },
+      "x-flag-eg": {
+        "items": [
+          "x-flag-eg"
+        ],
+        "format": "txt"
+      },
+      "x-reg-form": {
+        "items": [
+          "x-reg-form"
+        ],
+        "format": "txt",
+        "omit_rows": [
+          "〈형식〉"
+        ]
+      },
+      "x-reg-eg": {
+        "items": [
+          "x-reg-eg"
+        ],
+        "format": "txt"
+      },
+      "x-reg-vals": {
+        "items": [
+          "x-reg-vals"
+        ],
+        "format": "txt"
+      },
+      "f-start-eg": {
+        "items": [
+          "f-start-eg"
+        ],
+        "format": "txt"
+      },
+      "f-exit": {
+        "items": [
+          "f-exit"
+        ],
+        "format": "txt"
+      },
+      "f-input-eg": {
+        "items": [
+          "f-input-eg"
+        ],
+        "format": "txt"
+      },
+      "dump-fmt": {
+        "items": [
+          "dump-fmt"
+        ],
+        "format": "txt"
+      },
+      "define-form": {
+        "items": [
+          "define-form"
+        ],
+        "format": "txt"
+      },
+      "test1": {
+        "items": [
+          "define-eg"
+        ],
+        "item_rows": [
+          1,
+          1
+        ],
+        "format": "fth",
+        "annotation_suffixes": [
+          " ← 워드를 정의한다."
+        ],
+        "forth_definition": true
+      },
+      "test1-session": {
+        "items": [
+          "define-eg"
+        ],
+        "item_rows": [
+          2,
+          6
+        ],
+        "format": "txt"
+      },
+      "base-forms-a": {
+        "items": [
+          "base-forms-a"
+        ],
+        "format": "txt"
+      },
+      "base-eg": {
+        "items": [
+          "base-eg"
+        ],
+        "format": "txt"
+      },
+      "erase-form": {
+        "items": [
+          "erase-form"
+        ],
+        "format": "txt"
+      },
+      "cont-eg": {
+        "items": [
+          "cont-eg"
+        ],
+        "format": "txt"
+      },
+      "org-form": {
+        "items": [
+          "org-form"
+        ],
+        "format": "txt"
+      },
+      "org-eg": {
+        "items": [
+          "org-eg"
+        ],
+        "format": "txt"
+      },
+      "vars-eg": {
+        "items": [
+          "vars-eg"
+        ],
+        "format": "txt"
+      },
+      "kernel-form": {
+        "items": [
+          "kernel-form"
+        ],
+        "format": "txt"
+      },
+      "mix-example": {
+        "items": [
+          "mix-example"
+        ],
+        "format": "txt"
+      },
+      "mix-command": {
+        "items": [
+          "mix-command"
+        ],
+        "format": "txt"
+      },
+      "p-form": {
+        "items": [
+          "p-form"
+        ],
+        "format": "txt"
+      },
+      "err-form": {
+        "items": [
+          "err-form"
+        ],
+        "format": "txt"
+      }
+    },
     "0013": {
       "format": {
         "items": [
@@ -499,6 +966,149 @@
           "ada"
         ],
         "format": "ads"
+      }
+    },
+    "0014": {
+      "commands": {
+        "items": [
+          "commands"
+        ],
+        "format": "txt"
+      },
+      "listing-1": {
+        "items": [
+          "l1p154a",
+          "l1p154b"
+        ],
+        "format": "asm"
+      },
+      "listing-2": {
+        "items": [
+          "l2p154a"
+        ],
+        "format": "asm"
+      },
+      "listing-3": {
+        "items": [
+          "l3p154a"
+        ],
+        "format": "asm"
+      },
+      "listing-4": {
+        "items": [
+          "l4p155a",
+          "l4p155b"
+        ],
+        "format": "asm"
+      },
+      "listing-5": {
+        "items": [
+          "l5p155a"
+        ],
+        "format": "asm"
+      },
+      "listing-6": {
+        "items": [
+          "l6p155a",
+          "l6p155b"
+        ],
+        "format": "asm",
+        "omit_rows": [
+          "옛한글."
+        ]
+      },
+      "listing-7": {
+        "items": [
+          "l7p155a",
+          "l7p155b",
+          "l7p156a",
+          "l7p156b"
+        ],
+        "format": "asm"
+      },
+      "listing-8": {
+        "items": [
+          "l8p156a",
+          "l8p156b"
+        ],
+        "format": "asm"
+      },
+      "listing-9": {
+        "items": [
+          "l9p157a",
+          "l9p157b"
+        ],
+        "format": "asm"
+      },
+      "listing-10": {
+        "items": [
+          "l10p158a",
+          "l10p158b",
+          "l10p159a",
+          "l10p159b",
+          "l10p160a",
+          "l10p160b"
+        ],
+        "format": "asm"
+      },
+      "listing-11": {
+        "items": [
+          "l11p160a",
+          "l11p160b",
+          "l11p161a",
+          "l11p161b"
+        ],
+        "format": "asm"
+      },
+      "listing-12": {
+        "items": [
+          "l12p161a",
+          "l12p161b",
+          "l12p162a",
+          "l12p162b"
+        ],
+        "format": "txt"
+      },
+      "listing-13": {
+        "items": [
+          "l13p163a",
+          "l13p163b"
+        ],
+        "format": "txt"
+      },
+      "listing-14": {
+        "items": [
+          "l14p163a"
+        ],
+        "format": "asm"
+      },
+      "listing-15": {
+        "items": [
+          "l15p164a",
+          "l15p164b",
+          "l15p165a",
+          "l15p165b"
+        ],
+        "format": "asm"
+      },
+      "listing-16": {
+        "items": [
+          "l16p165a",
+          "l16p165b",
+          "l16p166a",
+          "l16p166b",
+          "l16p167a",
+          "l16p167b",
+          "l16p168a",
+          "l16p168b",
+          "l16p169a",
+          "l16p169b",
+          "l16p170a",
+          "l16p170b",
+          "l16p171a",
+          "l16p171b"
+        ],
+        "format": "asm"
       }
     },
     "0015": {
