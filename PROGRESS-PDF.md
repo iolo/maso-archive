@@ -7824,3 +7824,9 @@ Joined the unprefixed continuation of the Korean line comment above
 HuffInit after extraction of the numbered source rows. The AC and DC
 routines retain their parallel declarations, loops and table updates.
 All 185 March exports matched the prior reader with only that join applied.
+
+March 1993 article 0014, seven C++ examples on pages 211–214. Recorded
+Keep for 104 boundaries. The TWINDOW declaration aligns member names
+beneath their types and gives each print method its own declaration,
+confirming the separate rows in the API excerpt. Each braced menu entry
+has its own row. All 185 March reader exports matched the preceding build.

@@ -78,6 +78,13 @@
             "match": "xd=TWidth,\nint yd=TDepth",
             "replacement": "xd=TWidth, int yd=TDepth"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "class TWINDOW {                  //팝업 윈도우 클래스 선언\n    private:                     //전용 멤버 영역\n\n    public:                      //공용 멤버 영역\n\n    const char *Name;            //윈도우 표제\n    Byte    *Buf,                //팝업 영역용 버퍼 포인터\n            Vmode,               //팝업 시의 비디오 모드\n            Fore,                //윈도우용 글자색\n            Back,                //윈도우용 바탕색\n            Fo,                  //팝업 전의 글자색\n            Bo;                  //팝업 전의 바탕색\n    int     Xo, Yo, Dx, Dy,       //윈도우 영역\n            Sx, Sy,              //그림자 두께\n            Outline,             //+/-BOXTYPE:ATTR\n            Outtype,             //outline type : 0=none, 1, 2\n            Shade,               //+/-       :ATTR\n            ForeT,\n            BackT,\n            CurX, CurY,          //윈도우 내의 커서 위치\n            CurXo, CurYo;        //윈도우 이전의 커서\n\n    Word        CurS;            //커서 모양 저장\n\n    void wprintxy( int curx, int cury ); //윈도우 커서 위치 지정\n    void wcolor( Byte fore, Byte back ) { Fore=fore; Back=back; }\n    //윈도우 출력 색상 지정\n    void wbar( int xo, int yo, int xd, int yd, Byte back, Byte code=' ' )\n        { cbar( Xo+xo, Yo+yo, xd, yd, back, code ); }\n    //윈도우 내의 사각형\n    void wprint( const char *fmt, ... );\n    void wprintxy( int xo, int yo, const char *fmt, ... );\n    void wprintfb( Byte fore, Byte back, const char *fmt, ... );\n    void wprintxyfb( int xo, int yo, Byte fore, Byte back, const char *fmt, ... ); //윈도우 printf...\n    void wmove( int *mx=NULL, int *my=NULL ); //윈도우 이동 함수\n    void wscroll( int xo, int yo, int xd, int yd, int distance, int attr )\n        { scroll( Xo+xo, Yo+yo, xd, yd, distance, attr ); }\n    //윈도우 내의 스크롤\n    TWINDOW( const char *name=NULL, int xo=0, int yo=0, int xd=TWidth, int yd=TDepth, int outline=1, int shade=1 ); //문자 화면용 윈도우 생성자\n    ~TWINDOW(); //윈도우 소멸자\n};",
+            "reason": "The member declarators align beneath their types. Their individual comments and the indented bodies of inline methods establish the breaks."
+          }
         ]
       },
       "a-p213-stack-code": {
@@ -85,7 +92,14 @@
           "a-p213-stack-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "{\n....\nTWINDOW MyWin( \"Test Window\", 10, 10, 20, 10 );\n....\n}",
+            "reason": "The local window declaration sits between two omission rows inside the block."
+          }
+        ]
       },
       "heap": {
         "blocks": [
@@ -102,6 +116,13 @@
             "match": "MyWin 포인터에\n생성자",
             "replacement": "MyWin 포인터에 생성자"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "TWINDOW *MyWin; //데이터 세그먼트에 TWINDOW 포인터 MyWin 정의\n\nvoid func1()\n{\n....\n\nMyWin = new TWINDOW( \"Test Window\", 10, 10, 20, 10 ); //MyWin 포인터에 생성자 TWINDOW::TWINDOW를 호출하여 만들어진 객체의 주소를 MyWin에 대입함\n\n....\n}\n\nvoid func2()\n{\n....\n\ndelete MyWin; //소멸자 TWINDOW::~TWINDOW를 호출하여 func1()에서 만들어진 MyWin을 화면에서 제거함\n....\n}",
+            "reason": "The two function bodies separately allocate and delete the same window. Each includes its own omission rows."
+          }
         ]
       },
       "a-p214-example2-code": {
@@ -109,14 +130,28 @@
           "a-p214-example2-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "static MENUTYP        //풀다운 메뉴 구성표\n//주메뉴 상태    부메뉴          메뉴 함수    핫키    도움말\n//상태 -1=실행 불가, +1=실행 가능, 0=메뉴가 아님(분리자)\n    File[]={\n        {+1, \" ~File \",                  NULL, ALT_F, \"File Manager\" }\n        {+1, \"~Open...             F3\",  OpenFile, _F3 },\n        { 0, \"------------------------\" }, //부메뉴의 분리자\n        {+1, \"~DOS Shell         Alt-D\",  DOSShell, ALT_D },\n        {+1, \"Run DOS ~Command... Alt-C\", RunDOSCom, ALT_C },\n        { 0, \"------------------------\" },\n        {+1, \"~Quit              Alt-X\",  Quit, ALT_X },\n        { 0, NULL }                     //부메뉴의 끝\n    },\n\n    Transfer[]={\n        {+1, \" ~Transfer \",       NULL, ALT_E },\n        {-1, \"Program ~1  Ctrl-I\", Prog1, CTRL_I },\n        {-1, \"Program ~2  Ctrl-C\", Prog2, CTRL_C },\n        { 0, NULL }\n    },\n\n    Help[]={\n        {+1, \" ~Help \",                       NULL, ALT_H },\n        {+1, \"~About...                  F1\",  About, _F1 },\n        { 0, \"------------------------\" },\n        {+1, \"System ~Information  Alt-I\", SysInfo, ALT_I },\n        { 0, NULL }\n    },\n\n    *Mp[]={ File, Transfer, Help, NULL }; //주메뉴 항목 나열",
+            "reason": "Each braced initializer supplies one menu entry. Blank rows separate the File, Transfer and Help arrays."
+          }
+        ]
       },
       "a-p214-example3-code": {
         "blocks": [
           "a-p214-example3-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void main()    //메인 함수\n{\n    Text=new TWINDOW;             //정적 영역의 윈도우 생성\n    int m, mh, mv;\n    do {                          //메뉴 드라이버를 위한 루프\n        WinColor( COLOR3 );       //메뉴 드라이버의 색상 지정\n        m=TMenuSelect( &mh, &mv, Mp, NULL, 1 ); //메뉴 드라이버 호출\n        if( m && m!=_ESC ) Mp[mh][mv].service(); //선택된 메뉴 실행\n    } while( 1 );\n}",
+            "reason": "The loop sets the color, obtains a menu selection and dispatches it in successive statements."
+          }
+        ]
       },
       "listing1": {
         "blocks": [
@@ -330,7 +365,14 @@
         "block_kind": "prose",
         "format": "cpp",
         "joins": [],
-        "excerpt": "void swap(int &x, int &y),\nvoid swap(char &x, char &y),\nvoid swap(long &x, long &y)"
+        "excerpt": "void swap(int &x, int &y),\nvoid swap(char &x, char &y),\nvoid swap(long &x, long &y)",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void swap(int &x, int &y),\nvoid swap(char &x, char &y),\nvoid swap(long &x, long &y)",
+            "reason": "Each row introduces a complete swap signature with a different reference type."
+          }
+        ]
       },
       "a-p213-print-apis": {
         "blocks": [
@@ -346,6 +388,13 @@
           {
             "match": "Byte\nback",
             "replacement": "Byte back"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void wprint(const char *fmt,...)\nvoid wprintxy(int xo, int yo, const char *fmt,...)\nvoid wprintfb(Byte fore, Byte back, const char *fmt,...)\nvoid wprintxyfb(int xo, int yo, Byte fore, Byte back, const char *fmt,...)",
+            "reason": "Each row gives a distinct print method signature, also declared separately in the TWINDOW class."
           }
         ]
       }
