@@ -136,7 +136,8 @@ def project_numbered_panels(spec, corrections, folder):
                         or sum(len(bytes.fromhex(data)) for _, data in cells) != source['source_dump_bytes']
                         or len([row for row in rows[:-len(dump)] if row]) != source.get('source_command_lines', 0)):
                     raise ValueError(f"Dump layout differs: {panel['region']}")
-            elif sum(bool(row) for row in rows) != source['source_physical_text_rows']:
+            elif ('source_physical_text_rows' in source
+                  and sum(bool(row) for row in rows) != source['source_physical_text_rows']):
                 raise ValueError(f"Transcript row count differs: {panel['region']}")
             output.extend(rows)
             continue

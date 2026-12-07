@@ -3355,6 +3355,184 @@
             ]
           }
         ]
+      },
+      "cp106-compiler-output": {
+        "anchor": "opening-compile-instructions",
+        "format": "txt",
+        "panel_index": "source_terminal_images",
+        "panels": [
+          {
+            "region": "cp106-compiler-output",
+            "segment": "opening",
+            "sha256": "a7f2a06c7cc8b8a246b9508095626e7adc2f89d06aa11339fb032ee5bd86da34",
+            "transcript": [
+              "BASCOM 5.30",
+              "Copyright 1981 (C) by MICROSOFT",
+              "06906 Bytes Free"
+            ]
+          }
+        ]
+      },
+      "cp106-fatal-output": {
+        "anchor": "opening-compiled-files",
+        "format": "txt",
+        "panel_index": "source_terminal_images",
+        "panels": [
+          {
+            "region": "cp106-fatal-output",
+            "segment": "opening",
+            "sha256": "7cb1a85ee376ae298c2a819139a6659d9d2cb03f30f7a05b2cc6a8f1c028c3ac",
+            "transcript": [
+              "00000 Fatal Error(s)",
+              "06562 Bytes Free"
+            ]
+          }
+        ]
+      },
+      "cp106-link-logo": {
+        "anchor": "opening-link-instructions",
+        "format": "txt",
+        "panel_index": "source_terminal_images",
+        "panels": [
+          {
+            "region": "cp106-link-logo",
+            "segment": "opening",
+            "sha256": "e95f90464e839e6209960e945f15ecf92609e66c080321abe04d50d6ec30e2ae",
+            "transcript": [
+              "Link-80  Vers. 3.44",
+              "Copyright (C) 1981 by Microsoft",
+              "Created: 17-Feb-82"
+            ]
+          }
+        ]
+      },
+      "cp106-link-summary": {
+        "anchor": "opening-link-complete-description",
+        "format": "txt",
+        "panel_index": "source_terminal_images",
+        "panels": [
+          {
+            "region": "cp106-link-summary",
+            "segment": "opening",
+            "sha256": "343b201eec1d58ae75cd62a6c4ad8f7d94cfe8b3541b5297f74cface9b282cc7",
+            "transcript": [
+              "Data    4200    4322    <  290>",
+              "28240 Bytes Free",
+              "[424D   4322       6B]"
+            ]
+          }
+        ]
+      },
+      "cp106-assembly-listing": {
+        "anchor": "opening-compiled-line-explanation",
+        "format": "txt",
+        "panel_index": "source_compiler_listing_images",
+        "panels": [
+          {
+            "region": "cp106-assembly-listing",
+            "segment": "opening",
+            "sha256": "ed234381d476a79894860c78f7fbde5eae23eec039a41392dccb8268e1c6d9ed",
+            "transcript": [
+              "0014 0007       10 HOME",
+              "        ** 0014'I00000: CALL    $530",
+              "        ** 0017'L00010:",
+              "        ** 0017'        CALL    $HOM",
+              "001A 0007       20 A=1",
+              "        ** 001A'L00020: CALL    $FASA",
+              "        ** 001D'        DW      B!",
+              "        ** 0026'        DW      <const>",
+              "0028 000F       40 PRINT ...................",
+              "        ** 0028'L00040: CALL    $PROA",
+              "        ** 002B'        LD      HL,<const>",
+              "        ** 002E'        CALL    $PV1D",
+              "        ** 0031'        LD      HL,A!",
+              "        ** 0034'        CALL    $PV1A",
+              "        ** 0037'        LD      HL,<const>",
+              "        ** 003A'        CALL    $PV1D",
+              "        ** 003D'        LD      HL,B!",
+              "        ** 0040'        CALL    $PV1A",
+              "        ** 0043'        LD      HL,<const>",
+              "        ** 0046'        CALL    $PV1D",
+              "                        CALL    $FADA",
+              "        ** 004C'        DW      A!",
+              "        ** 004E'        DW      B!",
+              "        ** 0050'        LD      HL,$AC%",
+              "        ** 0053'        CALL    $PV2A",
+              "0056 000F",
+              "        ** 0056'        CALL    $END",
+              "0078 0019"
+            ]
+          }
+        ],
+        "notes": [
+          "Keep the unaddressed CALL $FADA on its own row. Only BASIC labels 10, 20 and 40 are printed in this excerpt. Column spacing is represented in plain text."
+        ]
+      },
+      "cp109-errors": {
+        "anchor": "ending-error-caption",
+        "format": "txt",
+        "panel_index": "source_terminal_images",
+        "panels": [
+          {
+            "region": "cp109-errors",
+            "segment": "ending",
+            "sha256": "c2d5a8c07b0ec535f333f5ecf8241da39d71bb9275a9e6dde6649a9fe86a8cf8",
+            "transcript": [
+              "  FATAL ERRORS",
+              "",
+              "SN    Syntax Error",
+              "OM    Out of Memory",
+              "SQ    Sequence Error",
+              "TM    Type Mismatch",
+              "TC    Too Complex",
+              "BS    Bad Subscript",
+              "LL    Line Too Long",
+              "UC    Unrecognizable Command",
+              "OV    Math Overflow",
+              "/0    Division by Zero",
+              "DD    Array Already Dimensioned",
+              "FN    FOR/NEXT Error",
+              "FD    Function Already Defined",
+              "UF    Function Not Defined",
+              "WE    WHILE/WEND Error",
+              "       WHILE without WEND",
+              "       WEND without WHILE",
+              "/E    Missing \"/E\" Switch",
+              "/X    Missing \"/X\" Switch",
+              "  WARNING ERRORS",
+              "ND    Array Not Dimensioned",
+              "SI    Statement Ignored",
+              "        Statement ignored",
+              "        Unimplemented command"
+            ]
+          }
+        ]
+      },
+      "cp110-undefined-output": {
+        "anchor": "ending-global-modules-and-saving",
+        "format": "txt",
+        "panel_index": "source_terminal_images",
+        "panels": [
+          {
+            "region": "cp110-undefined-output",
+            "segment": "ending",
+            "sha256": "24dc7f08113057e1e621063a7262e9cfc691a0584847bd9965e37deed142291d",
+            "transcript": [
+              "-%Mult. Def. Global $$main",
+              " Data    4200    4322    <  290>",
+              "",
+              " BASLIB RQUEST",
+              "-$530   42BF    -$AC    42FB",
+              "-$END   4301    -$FADA  42FA",
+              "-$FASA  42CC    -$HOM   42C2",
+              "-$INI   42AE    -$PROA  42D3",
+              "-$PV1A  42EB    -$PV1D  42F1",
+              "-$PV2A  42FE",
+              "   11 Undefined Global(s)",
+              "28240 Bytes Free"
+            ]
+          }
+        ]
       }
     },
     "0029": {
