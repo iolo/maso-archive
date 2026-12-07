@@ -7088,3 +7088,9 @@ Keep 121 boundaries. The warning ending in “or” has a separate
 numbered PAUSE command below it. The corresponding run shows the
 key prompt on the following display row. All 20 June reader outputs
 matched after regeneration.
+
+June 1987, eighteen numbered assembly listings in articles 0009,
+0011–0013, 0038, 0040, 0041, 0044 and 0046. Keep the boundaries
+established by 3,405 numbered rows. RAMED jumps from 1146 to 1148.
+Article 0041 has one object-byte continuation at 8197, already omitted
+from the source export. All 20 June reader outputs matched.
