@@ -2837,7 +2837,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 26
+          "rows": 26,
+          "boundary_review": "Keep all 25 boundaries in the extracted source. The SEND command definition ends with a continuation semicolon before the indented OEval expansion."
         },
         "boundaries": [
           {
@@ -2858,7 +2859,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 96
+          "rows": 96,
+          "boundary_review": "Keep all 95 boundaries in the extracted source. The second numbered row repeats the comment delimiter and aligns with the comment on the declaration."
         },
         "boundaries": [
           {
@@ -2878,7 +2880,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 117
+          "rows": 117,
+          "boundary_review": "Keep all 116 boundaries in the extracted source. The expression continues after a semicolon with the quoted remainder of the code block."
         },
         "boundaries": [
           {
@@ -2903,7 +2906,8 @@
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
           "rows": 266,
-          "keep_blank_rows": true
+          "keep_blank_rows": true,
+          "boundary_review": "Keep all 266 boundaries in the extracted source. The GetColour translation uses a continuation semicolon before the indented NthPos argument. The unnumbered blank separator is retained."
         },
         "boundaries": [
           {
@@ -2952,7 +2956,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 544
+          "rows": 544,
+          "boundary_review": "Keep all 543 boundaries in the extracted source. The error handler argument list continues on the next numbered row with MESSAGE(1), LINENO() and ERROR()."
         },
         "boundaries": [
           {
@@ -2991,7 +2996,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?P<ordinal>\\d+): ?",
           "first": 1,
-          "rows": 168
+          "rows": 168,
+          "boundary_review": "Keep all 167 boundaries in the extracted source. Consecutive numbered calls configure separate port control registers."
         },
         "boundaries": [
           {

@@ -8839,3 +8839,12 @@ unnumbered blank separators. The header begins at ordinal zero and the
 test program begins at one. Recorded 175 Keep boundaries across the
 82-row and 95-row downloads, including the adjacent quoted strings in
 the help array. All 185 March reader entries matched after regeneration.
+
+March 1993 articles 0026, 0030 and 0031, six numbered listings.
+Verified 1,212 retained boundaries and three existing joins against
+the archived text. PickList.PRG includes an unnumbered blank row in
+addition to its 266 numbered rows. All six downloads matched their
+replays and all 185 March reader entries matched after regeneration.
+A comparison of the remaining catalog matches with the exports found
+eight entries requiring further boundary reconciliation in articles
+0016, 0021, 0023 and 0024.
