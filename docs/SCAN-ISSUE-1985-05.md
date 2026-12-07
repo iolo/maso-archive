@@ -119,3 +119,14 @@ excerpts end before a closing brace. Their exports preserve that limit.
 All 174 downloads matched their reader entries byte for byte. At a
 320-pixel viewport, each link's decoded payload and each clipboard copy
 matched its generated file in the volunteer reading room.
+
+### Published corrections to the two incomplete school listings
+
+July 1985 article 0012 identifies the May pages and listing numbers.
+It reprints line 640 of listing 5 on page 83, including the loop whose
+tail is visible at the top of the second column. For listing 6 on page
+84 it prints the full subject DATA and the remaining statements from
+275 through 300. The corrected BASIC downloads contain 120 and 130
+numbered lines respectively. The May text downloads still show the two
+gaps as printed. The exporter reads the July correction items from
+their catalogued archive files and checks the May rows before replacement.

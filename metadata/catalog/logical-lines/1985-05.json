@@ -1081,6 +1081,31 @@
           "list8"
         ],
         "format": "bas"
+      },
+      "list5-corrected": {
+        "format": "bas",
+        "corrected_from": "list5.txt",
+        "replace_rows": [
+          "8: PRINT E$;T; CHR$ (11);K$(J); CHR$ (1);: NEXT J"
+        ],
+        "correction": {
+          "volume": "1985-07",
+          "article": "0012",
+          "item": "line640-1"
+        }
+      },
+      "list6-corrected": {
+        "format": "bas",
+        "corrected_from": "list6.txt",
+        "replace_rows": [
+          "275 FOR J = 1 TO 12: READ K$(J): NEXT : DATA 도덕,국어,국사,사회,수학,과학,체육,",
+          "YTE 남음\""
+        ],
+        "correction": {
+          "volume": "1985-07",
+          "article": "0012",
+          "item": "rank-fix-1"
+        }
       }
     },
     "0030": {

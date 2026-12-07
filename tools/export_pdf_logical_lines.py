@@ -478,7 +478,21 @@ def export_reading_items(plan, output, reader):
             raise ValueError(f'{key}: incomplete mapped code coverage')
         entries = []
         for group, spec in groups.items():
-            if 'figure_rows' in spec:
+            if 'corrected_from' in spec:
+                original, = (entry for entry in entries if entry['file'] == spec['corrected_from'])
+                ids = original['blocks']
+                correction = spec['correction']
+                record = read(catalog.parent / correction['volume'] / (correction['article'] + '.json'))
+                reference = checked(ROOT / record['reading']['path'], record['reading'])
+                item, = (i for i in reference['items']
+                         if i['kind'] == 'code' and i['id'] == correction['item'])
+                old = '\n'.join(spec['replace_rows']) + '\n'
+                # Anchor both ends to complete rows, including the first row of a listing.
+                framed = '\n' + original['text']
+                if framed.count('\n' + old) != 1:
+                    raise ValueError(f'{key}/{group}: correction target missing or ambiguous')
+                text = framed.replace('\n' + old, '\n' + item['text'].rstrip('\n') + '\n')[1:]
+            elif 'figure_rows' in spec:
                 ids = [spec['caption']]
                 items = reading['items']
                 position, = (i for i, item in enumerate(items) if item['id'] == spec['caption']

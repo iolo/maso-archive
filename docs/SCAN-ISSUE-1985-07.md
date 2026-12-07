@@ -63,3 +63,17 @@ python3 -m tools.scan_cleanup --verify archive/scans/1985-07
 ```
 
 See [progress](../PROGRESS-SCANS.md) and the [plan](../PLAN-SCANS.md).
+
+### July 1985 logical-line pass
+
+The first 14 articles yield 60 exports. The competition article keeps
+its 21 separately printed program variants, including the MSX, Apple
+and SPC versions. The debugging column identifies and repairs the
+two May gaps in article 0029. May now offers corrected BASIC downloads
+alongside its print transcriptions. The July column also gives the
+original and corrected line 290 for June's 봄날의 꿈. The June logical
+listing already agrees with the July correction at that line.
+
+All 60 July downloads and all ten downloads in May article 0029 passed
+the 320-pixel browser test. Each download payload and clipboard copy
+matched its generated file byte for byte.

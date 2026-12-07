@@ -1,0 +1,395 @@
+{
+  "volume": "1985-07",
+  "source": "scans",
+  "layout": "reading-items",
+  "articles": {
+    "0004": {
+      "r1p1a-1": {
+        "items": [
+          "r1p1a-1"
+        ],
+        "format": "bas"
+      },
+      "r1p2-1": {
+        "items": [
+          "r1p2-1"
+        ],
+        "format": "bas"
+      },
+      "r1p3a-1": {
+        "items": [
+          "r1p3a-1"
+        ],
+        "format": "bas"
+      },
+      "r1p4a-1": {
+        "items": [
+          "r1p4a-1"
+        ],
+        "format": "bas"
+      },
+      "r1p5-1": {
+        "items": [
+          "r1p5-1"
+        ],
+        "format": "bas"
+      },
+      "r1p6-1": {
+        "items": [
+          "r1p6-1"
+        ],
+        "format": "bas"
+      },
+      "msx1-1": {
+        "items": [
+          "msx1-1"
+        ],
+        "format": "bas"
+      },
+      "apple1-1": {
+        "items": [
+          "apple1-1"
+        ],
+        "format": "bas"
+      },
+      "spc1-1": {
+        "items": [
+          "spc1-1"
+        ],
+        "format": "bas"
+      },
+      "msx2-1": {
+        "items": [
+          "msx2-1"
+        ],
+        "format": "bas"
+      },
+      "apple2a-1": {
+        "items": [
+          "apple2a-1"
+        ],
+        "format": "bas"
+      },
+      "spc2-1": {
+        "items": [
+          "spc2-1"
+        ],
+        "format": "bas"
+      },
+      "msx3-1": {
+        "items": [
+          "msx3-1"
+        ],
+        "format": "bas"
+      },
+      "apple3a-1": {
+        "items": [
+          "apple3a-1"
+        ],
+        "format": "bas"
+      },
+      "spc3a-1": {
+        "items": [
+          "spc3a-1"
+        ],
+        "format": "bas"
+      },
+      "msx4a-1": {
+        "items": [
+          "msx4a-1"
+        ],
+        "format": "bas"
+      },
+      "apple4a-1": {
+        "items": [
+          "apple4a-1"
+        ],
+        "format": "bas"
+      },
+      "spc4a-1": {
+        "items": [
+          "spc4a-1"
+        ],
+        "format": "bas"
+      },
+      "msx5a-1": {
+        "items": [
+          "msx5a-1"
+        ],
+        "format": "bas"
+      },
+      "apple5a-1": {
+        "items": [
+          "apple5a-1"
+        ],
+        "format": "bas"
+      },
+      "spc5-1": {
+        "items": [
+          "spc5-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0007": {
+      "compile-1": {
+        "items": [
+          "compile-1"
+        ],
+        "format": "txt"
+      },
+      "link-1": {
+        "items": [
+          "link-1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0008": {
+      "apple-list-1": {
+        "items": [
+          "apple-list-1"
+        ],
+        "format": "txt"
+      },
+      "spc-list-1": {
+        "items": [
+          "spc-list-1"
+        ],
+        "format": "bas"
+      },
+      "msx-list-1": {
+        "items": [
+          "msx-list-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0012": {
+      "line640-1": {
+        "items": [
+          "line640-1"
+        ],
+        "format": "bas"
+      },
+      "rank-fix-1": {
+        "items": [
+          "rank-fix-1"
+        ],
+        "format": "bas"
+      },
+      "dream-error-1": {
+        "items": [
+          "dream-error-1"
+        ],
+        "format": "bas"
+      },
+      "dream-fix-1": {
+        "items": [
+          "dream-fix-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0017": {
+      "listing-1": {
+        "items": [
+          "listing-1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0018": {
+      "listing-a-1": {
+        "items": [
+          "listing-a-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0020": {
+      "assembly-1": {
+        "items": [
+          "assembly-1"
+        ],
+        "format": "txt"
+      },
+      "basic-1": {
+        "items": [
+          "basic-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0022": {
+      "basic-a-1": {
+        "items": [
+          "basic-a-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0028": {
+      "example-1": {
+        "items": [
+          "example-1"
+        ],
+        "format": "bas"
+      },
+      "program-1": {
+        "items": [
+          "program-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0030": {
+      "replacements-1": {
+        "items": [
+          "replacements-1"
+        ],
+        "format": "txt"
+      },
+      "boot-1": {
+        "items": [
+          "boot-1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0032": {
+      "ex1-1": {
+        "items": [
+          "ex1-1"
+        ],
+        "format": "asm"
+      },
+      "fig2-1": {
+        "items": [
+          "fig2-1"
+        ],
+        "format": "txt"
+      },
+      "fig3-1": {
+        "items": [
+          "fig3-1"
+        ],
+        "format": "txt"
+      },
+      "fig4-1": {
+        "items": [
+          "fig4-1"
+        ],
+        "format": "txt"
+      },
+      "fig5-1": {
+        "items": [
+          "fig5-1"
+        ],
+        "format": "txt"
+      },
+      "session-1": {
+        "items": [
+          "session-1"
+        ],
+        "format": "txt"
+      },
+      "fig6-1": {
+        "items": [
+          "fig6-1"
+        ],
+        "format": "txt"
+      },
+      "fig7-1": {
+        "items": [
+          "fig7-1"
+        ],
+        "format": "txt"
+      },
+      "fig8-1": {
+        "items": [
+          "fig8-1"
+        ],
+        "format": "txt"
+      },
+      "fig9-1": {
+        "items": [
+          "fig9-1"
+        ],
+        "format": "txt"
+      },
+      "fig10-1": {
+        "items": [
+          "fig10-1"
+        ],
+        "format": "txt"
+      },
+      "fig11-1": {
+        "items": [
+          "fig11-1"
+        ],
+        "format": "txt"
+      },
+      "fig12-1": {
+        "items": [
+          "fig12-1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0033": {
+      "list1a-1": {
+        "items": [
+          "list1a-1"
+        ],
+        "format": "bas"
+      },
+      "list2a-1": {
+        "items": [
+          "list2a-1"
+        ],
+        "format": "bas"
+      },
+      "list3a-1": {
+        "items": [
+          "list3a-1"
+        ],
+        "format": "bas"
+      }
+    },
+    "0040": {
+      "basic-a-1": {
+        "items": [
+          "basic-a-1"
+        ],
+        "format": "bas"
+      },
+      "dump-220-0-1": {
+        "items": [
+          "dump-220-0-1"
+        ],
+        "format": "txt"
+      },
+      "dump-223-12-1": {
+        "items": [
+          "dump-223-12-1"
+        ],
+        "format": "txt"
+      }
+    },
+    "0042": {
+      "basic-left-1": {
+        "items": [
+          "basic-left-1"
+        ],
+        "format": "bas"
+      },
+      "dump-233-1-1": {
+        "items": [
+          "dump-233-1-1"
+        ],
+        "format": "txt"
+      }
+    }
+  }
+}
