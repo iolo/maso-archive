@@ -3181,7 +3181,14 @@
         "items": [
           "l1"
         ],
-        "format": "txt"
+        "format": "txt",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "*\n* BIOS ENTRY 17 JUMP-VECTORS\n*\n; 60K   56K                (NUM FOR BIOS FUNC)\n;\nFA00: DA00:   JP    BOOT    ; (0) COLD BOOT\n      DA03:   JP    WBOOT   ; (1) WARM BOOT\n      DA06:   JP    CONST   ; (2) CONSOLE STATUS\n      DA09:   JP    CONIN   ; (3) CONSOLE INPUT\n      DA0C:   JP    CONOUT  ; (4) CONSOLE OUTPUT\n      DA0F:   JP    LIST    ; (5) LIST OUTPUT\n      DA12:   JP    PUNCH   ; (6) PUNCH OUTPUT\n      DA15:   JP    READER  ; (7) READER INPUT\n      DA18:   JP    HOME    ; (8) SEEK HOME POSITION\n      DA1B:   JP    SELDSK  ; (9) SELECT DISK\n      DA1E:   JP    SETTRK  ; (10) SET TRACK\n      DA21:   JP    SETSEC  ; (11) SET SECTOR\n      DA24:   JP    SETDMA  ; (12) SET DMA BUFFER ADDRESS\n      DA27:   JP    READ    ; (13) READ  128 BYTE FROM DRIVE\n      DA2A:   JP    WRITE   ; (14) WRITE 128 BYTE TO   DRIVE\n      DA2D:   JP    LISTST  ; (15) LIST STATUS\n      DA30:   JP    SECTRAN ; (16) SECTOR TRANSLATE",
+            "reason": "The 17 JP entries have distinct function numbers and advance by three bytes each. The heading and address-column legend occupy their own rows."
+          }
+        ]
       },
       "read-cpm-sector": {
         "items": [
@@ -3214,6 +3221,13 @@
         "item_rows": [
           2,
           145
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Program Read_Disk;\n\nProcedure Read_Apple_Sec(\n    Drv:Char;\n    Trk,Sec,Buf_Start:Integer);\n Const\n    Settrk=9;\n    Setsec=10;\n    Setdma=11;\n    Readdsk=12;\n    Writedsk=13;\n    Setdrv=$E { 14 }; { Bdos Fn Number }\n\n    Rec:Array [0..15] Of Byte\n        =(0,30,18,6, 26,14,2,22,\n          20,8,28,16, 4,24,12,10);\n  Begin\n    Bdos(Setdrv,Ord(Drv)-$41);\n    Bios(Settrk,Trk);\n    Bios(Setsec,Rec[Sec]);\n    Bios(Setdma,Buf_Start);\n    Bios(Readdsk);\n    Bios(Setsec,Rec[ Sec ]+1);\n    Bios(Setdma,Buf_Start+128);\n    Bios(Readdsk);\n  End;\n\nProcedure Read_Cpm_Sec(\n     Drv:Char;\n     Trk,Sec,Buf_Start:Integer);\n  Const Sector:Array [0..15] Of Integer\n    =(0,6,$C,3, 9,$F,$E,5,\n      $B,2,8,7, $D,4,$A,1);\n  Begin\n    Read_Apple_Sec(\n      Drv,Trk,Sector[Sec],Buf_Start);\n  End;\n\nProcedure Read_Cpm_Block(\n     Drv:Char;\n     Block,Buf_Start:Integer);\n\n  Var\n    Track,Sector,I:Integer;\n  Begin\n    Track:=3+Trunc(Block/4);\n    If Track>34 Then Track:=Track-35;\n    Sector:=(Block Mod 4)*4;\n    For I:=0 To 3 Do\n      Read_Cpm_Sec(\n        Drv,Track,Sector+I,Buf_Start+I*$100);\n  End;\n\nProcedure Read_Apple_Cat(\n      Drive:Char;Buf_Start:Integer);\n  Var\n    Track,Sector:Integer;\n  Begin\n    Track:=17; Sector:=0;\n    Repeat\n      Read_Apple_Sec(\n        Drive,Track,Sector,Buf_Start);\n      Track:=Mem[Buf_Start+1];\n      Sector:=Mem[Buf_Start+2];\n    Buf_Start:=Buf_Start+$100;\n  Until (Track=0) And (Sector=0);\n End;\n\nProcedure Read_Cpm_Dir(\n     Drive:Char;Buf_Start:Integer);\n\n  Begin\n    Read_Cpm_Block(Drive,0,Buf_Start);\n    Read_Cpm_Block(Drive,1,Buf_Start+$400);\n  End;\n\n  Procedure Dump_Char(Buf_Start:Integer);\n\n  Var\n    I,M:Integer;\n  Begin\n    For I:=Buf_Start To Buf_Start+255 Do\n      Begin\n        M:=Mem[I];\n        If M In [0..31,128..159] Then M:=46;\n                                  {* Asc '.'*}\n        Write(Chr(M));\n        If (I-Buf_Start) Mod 64=63 Then Writeln;\n      End;\n    End;\n\nProcedure Dump_Hex(Buf_Start:Integer);\n\n    Type\n      Str2=String[2];\n\n    Function Hex(X:Byte):Str2;{Ex.Hex(12)='0C'}\n      Const Ch:Array [0..15] Of Char\n            ='0123456789ABCDEF';\n      Begin\n        Hex:=Ch[ X Div 16 ]+Ch[ X Mod 16 ];\n      End;\n  Var\n    I:Integer;\n  Begin\n    For I:=Buf_Start To Buf_Start+255 Do\n      Begin\n        Write(Hex(Mem[I]),' ');\n        If (I-Buf_Start) Mod 16=15\n          Then Writeln;\n      End;\n    End;\n\nVar\n  Buf:Array [0..$Fff] Of Byte;\n  Buf_Start,I,Os,Done:Integer;\n  Drive:Char;\n\nBegin { Main }\n  Write('OS(1.CP/M 2.APPLE DOS):');\n  Readln(Os);\n  Write('DRIVE:');\n  Readln(Drive);\n  If Drive='' Then Drive:='A';\n\n  Buf_Start:=Addr(Buf[0]);\n  If Os=1 Then\n            Begin\n              Done:=8;\n              Read_Cpm_Dir(Drive,Buf_Start);\n            End\n          Else\n            Begin\n              Done:=16;\n              Read_Apple_Cat(Drive,Buf_Start);\n            End;\n\n  For I:=1 To Done Do\n    Begin\n      Dump_Char(Buf_Start);Writeln;\n      Buf_Start:=Buf_Start+$100;\n    End;\nEnd.",
+            "reason": "Procedure signatures group parameters by type. Array initializers align successive groups of values, and calls place their argument lists below the opening parenthesis. The ASCII comment and indented THEN clause follow the same layout as the separate sector-read example."
+          }
         ]
       },
       "dir": {

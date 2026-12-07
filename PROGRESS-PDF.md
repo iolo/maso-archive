@@ -6980,3 +6980,9 @@ IO 10 for successive inputs. In the memory dump, the character
 rendering has its own row below the bytes. Forth continuation prompts
 and stack reports distinguish input from output. All 16 March reader
 projections matched after regeneration.
+
+March 1987 article 0022, BIOS jump vectors and Read_Disk. Keep 21
+boundaries in the vector listing and 142 in the Pascal program.
+The 17 vector addresses advance by three bytes. Read_Disk groups
+parameters by type and repeats the indented THEN layout found in the
+separate sector-read example. All 16 March reader projections matched.
