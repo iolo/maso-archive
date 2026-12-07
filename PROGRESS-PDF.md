@@ -6801,3 +6801,9 @@ twelve listings. Keep the command, instruction and output rows. In
 article 0041 one Korean explanation runs across two rows, but POKE54
 and POKE55 each have their own assembly equivalent. All 24 July
 reader article projections matched.
+
+July 1985 articles 0003 and 0040, two hex dumps. Keep all 841
+boundaries. The 248 data rows in article 0003 advance by eight across
+the repeated column headings and Sum rows. The 512 rows in article
+0040 advance by eight from B000 to BFF8. All 24 July reader article
+projections matched.
