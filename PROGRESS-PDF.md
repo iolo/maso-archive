@@ -6600,3 +6600,9 @@ Listing 1, where each symbol declaration repeats PUBLIC, and all 54
 in Listing 4, where even the unlabeled second printer buffer allocation
 starts with its own DB directive. All 16 March reader article
 projections regenerated exactly.
+
+March 1987 article 0014, Listings 7 and 8. Keep 119 breaks in the
+mapping and keyboard routines and 76 in the display and printer mode
+routines. Listing 7 pairs separate comparison and jump instructions.
+Listing 8 gives each setting its own MOV row and each routine its own
+comment heading. All 16 March reader article projections matched.
