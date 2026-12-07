@@ -10248,3 +10248,8 @@ numbered examples. The September alternatives keep the IF/ELSE and ON
 branches on line 210 in their respective listings, and a separate
 subroutine example ends with a bare 30. The October example shows entry
 order 10, 30, 20. Both monthly exports matched the collection reader.
+
+March 1984 PDF articles 0001, 0023 and 0032. Added the exact passages
+for four previously reported Uncertain cases to the PDF catalog. They
+cover assembly line 3250, regression line 831 and shape editor lines
+1270 and 20020. The PDF reader export matched the collection build.

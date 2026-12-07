@@ -103,6 +103,13 @@
             "match": "GRAPHICS BUFFER\n                  ADDRESS LOAD",
             "replacement": "GRAPHICS BUFFER ADDRESS LOAD"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "3250         LD    IY,GPADDR\n                  GRAPHICS BUFFER ADDRESS LOAD",
+            "reason": "The instruction at 3250 is complete. The unnumbered graphics buffer explanation has no explicit comment delimiter."
+          }
         ]
       },
       "input-output-initialization-listing": {
@@ -4790,6 +4797,13 @@
             "match": "19420  PRINT \"--------------------\n     --------------------\"",
             "replacement": "19420  PRINT \"----------------------------------------\""
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "831  IF EF < 121 THEN TV = 2.0200\n     .02 * EF / 60",
+            "reason": "The first row ends in 2.0200 and the next starts with .02. A join would require guessing the missing arithmetic separator."
+          }
         ]
       },
       "regression-input-example": {
@@ -5905,6 +5919,18 @@
           {
             "match": "63999 D$ = CHR$ (4): PRINT D$;\"OPEN LISTING\": PRINT D$;\"WRITE LISTING\": POKE 33,30: LIST\n     : PRINT D$;\"CLOSE LISTING\": TEXT",
             "replacement": "63999 D$ = CHR$ (4): PRINT D$;\"OPEN LISTING\": PRINT D$;\"WRITE LISTING\": POKE 33,30: LIST: PRINT D$;\"CLOSE LISTING\": TEXT"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Uncertain",
+            "match": "1270 POKE ASVE + 2 * N,ADDR - 256 * INT (ADDR / 256): POKE ASVE + 2 * N + 1, INT (ADDR\n     256)",
+            "reason": "The divisor fragment starts with 256 but the operator after ADDR is unresolved."
+          },
+          {
+            "decision": "Uncertain",
+            "match": "20020 INPUT \"WHAT IS THE NAME OF TABLE TO INITIALIZE ?\n\n                           \";NAME",
+            "reason": "The prompt and its closing quote surround a blank row and display padding of uncertain extent."
           }
         ]
       },
