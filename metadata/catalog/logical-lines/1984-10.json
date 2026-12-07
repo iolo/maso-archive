@@ -7935,7 +7935,7 @@
       }
     },
     "0010": {
-      "turtle-hunt-lines-10-1370": {
+      "turtle-hunt": {
         "anchor": "opening-tu-program",
         "format": "bas",
         "panels": [
@@ -8417,12 +8417,369 @@
               "1360 PLAY\"s9m5000o6l16ceg8\":RETURN",
               "1370 PLAY\"s9m20000l4o4cdcdegegegg2\""
             ]
+          },
+          {
+            "segment": "ending",
+            "region": "tu-listing-p61-left",
+            "sha256": "7486f6ff1e99c528964717da445316b865204710ab0f96abceb766edcec6ca79",
+            "lines": [
+              "1380 CA=4:CB=1:GOSUB1430",
+              "1390 LOCATE1,1:COLOR3:PRINT\"GOOD!\":RETURN",
+              {
+                "rows": [
+                  "1400 PLAY\"s9m20000l8o5egagegagggaeeeggafggafeg",
+                  "agggaeeeee\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1410 CA=1:CB=3:GOSUB1430",
+              "1420 LOCATE1,1:COLOR1:PRINT\"BABO\":RETURN",
+              "1430 FORU=0TO77:LINE(5,80)-(5,80-U),CA:NEXTU",
+              {
+                "rows": [
+                  "1440 LINE(5,5)-(100,25),CA,B:LINE(6,6)-(99,24)",
+                  ",CB,BF"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1450 FORR=0TO20STEP4:LINE(100,5+R)-(105,5+R),C",
+                  "A:NEXTR"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1460 RETURN",
+              "1470 CLS",
+              {
+                "rows": [
+                  "1480 LOCATE6,6:COLOR1:PRINT\"END\":LOCATE4,8:COL",
+                  "OR1:PRINT\"GAMEEND\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1490 GOSUB2020",
+              "1500 FORI=0TO500:NEXT",
+              "1510 GOTO1510",
+              {
+                "rows": [
+                  "1520 LINE(122,86)-(126,95),3,BF:LINE(122,97)-(",
+                  "126,101),1,BF"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1530 LINE(124,103)-(124,112),1:LINE-(122,110),",
+                  "1"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1540 PLAY\"s9m200v15c32\":SOUND7,30",
+              "1550 FORI=0TO100:NEXT",
+              "1560 LINE(122,86)-(126,101),4,BF",
+              "1570 RETURN",
+              "1580 REM",
+              "1590 PLAY\"s9m20000o3c8r16c8r16c8\"",
+              "1600 SOUND7,55",
+              {
+                "rows": [
+                  "1610 FORX=0TO10STEP4:LINE(102+X,40)-(102+X,85)",
+                  ",1:NEXT"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1620 LOCATE6,3:COLORC:PRINT\"..\":LOCATE5,3:COLO",
+                  "RC:PRINT\"''''\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1630 LOCATE6,2:COLORC:PRINT\"..\":LINE(121,70)-(",
+                  "124,73),3,BF"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1640 FORI=0TO300:NEXT",
+              "1650 SOUND7,56",
+              "1660 RETURN",
+              {
+                "rows": [
+                  "1670 RESTORE2000:FORI=1TO7:READA,B,C,D:LINE(A,",
+                  "B)-(C,D),2,BF:NEXT"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1680 C=2:GOSUB1620",
+              {
+                "rows": [
+                  "1690 LINE(102,102)-(120,100),4,BF:LINE(102,102",
+                  ")-(120,102),1"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1700 LINE(121,71)-(124,73),1,BF",
+              "1710 GOTO60",
+              "1720 SCREEN3,2,1:COLOR2,2,2:CLS",
+              "1730 X=20:Y=0:A=1/32",
+              "1740 FORI=1TO200:X=X-A*Y:Y=A*X+Y",
+              {
+                "rows": [
+                  "1750 PSET(X+55,37-Y/3),1:PSET(X+65,47-Y/3),1:N",
+                  "EXT"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1760 RESTORE1850:FORI=1TO10:READA,B,C,D,E:LINE",
+                  "(A,B)-(C,D),E,BF:NEXT"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1770 RESTORE1890:FORI=1TO25:READA,B,C,D,E:LINE"
+            ]
+          },
+          {
+            "segment": "ending",
+            "region": "tu-listing-p61-right",
+            "sha256": "6990afdaf043edf37ba9b2dfa98e1bb1bbad4f8aeb92de17ad70b3eb9ea8eb46",
+            "lines": [
+              {
+                "rows": [
+                  "1780 RESTORE1980:FORI=1TO6:READA,B,C,D:PAINT(A",
+                  ",B),C,D:NEXT"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1790 FORH=0TO200STEP10:LINE(20+H,180)-(23+H,18",
+                  "2),4,BF:NEXT"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1800 FORH=0TO210STEP12:LINE(21+H,179)-(21+H,18",
+                  "2),4:NEXT"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1810 LOCATE0,8:COLOR1:PRINT\"^^^^^^^^^^^^^^^^\"",
+              {
+                "rows": [
+                  "1820 LINE(120,5)-(250,25),1,B:LINE(200,30)-(25",
+                  "0,50),1,B"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1830 LOCATE9,7:COLOR2:PRINT\"k\"",
+              "1840 GOTO60",
+              {
+                "rows": [
+                  "1850 DATA120,60,133,63,3,120,64,133,73,1,118,6",
+                  "7,126,69,1"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1860 DATA122,65,123,67,4,130,64,133,68,4,124,7",
+                  "4,130,77,1"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1870 DATA121,77,133,85,3,115,83,118,85,1,0,182",
+                  ",256,192,3"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1880 DATA155,62,165,77,1",
+              {
+                "rows": [
+                  "1890 DATA0,80,0,100,4,0,80,20,80,4,20,80,40,10",
+                  "0,4"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1900 DATA40,100,0,100,4,252,75,252,100,4,252,7",
+                  "5,230,75,4"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1910 DATA230,75,225,85,4,225,85,205,100,4,205,",
+                  "100,252,100,4"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1920 DATA0,140,0,183,3,0,140,20,150,3,20,150,1",
+                  "3,162,3"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1930 DATA13,162,15,183,3,252,182,252,130,3,252",
+                  ",130,225,135,3"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1940 DATA225,135,237,183,3,90,85,160,85,1,90,8",
+                  "5,100,102,1"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1950 DATA160,85,160,90,1,160,90,153,102,1,100,",
+                  "102,153,102,1"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1960 DATA155,62,155,85,4,115,63,133,63,3,120,7",
+                  "0,124,70,3"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1970 DATA60,40,70,45,2",
+              {
+                "rows": [
+                  "1980 DATA250,80,4,4,250,180,3,3,110,90,4,1,10,",
+                  "90,4,4,10,180,3,3"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1990 DATA50,50,1,1",
+              {
+                "rows": [
+                  "2000 DATA5,5,105,25,5,5,5,79,25,120,220,178,20",
+                  "0,55,250,70"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "2010 DATA102,40,112,84,195,10,240,23,205,32,24",
+                  "0,45"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "2020 GOSUB1430",
+              "2030 LOCATE1,1:COLOR3:PRINT\"BYE !\"",
+              "2040 RETURN",
+              {
+                "rows": [
+                  "2050 PLAY\"s9m20000l8o5egagegagggaeeeggafggafeg",
+                  "agggaeeeee\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "2060 FORU=0TO77:LINE(5,80)-(5,80-U),CA:NEXTU",
+              {
+                "rows": [
+                  "2070 LINE(5,5)-(100,25),1,B:LINE(6,6)-(99,24),",
+                  "3,BF"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "2080 LOCATE1,1:PRINT\"NICE!\"",
+              "2090 RETURN"
+            ],
+            "heading": [
+              "(A,B)-(C,D),E:NEXT"
+            ]
           }
         ],
         "joins": [
           {
             "match": "520 LINE(125,53)-(130,59),2,BF:LINE(125,48)-(1\n30,51),2,BF",
             "replacement": "520 LINE(125,53)-(130,59),2,BF:LINE(125,48)-(130,51),2,BF"
+          },
+          {
+            "match": "1770 RESTORE1890:FORI=1TO25:READA,B,C,D,E:LINE\n(A,B)-(C,D),E:NEXT",
+            "replacement": "1770 RESTORE1890:FORI=1TO25:READA,B,C,D,E:LINE(A,B)-(C,D),E:NEXT"
           }
         ]
       }
