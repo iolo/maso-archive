@@ -179,8 +179,20 @@ def reader_inventory(data, projection):
             text = '\n'.join(''.join(r.get('text', '') for r in p['runs']) for p in b['paragraphs'])
             spans = addressed_boundaries(text)
             if spans:
-                yield dict(**source, kind='addressed-prose', block=i,
-                           regions=b.get('regionIds', []), keep_addressed_rows=spans,
+                regions = b.get('regionIds', [])
+                neighbors = {name for region in regions for name in files_by_region.get(region, ())}
+                rows = text.splitlines()
+                matches = {}
+                for listing in listings:
+                    if listing['file'] not in neighbors:
+                        continue
+                    exported = '\n' + listing['text'].rstrip('\n') + '\n'
+                    covered = [span for span in spans if
+                               '\n' + '\n'.join(rows[span['first_row'] - 1:span['last_row']]) + '\n' in exported]
+                    if covered:
+                        matches[listing['file']] = covered
+                yield dict(**source, kind='addressed-prose', block=i, regions=regions,
+                           keep_addressed_rows=spans, matching_export_spans=matches,
                            sha256=hashlib.sha256(text.encode()).hexdigest())
             rows = text.splitlines()
             if any(statement.match(left) and statement.match(right) for left, right in zip(rows, rows[1:])):

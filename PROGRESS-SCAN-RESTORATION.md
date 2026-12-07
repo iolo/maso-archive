@@ -7651,3 +7651,15 @@ In each NEW comparison the final row starts at F6C2, where the article
 shows the pointers. Keep the break before that row despite the address
 gap. The export definitions select the rows by their positions in the
 [restored figure text](archive/scans/1985-07/restoration/whole-issue/articles/0001/reading.json).
+
+September 1985 article 0001. Figures 9, 17 and 19 each span two
+panels. Their existing exports reproduce all 39, 15 and 34 addressed
+rows respectively, in order, including rows separated by annotations
+in the restored figure descriptions. Keep all 85 internal boundaries.
+The panel transitions are 8140 to 8150, 9020 to 9030 and 90A0 to 90B0.
+Figure 9 also has separate disassembly and string examples. In panel D
+the address printed in the restored text as 3234 starts its own data
+row, followed by 8240. Each row has an explicit label. Keep the break
+and preserve the recorded address. The reader audit now links matching
+addressed spans in prose to exports from the same region. See the
+[restored figure text](archive/scans/1985-09/restoration/whole-issue/articles/0001/reading.json).
