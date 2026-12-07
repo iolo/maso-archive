@@ -9108,7 +9108,7 @@
       }
     },
     "0020": {
-      "unit-conversion-lines-10-1500": {
+      "unit-conversion-lines-10-1940": {
         "anchor": "opening-program-instructions",
         "format": "bas",
         "panels": [
@@ -9671,8 +9671,220 @@
             "segment": "opening",
             "region": "cv123-list-right",
             "sha256": "1541477bc7054b3d26294a9e7f4ba54e73793d95afffc6a4eed30f3249c0d283",
-            "transcript": [
+            "heading": [
               "20"
+            ],
+            "lines": [
+              {
+                "rows": [
+                  "1510 IF D$=\"\" THEN 1480 ELSE BEE",
+                  "P:GOTO 1480"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1520 GOSUB 1530 GOTO 1550",
+              {
+                "rows": [
+                  "1530 LOCATE 12,7:PRINT \"        ",
+                  "         \""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1540 LOCATE 2,9:PRINT \"[ 답 ]\":RE",
+                  "TURN"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1550 ON ERROR GOTO 1700",
+              "1560 EE$=LEFT$(C$,11)",
+              {
+                "rows": [
+                  "1570 FF#=VAL(EE$)*Q3(VAL(A$),VAL",
+                  "(D$))"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1580 LOCATE 2,10:PRINT USING\"###",
+                  ",###,###,###,###.##\";FF#:FOR I=1",
+                  " TO 50:GOSUB 1660:GOSUB 1600:NEX",
+                  "T I:GOSUB 2080"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              "1590 GOTO 1610",
+              {
+                "rows": [
+                  "1600 LOCATE 24,10:PRINT Q4$(VAL(",
+                  "D$)):RETURN"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1610 GOSUB 1620:GOTO 1630",
+              {
+                "rows": [
+                  "1620 LOCATE 27,10:PRINT \"이다.\":RE",
+                  "TURN"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1630 LOCATE 2,10:PRINT \"        ",
+                  "                 \":FOR I=1 TO 10",
+                  ":GOSUB 1660:NEXT I"
+                ],
+                "separators": [
+                  "",
+                  ""
+                ]
+              },
+              "1640 GOSUB 1650:GOTO 1580",
+              {
+                "rows": [
+                  "1650 LOCATE 9,13:COLOR 2:PRINT \"",
+                  "다시 하시겠읍니까?(Y/N)\":COLOR 0:RETURN"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1660 Y$=INKEY$",
+              "1670 IF Y$=\"Y\" THEN 720",
+              "1680 IF Y$=\"N\" THEN 530",
+              {
+                "rows": [
+                  "1690 IF Y$=\"\" THEN RETURN ELSE",
+                  " BEEP:RETURN"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1700 IF ERL=1580 THEN GOSUB 1660",
+                  ":GOSUB 1710:RESUME 1640"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1710 LOCATE 2,9:PRINT \"$$$ ERROR",
+                  " $$15\";CHR$(&HD6);",
+                  "\"  \";CHR$(&HD6)\"              ",
+                  "            \";CHR$(&HD6);\"  \";CH",
+                  "R$(&HD6);\"  INPUT VALUE IS VERY",
+                  " LONG.\":RETURN"
+                ],
+                "separators": [
+                  "",
+                  "",
+                  "",
+                  "",
+                  ""
+                ]
+              },
+              "1720 CLS",
+              "1730 GOSUB 730",
+              "1740 LOCATE 2,0:PRINT \"2. 무게 \"",
+              {
+                "rows": [
+                  "1750 LOCATE 5,2:PRINT \"1.돈(匁)  2",
+                  ".근(斤)  3.관(貫)\""
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1760 LOCATE 3,3:PRINT \"  4.\":GOS",
+                  "UB 940"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1770 GOSUB 1110",
+              "1780 GOSUB 1010",
+              "1790 LOCATE 5,6:INPUT A$",
+              {
+                "rows": [
+                  "1800 IF A$=>\"1\" OR A$<=\"4\" ON VA",
+                  "L(A$) GOTO1820,1820,1820,530"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              {
+                "rows": [
+                  "1810 IF A$=\"\" THEN 1790 ELSE BEE",
+                  "P:GOTO 1790"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1820 GOSUB 1060",
+              {
+                "rows": [
+                  "1830 LOCATE 22,10:PRINT BB$(VAL(",
+                  "A$))"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1840 GOSUB 1100",
+              "1850 LOCATE 9,10:INPUT C$",
+              "1860 GOSUB 1140",
+              "1870 Y$=INKEY$",
+              "1880 IF Y$=\"Y\" THEN 1720",
+              "1890 IF Y$=\"N\" THEN 1920",
+              {
+                "rows": [
+                  "1900 IF Y$=\"\" THEN 1870 ELSE BE",
+                  "EP:GOTO 1870"
+                ],
+                "separators": [
+                  ""
+                ]
+              },
+              "1910 GOSUB 1200:GOTO 1750",
+              "1920 CLS",
+              "1930 GOSUB 1220",
+              "1940 LOCATE 2,0:PRINT \"2.무게 [ 답"
+            ]
+          },
+          {
+            "segment": "opening",
+            "region": "cv124-list-left",
+            "sha256": "9e19f5ea0d8aebc08e98a4d22ef75bc45d5634116cc9848ea1e89201c27a936d",
+            "transcript": [
+              " ]\""
             ]
           }
         ],
@@ -9688,6 +9900,10 @@
           {
             "match": "1520,1520,1520,1520,7\n20",
             "replacement": "1520,1520,1520,1520,720"
+          },
+          {
+            "match": "2.무게 [ 답\n ]\"",
+            "replacement": "2.무게 [ 답 ]\""
           }
         ]
       }
