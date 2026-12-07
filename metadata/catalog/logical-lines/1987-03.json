@@ -2344,7 +2344,14 @@
         "items": [
           "l5"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "CODE_SEG SEGMENT                        ;Begin Code Seg\n        ASSUMECS:CODE_SEG\n        ORG     100H                    ;Org 100H for Com files\nENTRY:  JMP     CLEANUP                 ;Skip over data\n\n        COPY_RIGHT DB '(C)1985 Brady Communications Co.'\n        MSG_PART_1 DB 13,10,'DELETE $'  ;<CR>,<LF>,then message\n        MSG_PART_2 DB ' (Y/N)? $'       ;End with a '$' for DOS\n\nCLEANUP PROC    NEAR\n        MOV     DX,5CH                  ;Point to FCB of desired file\n        MOV     AH,11H                  ;Ask for DOS service 11H,\n        INT     21H                     ; which looks for first match\n        TEST    AL,1                    ;Found?\n        JNZ     END                     ;No, exit\n\nTOP:    LEA     DX,MSG_PART_1           ;Get offset of first part of message\n        MOV     AH,9                    ;DOS service 9 prints until it finds a '$'\n        INT     21H                     ;Print out first part of message\n        MOV     BX,81H                  ;FCB in DTA from last search\n        MOV     AH,2                    ;Going to print with DOS service 2\n        MOV     CX,0BH                  ;11 characters per file\nTHELOOP:MOV     DL,[BX]                 ;The Print Loop - Get a char,\n        INC     BX                      ; and increment the pointer\n        INT     21H                     ;Print it\n        LOOP    THELOOP\n\n        LEA     DX,MSG_PART_2           ;Print (Y/N)? part\n        MOV     AH,9\n        INT     21H\n        MOV     AH,1                    ;Use DOS service 1--key input\n        INT     21H                     ;Get pushed key\n        CMP     AL,'Y'                  ;Was it a 'Y'?\n        JE      DELETE                  ;Yes; delete\n        CMP     AL,'y'                  ;No...was it perhaps a 'y'?\n        JNE     SAVE                    ;No--save this file (response not Y or y)\nDELETE: MOV     DX,80H                  ;Point to FCB of found file\n        MOV     AH,13H                  ;Use DOS service 13H to delete it\n        INT     21H\nSAVE:   MOV     DX,5CH                  ;Search for next match--point to original FCB\n        MOV     AH,12H                  ;Search for next match\n        INT     21H\n        TEST    AL,1                    ;Found?\n        JZ      TOP                     ;Yes, continue\nEND:    INT     20H                     ;Exit\n\nCLEANUP ENDP\nCODE_SEG        ENDS\n        END     ENTRY                   ;End 'Entry' so DOS will go to 'Entry' first",
+            "reason": "The message strings each have a DB directive. Continued explanations accompany separate instructions, including MOV AH,11H and INT 21H. Blank rows divide the data, routines and final directives."
+          }
+        ]
       },
       "cleanup-example": {
         "block": "a172",

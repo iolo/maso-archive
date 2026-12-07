@@ -6587,3 +6587,10 @@ August 1987 article 0036, HANGULE, HANINP and HANSAMBO. Keep all
 its argument descriptions and author credit. The routines retain
 instruction rows, labels and blank lines between groups. All 20
 August reader article projections regenerated exactly.
+
+September 1985 article 0001 and March 1987 article 0015, two assembly
+listings. Keep all 61 breaks in the cartridge slot listing, including
+the aligned bit diagram and the semicolon-prefixed continuations after
+ANA M and NOROOM. Keep all 48 breaks in CLEANUP, whose explanatory
+comments span separate instructions. All 37 reader article projections
+for the two volumes regenerated exactly.

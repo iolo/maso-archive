@@ -8,7 +8,14 @@
         "items": [
           "list01-a-1"
         ],
-        "format": "asm"
+        "format": "asm",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "SIZE    EQU     ???       ;SIZE OF MAMORY REQUIRED\nRSLREG  EQU     138H\nEXPTBL  EQU     0FCC1H\nBOTTOM  EQU     0FC48H\n;\n        CALL    RSLREG    ;READ PRIMARY SLOT#\n        RRC               ;MOVE IT TO BIT 0,1\n        RRC               ;OF [ACC]\n        ANI     00000011B\n        MOV     C,A\n        MVI     B,0\n        LXI     H,EXPTL   ;SEE IF THIS SLOT IS\n        DAD     B         ;EXPANDED OR NOT\n        ADD     A\n        ADD     A\n        ADD     A\n        ADD     A\n        MUV     C,A\n        MOV     A,M\n        ADD     A\n        SBB     A         ;FROM MASK PATTERN\n        ANI     00001100B\n        INX     H         ;POINT TO SLTTBL ENTRY\n        INX     H\n        INX     H\n        INX     H\n        ANA     M         ;GET WHAT IS CURRENTLY\n                          ;OUTPUT TO EXPANSION\n                          ;SLOT REGISTER\n        ORA     C\n        ORI     00000001B\n;\n; NOW,WE HAVE THE SEQUENCE NUMBER FOR THIS\n; CARTRIDGE AS FOLLOWS\n; 00PPSSBB\n;   !!!!!!\n;   !!!!:---HIGHER 2 BITS OF MAMORY ADDRESS\n;   !!-----SECONDARY SLOT#(0..3)\n;   -------PRIMARY SLOT#(0..3)\n;\n        ADD     A         ;DOUBLE SINCE WORD TABLE\n        MOVE    C,A\n        MOVI    B,0\n        LXI     H,SLTWRK  ;POINT TO ENTRY IN\n        DAD     B         ;SLTWRK TABLE\n        LBCD    BOTTOM    ;GET CURRENT RAM BOTTOM\n        MOV     M,C       ;RESISTER THIS\n        INX     H\n        MOV     M,B\n        LXI     H,SIZE\n        DAD     B\n        MOV     A,H       ;BEYOND 0EFFFH?\n        CPI     0F0H      ;TOO MUCH RAM REQIRED?\n        JRNC    NOROOM    ;YES,CANNOT ALLOCATE\n        SHLD    BOTTOM\n        RET\n;\n;BOTTOM BECOME GREATER THEN 0EFFFH,THERE IS\n;NO RAM LEFT TO BE ALLOCATED.\n;\nNOROOM:                   ;PRINT MESSAGE OR\n                          ;SOMTHING LIKE THAT",
+            "reason": "Each EQU or instruction occupies its own row. Continued comments after ANA M and NOROOM carry their own semicolon, and the slot-number diagram aligns its bit positions across separate comment rows."
+          }
+        ]
       },
       "list02-a-1": {
         "items": [
