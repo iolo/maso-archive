@@ -364,3 +364,12 @@ as Uncertain. Their catalog passages include earlier rows to locate
 the excerpt uniquely. The audit assigns that decision to the final
 blank alone and verifies the passage against the end of the export.
 All 7,756 exports passed the reader comparison.
+
+The reader audit now replays the indexed PDF BASIC comparison and
+matches each of its 478 exports by path. Increasing indexed statement
+labels establish Keep spans. The 526 reviewed continuation breaks
+retain their individual decisions, including 486 Uncertain. With this
+evidence, all retained breaks are accounted for in 660 article
+witnesses covering 4,462 exports and 160,028 internal breaks. The
+remaining 364 witnesses still require reconciliation. The reader
+comparison passed for all 7,756 paper exports.

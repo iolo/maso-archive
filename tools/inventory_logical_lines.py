@@ -450,6 +450,7 @@ def source_block_transitions(listing, blocks):
 
 def reader_inventory(data, projection):
     entries = read(projection)
+    basic_indexes = {entry['export']: entry for entry in indexed_basic_inventory(projection.parent)}
     catalogs = {p.stem: read(p) for p in
               (ROOT / 'metadata/catalog/logical-lines').glob('*.json')}
     april_catalog = Path('metadata/catalog/scan-restoration/1984-04/logical-lines.json')
@@ -961,6 +962,12 @@ def reader_inventory(data, projection):
                         s['first_row'] <= edge['after_export_row'] < s['last_row'] for s in spans)]
                     if matches:
                         record[f'keep_{rule}_block_transitions'] = matches
+            if basic := basic_indexes.get(record['path']):
+                record['basic_index_evidence'] = dict(
+                    archive=basic['archive'], index=basic['index'], groups=basic['indexed_groups'],
+                    keep_spans=basic['keep_indexed_basic_rows'],
+                    continuations=[dict(before_row=item['export_row'], decision=item['decision'])
+                                   for item in basic['reviewed_continuations']])
             record['retained_catalog_coverage'] = retained_catalog_coverage(record, listing['text'])
             yield record
         files_by_region = {}
@@ -1492,6 +1499,14 @@ def retained_catalog_coverage(record, text):
     for key in ('keep_addressed_rows', 'keep_numbered_basic_rows'):
         for span in record.get(key, []):
             supported.update(range(span['first_row'] + 1, span['last_row'] + 1))
+    if basic := record.get('basic_index_evidence'):
+        for span in basic['keep_spans']:
+            supported.update(range(span['first_row'] + 1, span['last_row'] + 1))
+        for continuation in basic['continuations']:
+            if continuation['decision'] == 'Uncertain':
+                uncertain.add(continuation['before_row'])
+            else:
+                supported.add(continuation['before_row'])
     if span := record.get('keep_extracted_export_rows'):
         supported.update(range(span['first_row'] + 1, span['last_row'] + 1))
     if record.get('physical_export_row_count') == len(text.splitlines()):
