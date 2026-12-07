@@ -184,7 +184,8 @@
       },
       "z80-main": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 212 remaining breaks. The 213 source fields match the assembler rows in order."
       },
       "z80-main-source": {
         "blocks": [
@@ -234,7 +235,8 @@
           "preamble": "ORG 0F000H\n",
           "prefix": "^(?:(?:[0-9A-F]{4}|FO(?:A[6789]|E[12346]))[ \\t]+(?:[0-9A-F]{2}){1,4}[ \\t]+|(?=;[ \\t]*$))",
           "rows": 212
-        }
+        },
+        "boundary_review": "Keep 212 remaining breaks. The 213 source fields match the assembler rows in order."
       }
     },
     "0010": {
@@ -4217,7 +4219,8 @@
       },
       "z80-cpm-list1-assembly": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 10 remaining breaks. The 11 source fields match the assembler rows in order."
       },
       "z80-cpm-list1-hex-dump": {
         "format": "txt",
@@ -4225,7 +4228,8 @@
       },
       "z80-cpm-list2-assembly": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 21 remaining breaks. The 22 source fields match the assembler rows in order."
       },
       "z80-cpm-list2-hex-dump": {
         "format": "txt",
@@ -4233,7 +4237,8 @@
       },
       "z80-cpm-list3-assembly": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 26 remaining breaks. The 27 source fields match the assembler rows in order."
       },
       "z80-cpm-list3-hex-dump": {
         "format": "txt",
@@ -4241,7 +4246,8 @@
       },
       "z80-cpm-list4-assembly": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 119 remaining breaks. The 98 source fields match the assembler rows in order. The assembler also prints 22 separately addressed object-only rows. Four DEFM strings span two addressed rows each and each forms one directive in the source-only export."
       },
       "z80-cpm-list4-hex-dump": {
         "format": "txt",
@@ -4265,7 +4271,8 @@
       },
       "z80-cpm-support-list5": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 43 remaining breaks. The 44 source fields match the assembler rows in order."
       },
       "z80-jump-address-example": {
         "format": "txt",
@@ -4281,7 +4288,8 @@
       },
       "z80-spc-list1-assembly": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 11 remaining breaks. The 12 source fields match the assembler rows in order."
       },
       "z80-spc-list1-hex-dump": {
         "format": "txt",
@@ -4289,7 +4297,8 @@
       },
       "z80-spc-list2-assembly": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 22 remaining breaks. The 23 source fields match the assembler rows in order."
       },
       "z80-spc-list2-hex-dump": {
         "format": "txt",
@@ -4297,7 +4306,8 @@
       },
       "z80-spc-list3-assembly": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 27 remaining breaks. The 28 source fields match the assembler rows in order."
       },
       "z80-spc-list3-hex-dump": {
         "format": "txt",
@@ -4305,7 +4315,8 @@
       },
       "z80-spc-list4-assembly": {
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep 120 remaining breaks. The 95 source fields match the assembler rows in order. The assembler also prints 26 separately addressed object-only rows."
       },
       "z80-upper-bound-examples": {
         "format": "asm",
@@ -4321,7 +4332,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F '.]*\\t",
           "rows": 12
-        }
+        },
+        "boundary_review": "Keep 11 remaining breaks. The 12 source fields match the assembler rows in order."
       },
       "z80-spc-list2-source": {
         "blocks": [
@@ -4334,7 +4346,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F '.]*\\t",
           "rows": 23
-        }
+        },
+        "boundary_review": "Keep 22 remaining breaks. The 23 source fields match the assembler rows in order."
       },
       "z80-spc-list3-source": {
         "blocks": [
@@ -4349,7 +4362,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F '.]*\\t",
           "rows": 28
-        }
+        },
+        "boundary_review": "Keep 27 remaining breaks. The 28 source fields match the assembler rows in order."
       },
       "z80-spc-list4-source": {
         "blocks": [
@@ -4390,7 +4404,8 @@
           "rows": 95,
           "continuation_pattern": "[0-9A-F]{4}'\\t[0-9A-F]{2}(?: [0-9A-F]{2}){0,2}\\t\\t\\t",
           "object_continuations": 26
-        }
+        },
+        "boundary_review": "Keep 94 remaining breaks. The 95 source fields match the assembler rows in order. The assembler also prints 26 separately addressed object-only rows."
       },
       "z80-cpm-support-list5-source": {
         "blocks": [
@@ -4414,7 +4429,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F '.]*\\t",
           "rows": 44
-        }
+        },
+        "boundary_review": "Keep 43 remaining breaks. The 44 source fields match the assembler rows in order."
       },
       "z80-cpm-list1-source": {
         "blocks": [
@@ -4427,7 +4443,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F '.]*\\t",
           "rows": 11
-        }
+        },
+        "boundary_review": "Keep 10 remaining breaks. The 11 source fields match the assembler rows in order."
       },
       "z80-cpm-list2-source": {
         "blocks": [
@@ -4443,7 +4460,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F '.]*\\t",
           "rows": 22
-        }
+        },
+        "boundary_review": "Keep 21 remaining breaks. The 22 source fields match the assembler rows in order."
       },
       "z80-cpm-list3-source": {
         "blocks": [
@@ -4460,7 +4478,8 @@
         "scan_assembly_columns": {
           "prefix": "^(?:[0-9A-F]{4}'?)?\\t[0-9A-F '.]*\\t",
           "rows": 27
-        }
+        },
+        "boundary_review": "Keep 26 remaining breaks. The 27 source fields match the assembler rows in order."
       },
       "z80-cpm-list4-source": {
         "blocks": [
@@ -4517,7 +4536,8 @@
             "match": "EJ:\tDEFM\t'AFTER SORTING\n\t\t.......  $'",
             "replacement": "EJ:\tDEFM\t'AFTER SORTING.......  $'"
           }
-        ]
+        ],
+        "boundary_review": "Keep 93 remaining breaks. The 98 source fields match the assembler rows in order. The assembler also prints 22 separately addressed object-only rows. Four DEFM strings span two addressed rows each and each forms one directive in the source-only export."
       }
     },
     "0019": {
@@ -6437,7 +6457,8 @@
           "numbered",
           "numbered",
           "numbered"
-        ]
+        ],
+        "boundary_review": "Keep 34 remaining breaks. The 35 source fields match the assembler rows in order."
       },
       "character-pattern-dump-list1": {
         "format": "txt",
@@ -6477,7 +6498,8 @@
           "prefix": "^(?:[0-9A-F]{4})?\\t(?:[0-9A-F]*|\\(0000\\))\\t(?P<ordinal>\\d{4})\\t",
           "first": 1,
           "rows": 35
-        }
+        },
+        "boundary_review": "Keep 34 remaining breaks. The 35 source fields match the assembler rows in order."
       }
     },
     "0038": {

@@ -9478,3 +9478,11 @@ and Fortran development screens. RUN produces separate LO and LOOKOUT
 rows. The three editor examples that show a cursor after END each
 preserve its row. The two disk directories have one filename per row.
 All 299 August entries matched the preceding export.
+
+August 1984 articles 0008, 0018 and 0030. Checked all eleven pairs of
+assembler and source-only listings. Their 1,238 remaining boundaries
+are Keep. Every source field matched its assembler row in sequence
+after reversing the four recorded DEFM joins for comparison. In the
+two sorting listings, additional addressed rows carry object bytes only.
+The CP/M version also spreads four individual string directives over
+pairs of addressed rows. All 299 August exports matched the prior build.
