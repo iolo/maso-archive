@@ -9051,3 +9051,13 @@ within the same 17-statement sequence. Keep its 16 breaks. The September
 replacement dump has five headers, 88 addressed rows advancing by eight
 and five SUM rows. Keep all 97 breaks. Verified both variants against
 the rebuilt August reader and reproduced the preceding volume output.
+
+July 1987 article 0011, both monitor dumps. Checked 811 addressed rows
+in the first dump and 512 in the second. The addresses advance by eight
+throughout. Removed ten blank layout rows, retaining the line break
+between adjacent records in each case. Kept the range commands, all
+67 panel headings and SUM rows, and every addressed row. Compared both
+rebuilt downloads with their previous text after removing the separators.
+
+June 1987 article 0008, C macro example. Kept the 17 breaks in the
+18-line export, including the explicit backslash continuation in LONG_MSG.

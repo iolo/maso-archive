@@ -880,8 +880,45 @@
             "match": "2068- 18 20 78 16 20 65 16 A2 :03\n\n2070- 09 bd 75 dF dd 4F 41 d0 :57",
             "replacement": "2068- 18 20 78 16 20 65 16 A2 :03\n2070- 09 bd 75 dF dd 4F 41 d0 :57",
             "reason": "Consecutive addressed rows each have eight cells and a checksum. Remove intervening layout space."
+          },
+          {
+            "decision": "Join",
+            "match": "SUM   9E FC 76 4E 30 3E 00 C3 :8F\n\nP:8   +0 +1 +2 +3 +4 +5 +6 +7 SUM",
+            "replacement": "SUM   9E FC 76 4E 30 3E 00 C3 :8F\nP:8   +0 +1 +2 +3 +4 +5 +6 +7 SUM",
+            "reason": "Remove the panel separator and preserve the newline between the two dump records."
+          },
+          {
+            "decision": "Join",
+            "match": "SUM   61 d9 A9 5E E2 F7 A1 01 :bC\n\nP:15   +0 +1 +2 +3 +4 +5 +6 +7 SUM",
+            "replacement": "SUM   61 d9 A9 5E E2 F7 A1 01 :bC\nP:15   +0 +1 +2 +3 +4 +5 +6 +7 SUM",
+            "reason": "Remove the panel separator and preserve the newline between the two dump records."
+          },
+          {
+            "decision": "Join",
+            "match": "SUM   d3 FE 40 d3 CC 81 A0 AC :7d\n\nP:22   +0 +1 +2 +3 +4 +5 +6 +7 SUM",
+            "replacement": "SUM   d3 FE 40 d3 CC 81 A0 AC :7d\nP:22   +0 +1 +2 +3 +4 +5 +6 +7 SUM",
+            "reason": "Remove the panel separator and preserve the newline between the two dump records."
+          },
+          {
+            "decision": "Join",
+            "match": "SUM   FA AE F8 A8 A9 43 E8 b6 :d2\n\nP:29   +0 +1 +2 +3 +4 +5 +6 +7 SUM",
+            "replacement": "SUM   FA AE F8 A8 A9 43 E8 b6 :d2\nP:29   +0 +1 +2 +3 +4 +5 +6 +7 SUM",
+            "reason": "Remove the panel separator and preserve the newline between the two dump records."
+          },
+          {
+            "decision": "Join",
+            "match": "SUM   FA A0 12 b1 96 12 d6 19 :F4\n\nP:36   +0 +1 +2 +3 +4 +5 +6 +7 SUM",
+            "replacement": "SUM   FA A0 12 b1 96 12 d6 19 :F4\nP:36   +0 +1 +2 +3 +4 +5 +6 +7 SUM",
+            "reason": "Remove the panel separator and preserve the newline between the two dump records."
+          },
+          {
+            "decision": "Join",
+            "match": "1F40- 1C A0 02 A5 d0 d0 04 A9 :b0\n\nSUM   8A 23 bC C6 4C 23 F9 5b :F2",
+            "replacement": "1F40- 1C A0 02 A5 d0 d0 04 A9 :b0\nSUM   8A 23 bC C6 4C 23 F9 5b :F2",
+            "reason": "Remove the panel separator and preserve the newline between the two dump records."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 893 surviving breaks. The range command precedes 41 numbered panels with 811 addressed rows and 41 SUM rows. Addresses advance by eight from 0828 through 2178."
       },
       "dump2": {
         "items": [
@@ -920,8 +957,33 @@
             "match": "2b90- A0 9F b7 A0 A0 A0 A0 A0 :16\n\n2b98- 9F A0 b3 b4 A0 A0 C1 9F :46",
             "replacement": "2b90- A0 9F b7 A0 A0 A0 A0 A0 :16\n2b98- 9F A0 b3 b4 A0 A0 C1 9F :46",
             "reason": "Consecutive addressed rows each have eight cells and a checksum. Remove intervening layout space."
+          },
+          {
+            "decision": "Join",
+            "match": "SUM   F1 dF d7 4C 3E Cb E8 7C :60\n\nP:4   +0 +1 +2 +3 +4 +5 +6 +7 SUM",
+            "replacement": "SUM   F1 dF d7 4C 3E Cb E8 7C :60\nP:4   +0 +1 +2 +3 +4 +5 +6 +7 SUM",
+            "reason": "Remove the panel separator and preserve the newline between the two dump records."
+          },
+          {
+            "decision": "Join",
+            "match": "SUM   C3 19 33 8b AF 2d 1b 0E :9F\n\nP:9   +0 +1 +2 +3 +4 +5 +6 +7 SUM",
+            "replacement": "SUM   C3 19 33 8b AF 2d 1b 0E :9F\nP:9   +0 +1 +2 +3 +4 +5 +6 +7 SUM",
+            "reason": "Remove the panel separator and preserve the newline between the two dump records."
+          },
+          {
+            "decision": "Join",
+            "match": "SUM   5d 2E 2F 82 1d 40 35 07 :d5\n\nP:16   +0 +1 +2 +3 +4 +5 +6 +7 SUM",
+            "replacement": "SUM   5d 2E 2F 82 1d 40 35 07 :d5\nP:16   +0 +1 +2 +3 +4 +5 +6 +7 SUM",
+            "reason": "Remove the panel separator and preserve the newline between the two dump records."
+          },
+          {
+            "decision": "Join",
+            "match": "SUM   46 3b 28 41 14 12 C1 EF :C0\n\nP:23   +0 +1 +2 +3 +4 +5 +6 +7 SUM",
+            "replacement": "SUM   46 3b 28 41 14 12 C1 EF :C0\nP:23   +0 +1 +2 +3 +4 +5 +6 +7 SUM",
+            "reason": "Remove the panel separator and preserve the newline between the two dump records."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 564 surviving breaks. The range command precedes 26 numbered panels with 512 addressed rows and 26 SUM rows. Addresses advance by eight from 2000 through 2FF8."
       },
       "special-character-keystrokes": {
         "region": "special",

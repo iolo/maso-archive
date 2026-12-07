@@ -210,6 +210,11 @@
             "decision": "Keep",
             "match": "too\\\nlong message.",
             "reason": "The preceding comment explicitly calls for the backslash. Preserve the two physical source lines for the preprocessor."
+          },
+          {
+            "decision": "Keep",
+            "match": "#define   TWO  2\n\n/*   long definition needs backslash    */\n#define   LONG_MSG  \"This is a too\\\nlong message.\"\n\n#define   FOUR     TWO*TWO\n\n#define   PX       printf(\"X is %d.\\n\", x);\n#define   PF       printf(\"FOUR is %d.\\n\", FOUR);\n\nmain()\n{\n    int  x = TWO;\n\n    PX;\n    PF;\n}   /*  main */",
+            "reason": "The defines occupy separate preprocessor lines, including the explicit backslash continuation within LONG_MSG. Blank rows separate macro groups and the function body retains distinct declarations, calls and braces."
           }
         ]
       },
