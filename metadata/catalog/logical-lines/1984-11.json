@@ -1965,7 +1965,15 @@
           18
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Press top row keys to select parameter,\n then press",
+            "reason": "Page 230 figure 2 reproduces the GraFORTH screen with then press indented above the aligned key/action rows."
+          }
+        ],
+        "boundary_review": "Keep all 17 screen breaks. The parameter names, keys and axes align in columns. The indented then press introduces three key actions. Or press introduces four further actions. The memory/disk prompt sits below the menu."
       },
       "pascal-command-prompt": {
         "block": "q4-answer",

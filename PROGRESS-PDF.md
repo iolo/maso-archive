@@ -9677,3 +9677,10 @@ the numbered disk records. The graphics addresses advance by eight
 through D138. Each of the 40 catalog entries has a file type and
 sector count, including the decorative section names. All 184 November
 exports matched the preceding build.
+
+November 1984 article 0039, GraFORTH PLAY menu, page 230 figure 2.
+The reproduced screen shows “then press” on an indented row introducing
+the three motion keys. “Or press” introduces four more choices. The
+parameter names, keys and axes align above these instructions, and the
+memory/disk prompt has its own row. Recorded Keep for all 17 breaks.
+All 184 November entries matched the preceding reader build.
