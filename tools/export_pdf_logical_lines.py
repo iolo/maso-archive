@@ -450,6 +450,22 @@ def checksum_basic_source(text, listing):
     return '\n'.join(statements) + '\n'
 
 
+def source_with_preamble(text, layout, group):
+    preamble = layout.get('preamble', '')
+    if not text.startswith(preamble):
+        raise ValueError(f'Listing preamble differs: {group}')
+    return preamble + scan_assembly_source(text[len(preamble):], layout)
+
+
+def split_source_rows(text, spec, group):
+    for suffix in spec.get('split_before', []):
+        marker = ' ' + suffix + '\n'
+        if not suffix or '\n' in suffix or text.count(marker) != 1:
+            raise ValueError(f'Source line split differs: {group}')
+        text = text.replace(marker, '\n' + suffix + '\n')
+    return text
+
+
 def select_panel_rows(text, span, group):
     first, last = span
     rows = text.splitlines(keepends=True)
@@ -836,17 +852,10 @@ def export(plan, output, reader=None):
                     text += '\n'
                 if 'scan_assembly_columns' in spec:
                     layout = spec['scan_assembly_columns']
-                    preamble = layout.get('preamble', '')
-                    if not text.startswith(preamble):
-                        raise ValueError(f'Listing preamble differs: {group}')
-                    text = preamble + scan_assembly_source(text[len(preamble):], layout)
+                    text = source_with_preamble(text, layout, group)
                 if 'logical_joins' in spec:
                     text = apply_joins(text, {'joins': spec['logical_joins']}, group)
-                for suffix in spec.get('split_before', []):
-                    marker = ' ' + suffix + '\n'
-                    if not suffix or '\n' in suffix or text.count(marker) != 1:
-                        raise ValueError(f'Source line split differs: {group}')
-                    text = text.replace(marker, '\n' + suffix + '\n')
+                text = split_source_rows(text, spec, group)
                 if 'numbered_segments' in spec:
                     segments = spec['numbered_segments']
                     if ids != [block for name in segments for block in source_groups[name]['block_ids']]:

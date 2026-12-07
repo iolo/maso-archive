@@ -10792,3 +10792,12 @@ numbered-row check. The protected-mode listing preserves nine uncertain
 breaks in selector operands and descriptor declarations, each linked
 to its original excerpt. The collection reader audit passed all 7,756
 export comparisons.
+
+March 1993 articles 0014, 0024 and 0026. Replayed 871 Keep decisions
+across four exports. Article 0014 Listing 2 preserves 430 numbered
+boundaries and restores a separate source line for TMenuCheckHotkey
+within one printed row. The two CMDLN exports preserve their filename
+comments and unnumbered blank separators. The GetColour listing
+retains its blank separator and the break before the NthPos argument.
+The March exports rebuilt successfully and the reader audit verified
+all 7,756 paper exports.

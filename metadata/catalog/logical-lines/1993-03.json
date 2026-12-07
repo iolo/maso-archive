@@ -322,7 +322,13 @@
           "prefix": "^(?P<ordinal>\\d+)(?: |$)",
           "first": 1,
           "rows": 431,
-          "boundary_review": "Keep all 430 boundaries between numbered rows after the 16 recorded joins. The numbered blank after the submenu initializer separates it from the following maximum-value declarations. The recorded split restores the start of TMenuCheckHotkey within one numbered row."
+          "boundary_review": "Keep all 430 boundaries between numbered rows after the 16 recorded joins. The numbered blank after the submenu initializer separates it from the following maximum-value declarations. The recorded split restores the start of TMenuCheckHotkey within one numbered row.",
+          "keep_after_numbered_source_rows": [
+            [
+              1,
+              430
+            ]
+          ]
         },
         "split_before": [
           "int TMenuCheckHotkey( int *mh, int *mv, MENUTYP *m[], int key )"
@@ -2796,7 +2802,13 @@
           "rows": 71,
           "preamble": "/* CMDLN.HPP */\n\n",
           "keep_blank_rows": true,
-          "boundary_review": "Keep all 81 boundaries, including the filename comment and unnumbered blank separators. CmdLnReset continues its parameter list on the next numbered row."
+          "boundary_review": "Keep all 81 boundaries, including the filename comment and unnumbered blank separators. CmdLnReset continues its parameter list on the next numbered row.",
+          "keep_after_extracted_rows": [
+            [
+              1,
+              81
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -2942,7 +2954,13 @@
           "rows": 85,
           "preamble": "/* CMDLN.CPP */\n\n",
           "keep_blank_rows": true,
-          "boundary_review": "Keep all 94 boundaries, including the filename comment and unnumbered blank separators. Adjacent quoted literals occupy separate numbered rows in the help array."
+          "boundary_review": "Keep all 94 boundaries, including the filename comment and unnumbered blank separators. Adjacent quoted literals occupy separate numbered rows in the help array.",
+          "keep_after_extracted_rows": [
+            [
+              1,
+              94
+            ]
+          ]
         },
         "boundaries": [
           {
@@ -3168,7 +3186,13 @@
           "first": 1,
           "rows": 266,
           "keep_blank_rows": true,
-          "boundary_review": "Keep all 266 boundaries in the extracted source. The GetColour translation uses a continuation semicolon before the indented NthPos argument. The unnumbered blank separator is retained."
+          "boundary_review": "Keep all 266 boundaries in the extracted source. The GetColour translation uses a continuation semicolon before the indented NthPos argument. The unnumbered blank separator is retained.",
+          "keep_after_extracted_rows": [
+            [
+              1,
+              266
+            ]
+          ]
         },
         "boundaries": [
           {

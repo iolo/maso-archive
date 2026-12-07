@@ -8,7 +8,7 @@ from tempfile import NamedTemporaryFile
 import json
 
 from tools.export_april_1984_logical_lines import apply_boundaries, logical_text
-from tools.export_pdf_logical_lines import apply_joins, assemble_block_text, checksum_basic_source, forth_definition_source, indexed_fortran_source, numbered_rem_source, scan_assembly_source, select_panel_rows
+from tools.export_pdf_logical_lines import apply_joins, assemble_block_text, checksum_basic_source, forth_definition_source, indexed_fortran_source, numbered_rem_source, scan_assembly_source, select_panel_rows, source_with_preamble, split_source_rows
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -502,7 +502,9 @@ def reader_inventory(data, projection):
             }
             recipe = listing_recipes.get(filename, {})
             layout = recipe.get('scan_assembly_columns', {})
-            if 'keep_after_numbered_source_rows' in layout:
+            range_field = next((field for field in ('keep_after_numbered_source_rows', 'keep_after_extracted_rows')
+                                if field in layout), None)
+            if range_field:
                 if 'items' in recipe:
                     items = []
                     for block_id in recipe['items']:
@@ -521,12 +523,13 @@ def reader_inventory(data, projection):
                         record['panel_rows'] = recipe['panel_rows']
                     printed = apply_joins(printed, recipe, filename)
                     printed = apply_boundaries(printed, recipe.get('boundaries', []))
-                replay = scan_assembly_source(printed, layout)
-                spans = layout['keep_after_numbered_source_rows']
-                edges = len(replay.splitlines()) - 1
+                extracted = source_with_preamble(printed, layout, filename)
+                edges = len(extracted.splitlines()) - 1
+                replay = split_source_rows(extracted, recipe, filename)
+                spans = layout[range_field]
                 if replay != listing['text'] or spans != ([[1, edges]] if edges else []):
                     raise ValueError(f'{article_id}/{filename}: numbered listing rows differ')
-                record['keep_after_numbered_source_rows'] = spans
+                record[range_field] = spans
             if 'keep_after_physical_rows' in layout:
                 ids = listing['blocks']
                 parts = [block_text(blocks[block_id]) for block_id in ids]
