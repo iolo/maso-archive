@@ -539,6 +539,17 @@ def export_reading_items(plan, output, reader):
                     text = logical_text([code[i] for i in ids], spec)
                 if 'scan_assembly_columns' in spec:
                     text = scan_assembly_source(text, spec['scan_assembly_columns'])
+                if spec.get('forth_definition'):
+                    rows = text.splitlines()
+                    statements = []
+                    for index, row in enumerate(rows):
+                        prompt = 'C ' if index else 'F '
+                        if not row.startswith(prompt):
+                            raise ValueError(f'{key}/{group}: unexpected Forth prompt')
+                        statements.append(row[len(prompt):].split('  ←', 1)[0])
+                    if not statements[0].startswith(': ') or not statements[-1].endswith(';'):
+                        raise ValueError(f'{key}/{group}: incomplete Forth definition')
+                    text = '\n'.join(statements) + '\n'
                 if 'numbered_rem_source' in spec:
                     first, last, step = spec['numbered_rem_source']
                     statements = []

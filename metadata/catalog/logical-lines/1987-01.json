@@ -238,6 +238,499 @@
         "format": "pro"
       }
     },
+    "0013": {
+      "div-example": {
+        "items": [
+          "div-example"
+        ],
+        "format": "txt"
+      },
+      "kernel-definitions": {
+        "items": [
+          "kernel-definitions"
+        ],
+        "format": "fth"
+      },
+      "second-dump": {
+        "items": [
+          "second-dump"
+        ],
+        "format": "txt"
+      },
+      "one-second-dump": {
+        "items": [
+          "one-second-dump"
+        ],
+        "format": "txt"
+      },
+      "swab-dump": {
+        "items": [
+          "swab-dump"
+        ],
+        "format": "txt"
+      },
+      "nibble-output": {
+        "items": [
+          "nibble-output"
+        ],
+        "format": "txt"
+      },
+      "dispatch": {
+        "items": [
+          "dispatch"
+        ],
+        "format": "txt"
+      },
+      "select-calculator": {
+        "items": [
+          "select-calculator"
+        ],
+        "format": "fth"
+      },
+      "weekdays": {
+        "items": [
+          "weekdays"
+        ],
+        "format": "fth"
+      },
+      "case-calculator": {
+        "items": [
+          "case-calculator"
+        ],
+        "format": "fth"
+      },
+      "five-a": {
+        "items": [
+          "five-a"
+        ],
+        "format": "txt"
+      },
+      "nested-returns": {
+        "items": [
+          "nested-returns"
+        ],
+        "format": "txt"
+      },
+      "simplified-returns": {
+        "items": [
+          "simplified-returns"
+        ],
+        "format": "txt"
+      },
+      "until-return": {
+        "items": [
+          "until-return"
+        ],
+        "format": "txt"
+      },
+      "loop-return": {
+        "items": [
+          "loop-return"
+        ],
+        "format": "txt"
+      },
+      "triple-if": {
+        "items": [
+          "triple-if"
+        ],
+        "format": "txt"
+      },
+      "three-returns": {
+        "items": [
+          "three-returns"
+        ],
+        "format": "txt"
+      },
+      "return-zero": {
+        "items": [
+          "return-zero"
+        ],
+        "format": "txt"
+      },
+      "char-output-heading": {
+        "items": [
+          "char-output"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          1
+        ]
+      },
+      "char-output": {
+        "items": [
+          "char-output"
+        ],
+        "format": "fth",
+        "item_rows": [
+          2,
+          2
+        ],
+        "forth_definition": true
+      },
+      "char-output-session": {
+        "items": [
+          "char-output"
+        ],
+        "format": "txt",
+        "item_rows": [
+          3,
+          7
+        ]
+      },
+      "digit-heading": {
+        "items": [
+          "digit"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          1
+        ]
+      },
+      "digit": {
+        "items": [
+          "digit"
+        ],
+        "format": "fth",
+        "item_rows": [
+          2,
+          2
+        ],
+        "forth_definition": true
+      },
+      "digit-session": {
+        "items": [
+          "digit"
+        ],
+        "format": "txt",
+        "item_rows": [
+          3,
+          10
+        ]
+      },
+      "two-or-five-test-heading": {
+        "items": [
+          "two-or-five-test"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          1
+        ]
+      },
+      "two-or-five-test": {
+        "items": [
+          "two-or-five-test"
+        ],
+        "format": "fth",
+        "item_rows": [
+          2,
+          2
+        ],
+        "forth_definition": true
+      },
+      "two-or-five-test-session": {
+        "items": [
+          "two-or-five-test"
+        ],
+        "format": "txt",
+        "item_rows": [
+          3,
+          13
+        ]
+      },
+      "check-true-heading": {
+        "items": [
+          "check-true"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          1
+        ]
+      },
+      "check-true": {
+        "items": [
+          "check-true"
+        ],
+        "format": "fth",
+        "item_rows": [
+          2,
+          6
+        ],
+        "forth_definition": true
+      },
+      "check-true-session": {
+        "items": [
+          "check-true"
+        ],
+        "format": "txt",
+        "item_rows": [
+          7,
+          14
+        ]
+      },
+      "range-one-heading": {
+        "items": [
+          "range-one"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          1
+        ]
+      },
+      "range-one": {
+        "items": [
+          "range-one"
+        ],
+        "format": "fth",
+        "item_rows": [
+          2,
+          2
+        ],
+        "forth_definition": true
+      },
+      "range-one-session": {
+        "items": [
+          "range-one"
+        ],
+        "format": "txt",
+        "item_rows": [
+          3,
+          10
+        ]
+      },
+      "range-two-heading": {
+        "items": [
+          "range-two"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          1
+        ]
+      },
+      "range-two": {
+        "items": [
+          "range-two"
+        ],
+        "format": "fth",
+        "item_rows": [
+          2,
+          9
+        ],
+        "forth_definition": true
+      },
+      "range-two-session": {
+        "items": [
+          "range-two"
+        ],
+        "format": "txt",
+        "item_rows": [
+          10,
+          17
+        ]
+      },
+      "range-three-heading": {
+        "items": [
+          "range-three"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          1
+        ]
+      },
+      "range-three": {
+        "items": [
+          "range-three"
+        ],
+        "format": "fth",
+        "item_rows": [
+          2,
+          6
+        ],
+        "forth_definition": true
+      },
+      "range-three-session": {
+        "items": [
+          "range-three"
+        ],
+        "format": "txt",
+        "item_rows": [
+          7,
+          12
+        ]
+      },
+      "range-four-heading": {
+        "items": [
+          "range-four"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          1
+        ]
+      },
+      "range-four": {
+        "items": [
+          "range-four"
+        ],
+        "format": "fth",
+        "item_rows": [
+          2,
+          8
+        ],
+        "forth_definition": true
+      },
+      "range-four-session": {
+        "items": [
+          "range-four"
+        ],
+        "format": "txt",
+        "item_rows": [
+          9,
+          16
+        ]
+      },
+      "display-counter": {
+        "items": [
+          "display-counter"
+        ],
+        "format": "fth",
+        "item_rows": [
+          1,
+          4
+        ],
+        "forth_definition": true
+      },
+      "display-counter-session": {
+        "items": [
+          "display-counter"
+        ],
+        "format": "txt",
+        "item_rows": [
+          5,
+          9
+        ]
+      },
+      "print-z-heading": {
+        "items": [
+          "print-z"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          1
+        ]
+      },
+      "print-z": {
+        "items": [
+          "print-z"
+        ],
+        "format": "fth",
+        "item_rows": [
+          2,
+          5
+        ],
+        "forth_definition": true
+      },
+      "print-z-session": {
+        "items": [
+          "print-z"
+        ],
+        "format": "txt",
+        "item_rows": [
+          6,
+          13
+        ]
+      },
+      "sum-heading": {
+        "items": [
+          "sum"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          1
+        ]
+      },
+      "sum": {
+        "items": [
+          "sum"
+        ],
+        "format": "fth",
+        "item_rows": [
+          2,
+          7
+        ],
+        "forth_definition": true
+      },
+      "sum-session": {
+        "items": [
+          "sum"
+        ],
+        "format": "txt",
+        "item_rows": [
+          8,
+          12
+        ]
+      },
+      "echo": {
+        "items": [
+          "echo"
+        ],
+        "format": "fth",
+        "item_rows": [
+          1,
+          5
+        ],
+        "forth_definition": true
+      },
+      "echo-session": {
+        "items": [
+          "echo"
+        ],
+        "format": "txt",
+        "item_rows": [
+          6,
+          10
+        ]
+      },
+      "test-return-heading": {
+        "items": [
+          "test-return"
+        ],
+        "format": "txt",
+        "item_rows": [
+          1,
+          1
+        ]
+      },
+      "test-return": {
+        "items": [
+          "test-return"
+        ],
+        "format": "fth",
+        "item_rows": [
+          2,
+          2
+        ],
+        "forth_definition": true
+      },
+      "test-return-session": {
+        "items": [
+          "test-return"
+        ],
+        "format": "txt",
+        "item_rows": [
+          3,
+          8
+        ]
+      }
+    },
     "0014": {
       "io-template": {
         "items": [
@@ -409,6 +902,35 @@
           "cpy-sbc"
         ],
         "format": "txt"
+      }
+    },
+    "0018": {
+      "hook": {
+        "items": [
+          "hook"
+        ],
+        "format": "asm"
+      },
+      "changes": {
+        "items": [
+          "changes"
+        ],
+        "format": "txt"
+      },
+      "loader": {
+        "items": [
+          "loader"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "first": 1550,
+          "rows": 63,
+          "keep_blank_rows": true,
+          "prefix": "(?:[A-F0-9]{4}(?: (?:[A-F0-9]{2}){1,4})?)? +(?P<ordinal>\\d+) ",
+          "step": 10,
+          "object_continuations": 6,
+          "continuation_pattern": "[A-F0-9]{4} (?:[A-F0-9]{2}){1,4}"
+        }
       }
     },
     "0019": {
@@ -627,6 +1149,70 @@
         "format": "bas"
       }
     },
+    "0032": {
+      "asp-dump": {
+        "items": [
+          "dump147",
+          "dump148",
+          "dump149",
+          "dump150",
+          "dump151",
+          "dump152",
+          "dump153"
+        ],
+        "format": "txt"
+      },
+      "deposit": {
+        "items": [
+          "deposit"
+        ],
+        "format": "txt"
+      },
+      "sample": {
+        "items": [
+          "sample"
+        ],
+        "format": "bas",
+        "omit_rows": [
+          "예제 1"
+        ]
+      },
+      "reset": {
+        "items": [
+          "reset"
+        ],
+        "format": "asm",
+        "omit_rows": [
+          "리스트 2 : 리셋키가 눌렸을때 폭주를 방지하는 루틴"
+        ],
+        "scan_assembly_columns": {
+          "first": 1,
+          "rows": 23,
+          "keep_blank_rows": true,
+          "prefix": "(?:[A-F0-9]{4}:(?: [A-F0-9]{2}){1,3})? *(?P<ordinal>\\d+)(?: |$)",
+          "source_column": 37
+        }
+      },
+      "demo": {
+        "items": [
+          "basic154",
+          "basic155",
+          "basic156",
+          "basic157",
+          "basic158"
+        ],
+        "format": "bas",
+        "omit_rows": [
+          "리스트 3 : 데모프로그램과 패턴의 덤프리스트"
+        ]
+      },
+      "pattern-dump": {
+        "items": [
+          "pattern-dump"
+        ],
+        "format": "txt"
+      }
+    },
     "0033": {
       "apple": {
         "items": [
@@ -700,6 +1286,26 @@
         "format": "txt"
       }
     },
+    "0039": {
+      "basic": {
+        "items": [
+          "basic"
+        ],
+        "format": "bas"
+      },
+      "asm": {
+        "items": [
+          "asm"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "first": 1,
+          "rows": 27,
+          "keep_blank_rows": true,
+          "prefix": "(?:[A-F0-9]{4}:(?: [A-F0-9]{2}){1,3})? *(?P<ordinal>\\d+)(?: |$)"
+        }
+      }
+    },
     "0043": {
       "dump1": {
         "items": [
@@ -756,6 +1362,95 @@
           "keys8"
         ],
         "format": "txt"
+      }
+    },
+    "0046": {
+      "s1-apple": {
+        "items": [
+          "s1start",
+          "s1read",
+          "s1data",
+          "s1display",
+          "s1continue",
+          "s1rows",
+          "s1val",
+          "s1choose"
+        ],
+        "format": "bas"
+      },
+      "s1readibm": {
+        "items": [
+          "s1readibm"
+        ],
+        "format": "bas"
+      },
+      "s1displayibm": {
+        "items": [
+          "s1displayibm"
+        ],
+        "format": "bas"
+      },
+      "s1rowsibm": {
+        "items": [
+          "s1rowsibm"
+        ],
+        "format": "bas"
+      },
+      "s1chooseibm": {
+        "items": [
+          "s1chooseibm"
+        ],
+        "format": "bas"
+      },
+      "s2-apple": {
+        "items": [
+          "s2",
+          "s2write",
+          "s2end"
+        ],
+        "format": "bas"
+      },
+      "s2ibm": {
+        "items": [
+          "s2ibm"
+        ],
+        "format": "bas"
+      },
+      "s3-apple": {
+        "items": [
+          "s3"
+        ],
+        "format": "bas"
+      },
+      "s3ibm": {
+        "items": [
+          "s3ibm"
+        ],
+        "format": "bas"
+      },
+      "s4-apple": {
+        "items": [
+          "s4"
+        ],
+        "format": "bas"
+      },
+      "s4ibm": {
+        "items": [
+          "s4ibm"
+        ],
+        "format": "bas"
+      },
+      "s5-apple": {
+        "items": [
+          "s5"
+        ],
+        "format": "bas"
+      },
+      "s5ibm": {
+        "items": [
+          "s5ibm"
+        ],
+        "format": "bas"
       }
     },
     "0048": {

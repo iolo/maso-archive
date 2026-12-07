@@ -78,3 +78,16 @@ The three BASIC graphing variants in article 0033 remain separate.
 All 114 generated files matched their reader entries byte for byte.
 Articles 0013, 0018, 0032, 0039 and 0046 and the January browser
 clipboard check remain.
+
+The five remaining articles bring January to 193 downloads across
+20 articles. Thirteen Forth definitions have source downloads with
+the interpreter's F and C prompts and arrowed explanations removed.
+The source retains the indentation and line breaks within each
+definition. The sample runs and stack dumps have separate text
+downloads. In the slot-check routine, six object-only rows finish
+the string literal on assembler line 2160. They remain in the archive.
+Article 0046 presents the Apple programs together with separate
+IBM-PC replacement excerpts, preserving the overlapping line numbers.
+
+All 193 January downloads and clipboard copies matched the generated
+files byte for byte in the volunteer reading room at a 320-pixel viewport.
