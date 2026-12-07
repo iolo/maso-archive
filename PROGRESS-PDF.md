@@ -10109,3 +10109,9 @@ in the October article 0005 annotated music example, including standalone
 line numbers 1060 and 1080. In November articles 0005, 0041, 0044 and
 0045, verified 421 row starts across seven listings after applying their
 archived joins. Both reader exports matched their preceding builds.
+
+November 1985 articles 0005–0008 and 0010. Reviewed ten command, editor
+and catalog examples. The page 212 catalog lists thirteen files, while
+the selection screen assigns keys A through G to seven entries. On page
+227 each symbol-table row contains two symbol/address pairs. The November
+reader export matched its preceding build byte for byte.

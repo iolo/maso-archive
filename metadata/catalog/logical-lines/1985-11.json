@@ -21,14 +21,16 @@
           "p201-load-commands"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. BLOAD is followed by separate definitions for DEFUSR and DEFUSR1."
       },
       "p201-call-examples": {
         "blocks": [
           "p201-call-examples"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. USR(0) and USR(1) have separate assignments and size annotations."
       },
       "list1": {
         "blocks": [
@@ -128,14 +130,16 @@
           "p217-screen-footer"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The nine grid labels advance by nine from 128 to 200. The character selection and help prompt follow on separate rows."
       },
       "p218-menu": {
         "blocks": [
           "p218-menu"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The title precedes nine separately numbered menu choices."
       },
       "chrmaker": {
         "blocks": [
@@ -657,7 +661,8 @@
           "p227-symbol-table"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The heading precedes five rows, each containing two symbol/address pairs."
       },
       "progen": {
         "blocks": [
@@ -809,7 +814,8 @@
             "match": "THEN\nLOAD",
             "replacement": "THEN LOAD"
           }
-        ]
+        ],
+        "boundary_review": "Keep the restored row boundaries. The handwritten BASIC additions have distinct line numbers 5, 6, 8 and 9."
       },
       "handwritten-footer": {
         "blocks": [
@@ -827,14 +833,16 @@
           "p212-screen1"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The volume heading and blank precede thirteen catalog rows, each with its own file type, sector count and name."
       },
       "p212-screen2": {
         "blocks": [
           "p212-screen2"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. Each of the seven selectable entries has a distinct key from A through G. A blank row separates the menu from the selection prompt."
       },
       "p213-boot-example": {
         "blocks": [
@@ -1036,7 +1044,8 @@
           "p183-direct-command-example"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. FOR, print and NEXT occupy separate rows. The two exclamation-mark delimiters and the commands between them each stand on their own."
       },
       "listing-1": {
         "blocks": [
@@ -1755,7 +1764,8 @@
           "screen27-text"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the restored row boundaries. The syntax error and Ok response precede the DEFUSR command. Its result 0 and the final Ok appear on separate rows."
       },
       "code36": {
         "blocks": [
