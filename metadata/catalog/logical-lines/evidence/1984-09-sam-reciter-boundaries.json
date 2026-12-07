@@ -1,0 +1,1023 @@
+{
+  "article": "archive/pdf/1984-09/restoration/whole-issue/articles/0026/article.json",
+  "basis": "Keep between consecutive draft text rows with explicit aligned four-digit addresses advancing by eight. Spans use inclusive one-based physical text row numbers. Unlisted boundaries are outside this check. Payload glyphs were not evaluated.",
+  "panels": [
+    {
+      "region": "p164r05",
+      "figure": "pia-sam-hex-p164-c1",
+      "text": "segments/sam-start/ocr-page166/p164r05-psm6.txt",
+      "sha256": "46ab96abcbf26c743879f19fb68c05f6428769a4ed38d0d6a3e4216adb640b69",
+      "keep_spans": [
+        [
+          7,
+          10
+        ]
+      ]
+    },
+    {
+      "region": "p164r06",
+      "figure": "pia-sam-hex-p164-c2",
+      "text": "segments/sam-start/ocr-page166/p164r06-psm6.txt",
+      "sha256": "3c525f167dced3b959e0a324294b0bb98757dafe5839b427fc705bd48169a27a",
+      "keep_spans": [
+        [
+          8,
+          13
+        ]
+      ]
+    },
+    {
+      "region": "p164r07",
+      "figure": "pia-sam-hex-p164-c3",
+      "text": "segments/sam-start/ocr-page166/p164r07-psm6.txt",
+      "sha256": "65d0ebde3eac865a42702e04753a21790d35fcce49593abfc5145f5d7ed5bfe8",
+      "keep_spans": [
+        [
+          1,
+          12
+        ]
+      ]
+    },
+    {
+      "region": "p165r01",
+      "figure": "pia-sam-hex-p165-c1",
+      "text": "segments/sam-start/ocr-page167/p165r01-psm6.txt",
+      "sha256": "bb830495adf9d195b2ce8402d24ea7e173319e9371ba4e99dfd5ff9948e72fc3",
+      "keep_spans": [
+        [
+          3,
+          5
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          12,
+          29
+        ],
+        [
+          31,
+          33
+        ],
+        [
+          38,
+          39
+        ],
+        [
+          40,
+          41
+        ],
+        [
+          43,
+          54
+        ]
+      ]
+    },
+    {
+      "region": "p165r02",
+      "figure": "pia-sam-hex-p165-c2",
+      "text": "segments/sam-start/ocr-page167/p165r02-psm6.txt",
+      "sha256": "dc5c0e9ebfe73ba5b83d796cbcd96ddf301328f9e642644cc0e77a76d58e6b14",
+      "keep_spans": [
+        [
+          2,
+          4
+        ],
+        [
+          6,
+          11
+        ],
+        [
+          24,
+          27
+        ],
+        [
+          29,
+          34
+        ],
+        [
+          36,
+          39
+        ],
+        [
+          41,
+          43
+        ]
+      ]
+    },
+    {
+      "region": "p165r03",
+      "figure": "pia-sam-hex-p165-c3",
+      "text": "segments/sam-start/ocr-page167/p165r03-psm6.txt",
+      "sha256": "c007b71d4e823d7978ce328deaacb4bc42b25cd72579bfbc7d28724d1b1849e4",
+      "keep_spans": [
+        [
+          6,
+          9
+        ],
+        [
+          11,
+          17
+        ],
+        [
+          19,
+          21
+        ],
+        [
+          28,
+          29
+        ],
+        [
+          34,
+          35
+        ],
+        [
+          43,
+          53
+        ]
+      ]
+    },
+    {
+      "region": "p166r01",
+      "figure": "pia-sam-hex-p166-c1",
+      "text": "segments/sam-start/ocr-page168/p166r01-psm6.txt",
+      "sha256": "b1b3ed18edee9f03655593ae67a56ee63c465d379909be7596c347be9a588186",
+      "keep_spans": [
+        [
+          6,
+          7
+        ],
+        [
+          13,
+          32
+        ],
+        [
+          37,
+          38
+        ],
+        [
+          45,
+          46
+        ],
+        [
+          48,
+          52
+        ]
+      ]
+    },
+    {
+      "region": "p166r02",
+      "figure": "pia-sam-hex-p166-c2",
+      "text": "segments/sam-start/ocr-page168/p166r02-psm6.txt",
+      "sha256": "f32e7b4945b069b797da8c7a78e9320952bd08987f8c72a675219b3f139e2189",
+      "keep_spans": [
+        [
+          3,
+          9
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          26,
+          28
+        ],
+        [
+          30,
+          31
+        ]
+      ]
+    },
+    {
+      "region": "p166r03",
+      "figure": "pia-sam-hex-p166-c3",
+      "text": "segments/sam-start/ocr-page168/p166r03-psm6.txt",
+      "sha256": "53d8704cc773e119d7715f1f344d6934ec23b12986aae7728c291a215bf6f362",
+      "keep_spans": [
+        [
+          4,
+          5
+        ],
+        [
+          7,
+          10
+        ],
+        [
+          14,
+          16
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          34,
+          35
+        ],
+        [
+          39,
+          41
+        ]
+      ]
+    },
+    {
+      "region": "p167r01",
+      "figure": "pia-sam-hex-p167-c1",
+      "text": "segments/sam-start/ocr-page169/p167r01-psm6.txt",
+      "sha256": "cc78b0bd11ffc57eec126e2d01cfd42cd60af742632dd5075962ddd7c23a1d97",
+      "keep_spans": [
+        [
+          9,
+          10
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          19,
+          26
+        ],
+        [
+          28,
+          29
+        ],
+        [
+          44,
+          48
+        ]
+      ]
+    },
+    {
+      "region": "p167r02",
+      "figure": "pia-sam-hex-p167-c2",
+      "text": "segments/sam-start/ocr-page169/p167r02-psm6.txt",
+      "sha256": "654dca1885cb2faa54b84615a1b23c09dae1866549c1da3636886ac1516cf70e",
+      "keep_spans": [
+        [
+          2,
+          3
+        ],
+        [
+          25,
+          26
+        ],
+        [
+          29,
+          30
+        ],
+        [
+          35,
+          36
+        ],
+        [
+          52,
+          54
+        ]
+      ]
+    },
+    {
+      "region": "p167r03",
+      "figure": "pia-sam-hex-p167-c3",
+      "text": "segments/sam-start/ocr-page169/p167r03-psm6.txt",
+      "sha256": "0c33e10e747d14b0cf88d5ca75e84e58be388138e90bba5033458b9594876ecb",
+      "keep_spans": [
+        [
+          2,
+          4
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          10,
+          18
+        ],
+        [
+          34,
+          41
+        ],
+        [
+          43,
+          49
+        ]
+      ]
+    },
+    {
+      "region": "p168r01",
+      "figure": "pia-sam-hex-p168-c1",
+      "text": "segments/sam-start/ocr-page170/p168r01-psm6.txt",
+      "sha256": "1e40070bdec1c5e4d94af13e566b7d64ab1e21129f1e36c0beea230cbb7f302c",
+      "keep_spans": [
+        [
+          2,
+          3
+        ],
+        [
+          8,
+          16
+        ],
+        [
+          18,
+          31
+        ],
+        [
+          33,
+          36
+        ],
+        [
+          40,
+          44
+        ],
+        [
+          46,
+          48
+        ]
+      ]
+    },
+    {
+      "region": "p168r02",
+      "figure": "pia-sam-hex-p168-c2",
+      "text": "segments/sam-start/ocr-page170/p168r02-psm6.txt",
+      "sha256": "f9b8d04ae2cdc63aa9712927e78e44ef4e2d80f33df68cdedfbc1d0ae1cf461b",
+      "keep_spans": [
+        [
+          2,
+          4
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          18,
+          20
+        ],
+        [
+          22,
+          28
+        ],
+        [
+          32,
+          34
+        ],
+        [
+          37,
+          38
+        ],
+        [
+          40,
+          44
+        ],
+        [
+          50,
+          51
+        ]
+      ]
+    },
+    {
+      "region": "p168r03",
+      "figure": "pia-sam-hex-p168-c3",
+      "text": "segments/sam-start/ocr-page170/p168r03-psm6.txt",
+      "sha256": "394cf2048b41caa5ed022fa5365604bfe44608b584fe787de2a40becb2aebd40",
+      "keep_spans": [
+        [
+          1,
+          6
+        ],
+        [
+          8,
+          15
+        ],
+        [
+          28,
+          30
+        ],
+        [
+          34,
+          36
+        ],
+        [
+          38,
+          43
+        ],
+        [
+          46,
+          47
+        ]
+      ]
+    },
+    {
+      "region": "p169r01",
+      "figure": "pia-sam-hex-p169-c1",
+      "text": "segments/sam-start/ocr-page171/p169r01-psm6.txt",
+      "sha256": "f318bd9e3eb9f9990fc3d5e732aec8b2ebe8c23a875abd286a2fabccf7f5008d",
+      "keep_spans": [
+        [
+          4,
+          16
+        ],
+        [
+          22,
+          29
+        ],
+        [
+          33,
+          35
+        ],
+        [
+          43,
+          46
+        ],
+        [
+          51,
+          53
+        ]
+      ]
+    },
+    {
+      "region": "p169r02",
+      "figure": "pia-sam-hex-p169-c2",
+      "text": "segments/sam-start/ocr-page171/p169r02-psm6.txt",
+      "sha256": "f8f17c428a447b9638f395940b37051a8a641100e190e6dbaa6f9dc38dfb0ac0",
+      "keep_spans": [
+        [
+          1,
+          4
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          15,
+          21
+        ],
+        [
+          23,
+          24
+        ],
+        [
+          26,
+          38
+        ],
+        [
+          52,
+          53
+        ]
+      ]
+    },
+    {
+      "region": "p169r03",
+      "figure": "pia-sam-hex-p169-c3",
+      "text": "segments/sam-start/ocr-page171/p169r03-psm6.txt",
+      "sha256": "b1b9402d2f8c645a6220bfc12878b21188ab9df87ca12b67edcd49f031dfe83c",
+      "keep_spans": [
+        [
+          1,
+          2
+        ],
+        [
+          8,
+          9
+        ],
+        [
+          30,
+          31
+        ],
+        [
+          32,
+          35
+        ]
+      ]
+    },
+    {
+      "region": "p170r01",
+      "figure": "pia-sam-hex-p170-c1",
+      "text": "segments/sam-reciter/ocr-page172/p170r01-psm6.txt",
+      "sha256": "cc9cbb7c529af91d6059c41f1ba3335f4c6dcbef7eeb8f12e1a948ffef7d2649",
+      "keep_spans": [
+        [
+          7,
+          9
+        ],
+        [
+          14,
+          15
+        ],
+        [
+          22,
+          23
+        ],
+        [
+          37,
+          39
+        ],
+        [
+          40,
+          41
+        ],
+        [
+          46,
+          50
+        ]
+      ]
+    },
+    {
+      "region": "p170r02",
+      "figure": "pia-sam-hex-p170-c2",
+      "text": "segments/sam-reciter/ocr-page172/p170r02-psm6.txt",
+      "sha256": "2251706e43b9367d3748f1989225a9fc73837b7da824b7b208a79d06176c64ce",
+      "keep_spans": [
+        [
+          18,
+          20
+        ],
+        [
+          29,
+          30
+        ],
+        [
+          50,
+          51
+        ]
+      ]
+    },
+    {
+      "region": "p170r03",
+      "figure": "pia-sam-hex-p170-c3",
+      "text": "segments/sam-reciter/ocr-page172/p170r03-psm6.txt",
+      "sha256": "641f2bdc1c16488cb0447f26d97374225abd1445ac44e2419840be1cfc71beb6",
+      "keep_spans": [
+        [
+          1,
+          2
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          24,
+          25
+        ],
+        [
+          27,
+          43
+        ],
+        [
+          46,
+          52
+        ]
+      ]
+    },
+    {
+      "region": "p171r01",
+      "figure": "pia-sam-hex-p171-c1",
+      "text": "segments/sam-reciter/ocr-page173/p171r01-psm6.txt",
+      "sha256": "e79c110ae75a2210b2e72580aa3f83367d5278958f8220c6db7015822abf711c",
+      "keep_spans": [
+        [
+          1,
+          12
+        ],
+        [
+          16,
+          18
+        ],
+        [
+          20,
+          22
+        ],
+        [
+          34,
+          54
+        ]
+      ]
+    },
+    {
+      "region": "p171r02",
+      "figure": "pia-sam-hex-p171-c2",
+      "text": "segments/sam-reciter/ocr-page173/p171r02-psm6.txt",
+      "sha256": "da1da3fdb2ec743cb6330e0f8b675f8366ccc36331586fe383f11b91b434707f",
+      "keep_spans": [
+        [
+          2,
+          3
+        ],
+        [
+          5,
+          21
+        ],
+        [
+          24,
+          37
+        ],
+        [
+          38,
+          39
+        ],
+        [
+          40,
+          44
+        ],
+        [
+          46,
+          54
+        ]
+      ]
+    },
+    {
+      "region": "p171r03",
+      "figure": "pia-sam-hex-p171-c3",
+      "text": "segments/sam-reciter/ocr-page173/p171r03-psm6.txt",
+      "sha256": "a6a394847b2e6619e1c89b5a62f7490883dc3de9257cf37a0d293361288e766e",
+      "keep_spans": [
+        [
+          1,
+          18
+        ],
+        [
+          22,
+          42
+        ],
+        [
+          44,
+          45
+        ],
+        [
+          49,
+          50
+        ]
+      ]
+    },
+    {
+      "region": "p172r02",
+      "figure": "pia-reciter-hex-p172-c1",
+      "text": "segments/sam-reciter/ocr-page174/p172r02-psm6.txt",
+      "sha256": "de9199d6e648bc542006098771dd74eaeefac5aed760be9460c32bf33495bede",
+      "keep_spans": [
+        [
+          17,
+          27
+        ],
+        [
+          29,
+          34
+        ]
+      ]
+    },
+    {
+      "region": "p172r04",
+      "figure": "pia-reciter-hex-p172-c2",
+      "text": "segments/sam-reciter/ocr-page174/p172r04-psm6.txt",
+      "sha256": "57b76c8977b44c5b167c8ed77d1afe6c97d24291de18f1b052595575aa19f8ef",
+      "keep_spans": []
+    },
+    {
+      "region": "p172r05",
+      "figure": "pia-reciter-hex-p172-c3",
+      "text": "segments/sam-reciter/ocr-page174/p172r05-psm6.txt",
+      "sha256": "8948856a7393bd82c3aa1e0c5624f983f387c7f7cc2a9a5e3ad4def422b54301",
+      "keep_spans": []
+    },
+    {
+      "region": "p173r01",
+      "figure": "pia-reciter-hex-p173-c1",
+      "text": "segments/sam-reciter/ocr-page175/p173r01-psm6.txt",
+      "sha256": "3c0a84d71c7506cabceedeab4a42b735e6a7a1994b24f20e46059df36b04a1ab",
+      "keep_spans": []
+    },
+    {
+      "region": "p173r02",
+      "figure": "pia-reciter-hex-p173-c2",
+      "text": "segments/sam-reciter/ocr-page175/p173r02-psm6.txt",
+      "sha256": "8aff10ffc236f7db82d7ebd3991a24f622f002c3e10421b3d37ef7771fdd3ee3",
+      "keep_spans": [
+        [
+          39,
+          54
+        ]
+      ]
+    },
+    {
+      "region": "p173r03",
+      "figure": "pia-reciter-hex-p173-c3",
+      "text": "segments/sam-reciter/ocr-page175/p173r03-psm6.txt",
+      "sha256": "135017cda8259f32c8a4f84ef95ec1a4d562c975a541f74cc90def90b75d45e7",
+      "keep_spans": [
+        [
+          1,
+          2
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          10,
+          14
+        ],
+        [
+          17,
+          24
+        ],
+        [
+          26,
+          33
+        ],
+        [
+          35,
+          40
+        ],
+        [
+          43,
+          45
+        ],
+        [
+          49,
+          54
+        ]
+      ]
+    },
+    {
+      "region": "p174r01",
+      "figure": "pia-reciter-hex-p174-c1",
+      "text": "segments/sam-reciter/ocr-page176/p174r01-psm6.txt",
+      "sha256": "b8309a3a0a7c44a7b40843a39f88d6159c6863e8f97101ff20d00ff59c101588",
+      "keep_spans": [
+        [
+          2,
+          4
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          14,
+          16
+        ],
+        [
+          34,
+          35
+        ],
+        [
+          37,
+          38
+        ],
+        [
+          41,
+          44
+        ]
+      ]
+    },
+    {
+      "region": "p174r02",
+      "figure": "pia-reciter-hex-p174-c2",
+      "text": "segments/sam-reciter/ocr-page176/p174r02-psm6.txt",
+      "sha256": "fb4fa6b4a75b139cc339c182a730fbf5d5ba67683033713d9adedc08ba19d5c0",
+      "keep_spans": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          17
+        ],
+        [
+          19,
+          24
+        ],
+        [
+          26,
+          31
+        ],
+        [
+          37,
+          54
+        ]
+      ]
+    },
+    {
+      "region": "p174r03",
+      "figure": "pia-reciter-hex-p174-c3",
+      "text": "segments/sam-reciter/ocr-page176/p174r03-psm6.txt",
+      "sha256": "1837bc39291435e6dee6da8c87a4a1813e492ff74774a41e71c6ce887239e143",
+      "keep_spans": [
+        [
+          1,
+          10
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          18,
+          25
+        ],
+        [
+          27,
+          34
+        ],
+        [
+          47,
+          54
+        ]
+      ]
+    },
+    {
+      "region": "p175r01",
+      "figure": "pia-reciter-hex-p175-c1",
+      "text": "segments/sam-reciter/ocr-page177/p175r01-psm6.txt",
+      "sha256": "1e8c1c0f1b7150ce018d143a649f9e59c01b3ba2738cf4ae2c6202cd6f2c1934",
+      "keep_spans": [
+        [
+          3,
+          13
+        ],
+        [
+          15,
+          18
+        ],
+        [
+          21,
+          22
+        ],
+        [
+          24,
+          48
+        ],
+        [
+          50,
+          54
+        ]
+      ]
+    },
+    {
+      "region": "p175r02",
+      "figure": "pia-reciter-hex-p175-c2",
+      "text": "segments/sam-reciter/ocr-page177/p175r02-psm6.txt",
+      "sha256": "af47f07ee97162bc9d0930daceb68741f1235cf450cc43c9dfb273b9a72a39ab",
+      "keep_spans": [
+        [
+          2,
+          11
+        ],
+        [
+          13,
+          20
+        ],
+        [
+          24,
+          27
+        ],
+        [
+          29,
+          31
+        ],
+        [
+          33,
+          36
+        ],
+        [
+          40,
+          41
+        ],
+        [
+          44,
+          45
+        ]
+      ]
+    },
+    {
+      "region": "p175r03",
+      "figure": "pia-reciter-hex-p175-c3",
+      "text": "segments/sam-reciter/ocr-page177/p175r03-psm6.txt",
+      "sha256": "b4953176fbab7394bb88f4944498648ef3bf90f4161d8c5b4c4a47c8cbcffcca",
+      "keep_spans": [
+        [
+          16,
+          18
+        ],
+        [
+          20,
+          28
+        ],
+        [
+          44,
+          45
+        ],
+        [
+          48,
+          50
+        ],
+        [
+          52,
+          54
+        ]
+      ]
+    },
+    {
+      "region": "p176r01",
+      "figure": "pia-reciter-hex-p176-c1",
+      "text": "segments/reciter-end/ocr-page178/p176r01-psm6.txt",
+      "sha256": "9b6674b18af5c10c4ea7c17bfaad7a203ca647e118b8b964aed115fd61dd1ac4",
+      "keep_spans": [
+        [
+          1,
+          2
+        ],
+        [
+          4,
+          11
+        ],
+        [
+          22,
+          26
+        ],
+        [
+          28,
+          35
+        ],
+        [
+          37,
+          42
+        ],
+        [
+          48,
+          50
+        ]
+      ]
+    },
+    {
+      "region": "p176r02",
+      "figure": "pia-reciter-hex-p176-c2",
+      "text": "segments/reciter-end/ocr-page178/p176r02-psm6.txt",
+      "sha256": "94de7a74acadfa1793c7b76c8c88e9e61b01ab7d1eb2130ac4c8862e1877ef59",
+      "keep_spans": [
+        [
+          1,
+          4
+        ],
+        [
+          6,
+          10
+        ],
+        [
+          12,
+          14
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          35,
+          42
+        ],
+        [
+          44,
+          49
+        ]
+      ]
+    },
+    {
+      "region": "p176r03",
+      "figure": "pia-reciter-hex-p176-c3",
+      "text": "segments/reciter-end/ocr-page178/p176r03-psm6.txt",
+      "sha256": "7210a2f897ff5eec8f1f8c3adec609f92359aa27595ea0043b6d70320aa50257",
+      "keep_spans": [
+        [
+          11,
+          30
+        ],
+        [
+          36,
+          38
+        ],
+        [
+          43,
+          45
+        ],
+        [
+          47,
+          52
+        ]
+      ]
+    }
+  ]
+}

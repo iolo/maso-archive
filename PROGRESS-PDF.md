@@ -5191,3 +5191,11 @@ boundaries in each example. Although an annotated placeholder straddles
 legends below the screen dumps retain their own lines. Compare the
 [scan region map](archive/scans/1984-03/restoration/whole-issue/articles/0019/map.json)
 with the [PDF region map](archive/pdf/1984-03/restoration/whole-issue/articles/0019/map.json).
+
+September 1984 article 0026, SAM and RECITER, pages 164–176. Across the
+39 original dump panels, 789 within-panel boundaries are Keep on the
+strength of adjacent addresses in the existing archived text. Both rows
+have an explicit aligned address and the second advances by eight.
+The [boundary records](metadata/catalog/logical-lines/evidence/1984-09-sam-reciter-boundaries.json)
+give the source text digest, figure reference and row spans for each panel.
+Gaps in a span can reflect damaged address glyphs in the draft text.
