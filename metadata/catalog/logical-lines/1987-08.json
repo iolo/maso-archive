@@ -689,7 +689,8 @@
         "replace_rows": [
           "60  MID = INT((LAST - FIRST)/2)",
           "70  IF MID < 0 THEN GOTO 120"
-        ]
+        ],
+        "boundary_review": "Keep all 16 statement boundaries. The October correction replaces lines 60 and 70 between 50 and 80, preserving the ten-step sequence through 170."
       }
     },
     "0011": {
@@ -839,7 +840,8 @@
             "five"
           ]
         },
-        "replace_entire_listing": true
+        "replace_entire_listing": true,
+        "boundary_review": "Keep all 97 breaks in the September replacement. Five numbered panels each have a heading, addressed rows and a SUM row. Addresses advance by eight from 9340 through 95F8."
       },
       "save-erratum": {
         "format": "txt",

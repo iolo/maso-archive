@@ -9044,3 +9044,10 @@ Rebuilt all 141 September exports and compared their bytes and reader
 entries with the collection projection. Article 0027's KJS script and
 article 0046's FoxBASE transcript already record the command boundaries
 across the omitted explanatory rows.
+
+August 1987 articles 0008 and 0011, corrected binary search and screen
+hardcopy dump. The October correction replaces BASIC lines 60 and 70
+within the same 17-statement sequence. Keep its 16 breaks. The September
+replacement dump has five headers, 88 addressed rows advancing by eight
+and five SUM rows. Keep all 97 breaks. Verified both variants against
+the rebuilt August reader and reproduced the preceding volume output.
