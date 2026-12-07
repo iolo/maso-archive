@@ -8122,3 +8122,13 @@ prints five indented old_direction accesses on archived page 339. The
 four switch arms repeat the same long cast, so the identical breaks
 could also follow the column width. Recorded all five as Uncertain.
 Compared both regenerated volume exports with the combined reader.
+
+Collection C string-continuation check on the rebuilt reader. Across
+910 .c, .cpp and .h exports (23,282 adjacent row pairs), nine rows
+containing a double quote ended in an explicit backslash. Checked the
+following row in each case. Five splices continue literal text: June
+1987 LONG_MSG, the December 1992 shell diagnostic, two AUTO-PATH help
+messages and PRINTFLOGO. Four continue argument lists after a closed
+format string. All nine retain the backslash immediately before the
+newline. No backslash in these exports had trailing horizontal whitespace
+that would prevent splicing. This check covers explicit continuations.
