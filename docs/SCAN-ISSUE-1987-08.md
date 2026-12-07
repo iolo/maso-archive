@@ -89,3 +89,9 @@ The SIMCGA generator follows the code and both DATA panels in order.
 All 71 files matched the generated reader entries. Regenerating the
 April reader after the checksum change produced byte-identical output.
 Articles 0005, 0006 and 0011 and the volume checks remain.
+
+Article 0005 adds the MSX interpreter disassembly, the LTRON 0.3 Z80
+source and the monitor dump. All 166 LTRON rows use a 22-character
+address and object-code gutter. The assembler export starts at the source
+column and preserves label and instruction indentation. The August export
+now generates 74 listings. Articles 0006 and 0011 and the volume checks remain.

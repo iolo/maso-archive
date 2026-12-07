@@ -57,6 +57,30 @@
         }
       }
     },
+    "0005": {
+      "l37": {
+        "items": [
+          "l37"
+        ],
+        "format": "txt"
+      },
+      "asm1": {
+        "items": [
+          "asm1"
+        ],
+        "format": "asm",
+        "scan_assembly_columns": {
+          "prefix": "[ 0-9A-F']{22}",
+          "rows": 166
+        }
+      },
+      "dump": {
+        "items": [
+          "dump"
+        ],
+        "format": "txt"
+      }
+    },
     "0007": {
       "rom1": {
         "items": [
