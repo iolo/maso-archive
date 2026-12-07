@@ -9095,3 +9095,11 @@ creation script. After reading the two DOS command columns in order,
 all eleven MD and CD commands occupy separate rows. Checked the monitor
 deposit, numbered BASIC and index commands after their existing joins.
 All 170 rebuilt downloads matched their collection reader entries.
+
+April 1987 articles 0003 and 0016. Kept ten source boundaries in
+FnCount after joining the printed comment beside its result assignment.
+Checked five multiline batch files against their COPY CON transcripts
+and recorded eight Keep boundaries. Also verified the existing 281
+Keep boundaries in eight checksum-prefixed BASIC listings by matching
+each printed statement to the exported row and checking its line number.
+All 255 rebuilt April reader entries matched the collection projection.

@@ -97,6 +97,11 @@
             "match": "    FnCount = X                    '이렇게 함수의 결과를\nEnd Def                            '함수의 이름에 넣어야\n                                   '한다.",
             "replacement": "    FnCount = X                    '이렇게 함수의 결과를 함수의 이름에 넣어야 한다.\nEnd Def",
             "reason": "Page 83 aligns a three-row explanatory comment beside the assignment. End Def remains a separate statement."
+          },
+          {
+            "decision": "Keep",
+            "match": "Def FnCount(F.Name$)\n    Static X, X$                   '지역변수의 선언\n    X = 0                          '카운터의 초기화\n    Open F.Name$ For Input As #1    '지정된 화일의 오픈\n        While Not Eof(1)            '화일의 끝까지\n            X = X + 1              '행마다 1씩 더한다.\n            Line Input #1, X$       '다음행을 읽는다.\n        Wend\n    Close\n    FnCount = X                    '이렇게 함수의 결과를 함수의 이름에 넣어야 한다.\nEnd Def",
+            "reason": "The function header, local declarations, file operations and WHILE loop occupy separate source rows. The result assignment precedes End Def."
           }
         ]
       },
@@ -1821,7 +1826,8 @@
       "dirlet-revised": {
         "session": "p115x2.txt",
         "copy_con": "B>copy con dirlet.bat",
-        "format": "bat"
+        "format": "bat",
+        "boundary_review": "Keep all 1 internal break. Each input row between COPY CON and ^Z supplies one DOS batch command."
       },
       "p115x4": {
         "items": [
@@ -1895,7 +1901,8 @@
       "dirs": {
         "session": "p115x21.txt",
         "copy_con": "B>copy con dirs.bat",
-        "format": "bat"
+        "format": "bat",
+        "boundary_review": "Keep all 1 internal break. Each input row between COPY CON and ^Z supplies one DOS batch command."
       },
       "p115x23": {
         "items": [
@@ -1952,7 +1959,8 @@
       "autoexec": {
         "session": "p116x8.txt",
         "copy_con": "B>copy con a:autoexec.bat",
-        "format": "bat"
+        "format": "bat",
+        "boundary_review": "Keep all 4 internal breaks. Each input row between COPY CON and ^Z supplies one DOS batch command."
       },
       "p116x10": {
         "items": [
@@ -1983,12 +1991,14 @@
       "dirprt": {
         "session": "p117x2.txt",
         "copy_con": "B>copy con dirprt.bat",
-        "format": "bat"
+        "format": "bat",
+        "boundary_review": "Keep all 1 internal break. Each input row between COPY CON and ^Z supplies one DOS batch command."
       },
       "disprt": {
         "session": "p117x2.txt",
         "copy_con": "B>copy con disprt.bat",
-        "format": "bat"
+        "format": "bat",
+        "boundary_review": "Keep all 1 internal break. Each input row between COPY CON and ^Z supplies one DOS batch command."
       },
       "p117x4": {
         "items": [
