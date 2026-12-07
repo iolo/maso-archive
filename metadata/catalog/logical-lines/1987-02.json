@@ -954,7 +954,8 @@
             465,
             466
           ]
-        }
+        },
+        "boundary_review": "Keep the 435 separately numbered source rows. The recorded gaps in printed numbering do not merge the surrounding statements."
       },
       "symbols": {
         "items": [
@@ -1034,7 +1035,8 @@
           "variable_step": true,
           "keep_blank_rows": true,
           "rows": 39
-        }
+        },
+        "boundary_review": "Keep the 39 separately numbered source rows. The Pascal printout advances its ordinal at each source row, with variable increments."
       },
       "table": {
         "items": [
@@ -1049,7 +1051,8 @@
           "variable_step": true,
           "keep_blank_rows": true,
           "rows": 184
-        }
+        },
+        "boundary_review": "Keep the 184 separately numbered source rows. The Pascal printout advances its ordinal at each source row, with variable increments."
       },
       "sched": {
         "items": [
@@ -1063,7 +1066,8 @@
           "variable_step": true,
           "keep_blank_rows": true,
           "rows": 117
-        }
+        },
+        "boundary_review": "Keep the 117 separately numbered source rows. The Pascal printout advances its ordinal at each source row, with variable increments."
       },
       "msched": {
         "items": [
@@ -1081,7 +1085,8 @@
           "variable_step": true,
           "keep_blank_rows": true,
           "rows": 426
-        }
+        },
+        "boundary_review": "Keep the 426 separately numbered source rows. The Pascal printout advances its ordinal at each source row, with variable increments."
       }
     },
     "0021": {
@@ -1194,7 +1199,8 @@
           "keep_blank_rows": true,
           "continuation_pattern": "[A-F0-9]{4}:(?: [A-F0-9]{2}){1,8}",
           "object_continuations": 0
-        }
+        },
+        "boundary_review": "Keep the 84 separately numbered source rows. Printed ordinals advance from 1 in steps of 1."
       },
       "sprite-example": {
         "items": [
@@ -1242,7 +1248,8 @@
           "keep_blank_rows": true,
           "continuation_pattern": "[A-F0-9]{4}:(?: [A-F0-9]{2}){1,8}",
           "object_continuations": 66
-        }
+        },
+        "boundary_review": "Keep the 1541 separately numbered source rows. Printed ordinals advance from 1 in steps of 1. The 66 extra object-code rows continue the preceding entries."
       },
       "sys-function-example": {
         "block": "tableintro",
@@ -2351,7 +2358,8 @@
         },
         "omit_rows": [
           ":ASM"
-        ]
+        ],
+        "boundary_review": "Keep the 279 separately numbered source rows. Printed ordinals advance from 1 in steps of 1. The 4 extra object-code rows continue the preceding entries."
       },
       "ram-disk-dump": {
         "items": [

@@ -10229,3 +10229,10 @@ Rebuilt the collection volunteer reader and ran the reader inventory
 audit across 7,742 exports, 12,830 figure records, eight reviewed tables
 and fifteen addressed prose records. This checks reader coverage and
 text agreement; individual boundary evidence remains in the catalogs.
+
+January and February 1987 numbered source review. Verified three January
+and eight February listings against their archived ordinals, including
+the Pascal scheduler programs and the gaps in the printer spooler
+listing. The loader, sprite processor and RAM disk listings account for
+six, 66 and four additional object-code rows respectively. Both monthly
+exports matched the rebuilt collection reader.
