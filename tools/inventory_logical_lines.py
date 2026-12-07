@@ -1084,6 +1084,11 @@ def indexed_block_joins(archive, corrections, spec, exported):
                 return []
             origins.pop(blank)
             text = text.replace(before, after)
+        if spec.get('scan_assembly_columns'):
+            projected = source_column_excerpt(text, spec)
+            if projected is None or len(projected.splitlines()) != len(text.splitlines()):
+                return []
+            text = projected + '\n'
         if text != exported:
             return []
     return [dict(export_row=n, join_index=e['join_index'],

@@ -10933,3 +10933,10 @@ Some successive recipes quote just the adjacent printed rows. Replaying
 them retains the assembled prefix and reproduces the full statement.
 The comparison now locates 439 joins. All 478 indexed BASIC
 comparisons passed.
+
+January 1988 article 0012, BGV2.bas. The indexed BASIC inventory now
+links both archived rows for each of the seven joins to its catalog
+replacement and export row. Statements 142 and 1220 continue into the
+next panel. Removing the printed hexadecimal prefixes after replaying
+the joins reproduced all 155 exported statements. All 478 indexed
+BASIC comparisons passed.
