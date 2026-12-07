@@ -1190,6 +1190,13 @@
             "match": "블럭이 떨\n        어지는",
             "replacement": "블럭이 떨어지는"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "for(;;) {\n    # : 새로운 블럭을 만들 때마다 게임판에 블럭을 create()하고 draw()한다.\n    # : 키보드 입력에 따라 블럭을 move(), move2()한다. 이 함수들은 is_sta(), draw() 함수를 이용한다.\n    # : 적당한 시간마다 블럭을 down()한다. 블럭이 더이상 아래로 떨어지지 않으면 새로운 블럭을 만들어야 함을 알린다. down() 함수도 is_sta(), draw()를 이용한다. 적당한 시간이란 블럭이 떨어지는 속도를 고려한 처리를 말한다.\n}",
+            "reason": "Each marked row describes one game-loop action."
+          }
         ]
       },
       "a-p273-example1-code": {
@@ -1197,14 +1204,28 @@
           "a-p273-example1-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct seven_type {\n  int sco,rot_n,co;\n  int shape[4][3][2];\n};\n\nclass block {\nprivate:\n  int x,y,rot,sd_idx;\n  seven_type *sdp;\npublic:\n  block() { }\n\n  int get_sco() { return sdp->sco; }\n  int get_sd_idx() { return sd_idx; }\n\n  void create();\n  void draw(int md);\n  int is_sta();\n  int down();\n  void move(int rx);\n  void move2();\n};",
+            "reason": "The fields, getters and method prototypes occupy separate rows."
+          }
+        ]
       },
       "a-p274-example2-code": {
         "blocks": [
           "a-p274-example2-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "void patxy(int x, int y, char *pat, int co)\n{\n  if (y<=0) return;\n  char far *vp=(char far *) (VIDEO_ADDRESS+(x*4+BorX*2+(y+BorY-1)*160));\n  *vp++=*pat++; *vp++=co; *vp++=*pat; *vp=co;\n}",
+            "reason": "The four video writes share one row following the pointer declaration."
+          }
+        ]
       },
       "a-p274-example3-code": {
         "blocks": [
@@ -1220,6 +1241,13 @@
         ],
         "omit_rows": [
           "                         4이므로 이처럼 표현한다."
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "struct seven_type {\n  int sco,rot_n,co;\n  int shape[4][3][2];",
+            "reason": "The two fields repeat the separate declarations in example 1."
+          }
         ]
       },
       "a-p274-example4-code": {
@@ -1233,6 +1261,13 @@
           "                 rot은 블럭의 중심점 좌표와 모양을 나타내고,",
           "     sd_idx, *sdp는 static으로, 메모리에 고정된",
           "       seven_data를 참조하는 데 쓰인다."
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "class block {\nprivate:\n  int x,y,rot,sd_idx;\n  seven_type *sdp;\n};",
+            "reason": "The access label and private fields repeat the layout of example 1."
+          }
         ]
       },
       "a-p275-example5-code": {
@@ -1240,7 +1275,14 @@
           "a-p275-example5-code"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "union { char ch[2]; int i; } Key;\n\nfor(;;) {\n  if (bioskey(1)) Key.i=bioskey(0);\n  else Key.i=0;\n  if (Key.ch[0]==27) return;        // ESCAPE - 게임에서 빠져 나온다.\n}",
+            "reason": "The key test, alternate assignment and Escape test occupy distinct rows."
+          }
+        ]
       },
       "a-p276-example6-code": {
         "blocks": [
@@ -1252,6 +1294,13 @@
             "match": "쌓고 블\n럭이 다시",
             "replacement": "쌓고 블럭이 다시"
           }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "check_time(struct time &Time, struct time &Act, int hund);\n\nfor (active=0; active<check_time(game_time,blk_time,speed); active++) {\n// 테트리스 블럭을 한 칸 아래로 이동. 그럴 수 없을 때는 블럭을 쌓고 블럭이 다시 만들어져야 함을 알림\n  }",
+            "reason": "The prototype precedes the loop and the comment describes its body."
+          }
         ]
       },
       "tet": {
@@ -1259,7 +1308,14 @@
           "a-list1"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "//\n// FILE: TET.CPP\n//\n// MAKER: Leem Kwang Sub 1992. 11. 5. thu.\n//\n\n#include <stdlib.h>\n#include <time.h>\n#include <bios.h>\n#include <conio.h>\n#include <stdio.h>\n#include <dos.h>\n\n#include \"tet.hpp\"\n\nint board[22][12], speed=30, score=0;\n\nvoid init_game()\n{\n  register i,j;\n\n  for (i=0; i<22; i++)          //board[][] 초기화\n    for (j=0; j<12; j++)\n      board[i][j]= (j==0 || j==11 || i==21) ? 2 : 0;\n  board[0][0]=1; board[0][11]=1;\n\n  Textxy(BorX+27,BorY+1,\"SCORE:\");    //화면 꾸미기\n  Textxy(BorX+27,BorY+3,\"BLOCK ID:\");\n  Textxy(BorX+27,BorY+5,\"SPEED: down /    hundseconds\");\n  Textxy(BorX+27,BorY+7,\"386 DX VGA TEXT MODE TETRIS\");\n}\n\nvoid game()\n{\n  register i,j;\n  int step=0, check, active;\n  struct time game_time, blk_time;  //시간 변수\n  block Block;                     //class block 변수\n  union { char ch[2]; int i; } Key; //키보드 변수\n\n  init_game();                     //게임의 초기화\n\n  draw_board(WE1_CO);              //게임판 그리기\n  for (;;) {\n    gettime(&game_time); //계속 현재 시간으로 바꾸어져야 한다\n\n    if (step==0) {      //블럭 생성\n      Block.create();\n      if (Block.is_sta()!=0) return; //게임을 끝냄\n\n      Block.draw(1); //블럭을 그린다. 윗부분은 클리핑된다\n\n      blk_time=game_time; //시간 변수 초기화\n      step=1;\n\n      score+=Block.get_sco(); //점수 증가\n      show_score(BorX+27+7,BorY+1,score); //화면에 상황 표시\n      Textxy(BorX+27+10,BorY+3,\"%d\",Block.get_sd_idx());\n      Textxy(BorX+27+14,BorY+5,\"%02d\",speed);\n    }\n\n    for(active=0;\n      active<check_time(game_time,blk_time,speed); active++) {\n      if (!Block.down()) {    //블럭 한 칸 떨어 뜨리기가 안될 경우\n        for (i=20; i>=1; i--) { //블럭이 한 줄 완성되었는가?\n          check=1;\n          for (j=1; j<=10; j++)\n            if (board[i][j]!=BLK_BOR) { check=0; break; }\n          if (check) { scroll_board(i); i++; }\n        }\n        step=0;      //블럭이 생성되어야 함을 알린다\n      }\n    }\n\n    if (bioskey(1)) Key.i=bioskey(0);    //키보드 처리\n    else Key.i=0;                      //입력이 없다\n    if (Key.ch[0]==27) return;          // ESCAPE - 게임 종료\n    else if (Key.ch[0]==' ') Block.move2(); // SPACE - 회전\n    else if (Key.ch[1]==75) Block.move(-1); // LEFT\n    else if (Key.ch[1]==77) Block.move(1);  // RIGHT\n    else if (Key.ch[1]==80) while (Block.down()); // DOWN directl\n    else if (Key.ch[0]=='i') init_high_score(); // \"tet.sco\"초기\n  }\n}\n\nmain()\n{\n  randomize(); load_high_score(); clrscr(); show_high_score();\n\n  game(); //테트리스 실행\n\n  wait_key(0); if (set_high_score()) save_high_score(); //최고점\n\n  Textxy(BorX+27,BorY+7,\n    \"After Game ... Study ... press any key ........\");\n\n  wait_key(1); wait_key(0); //키 입력을 기다림\n}",
+            "reason": "The final Textxy string argument is indented beneath the call. The nested board initialization loops have distinct bodies."
+          }
+        ]
       },
       "tet-header": {
         "blocks": [
@@ -1267,7 +1323,14 @@
         ],
         "format": "hpp",
         "joins": [],
-        "basename": "tet"
+        "basename": "tet",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "//\n// FILE: TET.HPP\n//\n// MAKER: Leem Kwang Sub 1992. 11. 5. thu.\n//\n\n#include <dos.h>\n\n#define BorX 0    // 게임판이 그려질 위치\n#define BorY 2\n\n#define BLK \"  \"  // 차있는 공간 모양\n#define EMP \" \"   // 빈 공간 모양\n\n#define EMP_BOR 0  // 빈 공간\n#define WE0_BOR 1  // 안보이는 벽\n#define WE1_BOR 2  // 보이는 벽\n#define BLK_BOR 3  // 테트리스 블럭\n\n#define WE1_CO 6    // 벽의 색깔\n\n#define SCO_SPD 100 // 속도가 증가할 수 있는 점수\n#define DEC_SPD 1   // 테트리스 블럭의 속도 증가치\n#define END_SPD 5   // 가장 빠른 속도\n\ntypedef unsigned long dword;\ntypedef unsigned int word;\ntypedef unsigned char byte;\n\nextern int board[22][12], speed, score;\n\nvoid beep();\nvoid cursor_off();\nvoid wait_key(int md);\nvoid patxy(int x, int y, char *pat, int co);\nvoid show_score(int x, int y, int sco);\nvoid draw_board(int co);\nvoid scroll_board(int low);\nvoid Textxy(int x, int y, char *s);\nvoid Textxy(int x, int y, char *fm, int val);\nint check_time(struct time &Time, struct time &Act, int hund);\n\nvoid show_high_score();\nvoid init_high_score();\nint set_high_score();\nvoid load_high_score();\nvoid save_high_score();\n\n//------------\n// tet_b.cpp : board[][], patxy()\n//------------\nstruct seven_type {\n  int sco,rot_n,co;\n  int shape[4][3][2];\n};\n\nclass block {\nprivate:\n  int x,y,rot,sd_idx;\n  seven_type *sdp;\npublic:\n  block() { }\n\n  int get_sco() { return sdp->sco; }\n  int get_sd_idx() { return sd_idx; }\n\n  void create();\n  void draw(int md);\n  int is_sta();\n  int down();\n  void move(int rx);\n  void move2();\n};",
+            "reason": "Each constant has its own directive and each class member has a declaration row."
+          }
+        ]
       },
       "tet_b": {
         "blocks": [
@@ -1275,21 +1338,42 @@
           "b-list3"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "//\n// FILE: TET_B.CPP\n//\n// MAKER: Leem Kwang Sub 1992. 11. 5. thu,\n//\n\n#include <time.h>\n#include <stdlib.h>\n\n#include \"tet.hpp\"\n\n//---------\n// static :\n//---------\nstatic seven_type seven_data[7]=\n  {{20,4,15, 1,0,-1, 0,-1,1, 0,-1,0, 1,1,1,\n           1,0, 1,-1,-1,0, 0,-1,-1,-1,0,1},\n   {19,2,14, 1,0, 2, 0,-1,0, 0,-1, 0,-2,0,1,   },\n   {20,4,13, 1,0,-1, 0, 0,1, 1, 0, 0,-1,0,1,\n           1,0, 0,-1,-1,0, 0,-1,-1, 0,0,1},\n   {19,2,12, 1,0,-1, 1, 0,1, 1, 0, 0,-1,1,1,   },\n   {19,2,11, -1,0, 0, 1, 1,1, 1, 0, 1,-1,0,1,   },\n   {18,1,10, 1,0, 0, 1, 1,1,   },\n   {20,4, 9, 1,0,-1, 0, 1,1, 1,-1, 0,-1,0,1,\n           1,0,-1,-1,-1,0, 0,-1,-1, 1,0,1}};\n\n//--------------\n// class block :\n//--------------\nvoid block::create() {\n  int x_=random(8)+2;\n\n  sd_idx=random(7); // 7개의 블럭 중 하나\n  if (sd_idx==1 && x_==9) x_=8; // 예외 처리\n  x=x_; y=0; rot=0; sdp=&seven_data[sd_idx];\n}\n\nvoid block::draw(int md) {\n  register i;\n  char *pat=(md)?BLK:EMP; //어떤 모양인가?\n\n  patxy(x,y,pat,sdp->co); //중심 그리기\n  for (i=0; i<3; i++) //나머지 그리기\n    patxy(x+sdp->shape[rot][i][0],y+sdp->shape[rot][i][1],\n        pat,sdp->co);\n}\n\nint block::is_sta() {\n  register i;\n  int sta=EMP_BOR; //초기화\n\n  if (board[y][x]>sta) sta=board[y][x]; //중심좌표로 비교\n  for (i=0; i<3; i++) //나머지 좌표로 비교\n    if (board[y+sdp->shape[rot][i][1]]\n             [x+sdp->shape[rot][i][0]]>sta)\n      sta=board[y+sdp->shape[rot][i][1]][x+sdp->shape[rot][i][0]\n  return sta;\n}\n\nint block::down() {\n  register i;\n\n  y++;\n  if (is_sta()!=EMP_BOR) { //블럭이 떨어질 수 없음\n    y--;\n    board[y][x]=BLK_BOR; //board 속성 바꾸기\n    for (i=0; i<3; i++)\n      board[y+sdp->shape[rot][i][1]][x+sdp->shape[rot][i][0]]\n        =BLK_BOR;\n    return 0;\n  }\n  y--; draw(0); y++; draw(1);\n  return 1; //블럭이 제대로 떨어짐\n}\n\nvoid block::move(int rx) {\n  x+=rx; //왼쪽 또는 오른쪽\n  if (is_sta()!=EMP_BOR) { x-=rx; return; }\n  x-=rx; draw(0); x+=rx; draw(1);\n}\n\nvoid block::move2() {\n  int old_rot=rot;\n\n  rot=(rot+1)%sdp->rot_n; //회전 변수 바꾸기\n  if (is_sta()!=EMP_BOR) { rot=old_rot; return; }\n  rot=old_rot; draw(0); rot=(rot+1)%sdp->rot_n; draw(1);\n}",
+            "reason": "The piece records group coordinates in aligned rows. The second board index and patxy arguments continue at a deeper indent."
+          }
+        ]
       },
       "tet_t": {
         "blocks": [
           "b-list4"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "//\n// FILE: TET_T.CPP\n//\n// MAKER: Leem Kwang Sub 1992. 11. 5. thu.\n//\n\n#include <conio.h>\n#include <stdio.h>\n#include <bios.h>\n#include <dos.h>\n\n#include \"tet.hpp\"\n\n//0xB0000000:MDA, 0xB8000000:VGA, if you have MDA,\n//change follow define\n#define VIDEO_ADDRESS 0xB8000000    // VGA 비디오 어드레스\n\nvoid beep() //소리\n{\n  for (register i=20000; i>=0; i-=20) sound(i);\n  nosound();\n}\n\nvoid cursor_off() //커서 안보이기\n{\n  _AH=2; _BH=0; _DH=25; _DL=0; geninterrupt(0x10);\n}\n\nvoid wait_key(int md)\n// 0:clearkeyboard buffer 1:untill key pressed\n{\n  if (md) while(!bioskey(1));\n  else while(bioskey(1)) bioskey(0);\n}\n\nvoid patxy(int x, int y, char *pat, int co)\n{\n  if (y<=0) return; //화면 클리핑\n  char far *vp=\n    (char far *) (VIDEO_ADDRESS+(x*4+BorX*2+(y+BorY-1)*160));\n  *vp++=*pat++; *vp++=co; *vp++=*pat; *vp=co;\n}\n\nvoid show_score(int x, int y, int sco)\n{\n  static int check=SCO_SPD;\n\n  Textxy(x,y,\"%d\",sco);\n  if (sco>=check) {\n    check+=SCO_SPD;\n    speed-=DEC_SPD;\n    if (speed<=END_SPD) speed=END_SPD;\n  }\n}\n\nvoid draw_board(int co)\n{\n  register i,j;\n  for (i=0; i<22; i++) //보이는 벽의 속성만 그림\n    for (j=0; j<12; j++)\n      if (board[i][j]==2) patxy(j,i,BLK,co);\n}\n\nvoid scroll_board(int low)\n{\n  register i,j;\n  dword far *vp, far *vp2;\n\n  beep();\n\n  for (i=low; i>=1; i--) {\n    for (j=1; j<=10; j++) board[i][j]=board[i-1][j];\n    vp=(dword far *) (VIDEO_ADDRESS+(4+(i-1+BorY)*160));\n    vp2=vp-40;\n    for (j=1; j<=10; j++) *vp++=*vp2++;\n  }\n}\n\nvoid Textxy(int x, int y, char *s)\n{\n  gotoxy(x,y);\n  printf(s);\n  cursor_off();\n}\n\nvoid Textxy(int x, int y, char *fm, int val)\n{\n  gotoxy(x,y);\n  printf(fm,val);\n  cursor_off();\n}\n\nint check_time(struct time &Time, struct time &Act, int hund)\n{\n  int iTime=Time.ti_sec*100+Time.ti_hund;\n  int iAct=Act.ti_sec*100+Act.ti_hund;\n  int act_n=0, rest;\n\n  if (iAct>iTime) iTime+=6000;\n\n  act_n=(iTime-iAct)/hund; //hund 1..100..\n  if (act_n) {\n    rest=act_n*hund;\n\n    Act.ti_hund+=rest%100;\n    if (Act.ti_hund>=100) {\n      Act.ti_hund-=100;\n      Act.ti_sec++;\n    }\n\n    Act.ti_sec+=rest/100;\n    if (Act.ti_sec>=60) {\n      Act.ti_sec-=60;\n      Act.ti_min++;\n\n      if (Act.ti_min>=60) {\n        Act.ti_min=0;\n        Act.ti_hour++;\n\n        if (Act.ti_hour>=24) Act.ti_hour=0;\n      }\n    }\n  }\n  return act_n;\n}",
+            "reason": "The video-address comments have separate // prefixes. The pointer initializer is indented beneath the assignment."
+          }
+        ]
       },
       "tet_s": {
         "blocks": [
           "b-list5"
         ],
         "format": "cpp",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "//\n// FILE: TET_S.CPP\n//\n// MAKER: Leem Kwang Sub 1992. 11. 5. thu.\n//\n\n#include <conio.h>\n#include <stdio.h>\n#include <bios.h>\n#include <string.h>\n#include <ctype.h>\n#include <stdlib.h>\n\n#include \"tet.hpp\"\n\n#define ScorM 7 // 사람수\n#define NameM 20 // 이름 길이\n\n#define SH_X 27\n#define SH_Y 11\n#define SH_X2 33\n\nstatic int scorF[ScorM]; //점수\nstatic char nameF[ScorM][NameM]; //이름\n\nvoid show_high_score()\n{\n  register i;\n\n  for (i=0; i<ScorM; i++) {\n    gotoxy(SH_X,SH_Y+i*2); clreol();\n    Textxy(SH_X,SH_Y+i*2,\"%d\",scorF[i]);\n    Textxy(SH_X2,SH_Y+i*2,nameF[i]);\n  }\n}\n\nvoid init_high_score() {\n  register i,j;\n  char str[7]=\"tetris\";\n\n  for (i=0; i<ScorM; i++) {\n    scorF[i]=0; //점수 변수를 0으로 만든다\n    for (j=0; j<7; j++) nameF[i][j]=str[j];\n  }\n\n  save_high_score();\n}\n\nvoid get_string(int x, int y, char *str, int len)\n//len만큼 문자 읽음\n{\n  char *sp=str;\n  union { char ch[2]; int i; } Key;\n\n  do {\n    Key.i=bioskey(0);\n\n    gotoxy(x,y); clreol();\n\n    if (Key.ch[0]==8 && strlen(str)>0) sp--;\n    else if (isprint(Key.ch[0]) &&\n             strlen(str)<len) *sp++=Key.ch[0];\n    *sp='\\0';\n\n    Textxy(x,y,str);\n\n  } while(Key.ch[0]!='\\r'); //엔터키\n}\n\nint set_high_score()\n{\n  register i,j;\n  int wh;\n\n  for (wh=0; wh<ScorM; wh++) if (score>scorF[wh]) break;\n  if (wh!=ScorM) {\n    for (i=ScorM-2; i>=wh; i--) {\n      scorF[i+1]=scorF[i];\n      for (j=0; j<NameM; j++) nameF[i+1][j]=nameF[i][j];\n    }\n    scorF[wh]=score; nameF[wh][0]='\\0';\n    show_high_score();\n\n    Textxy(SH_X,9,\"Good Score ... input name ...\");\n    get_string(SH_X2,wh*2+SH_Y,nameF[wh],NameM);\n    return (1);\n  }\n  return (0);\n}\n\nvoid load_high_score()\n{\n  FILE *out;\n\n  if ((out=fopen(\"tet.sco\",\"rb\"))==NULL) {\n    Textxy(1,25,\"file open error ... is not tet.sco ...\");\n    exit(1);\n  }\n\n  fread(scorF,2,ScorM,out);\n  fread(nameF,NameM,ScorM,out);\n\n  fclose(out);\n}\n\nvoid save_high_score()\n{\n  FILE *out;\n\n  if ((out=fopen(\"tet.sco\",\"wb\"))==NULL) {\n    Textxy(1,25,\"file open error ... can not save tet.sco ...\");\n    exit(1);\n  }\n\n  fwrite(scorF,2,ScorM,out);\n  fwrite(nameF,NameM,ScorM,out);\n\n  fclose(out);\n}",
+            "reason": "The length check aligns beneath the isprint condition. The score and name arrays have separate declarations."
+          }
+        ]
       }
     },
     "0023": {

@@ -7685,3 +7685,10 @@ Recorded Keep for these boundaries and the console, environment entries,
 MENU fields and command examples. Joined the disk_check condition where
 listing 1 provides the same expression on one line. All 237 reader exports
 matched the previous build with only that join applied.
+
+December 1992 article 0017, Tetris examples and five source files.
+Recorded Keep for 544 boundaries in twelve exports. The seven shape
+records use repeated coordinate groupings. In the drawing routine the
+second board index continues at a deeper indent. The annotated game loop
+retains one explanation per action after its existing joins. All 237
+December reader exports matched the previous build byte for byte.
