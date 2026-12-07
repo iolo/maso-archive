@@ -9926,3 +9926,9 @@ Reviewed fifteen assembler, dump and command examples. The mark beside
 EB at 1AD0 lies within an eight-byte symbol-dump row. In article 0038
 the origin and all nine instructions correspond between the source and
 addressed report. The March reader export matched the preceding build.
+
+March 1985 article 0042, vocabulary editor transcripts. Reviewed four
+examples. In W5 the response arrow appears alone beneath the definition.
+CHECK lines 1270 and 1280 print the definition and response prompt on
+successive rows, establishing Keep at that break. The March reader
+export matched the preceding build.

@@ -3593,28 +3593,32 @@
           "command-e-example"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The E4 command precedes a record summary. Each of the four field prompts has its own Return mark before the final command prompt."
       },
       "command-t-questions": {
         "blocks": [
           "command-t-questions"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. Each completed question includes a Y response on the same row. CHECK lines 750 and 770 print the question, read the answer and echo it before the next prompt."
       },
       "command-w-example1": {
         "blocks": [
           "command-w-example1"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. CHECK lines 360, 370 and 380 print the word, definition and synonym/antonym display on separate rows. Line 1270 prints the e> definition with a newline. Line 1280 then prints its response arrow on a fresh row."
       },
       "command-w-example2-a": {
         "blocks": [
           "command-w-example2-a"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all breaks. The W5 invocation, record identifier, omission band and cursor-bearing word edit each occupy a separate transcript row."
       },
       "command-w-example2-b": {
         "blocks": [
