@@ -1595,14 +1595,33 @@
           "a-mail-command"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "$ mail tia-single@makerketplace.com\nSubject:<ENTER>\n<CTRL-D>",
+            "reason": "The shell invocation, subject prompt and end-of-input keystroke are separate interactions."
+          }
+        ]
       },
       "a-mail-headers": {
         "blocks": [
           "a-mail-headers"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [
+          {
+            "match": "TIACODE:dbc151bcce3fe9b24eb2dec5c6717a2300b2892b7b68616e612e6\ne6d2e6b72",
+            "replacement": "TIACODE:dbc151bcce3fe9b24eb2dec5c6717a2300b2892b7b68616e612e6e6d2e6b72"
+          }
+        ],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "From: tia-single@marketplace.com\nSubject: TIA Single User Eval License\nReply-To: tia-single@marketplace.com\nErrors-To: tia-errors@marketplace.com\nStatus: RO",
+            "reason": "Each row begins a distinct named mail header, including Errors-To at the top of the following page."
+          }
+        ]
       },
       "b-ftp-sites": {
         "blocks": [
@@ -1623,7 +1642,14 @@
           "b-host-address-output"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "Addresses of nameservers:\n  1.1.1.3 xxx.xxx.xx.xx\n  1.1.1.4 xxx.xxx.xx.xx",
+            "reason": "The heading introduces two indented nameserver entries, each on a separate output row."
+          }
+        ]
       },
       "b-news-servers": {
         "blocks": [

@@ -7968,3 +7968,11 @@ and all three class examples. Kept the indented style expression, the
 optional WITH clause in the class grammar, the nested procedure and
 class endings, and the two separately listed method names. Verified
 the full March reader export byte for byte against the preceding build.
+
+March 1995 article 0050, TIA example message and terminal interactions.
+The TIACODE field reaches the column edge on printed page 486 (archived
+page 494). Its remaining nine hexadecimal characters appear alone on
+the next row before a blank line. Joined the two parts without a space.
+Kept the separate mail headers across the page turn, the command and
+prompt rows, and the nameserver entries. Verified the full March reader
+export with only the field-value join applied.
