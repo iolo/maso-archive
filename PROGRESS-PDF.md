@@ -6284,3 +6284,11 @@ game banners repeat a zero and apostrophe on every row. December
 the same 10 on FOR, PRINT and NEXT. Keep the separate statements and
 their printed numbers. All 167 reader article projections regenerated
 exactly.
+
+February 1987 article 0027, page 157, second BASIC sprite listing.
+Keep 16 numbered boundaries and join the split in line 70. The scan
+places &H1B02, at the right edge of the continuation row. Read that
+address after the unfinished VPOKE and the left-hand 0 as its value.
+The following colon introduces the write to &H1B03. The catalog
+retains the physical fragment order alongside the logical statement.
+Only article 0027 changed in the February reader projection.

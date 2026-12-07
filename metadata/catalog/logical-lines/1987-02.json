@@ -1162,7 +1162,25 @@
         "items": [
           "basic2"
         ],
-        "format": "bas"
+        "format": "bas",
+        "boundaries": [
+          {
+            "decision": "Keep",
+            "match": "10 SCREEN 2,2:CLS:B$=\"\"\n20 FOR I= 0 TO 31\n30 READ A$\n40 B$=B$+CHR$(VAL(\"&H\"+A$))\n50 NEXT I\n60 SPRITE$(0)=B$\n70 TIME= 0:VPOKE &H1B00,50:VPOKE",
+            "reason": "Each numbered statement begins on its own printed row."
+          },
+          {
+            "decision": "Keep",
+            "match": "0:VPOKE &H1B03,15          &H1B02,\n80 FOR I= 0 TO 255\n90 VPOKE&H1B01,I\n100 NEXT I\n110 B#=TIME\n120 SCREEN 0:PRINT B#/60\n130 END\n140 DATA FF,FF,FF,FF,FF,FF,FF,FF\n150 DATA FF,FF,FF,FF,FF,FF,FF,FF\n160 DATA FF,FF,FF,FF,FF,FF,FF,FF\n170 DATA FF,FF,FF,FF,FF,FF,FF,FF",
+            "reason": "The continuation ends before line 80. Each following row begins a separately numbered statement through line 170."
+          },
+          {
+            "decision": "Join",
+            "match": "70 TIME= 0:VPOKE &H1B00,50:VPOKE\n0:VPOKE &H1B03,15          &H1B02,",
+            "replacement": "70 TIME= 0:VPOKE &H1B00,50:VPOKE &H1B02,0:VPOKE &H1B03,15",
+            "reason": "Page 157 places the address and comma at the far right of the continuation row. They supply the missing address after the second VPOKE, and the left fragment begins with its value 0 before the third VPOKE. Line 80 resumes the numbered sequence."
+          }
+        ]
       }
     },
     "0028": {
