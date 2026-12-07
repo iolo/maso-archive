@@ -9691,3 +9691,11 @@ matches the preceding address plus its data-field count. Article 0002
 ends its first run at 0500 and resumes at 0800. Article 0008 retains
 the short endpoint rows of the spin and shape object listings. All 174
 December exports matched the existing reader.
+
+December 1984 articles 0013, 0024, 0027 and 0035. Recorded Keep decisions
+for eight restored listings and examples. The 64-column assembler report
+has eight addressed object-code continuations in addition to its 215
+numbered source rows. The sound-clock report numbers all 155 rows.
+The paired machine-code tables repeat the same address groups, and the
+perspective examples delimit drawing commands and DATA records. All 174
+December reader entries matched the preceding build.

@@ -514,7 +514,8 @@
           "spc-clock-assembly-list1"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 154 boundaries. The assembler assigns consecutive row numbers 0000 through 0154, including the opening comment rows."
       },
       "spc-clock-basic-list2": {
         "blocks": [
@@ -582,14 +583,16 @@
           "p237-question-machine"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the heading and the three address records separate. The question and answer repeat addresses 0014, 0100 and 0200 with matching byte groups."
       },
       "p237-answer-machine": {
         "blocks": [
           "p237-answer-machine"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the heading and the three address records separate. The question and answer repeat addresses 0014, 0100 and 0200 with matching byte groups."
       },
       "p238-q3-in": {
         "blocks": [
@@ -687,14 +690,16 @@
           "p133-draw-sequence"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep all 15 boundaries. Each MOVE or DRAW takes its own coordinate triple."
       },
       "data-layout": {
         "blocks": [
           "p140-data-model"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the example heading, numbered DATA rows, vertical ellipsis and annotated terminator on separate rows."
       },
       "data-example": {
         "blocks": [
@@ -714,7 +719,8 @@
             "match": "300,-100,400,\n    -100",
             "replacement": "300,-100,400,-100"
           }
-        ]
+        ],
+        "boundary_review": "Keep the three DATA records ending in 9999,9999, their blank separators and the final standalone DATA terminator."
       },
       "perspective-applesoft": {
         "blocks": [
@@ -2447,7 +2453,8 @@
           "column64-assembly-list1"
         ],
         "format": "txt",
-        "joins": []
+        "joins": [],
+        "boundary_review": "Keep the numbered assembler report rows and the eight address-only object-code continuation rows at E87D–E89E. Each continuation has its own address and an empty source field."
       },
       "column64-font-data-list2": {
         "blocks": [
@@ -2469,7 +2476,8 @@
           "rows": 215,
           "object_continuations": 8,
           "continuation_pattern": "\\t[0-9A-F]{4}\\t(?:[0-9A-F]{2}){1,4}\\t+"
-        }
+        },
+        "boundary_review": "Keep all 214 boundaries. The 215 source rows correspond to numbered report entries 0000 through 0214."
       }
     },
     "0028": {
