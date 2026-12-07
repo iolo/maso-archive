@@ -10859,3 +10859,11 @@ The audit records both row IDs and the resulting export row for 4,779
 confirmed joins. Of those, 3,261 insert no character and 1,518 insert
 one space. Explicit indentation removals retain the exact removed
 prefix in the inventory. All 478 indexed BASIC comparisons passed.
+
+December 1984 article 0013, perspective drawing in Applesoft BASIC,
+pages 141–144. Replayed the two indexed sections in order and located
+67 joins in the combined 273-row export. The three reviewed blank
+rows at 170, 190 and 207 remain part of the output row numbering.
+The join at export row 269 removes two indentation spaces before
+appending the second fragment without a separator. All 478 indexed
+BASIC comparisons passed.
