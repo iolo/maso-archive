@@ -5664,3 +5664,13 @@ function example. Each directive and each vertical ellipsis occupies
 its own row. The catalog pins both panel digests. The volume export
 added exactly those two files to the reader projection, and the
 collection reader audit verified 7,688 exports.
+
+March 1984 article 0019, 자동실행 테이프의 전모, pages 110–112. Added
+six copyable listings to the PDF projection using the corresponding
+archived scan text blocks. Each catalog entry identifies its source
+block and pins the PDF figure. On page 110, Keep both breaks between
+the three screen-code rows addressed 300, 308 and 310. The five panels
+on pages 111–112 reproduce the previously reviewed address and legend
+boundaries, including the placeholder split across 0328 and 0330.
+Both witnesses now export 13 listings for this article. The reader
+audit checked 7,694 collection exports after the addition.

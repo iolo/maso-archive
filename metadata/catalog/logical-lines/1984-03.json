@@ -2829,6 +2829,132 @@
         ],
         "format": "txt",
         "joins": []
+      },
+      "opening-screen-code-image": {
+        "format": "txt",
+        "figure_panels": [
+          {
+            "region": "opening-r36",
+            "sha256": "19f5741849b2670aa673755b2d56f0b7b8ac87faa276c7585a4eeda7327ffe49",
+            "transcript": [
+              "300-200.240R",
+              "308-1000.100",
+              "310-CR1000G↵"
+            ],
+            "source_block": "opening-screen-code-image-text",
+            "source_article": "archive/scans/1984-03/restoration/whole-issue/articles/0019/article.json"
+          }
+        ]
+      },
+      "opening-game-keyboard-dump-image": {
+        "format": "txt",
+        "figure_panels": [
+          {
+            "region": "opening-r44",
+            "sha256": "942deddeb0b51d6b739cf30c8c4e0b507a025c984ca0c56f88ccea777d7e5c49",
+            "transcript": [
+              "0300- B2 B0 B0 AE B2 B4 B0 D2",
+              "0308- C3 B0 B5 B0 BA B0 A0 CE",
+              "0310- C3 B0 B5 B7 BA B0 A0 CE",
+              "0318- C3 B0 B5 B4 BA B0 A0 CE",
+              "0320- C3 B0 B5 B2 BA B0 A0 CE",
+              "0328- [시작번지] AE [끝번",
+              "0330- 지] D2 [시작번지] C7 8D"
+            ],
+            "source_block": "opening-game-keyboard-dump-image-text",
+            "source_article": "archive/scans/1984-03/restoration/whole-issue/articles/0019/article.json"
+          }
+        ]
+      },
+      "opening-game-screen-dump-image": {
+        "format": "txt",
+        "figure_panels": [
+          {
+            "region": "opening-r48",
+            "sha256": "106a0068e1cdc1e8397d2c76664aec7b43527876a30abad3e778fd3a81cc34f7",
+            "transcript": [
+              "300-200.240R",
+              "308-C050:0 N",
+              "310-C057:0 N",
+              "318-C054:0 N",
+              "320-C052:0 N",
+              "328-[①].[②",
+              "330-]R[③]G↵",
+              "① 시작번지",
+              "② 끝번지",
+              "③ 시작번지",
+              "↵ 리턴"
+            ],
+            "source_block": "opening-game-screen-dump-image-text",
+            "source_article": "archive/scans/1984-03/restoration/whole-issue/articles/0019/article.json"
+          }
+        ]
+      },
+      "ending-snack-screen-dump": {
+        "format": "txt",
+        "figure_panels": [
+          {
+            "region": "ending-r07",
+            "sha256": "77ea7ca66bfb2b822a68d44d42754d6be572fecc33424d843c7ebe915aaddd90",
+            "transcript": [
+              "300-200.240R",
+              "308-C050:0 N",
+              "310-C057:0 N",
+              "318-C054:0 N",
+              "320-C052:0 N",
+              "328-¹[06FD].²[960",
+              "330-0]R06FDG↵",
+              "① 시작번지",
+              "② 끝번지",
+              "↵ 리턴"
+            ],
+            "source_block": "ending-snack-screen-dump-text",
+            "source_article": "archive/scans/1984-03/restoration/whole-issue/articles/0019/article.json"
+          }
+        ]
+      },
+      "ending-make-keyboard-dump": {
+        "format": "txt",
+        "figure_panels": [
+          {
+            "region": "ending-r14",
+            "sha256": "f7cbe9f61fc6aa914e5bd0ff2bcfe5b6d32f5006872f30a6ff37335f3b073c56",
+            "transcript": [
+              "0300- B2 B0 B0 AE B2 B4 B0 D2",
+              "0308- C3 B0 B5 B0 BA B0 A0 CE",
+              "0310- C3 B0 B5 B7 BA B0 A0 CE",
+              "0318- C3 B0 B5 B4 BA B0 A0 CE",
+              "0320- C3 B0 B5 B2 BA B0 A0 CE",
+              "0328- [시작번지] AE [끝번",
+              "0330- 지] D2 [시작번지] C7 8D"
+            ],
+            "source_block": "ending-make-keyboard-dump-text",
+            "source_article": "archive/scans/1984-03/restoration/whole-issue/articles/0019/article.json"
+          }
+        ]
+      },
+      "ending-make-screen-dump": {
+        "format": "txt",
+        "figure_panels": [
+          {
+            "region": "ending-r16",
+            "sha256": "20b3f79d64a1963fe42170dd89265074686b87f92e97c12385d73d09a547b0a7",
+            "transcript": [
+              "300-200.240R",
+              "308-C050:0 N",
+              "310-C057:0 N",
+              "318-C054:0 N",
+              "320-C052:0 N",
+              "328-[①].[②",
+              "330-]R[③]G↵",
+              "① 시작번지",
+              "② 끝번지",
+              "③ 시작번지"
+            ],
+            "source_block": "ending-make-screen-dump-text",
+            "source_article": "archive/scans/1984-03/restoration/whole-issue/articles/0019/article.json"
+          }
+        ]
       }
     },
     "0020": {
