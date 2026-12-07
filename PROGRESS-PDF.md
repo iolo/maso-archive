@@ -8974,3 +8974,9 @@ through 2000 and all 37 group headings and SUM rows. Keep the 868
 surviving boundaries after the two recorded joins. A clean build
 matched every download to its collection reader entry and accounted
 for the internal newlines in all 206 exports.
+
+December 1987 article 0038, RCOS and RAMDISK monitor dumps. Verified
+both DS command ranges against every restored row address. RCOS runs
+from C000 to CAC0 and RAMDISK from 9000 to 9620, both in eight-byte
+steps through the final partial row. Recorded 542 Keep boundaries.
+All 78 rebuilt December reader entries matched the collection projection.

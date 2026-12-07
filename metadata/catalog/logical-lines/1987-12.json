@@ -1502,7 +1502,8 @@
             "replacement": "C930 05 36 20 23 10 FB E1 AF :19\nC938 DD 77 04 DD 77 05 DD 77 :05",
             "reason": "Consecutive addressed rows each have eight cells and a checksum. Remove intervening layout space."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 345 surviving boundaries. The DS command gives the range C000–CAC0. Each addressed row starts eight bytes after the previous one, including the final partial row. Existing joins remove blank layout rows between records."
       },
       "RCOS": {
         "items": [
@@ -1557,7 +1558,8 @@
             "replacement": "9530 4D F3 01 00 02 CD D9 F1 :DA\n9538 D1 E5 2A 4D F3 01 00 02 :23",
             "reason": "Consecutive addressed rows each have eight cells and a checksum. Remove intervening layout space."
           }
-        ]
+        ],
+        "boundary_review": "Keep all 197 surviving boundaries. The DS command gives the range 9000–9620. Each addressed row starts eight bytes after the previous one, including the final partial row. Existing joins remove blank layout rows between records."
       },
       "golden-box-page-selection": {
         "block": "p066-03",
