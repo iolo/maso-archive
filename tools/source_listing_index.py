@@ -2,6 +2,7 @@
 import argparse
 import json
 import re
+from collections import defaultdict
 from functools import lru_cache
 from pathlib import Path
 
@@ -390,7 +391,7 @@ def volume_coverage(entries, candidates):
 
 def build(output):
     read_record = lru_cache(maxsize=16)(read)
-    entries = []
+    by_article = defaultdict(list)
     seen = set()
     supporting = {}
     for item in listing_definitions(read_record):
@@ -413,8 +414,18 @@ def build(output):
             raise ValueError(f'Duplicate listing {key}')
         seen.add(key)
         witnesses = [witness(s, volume, article, read_record) for s in item['witnesses']]
-        entries.append(dict(item, label=item.get('label') or witnesses[0]['caption'], key=key, language=item.get('language'), machine=item.get('machine'),
+        by_article[volume, article].append(dict(item, label=item.get('label') or witnesses[0]['caption'], key=key, language=item.get('language'), machine=item.get('machine'),
                             witnesses=witnesses))
+    entries = []
+    for _, listings in sorted(by_article.items()):
+        first = listings[0]['witnesses'][0]
+        if all(e['witnesses'][0]['package'] == first['package'] for e in listings):
+            page_key = 'pdf_index' if first['medium'] == 'pdf' else 'source_index'
+            page_order = {page[page_key]: position for position, page in
+                          enumerate(read_record(first['package'])['pages'])}
+            # Preserve the reviewed sequence for listings beginning on the same page.
+            listings.sort(key=lambda e: page_order[e['witnesses'][0]['regions'][0]['page_index']])
+        entries.extend(listings)
     output.mkdir(parents=True, exist_ok=True)
     candidates = candidate_inventory(entries, supporting)
     coverage = volume_coverage(entries, candidates)

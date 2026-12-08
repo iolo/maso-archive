@@ -47,6 +47,14 @@ class SourceListingPilotTests(unittest.TestCase):
             self.assertEqual(len(candidates), 7756)
             self.assertTrue(all(c['pending_exports'] == 0 for c in coverage.values()))
             entries = json.loads((root / 'one/index.json').read_text())
+            previous_page = {}
+            for entry in entries:
+                primary = entry['witnesses'][0]
+                page = primary['regions'][0]['printed_page']
+                if str(page).isdecimal():
+                    package = primary['package']
+                    self.assertGreaterEqual(int(page), previous_page.get(package, 0), entry['key'])
+                    previous_page[package] = int(page)
             source_regions = {
                 (entry['volume'], entry['article'], witness['medium'], anchor['region'])
                 for entry in entries for witness in entry['witnesses'] for anchor in witness['regions']
