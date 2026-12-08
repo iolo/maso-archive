@@ -171,7 +171,10 @@
         "forms": {
           "listing1": "source"
         },
-        "caption_block": "caption1"
+        "caption_block": "caption1",
+        "facsimile_panels": [
+          "figure1"
+        ]
       }
     ],
     "language": "BASIC"
@@ -188,7 +191,10 @@
         "forms": {
           "listing2": "source"
         },
-        "caption_block": "caption2"
+        "caption_block": "caption2",
+        "facsimile_panels": [
+          "figure2"
+        ]
       }
     ],
     "language": "BASIC"
@@ -205,7 +211,10 @@
         "forms": {
           "listing3": "source"
         },
-        "caption_block": "caption3"
+        "caption_block": "caption3",
+        "facsimile_panels": [
+          "figure3"
+        ]
       }
     ],
     "language": "BASIC"
@@ -222,7 +231,10 @@
         "forms": {
           "listing4": "source"
         },
-        "caption_block": "caption4"
+        "caption_block": "caption4",
+        "facsimile_panels": [
+          "figure4"
+        ]
       }
     ],
     "language": "BASIC"
@@ -239,7 +251,10 @@
         "forms": {
           "listing8": "source"
         },
-        "caption_block": "caption8"
+        "caption_block": "caption8",
+        "facsimile_panels": [
+          "figure8"
+        ]
       }
     ],
     "language": "BASIC"
@@ -256,7 +271,10 @@
         "forms": {
           "save-disassembly": "disassembly"
         },
-        "caption_block": "caption3"
+        "caption_block": "caption3",
+        "facsimile_panels": [
+          "figure3"
+        ]
       }
     ],
     "language": "6502 assembly"
@@ -273,7 +291,10 @@
         "forms": {
           "load-disassembly": "disassembly"
         },
-        "caption_block": "caption4"
+        "caption_block": "caption4",
+        "facsimile_panels": [
+          "figure4"
+        ]
       }
     ],
     "language": "6502 assembly"

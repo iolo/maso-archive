@@ -57,7 +57,10 @@
           "d-calc-code": "source",
           "d-bison-run": "build and run transcript"
         },
-        "caption_block": "d-calc-caption"
+        "caption_block": "d-calc-caption",
+        "facsimile_panels": [
+          "d-calc-original"
+        ]
       }
     ]
   },
@@ -326,7 +329,10 @@
           "f-make-repeat-session": "repeat build transcript",
           "f-make-build-code": "compiler commands"
         },
-        "caption_block": "f-makefile-caption"
+        "caption_block": "f-makefile-caption",
+        "facsimile_panels": [
+          "f-makefile-original"
+        ]
       }
     ]
   },
@@ -1594,7 +1600,10 @@
         "forms": {
           "a-process-code": "source"
         },
-        "caption_block": "a-process-caption"
+        "caption_block": "a-process-caption",
+        "facsimile_panels": [
+          "a-process-figure"
+        ]
       }
     ],
     "language": "C"
@@ -4737,7 +4746,10 @@
         "forms": {
           "a-anchor-template": "source"
         },
-        "caption_block": "a-anchor-caption"
+        "caption_block": "a-anchor-caption",
+        "facsimile_panels": [
+          "a-anchor-image"
+        ]
       }
     ],
     "language": "VRML"
@@ -4754,7 +4766,10 @@
         "forms": {
           "b-inline-template": "source"
         },
-        "caption_block": "b-inline-caption"
+        "caption_block": "b-inline-caption",
+        "facsimile_panels": [
+          "b-inline-image"
+        ]
       }
     ],
     "language": "VRML"

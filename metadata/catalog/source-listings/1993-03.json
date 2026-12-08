@@ -84,7 +84,10 @@
         "forms": {
           "a-p212-example1-code": "source"
         },
-        "caption_block": "a-p212-example1-caption"
+        "caption_block": "a-p212-example1-caption",
+        "facsimile_panels": [
+          "a-p212-example1"
+        ]
       }
     ],
     "language": "C++"
@@ -149,7 +152,10 @@
         "forms": {
           "a-p214-example2-code": "source"
         },
-        "caption_block": "a-p214-example2-caption"
+        "caption_block": "a-p214-example2-caption",
+        "facsimile_panels": [
+          "a-p214-example2"
+        ]
       }
     ],
     "language": "C++"
@@ -166,7 +172,10 @@
         "forms": {
           "a-p214-example3-code": "source"
         },
-        "caption_block": "a-p214-example3-caption"
+        "caption_block": "a-p214-example3-caption",
+        "facsimile_panels": [
+          "a-p214-example3"
+        ]
       }
     ],
     "language": "C++"
@@ -1719,7 +1728,10 @@
         "forms": {
           "a-p294-reference2-code": "source"
         },
-        "caption_block": "a-p294-reference2-caption"
+        "caption_block": "a-p294-reference2-caption",
+        "facsimile_panels": [
+          "a-p294-reference2-original"
+        ]
       }
     ],
     "language": "C"
@@ -1736,7 +1748,10 @@
         "forms": {
           "a-p294-reference1-stdio": "source"
         },
-        "caption_block": "a-p294-reference1-caption"
+        "caption_block": "a-p294-reference1-caption",
+        "facsimile_panels": [
+          "a-p294-reference1-original"
+        ]
       }
     ],
     "language": "C"
@@ -1753,7 +1768,10 @@
         "forms": {
           "example1": "source"
         },
-        "caption_block": "a-p295-example1-caption"
+        "caption_block": "a-p295-example1-caption",
+        "facsimile_panels": [
+          "a-p295-example1-original"
+        ]
       }
     ],
     "language": "C"
@@ -1770,7 +1788,10 @@
         "forms": {
           "b-p299-example2-code": "source"
         },
-        "caption_block": "b-p299-example2-caption"
+        "caption_block": "b-p299-example2-caption",
+        "facsimile_panels": [
+          "b-p299-example2-original"
+        ]
       }
     ],
     "language": "C"
@@ -1787,7 +1808,10 @@
         "forms": {
           "b-p299-example3-code": "source"
         },
-        "caption_block": "b-p299-example3-caption"
+        "caption_block": "b-p299-example3-caption",
+        "facsimile_panels": [
+          "b-p299-example3-original"
+        ]
       }
     ],
     "language": "C"
@@ -1804,7 +1828,10 @@
         "forms": {
           "b-p300-example4-code": "source"
         },
-        "caption_block": "b-p300-example4-caption"
+        "caption_block": "b-p300-example4-caption",
+        "facsimile_panels": [
+          "b-p300-example4-original"
+        ]
       }
     ],
     "language": "C"
@@ -2190,7 +2217,10 @@
         "forms": {
           "b-p336-example1": "source"
         },
-        "caption_block": "b-p336-example1-caption"
+        "caption_block": "b-p336-example1-caption",
+        "facsimile_panels": [
+          "b-p336-example1-original"
+        ]
       }
     ],
     "language": "C"
@@ -2207,7 +2237,10 @@
         "forms": {
           "b-p336-example2": "source"
         },
-        "caption_block": "b-p336-example2-caption"
+        "caption_block": "b-p336-example2-caption",
+        "facsimile_panels": [
+          "b-p336-example2-original"
+        ]
       }
     ],
     "language": "C"
@@ -2224,7 +2257,10 @@
         "forms": {
           "b-p336-example3": "source"
         },
-        "caption_block": "b-p336-example3-caption"
+        "caption_block": "b-p336-example3-caption",
+        "facsimile_panels": [
+          "b-p336-example3-original"
+        ]
       }
     ],
     "language": "C"
@@ -2241,7 +2277,10 @@
         "forms": {
           "b-p337-example4": "source"
         },
-        "caption_block": "b-p337-example4-caption"
+        "caption_block": "b-p337-example4-caption",
+        "facsimile_panels": [
+          "b-p337-example4-original"
+        ]
       }
     ],
     "language": "C"
@@ -2765,7 +2804,10 @@
         "forms": {
           "p348-figure1-text": "source"
         },
-        "caption_block": "p348-figure1-caption"
+        "caption_block": "p348-figure1-caption",
+        "facsimile_panels": [
+          "p348-figure1-original"
+        ]
       }
     ]
   },
@@ -2781,7 +2823,10 @@
         "forms": {
           "figure2": "source"
         },
-        "caption_block": "p348-figure2-caption"
+        "caption_block": "p348-figure2-caption",
+        "facsimile_panels": [
+          "p348-figure2-original"
+        ]
       }
     ]
   },
@@ -3035,7 +3080,10 @@
         "forms": {
           "p392-figure1-hex": "hex dump"
         },
-        "caption_block": "p392-figure1-caption"
+        "caption_block": "p392-figure1-caption",
+        "facsimile_panels": [
+          "p392-figure1-original"
+        ]
       }
     ]
   },

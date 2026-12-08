@@ -1134,7 +1134,10 @@
         "forms": {
           "ending-assembler-output": "assembler printout"
         },
-        "caption_block": "ending-fig-15-caption"
+        "caption_block": "ending-fig-15-caption",
+        "facsimile_panels": [
+          "ending-fig-15-output-image"
+        ]
       },
       {
         "medium": "scans",

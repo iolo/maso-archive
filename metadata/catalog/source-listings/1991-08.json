@@ -513,7 +513,10 @@
           "figure3-program": "source",
           "figure3-session": "run transcript"
         },
-        "caption_block": "a-p219-figure3-caption"
+        "caption_block": "a-p219-figure3-caption",
+        "facsimile_panels": [
+          "a-p219-figure3"
+        ]
       }
     ],
     "language": "BASIC"
@@ -546,7 +549,10 @@
         "forms": {
           "a-p220-figure4-code": "source"
         },
-        "caption_block": "a-p220-figure4-caption"
+        "caption_block": "a-p220-figure4-caption",
+        "facsimile_panels": [
+          "a-p220-figure4"
+        ]
       }
     ]
   },
@@ -562,7 +568,10 @@
         "forms": {
           "a-p220-figure5-code": "source"
         },
-        "caption_block": "a-p220-figure5-caption"
+        "caption_block": "a-p220-figure5-caption",
+        "facsimile_panels": [
+          "a-p220-figure5"
+        ]
       }
     ]
   },
@@ -579,7 +588,10 @@
           "a-p220-figure6-code-first": "source",
           "a-p220-figure6-code-goto": "branch statement"
         },
-        "caption_block": "a-p220-figure6-caption"
+        "caption_block": "a-p220-figure6-caption",
+        "facsimile_panels": [
+          "a-p220-figure6"
+        ]
       }
     ],
     "language": "BASIC"
@@ -612,7 +624,10 @@
         "forms": {
           "a-p220-figure7-code": "source"
         },
-        "caption_block": "a-p220-figure7-caption"
+        "caption_block": "a-p220-figure7-caption",
+        "facsimile_panels": [
+          "a-p220-figure7"
+        ]
       }
     ],
     "language": "BASIC"
@@ -630,7 +645,10 @@
           "a-p221-figure8-code": "source",
           "a-p221-output-code": "run output"
         },
-        "caption_block": "a-p221-figure8-caption"
+        "caption_block": "a-p221-figure8-caption",
+        "facsimile_panels": [
+          "a-p221-figure8"
+        ]
       }
     ]
   },
@@ -1600,7 +1618,10 @@
         "forms": {
           "p286-example2-code": "source"
         },
-        "caption_block": "p286-example2-caption"
+        "caption_block": "p286-example2-caption",
+        "facsimile_panels": [
+          "p286-example2-original"
+        ]
       }
     ]
   },

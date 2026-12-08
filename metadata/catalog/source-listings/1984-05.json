@@ -957,7 +957,10 @@
         "forms": {
           "shell-procedure-rows": "source"
         },
-        "caption_block": "opening-shell-procedure-caption"
+        "caption_block": "opening-shell-procedure-caption",
+        "facsimile_panels": [
+          "opening-annotated-shell-procedure"
+        ]
       }
     ],
     "language": "shell"
@@ -990,7 +993,10 @@
         "forms": {
           "sort-uniq-physical-rows": "source"
         },
-        "caption_block": "ending-sort-uniq-caption"
+        "caption_block": "ending-sort-uniq-caption",
+        "facsimile_panels": [
+          "ending-annotated-sort-uniq-example"
+        ]
       }
     ],
     "language": "shell"

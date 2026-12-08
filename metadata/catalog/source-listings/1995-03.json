@@ -37,7 +37,10 @@
         "forms": {
           "eotl-session": "source"
         },
-        "caption_block": "b-eotl-caption"
+        "caption_block": "b-eotl-caption",
+        "facsimile_panels": [
+          "b-eotl270-original"
+        ]
       }
     ]
   },
@@ -2875,7 +2878,10 @@
         "forms": {
           "a-table3-col1": "source"
         },
-        "caption_block": "a-table3-caption"
+        "caption_block": "a-table3-caption",
+        "facsimile_panels": [
+          "a-table3-image"
+        ]
       }
     ],
     "language": "LaTeX"

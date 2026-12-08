@@ -918,7 +918,10 @@
         "forms": {
           "a-p265-figure2-code": "source"
         },
-        "caption_block": "a-p265-figure2-caption"
+        "caption_block": "a-p265-figure2-caption",
+        "facsimile_panels": [
+          "a-p265-figure2-image"
+        ]
       }
     ],
     "language": "C"
@@ -1139,7 +1142,10 @@
         "forms": {
           "a-p268-table1-code": "source"
         },
-        "caption_block": "a-p268-table1-caption"
+        "caption_block": "a-p268-table1-caption",
+        "facsimile_panels": [
+          "a-p268-table1-image"
+        ]
       }
     ],
     "language": "C"
