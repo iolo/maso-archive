@@ -182,6 +182,30 @@
   {
     "volume": "1987-06",
     "article": "0008",
+    "id": "bell-preprocessing",
+    "kind": "code example",
+    "label": "그림 2: 컴파일러와 C 프리프로세서",
+    "language": "C",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "source_panels": [
+          "fig2"
+        ],
+        "reading_excerpt": {
+          "item": "fig2",
+          "fragments": [
+            "#define BELL '\\007'",
+            "putchar(BELL);"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-06",
+    "article": "0008",
     "id": "bell",
     "kind": "code example",
     "witnesses": [
@@ -319,6 +343,27 @@
   {
     "volume": "1987-06",
     "article": "0008",
+    "id": "sum-macro",
+    "kind": "code example",
+    "label": "SUM",
+    "language": "C",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "source_panels": [
+          "spaces"
+        ],
+        "reading_excerpt": {
+          "item": "spaces",
+          "text": "#define SUM(x, y) ((x) + (y))"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-06",
+    "article": "0008",
     "id": "max",
     "kind": "code example",
     "witnesses": [
@@ -349,6 +394,84 @@
       }
     ],
     "language": "C"
+  },
+  {
+    "volume": "1987-06",
+    "article": "0008",
+    "id": "shared-header",
+    "kind": "code example",
+    "label": "def.h",
+    "language": "C",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "source_panels": [
+          "fig4"
+        ],
+        "reading_excerpt": {
+          "item": "fig4",
+          "text": "#define c_type char;"
+        },
+        "related_figures": [
+          "fig5"
+        ]
+      }
+    ],
+    "printed_filename": "def.h",
+    "witness_note": "Figure 4 records the header definition with a trailing semicolon. Figure 5 shows c_type in the source header and _type in the expanded main.c panel."
+  },
+  {
+    "volume": "1987-06",
+    "article": "0008",
+    "id": "shared-main",
+    "kind": "code example",
+    "label": "main.c",
+    "language": "C",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "source_panels": [
+          "fig4"
+        ],
+        "reading_excerpt": {
+          "item": "fig4",
+          "fragments": [
+            "extern c_type a;",
+            "a='*';",
+            "pr();"
+          ]
+        },
+        "related_figures": [
+          "fig5"
+        ]
+      }
+    ],
+    "printed_filename": "main.c"
+  },
+  {
+    "volume": "1987-06",
+    "article": "0008",
+    "id": "shared-function",
+    "kind": "code example",
+    "label": "func.c",
+    "language": "C",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "source_panels": [
+          "fig4"
+        ],
+        "reading_excerpt": {
+          "item": "fig4",
+          "text": "putchar(a);"
+        }
+      }
+    ],
+    "printed_filename": "func.c",
+    "witness_note": "The restored caption identifies the declaration and function in prose. The text reference selects the preserved call inside pr()."
   },
   {
     "volume": "1987-06",
@@ -464,7 +587,10 @@
         "reading_items": true,
         "forms": {
           "case-example": "source"
-        }
+        },
+        "related_figures": [
+          "fig7"
+        ]
       }
     ],
     "language": "C"
@@ -481,7 +607,10 @@
         "reading_items": true,
         "forms": {
           "for-example": "source"
-        }
+        },
+        "related_figures": [
+          "fig8"
+        ]
       }
     ],
     "language": "C"
@@ -617,7 +746,10 @@
         "reading_items": true,
         "forms": {
           "while-ex": "source"
-        }
+        },
+        "related_figures": [
+          "fig9"
+        ]
       }
     ],
     "language": "C"
@@ -651,7 +783,10 @@
         "reading_items": true,
         "forms": {
           "do-ex": "source"
-        }
+        },
+        "related_figures": [
+          "fig10"
+        ]
       }
     ],
     "language": "C"
@@ -685,7 +820,10 @@
         "reading_items": true,
         "forms": {
           "break-ex": "source"
-        }
+        },
+        "related_figures": [
+          "fig11"
+        ]
       }
     ],
     "language": "C"
@@ -702,7 +840,10 @@
         "reading_items": true,
         "forms": {
           "continue-ex": "source"
-        }
+        },
+        "related_figures": [
+          "fig11"
+        ]
       }
     ],
     "language": "C"
