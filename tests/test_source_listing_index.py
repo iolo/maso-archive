@@ -230,7 +230,7 @@ class SourceListingPilotTests(unittest.TestCase):
             self.assertEqual(len(by_file['binary-a.pas']['witnesses']), 2)
             self.assertIs(by_file['b-listing-4.asm'], by_file['b-listing-4-printout.txt'])
             self.assertEqual(by_file['b-listing-4.asm']['witnesses'][0]['related_figures'], ['b-flow-4'])
-            november = [e for e in entries if e['volume'] == '1984-11' and e['article'] == '0001']
+            november = [e for e in entries if e['volume'] == '1984-11' and e['article'] == '0001' and '-listing-' in e['id']]
             self.assertEqual([e['label'].split()[1].rstrip('.') for e in november], list('12345678'))
             self.assertEqual(sum(len(e['witnesses'][0]['forms']) for e in november), 15)
             platform_versions = [e for e in entries if e['volume'] == '1984-04' and e['article'] == '0026']

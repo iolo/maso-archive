@@ -2,6 +2,22 @@
   {
     "volume": "1984-11",
     "article": "0001",
+    "id": "a-basic-triangle",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "a-basic-triangle": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-11",
+    "article": "0001",
     "id": "a-listing-1",
     "kind": "program",
     "language": "6502 assembly",
@@ -52,6 +68,22 @@
           "a-listing-3": "source"
         },
         "caption_block": "a-caption-3"
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0001",
+    "id": "carry-example",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "carry-example": "source",
+          "carry-example-diagram": "annotated continuation"
+        }
       }
     ]
   },
@@ -124,6 +156,52 @@
   {
     "volume": "1984-11",
     "article": "0001",
+    "id": "b-monitor-example",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "b-monitor-example": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0001",
+    "id": "b-clear-command",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "b-clear-command": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0001",
+    "id": "c-basic-fill",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "c-basic-fill": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-11",
+    "article": "0001",
     "id": "c-listing-7",
     "kind": "program",
     "language": "6502 assembly",
@@ -158,6 +236,187 @@
         "caption_block": "c-caption-8"
       }
     ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0001",
+    "id": "d-monitor-setup",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "d-monitor-setup": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0001",
+    "id": "d-white-monitor-data",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "d-white-monitor-data": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0001",
+    "id": "d-clear-monitor",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "d-clear-monitor": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0001",
+    "id": "d-shifted-monitor-data",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "d-shifted-monitor-data": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0002",
+    "id": "a-routine-example",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "a-routine-example": "source",
+          "a-routine-example-printout": "assembler printout"
+        }
+      }
+    ],
+    "language": "6502 assembly"
+  },
+  {
+    "volume": "1984-11",
+    "article": "0002",
+    "id": "a-basic-example",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "a-basic-example": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-11",
+    "article": "0002",
+    "id": "a-goodmusic-listing",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "a-goodmusic-listing": "source",
+          "music-call": "BASIC invocation",
+          "a-goodmusic-listing-printout": "assembler printout"
+        },
+        "caption_block": "a-text-p045-listing-caption"
+      }
+    ],
+    "language": "6502 assembly"
+  },
+  {
+    "volume": "1984-11",
+    "article": "0002",
+    "id": "b-timing-analysis",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "b-timing-analysis": "source",
+          "b-timing-analysis-printout": "assembler printout"
+        }
+      }
+    ],
+    "language": "6502 assembly"
+  },
+  {
+    "volume": "1984-11",
+    "article": "0002",
+    "id": "savem-form",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "savem-form": "source",
+          "mint-organ-savem": "worked save command"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0002",
+    "id": "b-organ-shape-listing",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "b-organ-shape-listing": "source",
+          "b-organ-shape-listing-printout": "assembler printout"
+        },
+        "caption_block": "b-text-p051-listing-caption"
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1984-11",
+    "article": "0002",
+    "id": "c-organ-performance-listing",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "c-organ-performance-listing": "source",
+          "c-organ-performance-listing-printout": "assembler printout"
+        },
+        "caption_block": "c-caption-listing-2"
+      }
+    ],
+    "language": "Z80 assembly"
   },
   {
     "volume": "1984-11",
@@ -1863,5 +2122,171 @@
       }
     ],
     "language": "BASIC"
+  },
+  {
+    "volume": "1984-11",
+    "article": "0039",
+    "supporting_export": {
+      "medium": "scans",
+      "catalog": "1984-11",
+      "recipe_id": "graforth-demo-prompt",
+      "context_block": "q1-answer",
+      "reason": "Printed screen text in the Q&A walkthrough."
+    }
+  },
+  {
+    "volume": "1984-11",
+    "article": "0039",
+    "supporting_export": {
+      "medium": "scans",
+      "catalog": "1984-11",
+      "recipe_id": "graforth-dos-prompt",
+      "context_block": "q1-answer",
+      "reason": "Printed screen text in the Q&A walkthrough."
+    }
+  },
+  {
+    "volume": "1984-11",
+    "article": "0039",
+    "supporting_export": {
+      "medium": "scans",
+      "catalog": "1984-11",
+      "recipe_id": "graforth-second-demo-prompt",
+      "context_block": "q1-answer",
+      "reason": "Printed screen text in the Q&A walkthrough."
+    }
+  },
+  {
+    "volume": "1984-11",
+    "article": "0039",
+    "id": "graforth-read-play",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "graforth-read-play": "source",
+          "graforth-image-address": "image address prompt and response",
+          "graforth-image-filename": "filename prompt",
+          "graforth-menu-output": "program menu"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0039",
+    "supporting_export": {
+      "medium": "scans",
+      "catalog": "1984-11",
+      "recipe_id": "lode-runner-game-over",
+      "context_block": "q1-answer",
+      "reason": "Printed screen text in the Q&A walkthrough."
+    }
+  },
+  {
+    "volume": "1984-11",
+    "article": "0039",
+    "supporting_export": {
+      "medium": "scans",
+      "catalog": "1984-11",
+      "recipe_id": "lode-runner-editor",
+      "context_block": "q1-answer",
+      "reason": "Printed screen text in the Q&A walkthrough."
+    }
+  },
+  {
+    "volume": "1984-11",
+    "article": "0039",
+    "supporting_export": {
+      "medium": "scans",
+      "catalog": "1984-11",
+      "recipe_id": "lode-runner-play-level",
+      "context_block": "q1-answer",
+      "reason": "Printed screen text in the Q&A walkthrough."
+    }
+  },
+  {
+    "volume": "1984-11",
+    "article": "0039",
+    "supporting_export": {
+      "medium": "scans",
+      "catalog": "1984-11",
+      "recipe_id": "graforth-catalog-output",
+      "context_block": "catalog",
+      "reason": "Printed screen text in the Q&A walkthrough."
+    }
+  },
+  {
+    "volume": "1984-11",
+    "article": "0039",
+    "id": "question-call",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "question-call": "source",
+          "answer-call": "command repeated in the answer"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0039",
+    "supporting_export": {
+      "medium": "scans",
+      "catalog": "1984-11",
+      "recipe_id": "pascal-command-prompt",
+      "context_block": "q4-answer",
+      "reason": "Printed screen text in the Q&A walkthrough."
+    }
+  },
+  {
+    "volume": "1984-11",
+    "article": "0039",
+    "supporting_export": {
+      "medium": "scans",
+      "catalog": "1984-11",
+      "recipe_id": "pascal-filer-prompt",
+      "context_block": "q4-answer",
+      "reason": "Printed screen text in the Q&A walkthrough."
+    }
+  },
+  {
+    "volume": "1984-11",
+    "article": "0039",
+    "id": "pascal-source-name",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "pascal-source-name": "source",
+          "pascal-printer-input": "printer destination",
+          "pascal-transfer-prompt": "transfer prompt",
+          "pascal-destination-prompt": "destination prompt"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0039",
+    "id": "msx-width",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "msx-width": "source"
+        }
+      }
+    ]
   }
 ]
