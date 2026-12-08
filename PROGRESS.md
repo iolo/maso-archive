@@ -12372,3 +12372,5 @@ The November 1983 export review accounts for all 107 recipes. The final 39 inclu
 March 1984 adds eleven BASIC listings matched across PDF and scan witnesses. Three pairs have identical concatenated restored block text. Eight entries record differences in transcription or extent. In article 0035 the PDF export ends within the word-processor listing and the scan export continues to line 4150. Both export references remain independently accessible. The offline test verifies 34 March witnesses across the seventeen reviewed entries.
 
 The human-readable source listing index now displays March 1984 witness differences beside each affected listing. The offline test checks that the partial PDF transcription and longer scan transcription note appears in the section for article 0035.
+
+March 1984 articles 0003 and 0004 add nine listings across eighteen paper witnesses. The platform captions identify four 추리력테스트 versions and five 모래시계 versions. Eight pairs have identical concatenated restored text. The PET version retains a documented disagreement over the GET line number. The offline test verifies the five hourglass captions in each witness.

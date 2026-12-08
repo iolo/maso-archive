@@ -1,6 +1,241 @@
 [
   {
     "volume": "1984-03",
+    "article": "0003",
+    "id": "pet",
+    "kind": "program",
+    "language": "BASIC",
+    "machine": "PET",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "pet": "source"
+        },
+        "caption_block": "opening-pet-heading"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "pet": "source"
+        },
+        "caption_block": "a-pet-heading"
+      }
+    ],
+    "witness_note": "The GET statement has line number 99 in the PDF transcription and 98 in the scan transcription."
+  },
+  {
+    "volume": "1984-03",
+    "article": "0003",
+    "id": "spc",
+    "kind": "program",
+    "language": "BASIC",
+    "machine": "SPC-1000",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "spc": "source"
+        },
+        "caption_block": "opening-spc-heading"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "spc": "source"
+        },
+        "caption_block": "a-spc-heading"
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0003",
+    "id": "fc",
+    "kind": "program",
+    "language": "BASIC",
+    "machine": "FC-30",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "fc": "source"
+        },
+        "caption_block": "opening-fc-heading"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "fc": "source"
+        },
+        "caption_block": "a-fc-heading"
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0003",
+    "id": "apple",
+    "kind": "program",
+    "language": "BASIC",
+    "machine": "애플 컴패티블",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "apple": "source"
+        },
+        "caption_block": "opening-apple-heading"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "apple": "source"
+        },
+        "caption_block": "a-apple-heading"
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0004",
+    "id": "spotlight-listing-a",
+    "kind": "program",
+    "language": "BASIC",
+    "machine": "스포트라이트Ⅱ",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "spotlight-listing-a": "source"
+        },
+        "caption_block": "spotlight-heading"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "spotlight-listing-a": "source"
+        },
+        "caption_block": "spotlight-heading"
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0004",
+    "id": "fc-listing-a",
+    "kind": "program",
+    "language": "BASIC",
+    "machine": "FC-100",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "fc-listing-a": "source"
+        },
+        "caption_block": "fc-heading"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "fc-listing-a": "source"
+        },
+        "caption_block": "fc-heading"
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0004",
+    "id": "spc-listing-a",
+    "kind": "program",
+    "language": "BASIC",
+    "machine": "SPC-1000",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "spc-listing-a": "source"
+        },
+        "caption_block": "spc-heading"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "spc-listing-a": "source"
+        },
+        "caption_block": "spc-heading"
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0004",
+    "id": "apple-scrn-listing",
+    "kind": "program",
+    "language": "BASIC",
+    "machine": "애플",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "apple-scrn-listing": "source"
+        },
+        "caption_block": "apple-scrn-heading"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "apple-scrn-listing": "source"
+        },
+        "caption_block": "apple-scrn-heading"
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0004",
+    "id": "apple-logic-listing",
+    "kind": "program",
+    "language": "BASIC",
+    "machine": "애플",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "apple-logic-listing": "source"
+        },
+        "caption_block": "apple-logic-heading"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "apple-logic-listing": "source"
+        },
+        "caption_block": "apple-logic-heading"
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
     "article": "0006",
     "id": "listing-a",
     "label": "맛있는 사과가 들어 있어요",
