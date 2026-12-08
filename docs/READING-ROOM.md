@@ -2,6 +2,17 @@
 
 For archive paths, disposable builds and recovery instructions, see the [storage guide](STORAGE.md).
 
+## Paper source listings in the volunteer build
+
+Open `#/listings` to search by article title, listing label or filename. A result
+opens the listing in its article. Copy or download an available text form to
+preserve its logical lines and indentation. For image-only listings, follow
+the ordered page references to inspect the printed rows. Where two paper
+witnesses share a listing, the index gives them one collection entry.
+
+The volunteer build derives this view from the archive listing index and
+logical-line exports. See the [implementation plan](../PLAN-READING-ROOM-SOURCE-LISTINGS.md).
+
 ## November 25 local volunteer build
 
 Open the [local volunteer queue](http://127.0.0.1:4189/#/review). Its source

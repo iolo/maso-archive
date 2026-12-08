@@ -63,3 +63,8 @@
 .review-page{margin-top:65px;min-width:0;flex:1}.page-content>.review-list{padding:0}.review-list a.review-title{display:block}.review-list a.review-open{display:grid}
 @media(max-width:700px){.review-page{margin-top:58px}}
 @media(max-width:380px){.header-select>svg{display:none}.header-select select{width:2.7rem}.header-select:nth-child(2) select{width:3.2rem}}
+
+.paper-listings { margin-block: 1.5rem; }
+.paper-listings > details { border-bottom: 1px solid currentColor; padding-block: .65rem; scroll-margin-top: 5rem; }
+.paper-listings summary { cursor: pointer; }
+.source-form pre { white-space: pre-wrap; overflow-wrap: anywhere; tab-size: 4; }

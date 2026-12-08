@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { ArticleListings } from './SourceListings'
 import reviewedListings from 'virtual:reviewed-listings'
 import { Link, useSearchParams, useNavigate } from 'react-router-dom'
 import { ScanRegionReview, ScanText } from './ScanRegionReview'
@@ -97,6 +98,7 @@ export function ScanArticle({ doc }: { doc: ArticleDoc }) {
       <h1>{article.title}</h1><p className="metadata">{byline}{article.page !== null && `${byline ? ' · ' : ''}${article.page}쪽`}</p>
       {article.tocEntryId && <Link to={tocPath(article.issue_id, article.tocEntryId)}>차례 항목으로</Link>}
     </div>
+    <ArticleListings key={article.article_id} articleId={article.article_id} />
     <ScanReview scan={scan} />
     {scan.regions.length > 0 && <p className="review-start"><Link to={regionPath(article.article_id, scan.regions[0].id)}>원문과 나란히 검토하기 →</Link><span>쪽과 영역을 넘기며 교정문 · 원문 · 교정 전 OCR를 확인합니다.</span></p>}
     {sectionId && !section && <p className="notice">요청한 절을 찾을 수 없습니다. 아래 본문과 차례를 확인하세요.</p>}

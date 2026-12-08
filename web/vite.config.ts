@@ -13,8 +13,12 @@ export default defineConfig({
   plugins: [
     {
       name: 'reviewed-listings',
-      resolveId(id) { if (id === 'virtual:reviewed-listings') return '\0' + id },
+      resolveId(id) { if (id === 'virtual:reviewed-listings' || id === 'virtual:listing-routes') return '\0' + id },
       load(id) {
+        if (id === '\0virtual:listing-routes') {
+          const routes = process.env.READING_ROOM_SOURCE_INDEX
+          return 'export default ' + (routes ? fs.readFileSync(path.resolve(project, routes), 'utf8') : '{}')
+        }
         if (id !== '\0virtual:reviewed-listings') return
         const file = process.env.READING_ROOM_LISTINGS
         return 'export default ' + (file ? JSON.stringify(JSON.parse(fs.readFileSync(path.resolve(project, file), 'utf8'))) : '{}')

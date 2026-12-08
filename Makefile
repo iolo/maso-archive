@@ -330,10 +330,13 @@ export-all-volunteer-reading-room:
 
 build-volunteer-reading-room:
 	$(PYTHON) -m tools.export_pdf_logical_lines 1984-04 $(basename $(notdir $(wildcard metadata/catalog/logical-lines/*.json))) --reader work/logical-lines/reader.json
-	cd web && READING_ROOM_LISTINGS=work/logical-lines/reader.json READING_ROOM_OUTPUT=$(VOLUNTEER_OUTPUT) READING_ROOM_BASE=$(VOLUNTEER_BASE) npm run build
+	$(PYTHON) tools/source_listing_index.py
+	$(PYTHON) -m tools.reading_room.source_listings "$(VOLUNTEER_OUTPUT)/data"
+	cd web && READING_ROOM_SOURCE_INDEX="$(VOLUNTEER_OUTPUT)/data/source-listings/routes.json" READING_ROOM_LISTINGS=work/logical-lines/reader.json READING_ROOM_OUTPUT=$(VOLUNTEER_OUTPUT) READING_ROOM_BASE=$(VOLUNTEER_BASE) npm run build
 
 check-volunteer-reading-room:
 	PYTHONPATH=src:. $(PYTHON) -m tools.reading_room.rebuild check --data $(VOLUNTEER_OUTPUT)/data
+	@if test -f "$(VOLUNTEER_OUTPUT)/data/source-listings/index.json"; then $(PYTHON) -m tools.reading_room.source_listings --check "$(VOLUNTEER_OUTPUT)/data"; fi
 
 preview-volunteer-reading-room:
 	cd web && READING_ROOM_OUTPUT=$(VOLUNTEER_OUTPUT) READING_ROOM_BASE=$(VOLUNTEER_BASE) npm run preview -- --port $(VOLUNTEER_PORT) --strictPort

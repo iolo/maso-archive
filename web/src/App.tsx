@@ -2,8 +2,10 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { Link, Route, Routes, useLocation, useNavigate, useParams, useSearchParams } from 'react-router-dom'
 import { ArrowLeft, ArrowRight, BookOpen, ChevronDown, ExternalLink, Menu, Moon, Search, Sun, X } from 'lucide-react'
 import { Button } from '@/components/ui/button'
-import { type ArticleDoc, type ArticleSummary, type Block, type Catalog, type IssueDoc, type IssueSummary, type Media, type MediaDoc, type Run, type SearchDoc, type TocEntry, articlePath, dataUrl, dateOf, issuePath, load, mediaPath, mediaUrl, search, sourceUrl, tocPath } from './data'
+import { type ArticleDoc, type ArticleSummary, type Block, type Catalog, type IssueDoc, type IssueSummary, type Media, type MediaDoc, type Run, type SearchDoc, type TocEntry, articlePath, dataUrl, dateOf, issuePath, mediaPath, mediaUrl, search, sourceUrl, tocPath } from './data'
 
+import { SourceIndex, hasSourceIndex } from './SourceListings'
+import { useDocument } from './useDocument'
 import { ScanArticle, availabilityLabel, sectionPath, verificationLabel } from './ScanArticle'
 import { TocImages } from './TocImages'
 import { ReviewNotebook, ReviewQueue } from './VolunteerReview'
@@ -11,21 +13,6 @@ import { articleSource } from './reviews'
 import type { TocGallery } from './data'
 
 type Theme = 'system' | 'light' | 'dark'
-
-function useDocument<T>(path: string | null) {
-  const [state, setState] = useState<{ value?: T; error?: string; loading: boolean }>({ loading: true })
-  const [retry, setRetry] = useState(0)
-  useEffect(() => {
-    if (!path) { setState({ loading: false }); return }
-    const controller = new AbortController()
-    setState({ loading: true })
-    load<T>(path, controller.signal).then(value => setState({ value, loading: false }), error => {
-      if (!controller.signal.aborted) setState({ error: String(error), loading: false })
-    })
-    return () => controller.abort()
-  }, [path, retry])
-  return { ...state, retry: () => setRetry(n => n + 1) }
-}
 
 function DataState({ loading, error, retry }: { loading: boolean; error?: string; retry: () => void }) {
   if (loading) return <p role="status" className="state">자료를 불러오는 중…</p>
@@ -59,7 +46,7 @@ function Header({ issues, articles, excerpts }: { excerpts: boolean; issues: Iss
   useEffect(() => { if (selectedYear !== undefined) setYear(selectedYear) }, [selectedYear])
   return <header className="site-header"><div className="header-inner">
     <Link className="brand" to="/" aria-label="마이크로소프트웨어 읽기실 홈"><BookOpen size={21} strokeWidth={1.8} /><span>마이크로소프트웨어 <em>{excerpts ? '발췌 읽기실' : '읽기실'}</em></span></Link>
-    <nav className="top-links" aria-label="주 메뉴"><Link to="/">호 목록</Link>{!excerpts && <Link to="/review">자원봉사 검토</Link>}<Link to="/search">제목·글쓴이 검색</Link></nav>
+    <nav className="top-links" aria-label="주 메뉴"><Link to="/">호 목록</Link>{!excerpts && hasSourceIndex && <Link to="/listings">소스 목록</Link>}{!excerpts && <Link to="/review">자원봉사 검토</Link>}<Link to="/search">제목·글쓴이 검색</Link></nav>
     {!excerpts && <Link className="mobile-review-link" to="/review">검토</Link>}<div className="header-tools"><label className="header-select"><span className="sr-only">연도</span><select aria-label="연도" value={year} onChange={e => setYear(e.target.value === '' ? '' : Number(e.target.value))}><option value="">연도</option>{years.map(y => <option key={y} value={y}>{y || '날짜 미확인'}</option>)}</select><ChevronDown size={13} /></label>
       <label className="header-select"><span className="sr-only">월</span><select aria-label="월" value={selected && selectedYear === year ? selected : ''} onChange={e => e.target.value && navigate(issuePath(e.target.value))}><option value="">월</option>{issues.filter(i => i.year === year).map(i => <option value={i.id} key={i.id}>{i.nativeGroup ? i.label : `${String(i.month).padStart(2, '0')}월`}</option>)}</select><ChevronDown size={13} /></label>
       <form className="header-search" role="search" onSubmit={e => { e.preventDefault(); navigate(`/search?q=${encodeURIComponent(query)}`) }}><label className="sr-only" htmlFor="header-query">제목·글쓴이 검색</label><Search size={15} /><input id="header-query" value={query} onChange={e => setQuery(e.target.value)} placeholder="제목·글쓴이 검색" /><button aria-label="검색" type="submit"><ArrowRight size={15} /></button></form>
@@ -281,7 +268,7 @@ function RoutedPage({ catalog }: { catalog: Catalog }) {
   const location = useLocation()
   const focus = useRef<HTMLElement>(null)
   useEffect(() => {
-    if (!new URLSearchParams(location.search).has('section')) {
+    if (!new URLSearchParams(location.search).has('section') && !new URLSearchParams(location.search).has('listing')) {
       focus.current?.focus()
       window.scrollTo(0, 0)
     }
@@ -311,6 +298,7 @@ export default function App() {
       <Route path="/issues/:issueId/media/:resource" element={<RoutedPage catalog={catalog.value} />} />
       <Route path="/articles/:articleId" element={<RoutedPage catalog={catalog.value} />} />
       {!catalog.value.publication && <Route path="/review" element={<main id="main" className="review-page" tabIndex={-1}><ReviewQueue catalog={catalog.value} /></main>} />}
+      {!catalog.value.publication && hasSourceIndex && <Route path="/listings" element={<main id="main"><SourceIndex /></main>} />}
       <Route path="/search" element={<main id="main"><SearchView catalog={catalog.value} /></main>} />
       {!catalog.value.publication && <Route path="/toc-scans" element={<main id="main"><TocGalleryView path={catalog.value.tocGallery} /></main>} />}
       <Route path="*" element={<main id="main"><NotFound /></main>} />
