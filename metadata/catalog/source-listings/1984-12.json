@@ -720,6 +720,887 @@
   },
   {
     "volume": "1984-12",
+    "article": "0012",
+    "id": "p110-fig1",
+    "kind": "assembly program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p110-fig1": "source",
+          "p111-fig2": "addressed instructions",
+          "p112-fig3": "DDT entry session"
+        },
+        "caption_block": "p110-fig1-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-12",
+      "recipe_id": "p111-ddt-version",
+      "context_block": "p111-ddt-version",
+      "reason": "DDT version banner printed in the debugger introduction."
+    }
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p112-fig4-1",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p112-fig4-1": "printed example"
+        },
+        "caption_block": "p112-fig4-1-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p112-fig4-2",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p112-fig4-2": "printed example"
+        },
+        "caption_block": "p112-fig4-2-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p112-fig5-1",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p112-fig5-1": "printed example"
+        },
+        "caption_block": "p112-fig5-1-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p112-fig5-2",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p112-fig5-2": "printed example"
+        },
+        "caption_block": "p112-fig5-2-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p112-fig5-3",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p112-fig5-3": "printed example"
+        },
+        "caption_block": "p112-fig5-3-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p112-fig5-4",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p112-fig5-4": "printed example"
+        },
+        "caption_block": "p112-fig5-4-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p112-fig6-1",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p112-fig6-1": "printed example"
+        },
+        "caption_block": "p112-fig6-1-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p112-fig6-2",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p112-fig6-2": "printed example"
+        },
+        "caption_block": "p112-fig6-2-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p113-fig6-3",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p113-fig6-3": "printed example"
+        },
+        "caption_block": "p113-fig6-3-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p113-fig7",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p113-fig7": "printed example"
+        },
+        "caption_block": "p113-fig7-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p113-fig8",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p113-fig8": "printed example"
+        },
+        "caption_block": "p113-fig8-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p113-fig9",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p113-fig9": "printed example"
+        },
+        "caption_block": "p113-fig9-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p113-fig10",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p113-fig10": "printed example"
+        },
+        "caption_block": "p113-fig10-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p113-fig11",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p113-fig11": "printed example"
+        },
+        "caption_block": "p113-fig11-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p114-fig12",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p114-fig12": "printed example"
+        },
+        "caption_block": "p114-fig12-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p114-fig13",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p114-fig13": "printed example"
+        },
+        "caption_block": "p114-fig13-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p114-fig14",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p114-fig14": "printed example"
+        },
+        "caption_block": "p114-fig14-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p115-bdos-inline",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p115-bdos-inline": "printed example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p115-ddt-inline",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p115-ddt-inline": "printed example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p115-zsid-string-inline",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p115-zsid-string-inline": "printed example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p115-zsid-inline",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p115-zsid-inline": "printed example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p115-fig15",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p115-fig15": "printed example"
+        },
+        "caption_block": "p115-fig15-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "fig16",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "fig16": "printed example"
+        },
+        "caption_block": "p116-fig16-ending-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p116-fig17",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p116-fig17": "printed example"
+        },
+        "caption_block": "p116-fig17-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p116-fig18",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p116-fig18": "printed example"
+        },
+        "caption_block": "p116-fig18-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p116-fig19",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p116-fig19": "printed example"
+        },
+        "caption_block": "p116-fig19-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p117-fig20",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p117-fig20": "printed example"
+        },
+        "caption_block": "p117-fig20-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p117-fig21",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p117-fig21": "printed example"
+        },
+        "caption_block": "p117-fig21-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p117-fig22",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p117-fig22": "printed example"
+        },
+        "caption_block": "p117-fig22-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p117-fig23",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p117-fig23": "printed example"
+        },
+        "caption_block": "p117-fig23-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p117-fig24",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p117-fig24": "printed example"
+        },
+        "caption_block": "p117-fig24-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p117-fig25",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p117-fig25": "printed example"
+        },
+        "caption_block": "p117-fig25-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p118-fig26",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p118-fig26": "printed example"
+        },
+        "caption_block": "p118-fig26-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p118-fig27",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p118-fig27": "printed example"
+        },
+        "caption_block": "p118-fig27-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p118-fig28-1",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p118-fig28-1": "printed example"
+        },
+        "caption_block": "p118-fig28-1-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p118-fig28-2",
+    "kind": "assembly program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p118-fig28-2": "source"
+        },
+        "caption_block": "p118-fig28-2-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p120-fig29",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p120-fig29": "printed example"
+        },
+        "caption_block": "p120-fig29-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p120-fig30",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p120-fig30": "printed example"
+        },
+        "caption_block": "p120-fig30-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p120-fig31",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p120-fig31": "printed example"
+        },
+        "caption_block": "p120-fig31-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p120-fig32",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p120-fig32": "printed example"
+        },
+        "caption_block": "p120-fig32-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p121-fig33",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p121-fig33": "printed example"
+        },
+        "caption_block": "p121-fig33-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p121-fig34",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p121-fig34": "printed example"
+        },
+        "caption_block": "p121-fig34-ending-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p121-fig35",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p121-fig35": "printed example"
+        },
+        "caption_block": "p121-fig35-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p122-fig36",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p122-fig36": "printed example"
+        },
+        "caption_block": "p122-fig36-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p122-fig37",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p122-fig37": "printed example"
+        },
+        "caption_block": "p122-fig37-ending-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p122-fig38",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p122-fig38": "printed example"
+        },
+        "caption_block": "p122-fig38-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p123-fig39",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p123-fig39": "printed example"
+        },
+        "caption_block": "p123-fig39-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p123-fig40",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p123-fig40": "printed example"
+        },
+        "caption_block": "p123-fig40-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p123-fig41",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p123-fig41": "printed example"
+        },
+        "caption_block": "p123-fig41-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p124-fig42",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p124-fig42": "printed example"
+        },
+        "caption_block": "p124-fig42-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p124-fig43",
+    "kind": "assembly program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p124-fig43": "source",
+          "p124-fig44": "assembler invocation",
+          "p125-fig45": "assembler printout",
+          "p125-fig46": "loader transcript",
+          "p125-fig47": "run transcript"
+        },
+        "caption_block": "p124-fig43-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p126-p127-fig48-1",
+    "kind": "assembly program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p126-p127-fig48-1": "source",
+          "p127-fig48-2": "assembler printout",
+          "p127-fig48-3": "run transcript"
+        },
+        "caption_block": "p127-fig48-1-ending-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0012",
+    "id": "p127-fig49",
+    "kind": "assembly program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p127-fig49": "source",
+          "p128-fig50": "assembler printout",
+          "p128-fig51": "disassembly"
+        },
+        "caption_block": "p127-fig49-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
     "article": "0013",
     "id": "drawing-sequence",
     "kind": "command example",

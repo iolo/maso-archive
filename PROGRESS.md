@@ -12478,3 +12478,5 @@ December 1984 reconciliation accounts for 39 exports across 36 listings. The Mon
 December 1984 articles 0011, 0017 and 0027 account for 37 more exports. The Applesoft memory example links to all six groups of replacement lines. The SPC-CLOCK BASIC listing links to the POKE statements quoted in the article. The offline test and collection build passed with 98 December exports pending.
 
 December 1984 articles 0004 and 0035 account for 33 additional exports. The offline test and collection build passed. The volume now has 84 indexed listings and 109 associated exports. Article 0012 accounts for the remaining 65 export candidates.
+
+December 1984 article 0012 reconciles the final 65 export candidates in the volume. The index preserves the separately captioned debugger and editor command examples. TEST1, TEST2 and TEST3 each link their source and assembler report, and the DDT version banner is supporting material. The offline regeneration test, collection build and whitespace check passed.
