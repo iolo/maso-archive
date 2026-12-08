@@ -1,0 +1,4777 @@
+[
+  {
+    "volume": "1995-07",
+    "article": "0017",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1995-07",
+      "recipe_id": "gnu-directory",
+      "context_block": "b-dir-305-c1-rows",
+      "reason": "Index of commands and their GNU packages."
+    }
+  },
+  {
+    "volume": "1995-07",
+    "article": "0017",
+    "id": "c-step1-command",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "c-step1-command": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0017",
+    "id": "c-step1-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "c-step1-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0017",
+    "id": "d-calc-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "d-calc-code": "source",
+          "d-bison-run": "build and run transcript"
+        },
+        "caption_block": "d-calc-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0017",
+    "id": "d-step2-command",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "d-step2-command": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0017",
+    "id": "d-step3-command",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "d-step3-command": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0017",
+    "id": "d-gdb-mode-command",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "d-gdb-mode-command": "source",
+          "d-gdb-mode-session": "debugger session"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0017",
+    "id": "d-autoconf-command",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "d-autoconf-command": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0017",
+    "id": "d-make-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "d-make-code": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0017",
+    "id": "d-flex-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "d-flex-code": "source",
+          "d-flex-run": "build and run transcript"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0017",
+    "id": "d-diff-command",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "d-diff-command": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0017",
+    "id": "d-patch-command",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "d-patch-command": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0017",
+    "id": "e-gmp-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "e-gmp-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0017",
+    "id": "e-gawk-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "e-gawk-code": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0017",
+    "id": "e-box-tar-syntax",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "e-box-tar-syntax": "source",
+          "e-box-tar-create": "archive creation example",
+          "e-box-tar-extract": "archive extraction example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0017",
+    "id": "e-box-ispell-command",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "e-box-ispell-command": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0017",
+    "id": "e-box-grep-command",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "e-box-grep-command": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0017",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1995-07",
+      "recipe_id": "e-download-sites",
+      "context_block": "e-download-sites",
+      "reason": "Directory of GNU distribution sites."
+    }
+  },
+  {
+    "volume": "1995-07",
+    "article": "0017",
+    "id": "f-cc-syntax",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "f-cc-syntax": "source",
+          "f-cc-option-c": "compiler option",
+          "f-cc-option-g": "compiler option",
+          "f-cc-option-o": "compiler option",
+          "f-cc-option-p": "compiler option",
+          "f-cc-option-O": "compiler option",
+          "f-cc-option-P": "compiler option",
+          "f-cc-option-S": "compiler option",
+          "f-cc-option-E": "compiler option",
+          "f-cc-option-l": "compiler option"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0017",
+    "id": "f-gcc-syntax",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "f-gcc-syntax": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0017",
+    "id": "f-makefile-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "f-makefile-code": "source",
+          "f-make-command": "build command",
+          "f-make-repeat-session": "repeat build transcript",
+          "f-make-build-code": "compiler commands"
+        },
+        "caption_block": "f-makefile-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0017",
+    "id": "f-dos-gcc-syntax",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "f-dos-gcc-syntax": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0028",
+    "id": "listing",
+    "kind": "program listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "listing": "source"
+        },
+        "caption_block": "listing-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0032",
+    "id": "joined-calculator",
+    "kind": "program listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "joined-calculator": "source"
+        },
+        "caption_block": "a-listing1-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0032",
+    "id": "a-beep-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-beep-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0032",
+    "id": "a-array-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-array-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0032",
+    "id": "a-filter-syntax",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-filter-syntax": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0032",
+    "id": "a-filter-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-filter-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0032",
+    "id": "a-inputbox-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-inputbox-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0032",
+    "id": "a-msgbox-command-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-msgbox-command-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0032",
+    "id": "a-msgbox-function-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-msgbox-function-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0032",
+    "id": "b-listing2",
+    "kind": "program listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-listing2": "source"
+        },
+        "caption_block": "b-listing2-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0032",
+    "id": "b-listing3",
+    "kind": "program listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-listing3": "source"
+        },
+        "caption_block": "b-listing3-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0032",
+    "id": "b-listing4",
+    "kind": "program listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-listing4": "source"
+        },
+        "caption_block": "b-listing4-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0034",
+    "id": "background-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "background-code": "source"
+        }
+      }
+    ],
+    "language": "HTML"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0034",
+    "id": "background-image-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "background-image-code": "source"
+        }
+      }
+    ],
+    "language": "HTML"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0034",
+    "id": "text-colors-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "text-colors-code": "source"
+        }
+      }
+    ],
+    "language": "HTML"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0034",
+    "id": "items-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "items-code": "source"
+        }
+      }
+    ],
+    "language": "HTML"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0034",
+    "id": "thumbnail-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "thumbnail-code": "source"
+        }
+      }
+    ],
+    "language": "HTML"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0034",
+    "id": "frame-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "frame-code": "source"
+        }
+      }
+    ],
+    "language": "HTML"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0034",
+    "id": "long-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "long-code": "source"
+        }
+      }
+    ],
+    "language": "HTML"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0034",
+    "id": "font-code1",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "font-code1": "source"
+        }
+      }
+    ],
+    "language": "HTML"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0034",
+    "id": "font-code2",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "font-code2": "source"
+        }
+      }
+    ],
+    "language": "HTML"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0034",
+    "id": "hr-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "hr-code": "source"
+        }
+      }
+    ],
+    "language": "HTML"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0034",
+    "id": "voice-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "voice-code": "source"
+        }
+      }
+    ],
+    "language": "HTML"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0034",
+    "id": "four-images-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "four-images-code": "source"
+        }
+      }
+    ],
+    "language": "HTML"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0034",
+    "id": "padding-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "padding-code": "source"
+        }
+      }
+    ],
+    "language": "HTML"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0034",
+    "id": "install-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "install-code": "source"
+        }
+      }
+    ],
+    "language": "HTML"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0035",
+    "id": "lostfocus-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "lostfocus-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0035",
+    "id": "get-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "get-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0035",
+    "id": "globals-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "globals-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0035",
+    "id": "click-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "click-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0035",
+    "id": "grid-gotfocus-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "grid-gotfocus-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0035",
+    "id": "keypress-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "keypress-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0035",
+    "id": "text-focus-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "text-focus-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0035",
+    "id": "keydown-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "keydown-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0035",
+    "id": "init-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "init-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0035",
+    "id": "set-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "set-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0035",
+    "id": "pop-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "pop-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0035",
+    "id": "push-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "push-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0035",
+    "id": "formload-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "formload-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0035",
+    "id": "test-click-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "test-click-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0035",
+    "id": "test-keypress-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "test-keypress-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0035",
+    "id": "test-focus-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "test-focus-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0035",
+    "id": "test-keydown-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "test-keydown-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0035",
+    "id": "test-textkeypress-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "test-textkeypress-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0035",
+    "id": "test-lostfocus-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "test-lostfocus-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0037",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1995-07",
+      "recipe_id": "q1-error",
+      "context_block": "q1-error",
+      "reason": "Register display accompanying the reported exception."
+    }
+  },
+  {
+    "volume": "1995-07",
+    "article": "0038",
+    "id": "q1-delete-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "q1-delete-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0038",
+    "id": "q4-brush-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "q4-brush-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0038",
+    "id": "q1-question-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "q1-question-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0038",
+    "id": "q1-select-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "q1-select-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0038",
+    "id": "q3-declarations",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "q3-declarations": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0038",
+    "id": "q3-message-map",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "q3-message-map": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0038",
+    "id": "q3-paint-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "q3-paint-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0038",
+    "id": "q3-erase-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "q3-erase-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0038",
+    "id": "q3-drag-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "q3-drag-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0038",
+    "id": "q4-mfc-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "q4-mfc-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0038",
+    "id": "q4-ext-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "q4-ext-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0038",
+    "id": "ext-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "ext-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0039",
+    "id": "q1-question-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "q1-question-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0039",
+    "id": "q1-event-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "q1-event-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0039",
+    "id": "q1-imports-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "q1-imports-code": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0039",
+    "id": "q3-question-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "q3-question-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0040",
+    "id": "q4-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "q4-code": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0040",
+    "id": "q1-command1",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "q1-command1": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0040",
+    "id": "q1-command2",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "q1-command2": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0040",
+    "id": "q3-command1",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "q3-command1": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0040",
+    "id": "q3-command2",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "q3-command2": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0040",
+    "id": "q3-command3",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "q3-command3": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0041",
+    "id": "q7-command1",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "q7-command1": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0041",
+    "id": "q7-command2",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "q7-command2": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0045",
+    "id": "a-create-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-create-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0045",
+    "id": "a-enemy-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-enemy-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0045",
+    "id": "a-script-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-script-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0045",
+    "id": "a-visual-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-visual-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0045",
+    "id": "a-general-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-general-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0045",
+    "id": "a-destroy-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-destroy-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0045",
+    "id": "a-hero-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-hero-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0045",
+    "id": "a-process-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-process-code": "source"
+        },
+        "caption_block": "a-process-caption"
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0045",
+    "id": "joined-display",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "joined-display": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0045",
+    "id": "b-direction-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-direction-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0045",
+    "id": "b-chase-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-chase-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0047",
+    "id": "a-prototype-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-prototype-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0047",
+    "id": "a-server-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-server-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0047",
+    "id": "a-client-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-client-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0047",
+    "id": "a-sockaddr-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-sockaddr-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0047",
+    "id": "a-sockaddr-in-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-sockaddr-in-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0047",
+    "id": "a-in-addr-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-in-addr-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0047",
+    "id": "a-hostent-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-hostent-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0047",
+    "id": "a-protoent-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-protoent-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0047",
+    "id": "a-servent-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-servent-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0047",
+    "id": "a-wsadata-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-wsadata-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0047",
+    "id": "a-startup-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-startup-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0047",
+    "id": "joined-datagram",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "joined-datagram": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0047",
+    "id": "b-listing1",
+    "kind": "program listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-listing1": "source"
+        },
+        "caption_block": "b-listing1-caption"
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0047",
+    "id": "b-listing2",
+    "kind": "program listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-listing2": "source"
+        },
+        "caption_block": "b-listing2-caption"
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0047",
+    "id": "b-datagram-client-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-datagram-client-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0047",
+    "id": "b-send-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-send-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0047",
+    "id": "b-recv-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-recv-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0047",
+    "id": "b-echo-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-echo-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0047",
+    "id": "b-shutdown-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-shutdown-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0047",
+    "id": "b-linger-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-linger-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0047",
+    "id": "b-status-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-status-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0047",
+    "id": "b-error-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-error-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0048",
+    "id": "a-paint-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-paint-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0048",
+    "id": "a-palette-create-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-palette-create-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0048",
+    "id": "a-bitmap-create-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-bitmap-create-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0048",
+    "id": "a-timer-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-timer-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0048",
+    "id": "b-api-getcolor-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-api-getcolor-prototype": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0048",
+    "id": "b-api-bitblt-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-api-bitblt-prototype": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0048",
+    "id": "b-listing1",
+    "kind": "program listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-listing1": "source"
+        },
+        "caption_block": "b-listing1-caption"
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0048",
+    "id": "joined-listing2",
+    "kind": "program listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "joined-listing2": "source"
+        },
+        "caption_block": "b-listing2-caption"
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0048",
+    "id": "b-api-dc-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-api-dc-prototype": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0048",
+    "id": "b-api-bitmap-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-api-bitmap-prototype": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0048",
+    "id": "b-api-pointer-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-api-pointer-prototype": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0048",
+    "id": "b-api-recommend-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-api-recommend-prototype": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0048",
+    "id": "b-api-setcolor-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-api-setcolor-prototype": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0048",
+    "id": "b-api-stretch-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-api-stretch-prototype": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0049",
+    "id": "a-listing1",
+    "kind": "program listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-listing1": "source"
+        },
+        "caption_block": "a-listing1-caption"
+      }
+    ],
+    "language": "PostScript"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0049",
+    "id": "b-listing2-cone",
+    "kind": "program listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-listing2-cone": "source",
+          "b-listing2-pyramid": "pyramid routine"
+        },
+        "caption_block": "b-listing2-caption"
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "a-jpeg-build",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-jpeg-build": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "a-jpeg-command",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-jpeg-command": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "a-jpeg-winexec",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-jpeg-winexec": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "a-tip2-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-tip2-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "a-record-members",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-record-members": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "a-record-controls",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-record-controls": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "b-view-init",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-view-init": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "b-filter-menu",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-filter-menu": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "b-record-add",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-record-add": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "b-record-ok",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-record-ok": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "b-filename-combo",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-filename-combo": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "b-filter-expression",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-filter-expression": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "b-filter-members",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-filter-members": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "b-filter-controls",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-filter-controls": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "b-sort-members",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-sort-members": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "b-sort-controls",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-sort-controls": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "b-list-members",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-list-members": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "b-record-view-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-record-view-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "b-tip3-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-tip3-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "b-move-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-move-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "b-record-constructor",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-record-constructor": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "b-auxiliary-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-auxiliary-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "b-filter-constructor",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-filter-constructor": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "b-filter-create-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-filter-create-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "b-sort-processing-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-sort-processing-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "b-avi-signature",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-avi-signature": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "b-avi-call",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-avi-call": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "b-avi-mci-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-avi-mci-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "b-wav-signature",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-wav-signature": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "b-wav-call",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-wav-call": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "b-wav-stop-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-wav-stop-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "b-bitmap-paint-signature",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-bitmap-paint-signature": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0050",
+    "id": "b-bitmap-read-signature",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-bitmap-read-signature": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0053",
+    "id": "a-ini-declarations",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-ini-declarations": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0053",
+    "id": "a-showresources",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-showresources": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0053",
+    "id": "a-sysmon-declarations",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-sysmon-declarations": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0053",
+    "id": "a-drawsysinfo",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-drawsysinfo": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0053",
+    "id": "a-ini-example",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-ini-example": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0053",
+    "id": "a-ini-system-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-ini-system-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0053",
+    "id": "a-ini-step1-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-ini-step1-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0053",
+    "id": "a-ini-step2-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-ini-step2-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0053",
+    "id": "a-ini-step3-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-ini-step3-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0053",
+    "id": "a-ini-step4-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-ini-step4-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0053",
+    "id": "a-ini-step5-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-ini-step5-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0053",
+    "id": "a-ini-step6-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-ini-step6-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0053",
+    "id": "a-sysheap-declarations",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-sysheap-declarations": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0053",
+    "id": "a-control3d-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-control3d-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0053",
+    "id": "a-sysmon-init",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-sysmon-init": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0053",
+    "id": "a-getimemode-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-getimemode-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0053",
+    "id": "joined-setimemode",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "joined-setimemode": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0053",
+    "id": "b-listing1",
+    "kind": "program listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-listing1": "source"
+        },
+        "caption_block": "b-listing1-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0053",
+    "id": "b-listing2",
+    "kind": "utility output",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-listing2": "utility output",
+          "a-exehdr-command": "inspection command",
+          "a-exehdr-output": "annotated output excerpt"
+        },
+        "caption_block": "b-listing2-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0053",
+    "id": "b-listing3",
+    "kind": "program listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-listing3": "source"
+        },
+        "caption_block": "b-listing3-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0053",
+    "id": "b-listing4",
+    "kind": "program listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-listing4": "source"
+        },
+        "caption_block": "b-listing4-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0053",
+    "id": "b-libmain-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-libmain-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0053",
+    "id": "b-def-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-def-code": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0053",
+    "id": "b-implib-command",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-implib-command": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0053",
+    "id": "b-vb-declarations",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-vb-declarations": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0053",
+    "id": "b-formload-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-formload-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0053",
+    "id": "b-options-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-options-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0054",
+    "id": "a-tasks-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-tasks-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0054",
+    "id": "a-switch-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-switch-prototype": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0054",
+    "id": "a-cascade-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-cascade-prototype": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0054",
+    "id": "a-tile-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-tile-prototype": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0054",
+    "id": "a-getselection-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-getselection-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0054",
+    "id": "b-listing1",
+    "kind": "program listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-listing1": "source"
+        },
+        "caption_block": "b-listing1-caption"
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0054",
+    "id": "b-listing2",
+    "kind": "program listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-listing2": "source"
+        },
+        "caption_block": "b-listing2-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0054",
+    "id": "b-listing3",
+    "kind": "makefile",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-listing3": "source"
+        },
+        "caption_block": "b-listing3-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0054",
+    "id": "b-tasklist-send",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-tasklist-send": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0054",
+    "id": "b-setitem-send",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-setitem-send": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0055",
+    "id": "a-editkey-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-editkey-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0055",
+    "id": "a-find-class-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-find-class-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0055",
+    "id": "a-find-open-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-find-open-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0055",
+    "id": "a-find-response-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-find-response-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0055",
+    "id": "a-find-next-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-find-next-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0055",
+    "id": "a-input-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-input-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0055",
+    "id": "a-clipboard-put-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-clipboard-put-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0055",
+    "id": "a-clipboard-get-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-clipboard-get-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0055",
+    "id": "a-memory-copy-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-memory-copy-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0055",
+    "id": "a-bitmap-put-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-bitmap-put-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0055",
+    "id": "a-bitmap-get-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-bitmap-get-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0055",
+    "id": "a-metafile-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-metafile-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0055",
+    "id": "b-strstr-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-strstr-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0055",
+    "id": "b-deleteline-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-deleteline-prototype": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0055",
+    "id": "b-deleteselection-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-deleteselection-prototype": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0055",
+    "id": "b-deletesubtext-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-deletesubtext-prototype": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0055",
+    "id": "b-deleteword-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-deleteword-prototype": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0055",
+    "id": "b-strentab-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-strentab-prototype": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0055",
+    "id": "b-strdetab-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-strdetab-prototype": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0055",
+    "id": "b-strsub-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-strsub-prototype": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0055",
+    "id": "b-strstr-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-strstr-prototype": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0055",
+    "id": "b-block-structure-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-block-structure-code": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0056",
+    "id": "close-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "close-code": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "a-error-declaration",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-error-declaration": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "a-tableptr-declaration",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-tableptr-declaration": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "a-color-declaration",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-color-declaration": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "a-gaps-declaration",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-gaps-declaration": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "a-tap-declaration",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-tap-declaration": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "a-writer-constructor",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-writer-constructor": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "a-writer-destructor",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-writer-destructor": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "a-writer-class-functions",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-writer-class-functions": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "a-tableptr-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-tableptr-prototype": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "a-change-table-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-change-table-prototype": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "a-color-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-color-prototype": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "a-change-color-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-change-color-prototype": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "a-row-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-row-prototype": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "a-change-row-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-change-row-prototype": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "a-column-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-column-prototype": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "a-change-column-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-change-column-prototype": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "a-tap-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-tap-prototype": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "a-change-tap-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-change-tap-prototype": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "a-write-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-write-prototype": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "a-writer-struct",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-writer-struct": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "a-frame-struct",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-frame-struct": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "a-framenode-struct",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-framenode-struct": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "a-invalid-macro",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-invalid-macro": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "b-error-declaration",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-error-declaration": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "b-textptr-declaration",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-textptr-declaration": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "b-start-declaration",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-start-declaration": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "b-end-declaration",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-end-declaration": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "b-writer-declaration",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-writer-declaration": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "b-numframe-declaration",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-numframe-declaration": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "b-framenode-declaration",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-framenode-declaration": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "b-textimage-constructor",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-textimage-constructor": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "b-textimage-destructor",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-textimage-destructor": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "b-class-functions",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-class-functions": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "b-size-functions",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-size-functions": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "b-textptr-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-textptr-prototype": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "b-change-text-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-change-text-prototype": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "b-start-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-start-prototype": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "b-change-start-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-change-start-prototype": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "b-end-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-end-prototype": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "b-writer-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-writer-prototype": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "b-change-writer-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-change-writer-prototype": "source",
+          "b-change-writer-alternatives": "alternative declarations"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "b-numframe-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-numframe-prototype": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "b-framenode-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-framenode-prototype": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "b-append-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-append-prototype": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "b-remove-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-remove-prototype": "source"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0057",
+    "id": "b-copy-prototype",
+    "kind": "function declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-copy-prototype": "source",
+          "b-copy-alternatives": "alternative declarations"
+        }
+      }
+    ],
+    "language": "C++"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0058",
+    "id": "a-paradox-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-paradox-code": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0058",
+    "id": "a-vfp-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-vfp-code": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0058",
+    "id": "b-vfp-append",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-vfp-append": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0058",
+    "id": "b-preform-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-preform-code": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0058",
+    "id": "b-replace-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-replace-code": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0058",
+    "id": "b-newitem-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-newitem-code": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0058",
+    "id": "b-wrong-assignment",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-wrong-assignment": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0058",
+    "id": "b-notify-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-notify-code": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0061",
+    "id": "a-demo-original",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-demo-original": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0061",
+    "id": "a-demo-changed",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-demo-changed": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0061",
+    "id": "a-delta-example",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-delta-example": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1995-07",
+    "article": "0062",
+    "id": "debug-example",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "debug-example": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0063",
+    "id": "a-node-template",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-node-template": "source"
+        }
+      }
+    ],
+    "language": "VRML"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0063",
+    "id": "a-scene-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-scene-code": "source"
+        }
+      }
+    ],
+    "language": "VRML"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0063",
+    "id": "a-anchor-template",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-anchor-template": "source"
+        },
+        "caption_block": "a-anchor-caption"
+      }
+    ],
+    "language": "VRML"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0063",
+    "id": "b-inline-template",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "b-inline-template": "source"
+        },
+        "caption_block": "b-inline-caption"
+      }
+    ],
+    "language": "VRML"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0065",
+    "id": "a-dosbox-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-dosbox-code": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0065",
+    "id": "a-code16",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-code16": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0065",
+    "id": "a-code32",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "a-code32": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1995-07",
+    "article": "0066",
+    "id": "gltest",
+    "kind": "program listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1995-07",
+        "forms": {
+          "gltest": "source"
+        },
+        "caption_block": "b-listing-caption"
+      }
+    ],
+    "language": "C"
+  }
+]
