@@ -338,7 +338,7 @@ def build(output):
         if article != previous:
             lines.extend([f"## {article[0]} · {article[1]} · {entry['witnesses'][0]['article_title']}", ''])
             previous = article
-        heading = ' '.join(entry['label'].splitlines())
+        heading = ' '.join(entry['label'].splitlines()) if entry['label'] else f"Untitled listing ({entry['id']})"
         lines.extend([f"### {heading}", ''])
         if entry.get('witness_note'):
             lines.extend([entry['witness_note'], ''])

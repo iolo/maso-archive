@@ -36,7 +36,7 @@ class SourceListingPilotTests(unittest.TestCase):
                 for filename in ('map', 'reading'):
                     inputs.append(f'archive/scans/1987-11/restoration/whole-issue/articles/{article}/{filename}.json')
             inputs.extend(['metadata/catalog/source-listings/1985-09.json', 'metadata/catalog/logical-lines/1985-09.json'])
-            for article in ('0001', '0002', '0006', '0007', '0010', '0011', '0013', '0016', '0019', '0020', '0024', '0038', '0040', '0042', '0043'):
+            for article in ('0001', '0002', '0006', '0007', '0008', '0010', '0011', '0013', '0016', '0018', '0019', '0020', '0024', '0038', '0040', '0042', '0043'):
                 for filename in ('map', 'reading'):
                     inputs.append(f'archive/scans/1985-09/restoration/whole-issue/articles/{article}/{filename}.json')
             december = json.loads((index.ROOT / 'metadata/catalog/source-listings/1983-12.json').read_text())

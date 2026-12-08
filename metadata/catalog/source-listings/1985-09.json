@@ -559,6 +559,45 @@
   },
   {
     "volume": "1985-09",
+    "article": "0008",
+    "id": "siren-1",
+    "kind": "program",
+    "machine": "MSX",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "siren-1": "program"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "label": "EMBLANCE"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0008",
+    "id": "round-1",
+    "kind": "program",
+    "machine": "MSX",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "round-1": "program",
+          "settings-1": "optional lines after line 180"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "label": "UNION"
+  },
+  {
+    "volume": "1985-09",
     "article": "0010",
     "id": "assembly-1",
     "kind": "disassembly",
@@ -658,6 +697,44 @@
           "listing-1": "program modification"
         },
         "caption_item": "listing-label-1"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0018",
+    "id": "assembler-1",
+    "kind": "program",
+    "machine": "SPC-1000",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "assembler-1": "assembler printout",
+          "dump-1": "addressed dump"
+        },
+        "caption_item": "listing-label-1"
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0018",
+    "id": "paint-example",
+    "kind": "program",
+    "machine": "SPC-1000",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "paint-example": "demonstration program"
+        }
       }
     ],
     "language": "BASIC"
