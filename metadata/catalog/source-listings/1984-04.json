@@ -28,5 +28,134 @@
         "april_unit": "list2-a"
       }
     ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0024",
+    "id": "list1a",
+    "kind": "program",
+    "language": "한베이직",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "list1a",
+        "caption_item": "caption1-1"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0024",
+    "id": "list2",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "list2",
+        "caption_item": "caption2-1"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0024",
+    "id": "list3a",
+    "kind": "program",
+    "language": "한베이직",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "list3a",
+        "caption_item": "caption3-1"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0024",
+    "id": "list4a",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "list4a",
+        "caption_item": "caption4-1"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0026",
+    "id": "pet-a",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "pet-a",
+        "caption_item": "pet-1"
+      }
+    ],
+    "machine": "PET"
+  },
+  {
+    "volume": "1984-04",
+    "article": "0026",
+    "id": "spc-a",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "spc-a",
+        "caption_item": "spc-1"
+      }
+    ],
+    "machine": "SPC-1000, FC-100"
+  },
+  {
+    "volume": "1984-04",
+    "article": "0026",
+    "id": "apple-a",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "apple-a",
+        "caption_item": "apple-1"
+      }
+    ],
+    "machine": "애플"
+  },
+  {
+    "volume": "1984-04",
+    "article": "0033",
+    "id": "cash-a1",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "cash-a1",
+        "caption_item": "cash-head-1"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0033",
+    "id": "month-a",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "month-a",
+        "caption_item": "month-head-1"
+      }
+    ]
   }
 ]

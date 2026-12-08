@@ -8283,3 +8283,12 @@ listings each own a source and printout form, and Listing 3 owns its
 BASIC export. Listings 5 and 6 reference the shared shape table.
 The index uses per-volume identity records in printed listing order.
 Rebuilt both indexes and checked all fifteen forms in the offline test.
+
+April 1984 source listing index, articles 0024, 0026 and 0033.
+Indexed nine printed programs using their archived caption or section
+items. The four BASIC examples in 0024 retain their Korean titles.
+Article 0026 identifies three separate platform versions, with one
+shared version for SPC-1000 and FC-100. The cash ledger and monthly
+report in 0033 have distinct headings and ordered panel sequences.
+The isolated index build reproduced both indexes and the candidate
+inventory and verified the three platform labels and panel counts.

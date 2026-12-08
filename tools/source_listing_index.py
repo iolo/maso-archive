@@ -73,7 +73,12 @@ def witness(spec, volume, article):
     if caption_block:
         block, = (b for b in doc['blocks'] if b['id'] == caption_block)
         caption = block['text']
-    return dict(caption=caption, caption_block=caption_block, medium=spec['medium'], article_title=doc['title'], package=str(package), regions=anchors,
+    caption_item = spec.get('caption_item')
+    if caption_item:
+        reading = read(folder / 'reading.json')
+        item, = (i for i in reading['items'] if i['id'] == caption_item)
+        caption = item['text']
+    return dict(caption=caption, caption_block=caption_block, caption_item=caption_item, medium=spec['medium'], article_title=doc['title'], package=str(package), regions=anchors,
                 forms=forms, review_record=str(recipe), related_figures=figures,
                 availability='restored text' if forms else 'image only')
 

@@ -24,6 +24,9 @@ class SourceListingPilotTests(unittest.TestCase):
                 ('scans', '1984-11', '0001', 'article'),
             ]:
                 inputs.append(f'archive/{medium}/{volume}/restoration/whole-issue/articles/{article}/{file}.json')
+            for article in ('0024', '0026', '0033'):
+                for filename in ('map', 'reading'):
+                    inputs.append(f'archive/scans/1984-04/restoration/whole-issue/articles/{article}/{filename}.json')
             for file in inputs:
                 (root / file).parent.mkdir(parents=True, exist_ok=True)
                 shutil.copyfile(index.ROOT / file, root / file)
@@ -47,6 +50,9 @@ class SourceListingPilotTests(unittest.TestCase):
             november = [e for e in entries if e['volume'] == '1984-11']
             self.assertEqual([e['label'].split()[1].rstrip('.') for e in november], list('12345678'))
             self.assertEqual(sum(len(e['witnesses'][0]['forms']) for e in november), 15)
+            platform_versions = [e for e in entries if e['volume'] == '1984-04' and e['article'] == '0026']
+            self.assertEqual([e['label'] for e in platform_versions], ['PET', 'SPC-1000, FC-100', '애플'])
+            self.assertEqual([len(e['witnesses'][0]['regions']) for e in platform_versions], [3, 2, 2])
             dumps = [w for e in entries for w in e['witnesses'] if w['availability'] == 'image only']
             self.assertEqual([len(w['regions']) for w in dumps], [24, 15])
             self.assertTrue(all(r['address_range'] for w in dumps for r in w['regions']))
