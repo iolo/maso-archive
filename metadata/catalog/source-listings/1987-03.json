@@ -614,7 +614,11 @@
         "forms": {
           "in-source": "source"
         },
-        "caption_item": "in-caption"
+        "caption_item": "in-caption",
+        "related_figures": [
+          "in-before",
+          "in-after"
+        ]
       }
     ],
     "language": "assembly"

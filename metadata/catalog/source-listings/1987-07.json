@@ -788,10 +788,14 @@
         "forms": {
           "loader": "source",
           "save": "save command"
-        }
+        },
+        "related_figures": [
+          "f4"
+        ]
       }
     ],
-    "language": "BASIC"
+    "language": "BASIC",
+    "printed_filename": "MHG2.0"
   },
   {
     "volume": "1987-07",
@@ -827,6 +831,23 @@
     ],
     "language": "BASIC",
     "label": "예제 1"
+  },
+  {
+    "volume": "1987-07",
+    "article": "0011",
+    "id": "ex2",
+    "label": "예제 2",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "reading_excerpt": {
+          "item": "ex2",
+          "text": "&W (5, 20, 4, 21)"
+        }
+      }
+    ]
   },
   {
     "volume": "1987-07",

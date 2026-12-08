@@ -42,7 +42,19 @@ def witness(spec, volume, article, read=read):
                 raise ValueError(f'Missing source panel regions for {panel} in {package}')
             ids.extend(anchors)
             figure_references.append(dict(figure=panel, role='source listing', regions=anchors))
-    if 'april_unit' in spec:
+    archived_text = None
+    if 'reading_excerpt' in spec:
+        excerpt = spec['reading_excerpt']
+        item = items[excerpt['item']]
+        caption_text = item['caption']
+        if not excerpt['text'] or caption_text.count(excerpt['text']) != 1:
+            raise ValueError(f'Ambiguous figure caption excerpt in {reading_path}: {excerpt}')
+        start = caption_text.index(excerpt['text'])
+        ids.extend(item['region_ids'])
+        recipe = reading_path
+        archived_text = dict(reading=str(reading_path), item=item['id'], field='caption',
+                             character_range=[start, start + len(excerpt['text'])])
+    elif 'april_unit' in spec:
         recipe = CATALOG / 'scan-restoration' / volume / 'logical-lines.json'
         units = read(recipe)['articles'][article]
         roles = {spec['april_unit']: 'source', **spec.get('additional_forms', {})}
@@ -272,7 +284,8 @@ def witness(spec, volume, article, read=read):
         caption = item['text']
     return dict(caption=caption, caption_block=caption_block, caption_item=caption_item, medium=spec['medium'], article_title=doc['title'], package=str(package), regions=anchors,
                 forms=forms, review_record=str(recipe), related_figures=figures, figure_references=figure_references,
-                availability='restored text' if forms and not spec.get('source_panels') else 'image only')
+                availability='restored text' if archived_text or (forms and not spec.get('source_panels')) else 'image only',
+                **({'archived_text': archived_text} if archived_text else {}))
 
 
 def export_candidates():
@@ -458,6 +471,8 @@ def build(output):
             lines.extend([entry['open_identity_question'], ''])
         for w in entry['witnesses']:
             names = ', '.join(f"{f['filename']} ({f['role']})" for f in w['forms'])
+            if w.get('archived_text'):
+                names = f"restored text in `{w['archived_text']['reading']}` (item `{w['archived_text']['item']}`)"
             if w['availability'] == 'image only':
                 names = ' · '.join(filter(None, ['image-only source', names]))
             index_label = 'scan index' if w['medium'] == 'scans' else 'PDF index'
