@@ -171,6 +171,25 @@
   },
   {
     "volume": "1984-02",
+    "article": "0018",
+    "id": "calendar",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "calendar": "program",
+          "variant-mod": "replacement for MOD",
+          "variant-note": "alternative note entry without PRINT USING",
+          "variant-print": "alternative calendar printing without PRINT USING"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-02",
     "article": "0019",
     "id": "graphs",
     "kind": "program",
@@ -204,6 +223,108 @@
   },
   {
     "volume": "1984-02",
+    "article": "0025",
+    "id": "syntax-example",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "syntax-example": "source"
+        },
+        "caption_block": "syntax-label"
+      }
+    ]
+  },
+  {
+    "volume": "1984-02",
+    "article": "0025",
+    "id": "logic-example",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "logic-example": "source"
+        },
+        "caption_block": "logic-label"
+      }
+    ]
+  },
+  {
+    "volume": "1984-02",
+    "article": "0025",
+    "id": "basic-format-example",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "basic-format-example": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-02",
+    "article": "0028",
+    "id": "hires1-pokes",
+    "kind": "command listing",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "hires1-pokes": "Hi-Res1 commands",
+          "hires2-pokes": "Hi-Res2 commands"
+        },
+        "caption_block": "segment-01-relocate-pokes-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-02",
+    "article": "0028",
+    "id": "variable-pokes",
+    "kind": "command listing",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "variable-pokes": "variable relocation commands"
+        },
+        "caption_block": "segment-01-variable-pokes-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-02",
+    "article": "0028",
+    "id": "program-loader",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "program-loader": "source",
+          "optional-shape-commands": "optional shape table additions"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-02",
     "article": "0029",
     "id": "program",
     "kind": "program",
@@ -218,6 +339,57 @@
       }
     ],
     "machine": "PC-8001"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0030",
+    "id": "6502-listing",
+    "kind": "program example",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "6502-listing": "assembly printout"
+        },
+        "caption_block": "6502-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-02",
+    "article": "0030",
+    "id": "basic-listing",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "basic-listing": "source"
+        },
+        "caption_block": "basic-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-02",
+    "article": "0030",
+    "id": "z80-listing",
+    "kind": "program example",
+    "language": "Z80 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "z80-listing": "assembly printout"
+        },
+        "caption_block": "z80-caption"
+      }
+    ]
   },
   {
     "volume": "1984-02",
@@ -268,5 +440,119 @@
       }
     ],
     "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0039",
+    "id": "basic-example",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "basic-example": "source"
+        },
+        "caption_block": "basic-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-02",
+    "article": "0039",
+    "id": "assembly-example",
+    "kind": "disassembly",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "assembly-example": "monitor disassembly"
+        },
+        "caption_block": "assembly-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-02",
+    "article": "0040",
+    "id": "patch-sabotage",
+    "kind": "program amendment",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "patch-sabotage": "corrected source lines"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-02",
+    "article": "0040",
+    "id": "patch-shapes-input",
+    "kind": "program amendment",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "patch-shapes-input": "corrected source lines"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-02",
+    "article": "0040",
+    "id": "patch-maze",
+    "kind": "program amendment",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "patch-maze": "corrected source lines"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-02",
+    "article": "0040",
+    "id": "patch-time",
+    "kind": "program amendment",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "patch-time": "corrected source lines"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-02",
+    "article": "0040",
+    "id": "patch-shapes-graphics",
+    "kind": "program amendment",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "patch-shapes-graphics": "additional source lines"
+        }
+      }
+    ]
   }
 ]
