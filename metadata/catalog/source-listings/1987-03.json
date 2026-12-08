@@ -827,6 +827,32 @@
   {
     "volume": "1987-03",
     "article": "0005",
+    "id": "search-loader",
+    "kind": "program",
+    "machine": "IQ-1000",
+    "language": "MSX BASIC",
+    "witness_note": "Partial transcription. The reading represents the quoted string with an ellipsis. The printed panel preserves its glyphs, and Listing 2 records the 144 bytes at 801C–80AB.",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "source_panels": [
+          "e03-sr-loader"
+        ],
+        "caption_item": "e03-sr-title",
+        "reading_excerpt": {
+          "item": "e03-sr-loader",
+          "rows": [
+            1,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-03",
+    "article": "0005",
     "id": "e03-sr-dump",
     "kind": "addressed dump",
     "witnesses": [
@@ -971,6 +997,54 @@
   {
     "volume": "1987-03",
     "article": "0005",
+    "id": "e07-pc-example1",
+    "kind": "command example",
+    "language": "BASIC",
+    "machine": "PC-8000",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "source_panels": [
+          "e07-pc-example1"
+        ],
+        "reading_excerpt": {
+          "item": "e07-pc-example1",
+          "rows": [
+            1,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-03",
+    "article": "0005",
+    "id": "e07-pc-example2",
+    "kind": "command example",
+    "language": "BASIC",
+    "machine": "PC-8000",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "source_panels": [
+          "e07-pc-example2"
+        ],
+        "reading_excerpt": {
+          "item": "e07-pc-example2",
+          "rows": [
+            1,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-03",
+    "article": "0005",
     "id": "e07-pc-source",
     "kind": "assembly listing",
     "witnesses": [
@@ -1034,7 +1108,10 @@
         "forms": {
           "e09-fl-listing": "source"
         },
-        "caption_item": "e09-fl-title"
+        "caption_item": "e09-fl-title",
+        "related_figures": [
+          "e09-fl-screen"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1052,7 +1129,11 @@
         "forms": {
           "e10-gm-listing": "source"
         },
-        "caption_item": "e10-gm-title"
+        "caption_item": "e10-gm-title",
+        "related_figures": [
+          "e10-gm-shape",
+          "e10-gm-screen"
+        ]
       }
     ],
     "language": "BASIC"
