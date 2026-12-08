@@ -21,7 +21,7 @@ class SourceListingPilotTests(unittest.TestCase):
             for medium, volume, article, file in [
                 ('pdf', '1984-03', '0020', 'article'), ('scans', '1984-03', '0020', 'article'),
                 ('scans', '1984-04', '0015', 'map'), ('pdf', '1984-09', '0026', 'article'),
-                ('scans', '1984-11', '0001', 'article'), ('pdf', '1991-09', '0018', 'article'),
+                ('scans', '1984-11', '0001', 'article'), ('pdf', '1991-09', '0018', 'article'), ('pdf', '1991-09', '0015', 'article'),
             ]:
                 inputs.append(f'archive/{medium}/{volume}/restoration/whole-issue/articles/{article}/{file}.json')
             for article in ('0024', '0026', '0033'):
@@ -64,7 +64,11 @@ class SourceListingPilotTests(unittest.TestCase):
             platform_versions = [e for e in entries if e['volume'] == '1984-04' and e['article'] == '0026']
             self.assertEqual([e['label'] for e in platform_versions], ['PET', 'SPC-1000, FC-100', '애플'])
             self.assertEqual([len(e['witnesses'][0]['regions']) for e in platform_versions], [3, 2, 2])
-            mayonet = [e for e in entries if e['volume'] == '1991-09']
+            database = [e for e in entries if e['volume'] == '1991-09' and e['article'] == '0015']
+            self.assertEqual(len(database), 9)
+            self.assertEqual(database[-1]['printed_filename'], 'MULTI.UDF')
+            self.assertEqual(len(database[-2]['witnesses'][0]['forms']), 2)
+            mayonet = [e for e in entries if e['volume'] == '1991-09' and e['article'] == '0018']
             self.assertEqual([e['kind'] for e in mayonet[:2]], ['command example'] * 2)
             series = mayonet[2:]
             self.assertEqual(len(series), 21)

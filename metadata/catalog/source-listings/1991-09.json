@@ -1,6 +1,161 @@
 [
   {
     "volume": "1991-09",
+    "article": "0015",
+    "id": "p283-schema1",
+    "kind": "database structure",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "p283-schema1": "structure examples"
+        },
+        "caption_block": "p283-listing1-caption",
+        "related_figures": [
+          "p283-listing1-image"
+        ]
+      }
+    ]
+  },
+  {
+    "volume": "1991-09",
+    "article": "0015",
+    "id": "p283-schema2",
+    "kind": "database structure",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "p283-schema2": "structure example"
+        },
+        "caption_block": "p283-listing2-caption",
+        "related_figures": [
+          "p283-listing2-image"
+        ]
+      }
+    ]
+  },
+  {
+    "volume": "1991-09",
+    "article": "0015",
+    "id": "p283-function-catalog",
+    "kind": "function reference",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "p283-function-catalog": "reference table"
+        },
+        "caption_block": "p283-listing3-caption",
+        "related_figures": [
+          "p283-listing3-image"
+        ]
+      }
+    ]
+  },
+  {
+    "volume": "1991-09",
+    "article": "0015",
+    "id": "p284-listing4-code",
+    "kind": "command examples",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "p284-listing4-code": "search examples"
+        },
+        "caption_block": "p284-listing4-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1991-09",
+    "article": "0015",
+    "id": "p284-listing5-code",
+    "kind": "command examples",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "p284-listing5-code": "replacement examples"
+        },
+        "caption_block": "p284-listing5-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1991-09",
+    "article": "0015",
+    "id": "p285-combine-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "p285-combine-code": "source"
+        }
+      }
+    ],
+    "label": "chrhap=' '"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0015",
+    "id": "p285-listing6-code",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "p285-listing6-code": "source"
+        },
+        "caption_block": "p285-listing6-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1991-09",
+    "article": "0015",
+    "id": "p286-listing7",
+    "kind": "program examples",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "p286-listing7-a-code": "Ⓐ 프로그램 예",
+          "p286-listing7-b-code": "Ⓑ 프로그램 예"
+        },
+        "caption_block": "p286-listing7-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1991-09",
+    "article": "0015",
+    "id": "multi-program",
+    "kind": "function",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "multi-program": "source"
+        },
+        "caption_block": "p287-listing8-caption"
+      }
+    ],
+    "printed_filename": "MULTI.UDF"
+  },
+  {
+    "volume": "1991-09",
     "article": "0018",
     "id": "b-p322-interactive-command",
     "label": "A> mayonet4 ⏎",

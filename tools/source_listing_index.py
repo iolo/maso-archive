@@ -183,7 +183,8 @@ def build(output):
         if article != previous:
             lines.extend([f"## {article[0]} · {article[1]} · {entry['witnesses'][0]['article_title']}", ''])
             previous = article
-        lines.extend([f"### {entry['label']}", ''])
+        heading = ' '.join(entry['label'].splitlines())
+        lines.extend([f"### {heading}", ''])
         for w in entry['witnesses']:
             names = ', '.join(f"{f['filename']} ({f['role']})" for f in w['forms']) or w['availability']
             pages = dict.fromkeys(str(r['printed_page']) for r in w['regions'] if r['printed_page'])

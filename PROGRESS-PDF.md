@@ -11029,3 +11029,11 @@ on pages 331–339. The printed captions supply the original filenames.
 Listing 3 is the project file MAYONET4.PRJ, and Listing 18 is JAMING.C.
 All 23 export recipes have a listing owner. The isolated build checks
 the printed sequence and reproduces the machine and human indexes.
+
+September 1991 source listing index, article 0015, pages 283–287.
+Reconciled ten exports with eight numbered listings and the unnumbered
+string-building example. Listing 7 contains both lettered program
+examples. Listing 8 is MULTI.UDF, whose source block precedes the
+captions in the archived block array but belongs on page 287. The
+three reference figures on page 283 link to their respective entries.
+Rebuilt both indexes and passed the offline identity and ordering test.
