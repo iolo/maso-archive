@@ -267,6 +267,290 @@
   },
   {
     "volume": "1984-08",
+    "article": "0012",
+    "id": "listing-one",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "listing-one": "source",
+          "replacement-lines": "replacement lines 240 through 260"
+        },
+        "caption_block": "listing-one-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0012",
+    "id": "listing-two",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "listing-two": "source",
+          "listing-two-command": "listing command"
+        },
+        "caption_block": "listing-two-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0012",
+    "id": "square-demo",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "square-demo": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0012",
+    "id": "monitor-input",
+    "kind": "monitor commands",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "monitor-input": "monitor commands"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0012",
+    "id": "execfile-builder",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "execfile-builder": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0012",
+    "id": "loader-command",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "loader-command": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0012",
+    "id": "variant-listing",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "variant-listing": "source"
+        },
+        "caption_block": "variant-listing-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0012",
+    "id": "spc-listing-one",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "spc-listing-one": "source"
+        },
+        "caption_block": "spc-listing-one-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0012",
+    "id": "spc-listing-two",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "spc-listing-two": "source"
+        },
+        "caption_block": "spc-listing-two-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0015",
+    "id": "graphics-circle-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "graphics-circle-program": "source",
+          "graphics-ellipse-patch": "replacement coordinates",
+          "graphics-inner-circle-patch": "additional inner-circle lines"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0015",
+    "id": "graphics-pie-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "graphics-pie-program": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0015",
+    "id": "graphics-moving-ellipses-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "graphics-moving-ellipses-program": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0015",
+    "id": "graphics-multiple-ellipses-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "graphics-multiple-ellipses-program": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0015",
+    "id": "graphics-wheel-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "graphics-wheel-program": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0015",
+    "id": "graphics-changing-wheel-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "graphics-changing-wheel-program": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0015",
+    "id": "graphics-network-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "graphics-network-program": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0015",
+    "id": "graphics-polygon-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "graphics-polygon-program": "source",
+          "graphics-polygon-session": "sample run",
+          "graphics-polygon-x-patch": "replacement X coordinate",
+          "graphics-polygon-xy-patch": "replacement coordinates",
+          "graphics-nested-polygon-patch": "nested polygon changes"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
     "article": "0017",
     "id": "freefall-main-program",
     "kind": "program",
@@ -277,6 +561,214 @@
         "forms": {
           "freefall-main-program": "source"
         }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0019",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "one-shape-address-table",
+      "context_block": "opening-shape-table-131-figure10-relative-address-table-cells-1-p131r26",
+      "reason": "Relative-address table illustrating the shape data layout."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0019",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "two-shape-address-table",
+      "context_block": "opening-shape-table-132-figure12-two-shape-address-table-cells-1-p132r07",
+      "reason": "Relative-address table illustrating the shape data layout."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0019",
+    "id": "shape-table1-basic",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "shape-table1-basic": "source"
+        },
+        "caption_block": "opening-shape-table-133-table1-caption-p133r05"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0019",
+    "id": "shape-table2-basic",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "shape-table2-basic": "source",
+          "shape-table2-monitor": "monitor data entry"
+        },
+        "caption_block": "opening-shape-table-133-table2-caption-p133r10"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0019",
+    "id": "shape-table-table3-basic",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "shape-table-table3-basic": "source"
+        },
+        "caption_block": "ending-shape-table-134-table3-basic-caption-p134r06"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0019",
+    "id": "shape-table-table4-basic",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "shape-table-table4-basic": "source"
+        },
+        "caption_block": "ending-shape-table-134-table4-basic-caption-p134r14"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0019",
+    "id": "shape-table-table5-basic",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "shape-table-table5-basic": "source"
+        },
+        "caption_block": "ending-shape-table-134-table5-basic-caption-p134r25"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0019",
+    "id": "shape-table-table6-basic",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "shape-table-table6-basic": "source"
+        },
+        "caption_block": "ending-shape-table-135-table6-basic-caption-p135r13"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0019",
+    "id": "shape-table-table7-basic",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "shape-table-table7-basic": "source"
+        },
+        "caption_block": "ending-shape-table-135-table7-basic-caption-p135r24"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0019",
+    "id": "shape-table-table8-basic",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "shape-table-table8-basic": "source"
+        },
+        "caption_block": "ending-shape-table-135-table8-basic-caption-p135r27"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0019",
+    "id": "shape-table-table9-basic",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "shape-table-table9-basic": "source"
+        },
+        "caption_block": "ending-shape-table-136-table9-basic-caption-p136r20"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0019",
+    "id": "shape-table-figure22-monitor",
+    "kind": "monitor commands",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "shape-table-figure22-monitor": "monitor commands"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0019",
+    "id": "shape-table-table10-basic",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "shape-table-table10-basic": "source"
+        },
+        "caption_block": "ending-shape-table-137-table10-basic-caption-p137r16"
       }
     ],
     "language": "BASIC"
@@ -656,5 +1148,132 @@
     ],
     "language": "BASIC",
     "machine": "MSX"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0038",
+    "id": "mars-basic-correction",
+    "kind": "program correction",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "mars-basic-correction": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0038",
+    "id": "mars-hex-correction",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "mars-hex-correction": "addressed dump"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0038",
+    "id": "yut-save-example",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "yut-save-example": "command example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0038",
+    "id": "yut-missing-dump",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "yut-missing-dump": "addressed dump"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0038",
+    "id": "apple-thief-example",
+    "kind": "program correction",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "apple-thief-example": "program correction"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0041",
+    "id": "echo-disassembler-dump",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "echo-disassembler-dump": "addressed dump",
+          "echo-crlf": "explained assembly instructions",
+          "echo-monitor-display": "initial display",
+          "echo-pass1": "first pass session",
+          "echo-pass2": "second pass session"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0041",
+    "id": "echo-linear-equation",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "echo-linear-equation": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0041",
+    "id": "echo-keyboard-cat-patch",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "echo-keyboard-cat-patch": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
   }
 ]

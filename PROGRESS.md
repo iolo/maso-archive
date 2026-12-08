@@ -12448,3 +12448,5 @@ July 1984 reconciliation links 43 exports to 41 listings. The data structures ar
 July 1984 export reconciliation covers all 116 candidates. The Apple sound programs retain their table captions. The Fortran tutorial links its source, editor input display, and unsuccessful and successful compilation listings. Nine separately captioned prompt screens have supporting dispositions. The offline test and collection build passed with 107 exports associated with 99 listings.
 
 August 1984 reconciliation accounts for 46 paper exports across 38 listings. The SPC-1000 graphics routine links its assembly printout, source-only export and F000 dump. The 청소 shape data retains its monitor entry and save command. The offline index test and collection build passed with 253 August exports pending.
+
+August 1984 articles 0012, 0015, 0019, 0038 and 0041 account for 51 more exports. The circle and polygon entries link their respective edits. The shape tutorial retains all ten printed table numbers and identifies two relative-address tables as supporting evidence. The offline index test and collection build passed with 202 August exports pending.
