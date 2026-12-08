@@ -49,6 +49,27 @@ class SourceListingPilotTests(unittest.TestCase):
                 (entry['volume'], entry['article'], witness['medium'], anchor['region'])
                 for entry in entries for witness in entry['witnesses'] for anchor in witness['regions']
             }
+            supporting_regions = {
+                (c['volume'], c['article'], c['medium'], anchor['region'])
+                for c in candidates if 'supporting_material' in c
+                for anchor in c['supporting_material']['regions']
+            }
+            code_regions = set()
+            for filename in ('article.json', 'map.json'):
+                pattern = 'archive/*/*/restoration/whole-issue/articles/[0-9][0-9][0-9][0-9]/' + filename
+                for path in root.glob(pattern):
+                    _, medium, volume, _, _, _, article, _ = path.relative_to(root).parts
+                    for region in json.loads(path.read_text())['regions']:
+                        if region['kind'] == 'code':
+                            code_regions.add((volume, article, medium, region['id']))
+            # These four source regions preserve non-program material.
+            reference_material = {
+                ('1984-10', '0019', 'pdf', 'opening-af115-ascii-table'),  # ASCII lookup table
+                ('1985-06', '0031', 'scans', 'p85-document'),  # Lara sample document
+                ('1985-11', '0013', 'pdf', 'p228-handwriting'),  # handwritten scores
+                ('1985-11', '0013', 'pdf', 'p228-screen-labels'),  # BANK PANIC game display
+            }
+            self.assertEqual(code_regions - source_regions - supporting_regions, reference_material)
             for path in (root / 'metadata/catalog/logical-lines').glob('*.json'):
                 review = json.loads(path.read_text())
                 for article, regions in review.get('figure_code_regions', {}).items():
