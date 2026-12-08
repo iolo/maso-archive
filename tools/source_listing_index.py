@@ -64,6 +64,18 @@ def witness(spec, volume, article, read=read):
             if not spans:
                 raise ValueError(f'Empty caption column in {reading_path}: {excerpt}')
             archived_text['character_ranges'] = spans
+        elif 'fragments' in excerpt:
+            spans = []
+            for fragment in excerpt['fragments']:
+                if not fragment or source_text.count(fragment) != 1:
+                    raise ValueError(f'Ambiguous reading fragment in {reading_path}: {fragment}')
+                start = source_text.index(fragment)
+                if spans and start < spans[-1][1]:
+                    raise ValueError(f'Out-of-order reading fragment in {reading_path}: {fragment}')
+                spans.append([start, start + len(fragment)])
+            if not spans:
+                raise ValueError(f'Empty reading fragments in {reading_path}: {excerpt}')
+            archived_text['character_ranges'] = spans
         elif 'rows' in excerpt:
             first, last = excerpt['rows']
             lines = source_text.splitlines(keepends=True)

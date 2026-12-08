@@ -1360,7 +1360,10 @@
         "reading_items": true,
         "forms": {
           "load-low": "source"
-        }
+        },
+        "related_figures": [
+          "acc-add"
+        ]
       }
     ],
     "language": "6502 assembly"
@@ -1377,7 +1380,10 @@
         "reading_items": true,
         "forms": {
           "load-imm": "source"
-        }
+        },
+        "related_figures": [
+          "imm-add"
+        ]
       }
     ],
     "language": "6502 assembly"
@@ -1394,7 +1400,10 @@
         "reading_items": true,
         "forms": {
           "copy-high": "source"
-        }
+        },
+        "related_figures": [
+          "high-add"
+        ]
       }
     ],
     "language": "6502 assembly"
@@ -1411,7 +1420,10 @@
         "reading_items": true,
         "forms": {
           "low-example": "source"
-        }
+        },
+        "related_figures": [
+          "first-carry"
+        ]
       }
     ],
     "language": "6502 assembly"
@@ -1428,7 +1440,10 @@
         "reading_items": true,
         "forms": {
           "store-example": "source"
-        }
+        },
+        "related_figures": [
+          "store-carry"
+        ]
       }
     ],
     "language": "6502 assembly"
@@ -1445,7 +1460,10 @@
         "reading_items": true,
         "forms": {
           "high-example": "source"
-        }
+        },
+        "related_figures": [
+          "use-carry"
+        ]
       }
     ],
     "language": "6502 assembly"
@@ -1462,10 +1480,36 @@
         "reading_items": true,
         "forms": {
           "initial-example": "source"
-        }
+        },
+        "related_figures": [
+          "unknown-carry"
+        ]
       }
     ],
     "language": "6502 assembly"
+  },
+  {
+    "volume": "1987-01",
+    "article": "0015",
+    "id": "accumulator-addition",
+    "kind": "code example",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "source_panels": [
+          "flow"
+        ],
+        "reading_excerpt": {
+          "item": "flow",
+          "fragments": [
+            "CLC / LDA $FE / ADC #$20 / STA $AF",
+            "LDA $FF / ADC #$00 / STA $B0 / RTS"
+          ]
+        }
+      }
+    ]
   },
   {
     "volume": "1987-01",
@@ -1479,7 +1523,10 @@
         "reading_items": true,
         "forms": {
           "first-x": "source"
-        }
+        },
+        "related_figures": [
+          "flow-x"
+        ]
       }
     ],
     "language": "6502 assembly"
@@ -1547,7 +1594,10 @@
         "reading_items": true,
         "forms": {
           "missing-op": "source"
-        }
+        },
+        "related_figures": [
+          "borrow-example"
+        ]
       }
     ],
     "language": "6502 assembly"
@@ -1598,7 +1648,10 @@
         "reading_items": true,
         "forms": {
           "sbc-only": "source"
-        }
+        },
+        "related_figures": [
+          "flow-cmp"
+        ]
       }
     ],
     "language": "6502 assembly"
@@ -1615,7 +1668,10 @@
         "reading_items": true,
         "forms": {
           "cpy-sbc": "source"
-        }
+        },
+        "related_figures": [
+          "flow-cmp"
+        ]
       }
     ],
     "language": "6502 assembly"
