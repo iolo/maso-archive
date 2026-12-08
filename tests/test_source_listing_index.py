@@ -80,6 +80,9 @@ class SourceListingPilotTests(unittest.TestCase):
             self.assertEqual(coverage['1983-12']['pending_exports'], 0)
             screen, = [e for e in entries if e['key'] == '1983-12/0049/screen-session']
             self.assertEqual([f['items'] for f in screen['witnesses'][0]['forms']], [['screen-116']] * 3)
+            self.assertEqual(coverage['1983-11']['associated_exports'], 105)
+            self.assertEqual(coverage['1983-11']['supporting_exports'], 2)
+            self.assertEqual(coverage['1983-11']['pending_exports'], 0)
             loops = [e for e in entries if e['volume'] == '1983-11' and e['article'] == '0029'
                      and e['id'] in ('for-template', 'fortran-increasing', 'basic-increasing')]
             self.assertEqual([e['language'] for e in loops], ['Pascal', 'Fortran', 'BASIC'])

@@ -1,6 +1,105 @@
 [
   {
     "volume": "1983-11",
+    "article": "0003",
+    "id": "segment-01-multiply-table",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "segment-01-multiply-table": "code example"
+        },
+        "caption_block": "segment-01-multiply-table-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0003",
+    "id": "segment-01-basic-multiply-example",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "segment-01-basic-multiply-example": "code example"
+        }
+      }
+    ],
+    "label": "10   C=A*B",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0003",
+    "id": "segment-01-machine-code-table",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "segment-01-machine-code-table": "code example"
+        },
+        "caption_block": "segment-01-machine-code-table-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0003",
+    "id": "machine-dump",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "machine-dump": "addressed dump"
+        }
+      }
+    ],
+    "label": "3200 00 00 00 00 00 00 38 30 :68"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0003",
+    "id": "segment-02-renumbering-before",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "segment-02-renumbering-before": "code example"
+        }
+      }
+    ],
+    "label": "10 INPUT N$",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0003",
+    "id": "segment-02-renumbering-after",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "segment-02-renumbering-after": "code example"
+        }
+      }
+    ],
+    "label": "10 INPUT N$",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-11",
     "article": "0012",
     "id": "program",
     "kind": "program",
@@ -798,6 +897,340 @@
   },
   {
     "volume": "1983-11",
+    "article": "0031",
+    "id": "segment-01-text-display-10",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "segment-01-text-display-10": "code example"
+        }
+      }
+    ],
+    "label": "10 TEXT : HOME : VTAB 6 : PRINT TAB (18) : \"T\"",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0031",
+    "id": "segment-01-direct-memory-10-90",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "segment-01-direct-memory-10-90": "code example"
+        }
+      }
+    ],
+    "label": "10 TEXT : HOME",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0031",
+    "id": "segment-01-bit-pattern-1-80",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "segment-01-bit-pattern-1-80": "code example"
+        }
+      }
+    ],
+    "label": "1 REM BIT PATTERN",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0031",
+    "id": "segment-01-colors-1-60",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "segment-01-colors-1-60": "code example"
+        }
+      }
+    ],
+    "label": "1 REM COLRS",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0031",
+    "id": "segment-01-mixed-colors-1-60",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "segment-01-mixed-colors-1-60": "code example"
+        }
+      }
+    ],
+    "label": "1 REM PROBLEM WITH MIXED COLORS",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0031",
+    "id": "segment-02-line-command-1",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "segment-02-line-command-1": "code example"
+        }
+      }
+    ],
+    "label": "HGR : HCOLOR=3 : HPLOT 10, 10 TO 100, 99",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0031",
+    "id": "segment-02-line-command-2",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "segment-02-line-command-2": "code example"
+        }
+      }
+    ],
+    "label": "HPLOT 100, 99 TO 10, 10",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0031",
+    "id": "segment-02-line-commands-3-4",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "segment-02-line-commands-3-4": "code example"
+        }
+      }
+    ],
+    "label": "HGR : HCOLOR=3 : HPLOT 10, 10 TO 100, 90",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0031",
+    "id": "segment-02-hcolor-settings-1-60",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "segment-02-hcolor-settings-1-60": "code example"
+        }
+      }
+    ],
+    "label": "1 REM HCOLOR SETTINGS",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0031",
+    "id": "segment-02-hcolor-improved-1-50",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "segment-02-hcolor-improved-1-50": "code example"
+        }
+      }
+    ],
+    "label": "1 REM IMPROVED HCOLOR CONTOL",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0031",
+    "id": "segment-02-animated-squares-1-170",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "segment-02-animated-squares-1-170": "code example"
+        }
+      }
+    ],
+    "label": "1 REM ANIMATED SQUARES",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0031",
+    "id": "segment-02-memory-peek-110-130",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "segment-02-memory-peek-110-130": "code example"
+        }
+      }
+    ],
+    "label": "110 FOR I=8192 TO 16383",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0031",
+    "id": "segment-02-memory-initialize-commands",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "segment-02-memory-initialize-commands": "code example"
+        }
+      }
+    ],
+    "label": "POKE 768, 160 : POKE 769, 0",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0031",
+    "id": "segment-02-memory-subroutine-1-140",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "segment-02-memory-subroutine-1-140": "code example"
+        }
+      }
+    ],
+    "label": "1 REM MEMORY MOVE SUBROUTINE",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0034",
+    "id": "format-keystrokes",
+    "kind": "spreadsheet keystroke sequence",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "format-keystrokes": "spreadsheet keystroke sequence"
+        }
+      }
+    ],
+    "label": "[A4]/-                  Repeating Label 시작."
+  },
+  {
+    "volume": "1983-11",
+    "article": "0034",
+    "id": "formula-keystrokes",
+    "kind": "spreadsheet keystroke sequence",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "formula-keystrokes": "spreadsheet keystroke sequence"
+        }
+      }
+    ],
+    "label": "[F7]+E7*D7Ⓡ             수식 입력(E7과 D7을 곱한 금액"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0034",
+    "id": "save-format-keystrokes",
+    "kind": "spreadsheet keystroke sequence",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "save-format-keystrokes": "spreadsheet keystroke sequence"
+        }
+      }
+    ],
+    "label": "[A1]/S                  기록 시작"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0034",
+    "id": "save-inventory-keystrokes",
+    "kind": "spreadsheet keystroke sequence",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "save-inventory-keystrokes": "spreadsheet keystroke sequence"
+        }
+      }
+    ],
+    "label": "[A1]/SS FRAME INVENTORYⓇ"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0034",
+    "id": "dif-keystrokes",
+    "kind": "spreadsheet keystroke sequence",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "dif-keystrokes": "spreadsheet keystroke sequence"
+        }
+      }
+    ],
+    "label": "/SL FRAME INVENTORYⓇ    FRAME INVENTORY 로드."
+  },
+  {
+    "volume": "1983-11",
+    "article": "0034",
+    "id": "clear-keystrokes-start",
+    "kind": "spreadsheet keystroke sequence",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "clear-keystrokes-start": "spreadsheet keystroke sequence"
+        }
+      }
+    ],
+    "label": "[E1]/DC                 BOH 값 지움"
+  },
+  {
+    "volume": "1983-11",
     "article": "0035",
     "id": "mailing",
     "kind": "program",
@@ -866,5 +1299,176 @@
         "caption_block": "program-3-caption"
       }
     ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0038",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1983-11",
+      "recipe_id": "segment-01-last-one-menu",
+      "context_block": "segment-01-last-one-opening",
+      "reason": "The displayed main menu illustrates the program generator interface."
+    }
+  },
+  {
+    "volume": "1983-11",
+    "article": "0038",
+    "id": "segment-01-flowchart-transcript",
+    "kind": "flowchart transcript",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "segment-01-flowchart-transcript": "flowchart transcript"
+        }
+      }
+    ],
+    "label": "1     .. Open MEMLIST file"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0038",
+    "id": "segment-01-generated-basic",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "segment-01-generated-basic": "code example"
+        }
+      }
+    ],
+    "label": "8 CLEAR 5000:DEFDBL N:DEFINT R:ONERRORGOTO60000",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0038",
+    "id": "segment-02-quic-procedures",
+    "kind": "procedure listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "segment-02-quic-procedures": "procedure listing"
+        }
+      }
+    ],
+    "label": "10: * FUNCTION KEY PROCEDURE"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0040",
+    "id": "ld-sp-example",
+    "kind": "assembly example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "ld-sp-example": "assembly example"
+        }
+      }
+    ],
+    "label": "LD      SP,STAC",
+    "language": "assembly"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0040",
+    "id": "ld-a-example",
+    "kind": "assembly example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "ld-a-example": "assembly example"
+        }
+      }
+    ],
+    "label": "LD      A,4FH",
+    "language": "assembly"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0040",
+    "id": "monitor-command",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "monitor-command": "code example",
+          "monitor-prompt": "resulting prompt"
+        }
+      }
+    ],
+    "label": "MON"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0040",
+    "id": "byte-example",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "byte-example": "addressed dump",
+          "disassembled-example": "disassembly"
+        }
+      }
+    ],
+    "label": "A2E8 00 00 00 00 00 3E 02 32 EB 11 18 02 18 1E 21 2B"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0040",
+    "id": "hex-listing",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "hex-listing": "addressed dump"
+        }
+      }
+    ],
+    "label": "DISASSEMBLER"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0041",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1983-11",
+      "recipe_id": "segment-01-pio-modes",
+      "context_block": "segment-01-monitor-introduction",
+      "reason": "The reference enumerates PIO modes."
+    }
+  },
+  {
+    "volume": "1983-11",
+    "article": "0041",
+    "id": "robot-hex",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "robot-hex": "addressed dump"
+        }
+      }
+    ],
+    "label": "0170 0F 0F 0F 0F 0F 0F 0F 0F"
   }
 ]
