@@ -12468,3 +12468,5 @@ October 1984 export reconciliation accounts for all 121 candidates. Article 0017
 November 1984 review accounts for 41 more exports across seventeen articles. The 아기펭귄 article keeps all three numbered listings, and the SPC-CLOCK assembler printout and source export share an entry. The ISAM diagram has a supporting record. The offline test and collection build passed with 128 November exports pending.
 
 November 1984 articles 0015, 0018, 0027, 0031 and 0037 add 45 exports. The MAX-PRINT panel containing BASIC lines 250–300 has its own entry with its attribution explicitly uncertain. Each of the six errata links the previous printing to the replacement. The Fortran SINCO entry includes its compiler printout and numeric output. The offline test and collection build passed with 83 November exports pending.
+
+November 1984 articles 0023 and 0024 account for 39 exports. The index distinguishes the VisiCalc commands and BASIC text-file examples from the thirteen worksheet tables and two sample address-record displays. The offline test and collection build passed with 44 November exports pending.

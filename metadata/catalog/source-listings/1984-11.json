@@ -852,6 +852,555 @@
   },
   {
     "volume": "1984-11",
+    "article": "0023",
+    "supporting_export": {
+      "medium": "scans",
+      "catalog": "1984-11",
+      "recipe_id": "p181-figure1-text",
+      "context_block": "p181-figure1-text",
+      "reason": "Worksheet data displayed in the spreadsheet tutorial."
+    }
+  },
+  {
+    "volume": "1984-11",
+    "article": "0023",
+    "supporting_export": {
+      "medium": "scans",
+      "catalog": "1984-11",
+      "recipe_id": "p182-figure2-text",
+      "context_block": "p182-figure2-text",
+      "reason": "Worksheet data displayed in the spreadsheet tutorial."
+    }
+  },
+  {
+    "volume": "1984-11",
+    "article": "0023",
+    "id": "dif-save",
+    "kind": "command example",
+    "language": "VisiCalc",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "dif-save": "command sequence"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0023",
+    "id": "formula-entry",
+    "kind": "command example",
+    "language": "VisiCalc",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "formula-entry": "command sequence"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0023",
+    "supporting_export": {
+      "medium": "scans",
+      "catalog": "1984-11",
+      "recipe_id": "p182-figure3-text",
+      "context_block": "p182-figure3-text",
+      "reason": "Worksheet data displayed in the spreadsheet tutorial."
+    }
+  },
+  {
+    "volume": "1984-11",
+    "article": "0023",
+    "supporting_export": {
+      "medium": "scans",
+      "catalog": "1984-11",
+      "recipe_id": "p182-figure4-text",
+      "context_block": "p182-figure4-text",
+      "reason": "Worksheet data displayed in the spreadsheet tutorial."
+    }
+  },
+  {
+    "volume": "1984-11",
+    "article": "0023",
+    "id": "dif-load",
+    "kind": "command example",
+    "language": "VisiCalc",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "dif-load": "command sequence"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0023",
+    "supporting_export": {
+      "medium": "scans",
+      "catalog": "1984-11",
+      "recipe_id": "p182-figure5-text",
+      "context_block": "p182-figure5-text",
+      "reason": "Worksheet data displayed in the spreadsheet tutorial."
+    }
+  },
+  {
+    "volume": "1984-11",
+    "article": "0023",
+    "supporting_export": {
+      "medium": "scans",
+      "catalog": "1984-11",
+      "recipe_id": "p183-figure6-text",
+      "context_block": "p183-figure6-text",
+      "reason": "Worksheet data displayed in the spreadsheet tutorial."
+    }
+  },
+  {
+    "volume": "1984-11",
+    "article": "0023",
+    "supporting_export": {
+      "medium": "scans",
+      "catalog": "1984-11",
+      "recipe_id": "p183-figure7-text",
+      "context_block": "p183-figure7-text",
+      "reason": "Worksheet data displayed in the spreadsheet tutorial."
+    }
+  },
+  {
+    "volume": "1984-11",
+    "article": "0023",
+    "supporting_export": {
+      "medium": "scans",
+      "catalog": "1984-11",
+      "recipe_id": "p183-figure8-1-text",
+      "context_block": "p183-figure8-1-text",
+      "reason": "Worksheet data displayed in the spreadsheet tutorial."
+    }
+  },
+  {
+    "volume": "1984-11",
+    "article": "0023",
+    "supporting_export": {
+      "medium": "scans",
+      "catalog": "1984-11",
+      "recipe_id": "p183-figure8-2-text",
+      "context_block": "p183-figure8-2-text",
+      "reason": "Worksheet data displayed in the spreadsheet tutorial."
+    }
+  },
+  {
+    "volume": "1984-11",
+    "article": "0023",
+    "supporting_export": {
+      "medium": "scans",
+      "catalog": "1984-11",
+      "recipe_id": "p183-figure8-3-text",
+      "context_block": "p183-figure8-3-text",
+      "reason": "Worksheet data displayed in the spreadsheet tutorial."
+    }
+  },
+  {
+    "volume": "1984-11",
+    "article": "0023",
+    "supporting_export": {
+      "medium": "scans",
+      "catalog": "1984-11",
+      "recipe_id": "p183-figure9-text",
+      "context_block": "p183-figure9-text",
+      "reason": "Worksheet data displayed in the spreadsheet tutorial."
+    }
+  },
+  {
+    "volume": "1984-11",
+    "article": "0023",
+    "id": "save-block1",
+    "kind": "command example",
+    "language": "VisiCalc",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "save-block1": "command sequence"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0023",
+    "id": "save-block2",
+    "kind": "command example",
+    "language": "VisiCalc",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "save-block2": "command sequence"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0023",
+    "id": "load-block1",
+    "kind": "command example",
+    "language": "VisiCalc",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "load-block1": "command sequence"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0023",
+    "id": "load-block2",
+    "kind": "command example",
+    "language": "VisiCalc",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "load-block2": "command sequence"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0023",
+    "supporting_export": {
+      "medium": "scans",
+      "catalog": "1984-11",
+      "recipe_id": "p184-figure10-text",
+      "context_block": "p184-figure10-text",
+      "reason": "Worksheet data displayed in the spreadsheet tutorial."
+    }
+  },
+  {
+    "volume": "1984-11",
+    "article": "0023",
+    "supporting_export": {
+      "medium": "scans",
+      "catalog": "1984-11",
+      "recipe_id": "p184-figure11-text",
+      "context_block": "p184-figure11-text",
+      "reason": "Worksheet data displayed in the spreadsheet tutorial."
+    }
+  },
+  {
+    "volume": "1984-11",
+    "article": "0024",
+    "id": "a-p187-open-format",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "a-p187-open-format": "command sequence"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0024",
+    "id": "a-p187-close-format",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "a-p187-close-format": "command sequence"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0024",
+    "id": "a-p187-write-format",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "a-p187-write-format": "command sequence"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0024",
+    "id": "a-p188-read-format",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "a-p188-read-format": "command sequence"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0024",
+    "id": "a-p188-append-format",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "a-p188-append-format": "command sequence"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0024",
+    "id": "a-p188-position-format-read",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "a-p188-position-format-read": "command sequence"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0024",
+    "id": "a-p188-position-format-write",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "a-p188-position-format-write": "command sequence"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0024",
+    "id": "a-p189-b-format-read",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "a-p189-b-format-read": "command sequence"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0024",
+    "id": "a-p189-b-format-write",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "a-p189-b-format-write": "command sequence"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0024",
+    "id": "a-p189-exec-format",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "a-p189-exec-format": "command sequence"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0024",
+    "id": "a-p190-random-open-format",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "a-p190-random-open-format": "command sequence"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0024",
+    "id": "a-p190-random-close-format",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "a-p190-random-close-format": "command sequence"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0024",
+    "id": "a-p190-random-read-format",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "a-p190-random-read-format": "command sequence"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0024",
+    "id": "b-p191-write-format",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "b-p191-write-format": "command sequence"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0024",
+    "id": "b-p191-b-format-read",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "b-p191-b-format-read": "command sequence"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0024",
+    "id": "b-p191-b-format-write",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "b-p191-b-format-write": "command sequence"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0024",
+    "supporting_export": {
+      "medium": "scans",
+      "catalog": "1984-11",
+      "recipe_id": "b-p192-figure5-text",
+      "context_block": "b-p192-figure5-text",
+      "reason": "Sample address records illustrating the text file layout."
+    }
+  },
+  {
+    "volume": "1984-11",
+    "article": "0024",
+    "supporting_export": {
+      "medium": "scans",
+      "catalog": "1984-11",
+      "recipe_id": "b-p192-figure6-text",
+      "context_block": "b-p192-figure6-text",
+      "reason": "Sample address records illustrating the text file layout."
+    }
+  },
+  {
+    "volume": "1984-11",
+    "article": "0024",
+    "id": "b-text-file-menu",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "b-text-file-menu": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
     "article": "0026",
     "id": "a-poke-example",
     "kind": "command example",
