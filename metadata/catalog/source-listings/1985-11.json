@@ -153,6 +153,113 @@
   },
   {
     "volume": "1985-11",
+    "article": "0008",
+    "id": "p183-direct-command-example",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "p183-direct-command-example": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-11",
+    "article": "0008",
+    "id": "listing-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "listing-1": "source"
+        },
+        "caption_block": "p185-list1-caption"
+      }
+    ],
+    "language": "Applesoft BASIC"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0008",
+    "id": "listing-2",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "listing-2": "source"
+        },
+        "caption_block": "p185-list2-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1985-11",
+    "article": "0008",
+    "id": "listing-3",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "listing-3": "source"
+        },
+        "caption_block": "p186-list3-caption"
+      }
+    ],
+    "language": "Applesoft BASIC"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0008",
+    "id": "listing-4",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "listing-4": "source",
+          "p179-screen1": "screen transcript",
+          "p179-screen2": "screen transcript",
+          "p180-screen3": "screen transcript",
+          "p180-screen4": "screen transcript",
+          "p180-screen5": "screen transcript",
+          "p180-screen6": "screen transcript",
+          "p181-screen7": "screen transcript",
+          "p181-screen8": "screen transcript",
+          "p181-screen9": "screen transcript"
+        },
+        "caption_block": "p186-list4-caption"
+      }
+    ],
+    "language": "Applesoft BASIC"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0008",
+    "id": "listing-5",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "listing-5": "source"
+        },
+        "caption_block": "p190-section3"
+      }
+    ]
+  },
+  {
+    "volume": "1985-11",
     "article": "0010",
     "id": "code12",
     "kind": "assembler listing",
@@ -462,6 +569,176 @@
       }
     ],
     "language": "BASIC"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0017",
+    "id": "code1",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "code1": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-11",
+    "article": "0017",
+    "id": "code2",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "code2": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-11",
+    "article": "0017",
+    "id": "code3",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "code3": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-11",
+    "article": "0017",
+    "id": "code4",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "code4": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-11",
+    "article": "0017",
+    "id": "code5",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "code5": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-11",
+    "article": "0017",
+    "id": "code6",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "code6": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-11",
+    "article": "0017",
+    "id": "code7",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "code7": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-11",
+    "article": "0017",
+    "id": "code8",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "code8": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-11",
+    "article": "0017",
+    "id": "listing1a",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "listing1a": "source"
+        },
+        "caption_block": "caption1"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0017",
+    "id": "listing2",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "listing2": "source"
+        },
+        "caption_block": "caption2"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0017",
+    "id": "listing3",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "listing3": "hex dump"
+        },
+        "caption_block": "caption3"
+      }
+    ]
   },
   {
     "volume": "1985-11",
@@ -864,6 +1141,82 @@
   },
   {
     "volume": "1985-11",
+    "article": "0041",
+    "id": "basic1a",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "basic1a": "source",
+          "output1": "run output"
+        },
+        "caption_block": "caption-list1"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0041",
+    "id": "fortran2a",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "fortran2a": "source",
+          "output2": "run output",
+          "fortran-header2": "compiler header",
+          "compiler-report2": "compiler report"
+        },
+        "caption_block": "caption-list2"
+      }
+    ],
+    "language": "Fortran"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0041",
+    "id": "basic3a",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "basic3a": "source",
+          "output3": "run output"
+        },
+        "caption_block": "caption-list3"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0041",
+    "id": "fortran4a",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "fortran4a": "source",
+          "output4": "run output",
+          "fortran-header4": "compiler header",
+          "compiler-report4": "compiler report"
+        },
+        "caption_block": "caption-list4"
+      }
+    ],
+    "language": "Fortran"
+  },
+  {
+    "volume": "1985-11",
     "article": "0042",
     "id": "code1",
     "kind": "disassembly",
@@ -953,6 +1306,501 @@
       }
     ],
     "language": "Pascal"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0044",
+    "id": "comparison-play",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "comparison-play": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0044",
+    "id": "comparison-sound",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "comparison-sound": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0044",
+    "id": "shooting",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "shooting": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "label": "SHOOTING SOUND"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0044",
+    "id": "syntax65",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "syntax65": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0044",
+    "id": "syntax66",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "syntax66": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0044",
+    "id": "tone",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "tone": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0044",
+    "id": "alltones",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "alltones": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0044",
+    "id": "noise",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "noise": "source",
+          "noise-variant": "alternate statement"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0044",
+    "id": "command67a",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "command67a": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0044",
+    "id": "command67b",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "command67b": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0044",
+    "id": "soundplay",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "soundplay": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "label": "SOUND & PLAY"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0044",
+    "id": "surf",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "surf": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "label": "SURF"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0044",
+    "id": "sirene",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "sirene": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "label": "SIRENE"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0044",
+    "id": "ufo",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "ufo": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "label": "UFO"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0044",
+    "id": "amblence",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "amblence": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "label": "AMBLENCE"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0044",
+    "id": "canon",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "canon": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "label": "CANON"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0044",
+    "id": "helicopter",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "helicopter": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "label": "HELICOPTER"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0044",
+    "id": "bombing",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "bombing": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "label": "BOMBING"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0044",
+    "id": "shuttle",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "shuttle": "source"
+        },
+        "caption_block": "caption-shuttle"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0045",
+    "id": "list1-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "list1-1": "source"
+        },
+        "caption_block": "label105a"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0045",
+    "id": "list1-2",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "list1-2": "source"
+        },
+        "caption_block": "label105b"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0045",
+    "id": "list1-3",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "list1-3": "source"
+        },
+        "caption_block": "label106a"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0045",
+    "id": "list1-4",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "list1-4": "source"
+        },
+        "caption_block": "label106b"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0045",
+    "id": "list1-5",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "list1-5": "source"
+        },
+        "caption_block": "label106c"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0045",
+    "id": "list1-6",
+    "kind": "assembly listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "list1-6": "source"
+        },
+        "caption_block": "label107a"
+      }
+    ]
+  },
+  {
+    "volume": "1985-11",
+    "article": "0045",
+    "id": "command107a",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "command107a": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-11",
+    "article": "0045",
+    "id": "command107b",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "command107b": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-11",
+    "article": "0045",
+    "id": "list1-7",
+    "kind": "assembly listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "list1-7": "source"
+        },
+        "caption_block": "label107b"
+      }
+    ]
+  },
+  {
+    "volume": "1985-11",
+    "article": "0045",
+    "id": "list1-8",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "list1-8": "source"
+        },
+        "caption_block": "label107c"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-11",
+    "article": "0045",
+    "id": "hardcopy-disassembly",
+    "kind": "disassembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-11",
+        "forms": {
+          "hardcopy-disassembly": "source"
+        },
+        "caption_block": "caption-hardcopy"
+      }
+    ]
   },
   {
     "volume": "1985-11",
