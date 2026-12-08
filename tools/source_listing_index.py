@@ -14,7 +14,7 @@ def read(path):
 
 def witness(spec, volume, article):
     folder = Path('archive', spec['medium'], volume, 'restoration/whole-issue/articles', article)
-    package = folder / ('map.json' if 'april_unit' in spec else 'article.json')
+    package = folder / ('map.json' if 'april_unit' in spec or spec.get('reading_items') else 'article.json')
     doc = read(package)
     if doc['issue_id'] != 'maso-' + volume or not doc['id'].endswith('-' + article):
         raise ValueError(f'Article ownership differs in {package}')
@@ -72,8 +72,18 @@ def witness(spec, volume, article):
         recipe = CATALOG / 'logical-lines' / (spec['catalog'] + '.json')
         recipes = read(recipe)['articles'][article]
         blocks = {b['id']: b for b in doc['blocks']}
+        if spec.get('reading_items'):
+            reading_path = folder / 'reading.json'
+            items = {item['id']: item for item in read(reading_path)['items']}
         for key, role in spec['forms'].items():
             form = recipes[key]
+            if spec.get('reading_items'):
+                item_ids = form['items']
+                for item_id in item_ids:
+                    ids.extend(items[item_id]['region_ids'])
+                forms.append(dict(role=role, filename=form.get('basename', key) + '.' + form['format'],
+                                  recipe_id=key, reading=str(reading_path), items=item_ids))
+                continue
             if 'figure_panels' in form:
                 panel_regions = [panel['region'] for panel in form['figure_panels']]
                 figure_regions = {r for figure in doc['figures'] for r in figure['region_ids']}

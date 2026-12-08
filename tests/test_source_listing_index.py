@@ -19,6 +19,11 @@ class SourceListingPilotTests(unittest.TestCase):
             for filename in ('article', 'corrections'):
                 inputs.append(f'archive/pdf/1984-10/restoration/whole-issue/articles/0027/{filename}.json')
             inputs.extend(f'metadata/catalog/source-listings/{v}.json' for v in ('1984-03', '1984-04', '1984-09', '1984-10', '1984-11', '1991-09'))
+            december = json.loads((index.ROOT / 'metadata/catalog/source-listings/1983-12.json').read_text())
+            inputs.extend(['metadata/catalog/source-listings/1983-12.json', 'metadata/catalog/logical-lines/1983-12.json'])
+            for article in december:
+                for filename in ('reading', 'map'):
+                    inputs.append(f"archive/scans/1983-12/restoration/whole-issue/articles/{article['article']}/{filename}.json")
             for catalog in ('1984-03', '1984-03-scans', '1984-09', '1984-10', '1984-11', '1991-09'):
                 inputs.append(f'metadata/catalog/logical-lines/{catalog}.json')
             for article in ('0006', '0007', '0008', '0009', '0010', '0011', '0013', '0014', '0015', '0017', '0018', '0019', '0020', '0024',
@@ -67,6 +72,10 @@ class SourceListingPilotTests(unittest.TestCase):
             embedded, = [e for e in entries if e['key'] == '1984-04/0001/p21-left-4']
             form, = embedded['witnesses'][0]['forms']
             self.assertEqual((form['prose_item'], form['filename']), ('p21-left-4', 'p21-left-4.bas'))
+            life, = [e for e in entries if e['key'] == '1983-12/0009/program']
+            form, = life['witnesses'][0]['forms']
+            self.assertEqual(form['items'], ['input-49', 'array-51', 'display-start-53', 'display-cont-54', 'evolve-56'])
+            self.assertTrue((root / form['reading']).is_file())
             solar, = [e for e in entries if e['key'] == '1984-04/0003/listing-a']
             self.assertEqual((solar['label'], solar['machine']), ('태양계', 'FC-100'))
             self.assertEqual([r['region'] for r in solar['witnesses'][0]['regions']],
