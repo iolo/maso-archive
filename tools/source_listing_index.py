@@ -84,6 +84,8 @@ def witness(spec, volume, article):
                                   recipe_id=key, regions=panel_regions, notes=form.get('notes', [])))
                 continue
             block_ids = form.get('blocks')
+            if 'block' in form:
+                block_ids = [form['block']]
             if block_ids is None:
                 groups = read(folder / 'corrections.json')['listing_groups']
                 source_group, = (g for g in groups if g.get('listing_id') == key)
@@ -92,6 +94,11 @@ def witness(spec, volume, article):
                 ids.extend(blocks[block]['region_ids'])
             record = dict(role=role, filename=form.get('basename', key) + '.' + form['format'],
                           recipe_id=key, blocks=block_ids)
+            if 'rows' in form and 'block' in form:
+                first, last = form['rows']
+                if not 1 <= first <= last <= len(blocks[form['block']]['text'].splitlines()):
+                    raise ValueError(f'Invalid row range for {key} in {package}')
+                record['rows'] = [first, last]
             if 'excerpt' in form and len(block_ids) == 1:
                 source = blocks[block_ids[0]]['text']
                 excerpt = form['excerpt']

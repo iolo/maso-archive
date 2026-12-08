@@ -183,6 +183,194 @@
   },
   {
     "volume": "1984-09",
+    "article": "0013",
+    "id": "if-else-subroutines",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "if-else-subroutines": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "label": "10 IF A=B THEN GOSUB 100 ELSE GOSUB 200"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0013",
+    "id": "apple-subroutine-branches",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "apple-subroutine-branches": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "label": "10 IF A=B THEN GOSUB 100 : GOTO 30"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0013",
+    "id": "indexed-branch",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "indexed-branch": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "label": "10 ON N GOTO 100, 200, 300, 400"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0013",
+    "id": "conditional-colon",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "conditional-colon": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "label": "10 IF A=1 THEN HOME : PRINT A"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0013",
+    "id": "flag-branch",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "flag-branch": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "label": "10 IF A THEN GOTO 100"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0013",
+    "id": "on-goto-list-one-apple-if",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "on-goto-list-one-apple-if": "source"
+        },
+        "caption_block": "p65r03-text"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0013",
+    "id": "on-goto-list-two-if-else",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "on-goto-list-two-if-else": "source"
+        },
+        "caption_block": "p65r05-text"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0013",
+    "id": "on-goto-list-three-apple-on-goto",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "on-goto-list-three-apple-on-goto": "source"
+        },
+        "caption_block": "p65r07-text"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0014",
+    "id": "exercise-data-example",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "exercise-data-example": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "label": "10000 DATA ∨1,....................∨1"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0014",
+    "id": "typing-basic",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "typing-basic": "source"
+        },
+        "caption_block": "p75r01-text"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0014",
+    "id": "tak-assembly-report",
+    "kind": "assembly listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "tak-assembly-report": "assembler printout",
+          "tak-source": "assembly source"
+        },
+        "caption_block": "p76r02-text"
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1984-09",
     "article": "0015",
     "id": "math-list-1",
     "kind": "program",
@@ -1305,6 +1493,142 @@
   {
     "volume": "1984-09",
     "article": "0026",
+    "id": "phonemes-magazine",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "phonemes-magazine": "source"
+        },
+        "caption_block": "p161r04-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0026",
+    "id": "phonemes-apple",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "phonemes-apple": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "label": "10 SA$ = \"AE PUHL KERN PYUH TER\""
+  },
+  {
+    "volume": "1984-09",
+    "article": "0026",
+    "id": "arithmetic-exercise",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "arithmetic-exercise": "source"
+        },
+        "caption_block": "p162r01-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0026",
+    "id": "pitch-example",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "pitch-example": "source"
+        },
+        "caption_block": "p162r06-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0026",
+    "id": "speed-example",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "speed-example": "source"
+        },
+        "caption_block": "p162r08-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0026",
+    "id": "punctuation-example",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "punctuation-example": "source"
+        },
+        "caption_block": "p162r10-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0026",
+    "id": "english-reciter",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "english-reciter": "source"
+        },
+        "caption_block": "p163r03-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0026",
+    "id": "speech-editor",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "speech-editor": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "label": "5 PRINT \"BLOAD RECITER\""
+  },
+  {
+    "volume": "1984-09",
+    "article": "0026",
     "id": "sam",
     "label": "리스트 2. SAM",
     "kind": "addressed dump",
@@ -1330,6 +1654,121 @@
   },
   {
     "volume": "1984-09",
+    "article": "0027",
+    "id": "p177r05-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "p177r05-code": "source"
+        },
+        "caption_block": "p177r05-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0027",
+    "id": "p177r06-code",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "p177r06-code": "addressed dump"
+        },
+        "caption_block": "p177r06-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0027",
+    "id": "p178r01-code",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "p178r01-code": "addressed dump"
+        },
+        "caption_block": "p178r01-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0027",
+    "id": "p179r03-code",
+    "kind": "assembler printout",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "p179r03-code": "assembler printout"
+        },
+        "caption_block": "p179r03-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0027",
+    "id": "p179r04-code",
+    "kind": "assembler printout",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "p179r04-code": "assembler printout"
+        },
+        "caption_block": "p179r04-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0028",
+    "id": "p181r04-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "p181r04-code": "source"
+        },
+        "caption_block": "p181r04-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0028",
+    "id": "p181r05-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "p181r05-code": "source"
+        },
+        "caption_block": "p181r05-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
     "article": "0028",
     "id": "chart-tool",
     "label": "작표도구",
@@ -1344,6 +1783,91 @@
       }
     ],
     "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0030",
+    "id": "origin-example",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "origin-example": "source"
+        }
+      }
+    ],
+    "language": "assembly",
+    "label": "ORG 1000H"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0030",
+    "id": "equate-example",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "equate-example": "source"
+        }
+      }
+    ],
+    "language": "assembly",
+    "label": "ABC EQU 0300H"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0030",
+    "id": "define-byte",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "define-byte": "source"
+        }
+      }
+    ],
+    "language": "assembly",
+    "label": "SVA DEFB 10H"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0030",
+    "id": "define-word",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "define-word": "source"
+        }
+      }
+    ],
+    "language": "assembly",
+    "label": "SVSP DEFW 8000H"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0030",
+    "id": "reserve-buffer",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "reserve-buffer": "source"
+        }
+      }
+    ],
+    "language": "assembly",
+    "label": "BUFF DEFS 0100H"
   },
   {
     "volume": "1984-09",

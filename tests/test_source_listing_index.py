@@ -21,8 +21,8 @@ class SourceListingPilotTests(unittest.TestCase):
             inputs.extend(f'metadata/catalog/source-listings/{v}.json' for v in ('1984-03', '1984-04', '1984-09', '1984-10', '1984-11', '1991-09'))
             for catalog in ('1984-03', '1984-03-scans', '1984-09', '1984-10', '1984-11', '1991-09'):
                 inputs.append(f'metadata/catalog/logical-lines/{catalog}.json')
-            for article in ('0006', '0007', '0008', '0009', '0010', '0011', '0015', '0017', '0018', '0019', '0020', '0024',
-                            '0028', '0030', '0032', '0033', '0034', '0040', '0043'):
+            for article in ('0006', '0007', '0008', '0009', '0010', '0011', '0013', '0014', '0015', '0017', '0018', '0019', '0020', '0024',
+                            '0027', '0028', '0030', '0032', '0033', '0034', '0040', '0043'):
                 inputs.append(f'archive/pdf/1984-09/restoration/whole-issue/articles/{article}/article.json')
             for medium, volume, article, file in [
                 ('pdf', '1984-03', '0020', 'article'), ('scans', '1984-03', '0020', 'article'),
@@ -131,6 +131,8 @@ class SourceListingPilotTests(unittest.TestCase):
             self.assertEqual(series[2]['kind'], 'project file')
             self.assertEqual(series[17]['printed_filename'], 'JAMING.C')
             self.assertEqual(series[17]['witnesses'][0]['forms'][0]['filename'], 'e-listing18.c')
+            self.assertEqual(coverage['1984-09']['associated_exports'], 140)
+            self.assertEqual(coverage['1984-09']['pending_exports'], 0)
             chain, = [e for e in entries if e['key'] == '1984-09/0020/chain']
             reference = chain['witnesses'][0]
             article_text = json.loads((root / reference['package']).read_text())
