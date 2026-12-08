@@ -1,0 +1,28 @@
+[
+  {
+    "volume": "1984-09",
+    "article": "0026",
+    "id": "sam",
+    "label": "리스트 2. SAM",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "panel_prefix": "pia-sam-hex-"
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0026",
+    "id": "reciter",
+    "label": "리스트 3. RECITER",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "panel_prefix": "pia-reciter-hex-"
+      }
+    ]
+  }
+]

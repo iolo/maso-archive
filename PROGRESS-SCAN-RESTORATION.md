@@ -8276,3 +8276,10 @@ filename with the verified paper export inventory. The two sets agree
 exactly. The generator records existing pilot owners and leaves the
 other listing identities pending review. Image-only entries remain in
 the listing index independently of the export baseline.
+
+November 1984 article 0001, numbered Listings 1–8. Resolved the eight
+printed captions directly from their article blocks. Seven assembly
+listings each own a source and printout form, and Listing 3 owns its
+BASIC export. Listings 5 and 6 reference the shared shape table.
+The index uses per-volume identity records in printed listing order.
+Rebuilt both indexes and checked all fifteen forms in the offline test.

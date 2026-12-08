@@ -1,0 +1,162 @@
+[
+  {
+    "volume": "1984-11",
+    "article": "0001",
+    "id": "a-listing-1",
+    "kind": "program",
+    "language": "6502 assembly",
+    "machine": "Apple II",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "a-listing-1": "source",
+          "a-listing-1-printout": "assembler printout"
+        },
+        "caption_block": "a-caption-1"
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0001",
+    "id": "a-listing-2",
+    "kind": "program",
+    "language": "6502 assembly",
+    "machine": "Apple II",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "a-listing-2": "source",
+          "a-listing-2-printout": "assembler printout"
+        },
+        "caption_block": "a-caption-2"
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0001",
+    "id": "a-listing-3",
+    "kind": "program",
+    "language": "BASIC",
+    "machine": "Apple II",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "a-listing-3": "source"
+        },
+        "caption_block": "a-caption-3"
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0001",
+    "id": "b-listing-4",
+    "kind": "program",
+    "language": "6502 assembly",
+    "machine": "Apple II",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "b-listing-4": "source",
+          "b-listing-4-printout": "assembler printout"
+        },
+        "caption_block": "b-caption-4",
+        "related_figures": [
+          "b-flow-4"
+        ]
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0001",
+    "id": "b-listing-5",
+    "kind": "program",
+    "language": "6502 assembly",
+    "machine": "Apple II",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "b-listing-5": "source",
+          "b-listing-5-printout": "assembler printout"
+        },
+        "caption_block": "b-caption-5",
+        "related_figures": [
+          "b-shape-data"
+        ]
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0001",
+    "id": "b-listing-6",
+    "kind": "program",
+    "language": "6502 assembly",
+    "machine": "Apple II",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "b-listing-6": "source",
+          "b-listing-6-printout": "assembler printout"
+        },
+        "caption_block": "b-caption-6",
+        "related_figures": [
+          "b-shape-data"
+        ]
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0001",
+    "id": "c-listing-7",
+    "kind": "program",
+    "language": "6502 assembly",
+    "machine": "Apple II",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "c-listing-7": "source",
+          "c-listing-7-printout": "assembler printout"
+        },
+        "caption_block": "c-caption-7"
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0001",
+    "id": "c-listing-8",
+    "kind": "program",
+    "language": "6502 assembly",
+    "machine": "Apple II",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "c-listing-8": "source",
+          "c-listing-8-printout": "assembler printout"
+        },
+        "caption_block": "c-caption-8"
+      }
+    ]
+  }
+]

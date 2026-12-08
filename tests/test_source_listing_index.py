@@ -12,9 +12,10 @@ class SourceListingPilotTests(unittest.TestCase):
     def test_clean_offline_builds_and_reference_lookups(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
-            inputs = ['metadata/catalog/source-listings/pilot.json',
+            inputs = ['archive/scans/1984-11/restoration/whole-issue/articles/0001/corrections.json',
                       'metadata/catalog/scan-restoration/1984-04/logical-lines.json',
                       'metadata/catalog/logical-lines/evidence/1984-09-sam-reciter-boundaries.json']
+            inputs.extend(f'metadata/catalog/source-listings/{v}.json' for v in ('1984-03', '1984-04', '1984-09', '1984-11'))
             for catalog in ('1984-03', '1984-03-scans', '1984-09', '1984-11'):
                 inputs.append(f'metadata/catalog/logical-lines/{catalog}.json')
             for medium, volume, article, file in [
@@ -43,6 +44,9 @@ class SourceListingPilotTests(unittest.TestCase):
             self.assertEqual(len(by_file['binary-a.pas']['witnesses']), 2)
             self.assertIs(by_file['b-listing-4.asm'], by_file['b-listing-4-printout.txt'])
             self.assertEqual(by_file['b-listing-4.asm']['witnesses'][0]['related_figures'], ['b-flow-4'])
+            november = [e for e in entries if e['volume'] == '1984-11']
+            self.assertEqual([e['label'].split()[1].rstrip('.') for e in november], list('12345678'))
+            self.assertEqual(sum(len(e['witnesses'][0]['forms']) for e in november), 15)
             dumps = [w for e in entries for w in e['witnesses'] if w['availability'] == 'image only']
             self.assertEqual([len(w['regions']) for w in dumps], [24, 15])
             self.assertTrue(all(r['address_range'] for w in dumps for r in w['regions']))

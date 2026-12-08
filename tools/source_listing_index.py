@@ -48,10 +48,15 @@ def witness(spec, volume, article):
         blocks = {b['id']: b for b in doc['blocks']}
         for key, role in spec['forms'].items():
             form = recipes[key]
-            for block in form['blocks']:
+            block_ids = form.get('blocks')
+            if block_ids is None:
+                groups = read(folder / 'corrections.json')['listing_groups']
+                source_group, = (g for g in groups if g.get('listing_id') == key)
+                block_ids = source_group['block_ids']
+            for block in block_ids:
                 ids.extend(blocks[block]['region_ids'])
             forms.append(dict(role=role, filename=form.get('basename', key) + '.' + form['format'],
-                              recipe_id=key, blocks=form['blocks']))
+                              recipe_id=key, blocks=block_ids))
     if not ids:
         raise ValueError(f'No source regions for {spec} in {package}')
     anchors = []
@@ -63,7 +68,12 @@ def witness(spec, volume, article):
     figures = spec.get('related_figures', [])
     if set(figures) - {f['id'] for f in doc['figures']}:
         raise ValueError(f'Missing related figure in {package}')
-    return dict(medium=spec['medium'], article_title=doc['title'], package=str(package), regions=anchors,
+    caption_block = spec.get('caption_block')
+    caption = None
+    if caption_block:
+        block, = (b for b in doc['blocks'] if b['id'] == caption_block)
+        caption = block['text']
+    return dict(caption=caption, caption_block=caption_block, medium=spec['medium'], article_title=doc['title'], package=str(package), regions=anchors,
                 forms=forms, review_record=str(recipe), related_figures=figures,
                 availability='restored text' if forms else 'image only')
 
@@ -119,20 +129,21 @@ def candidate_inventory(entries):
 def build(output):
     entries = []
     seen = set()
-    for item in read(CATALOG / 'source-listings/pilot.json'):
+    catalogs = sorted((ROOT / CATALOG / 'source-listings').glob('*.json'))
+    for item in (row for path in catalogs for row in read(path)):
         volume, article = item['volume'], item['article']
         key = '/'.join([volume, article, item['id']])
         if key in seen:
             raise ValueError(f'Duplicate listing {key}')
         seen.add(key)
         witnesses = [witness(s, volume, article) for s in item['witnesses']]
-        entries.append(dict(item, key=key, language=item.get('language'), machine=item.get('machine'),
+        entries.append(dict(item, label=item.get('label') or witnesses[0]['caption'], key=key, language=item.get('language'), machine=item.get('machine'),
                             witnesses=witnesses))
     output.mkdir(parents=True, exist_ok=True)
     candidates = candidate_inventory(entries)
     (output / 'export-candidates.json').write_text(json.dumps(candidates, ensure_ascii=False, indent=2) + '\n')
     (output / 'index.json').write_text(json.dumps(entries, ensure_ascii=False, indent=2) + '\n')
-    lines = ['# Paper source listings', '', 'Pilot coverage.', '']
+    lines = ['# Paper source listings', '', 'Reviewed listings in printed order.', '']
     previous = None
     for entry in entries:
         article = (entry['volume'], entry['article'])
