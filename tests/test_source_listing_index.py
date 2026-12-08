@@ -23,7 +23,7 @@ class SourceListingPilotTests(unittest.TestCase):
             inputs.extend([november_catalog, 'metadata/catalog/logical-lines/1983-11.json'])
             for article in sorted({e['article'] for e in json.loads((index.ROOT / november_catalog).read_text())}):
                 inputs.append(f'archive/pdf/1983-11/restoration/whole-issue/articles/{article}/article.json')
-            for article in ('0003', '0004', '0006', '0007', '0008', '0010', '0011', '0012', '0013', '0025', '0028', '0035', '0036'):
+            for article in ('0003', '0004', '0006', '0007', '0008', '0010', '0011', '0012', '0013', '0018', '0025', '0028', '0035', '0036', '0041', '0042'):
                 for medium in ('pdf', 'scans'):
                     inputs.append(f'archive/{medium}/1984-03/restoration/whole-issue/articles/{article}/article.json')
             december = json.loads((index.ROOT / 'metadata/catalog/source-listings/1983-12.json').read_text())
@@ -60,7 +60,7 @@ class SourceListingPilotTests(unittest.TestCase):
                 self.assertEqual((root / 'one' / filename).read_bytes(), (root / 'nested/two' / filename).read_bytes())
             candidates = json.loads((root / 'one/export-candidates.json').read_text())
             coverage = json.loads((root / 'one/coverage.json').read_text())
-            self.assertEqual(coverage['1984-03']['paper_witnesses'], 52)
+            self.assertEqual(coverage['1984-03']['paper_witnesses'], 68)
             self.assertEqual(coverage['1984-09']['image_only_listings'], 2)
             for volume, counts in coverage.items():
                 total = sum(c['volume'] == volume for c in candidates)
@@ -116,6 +116,9 @@ class SourceListingPilotTests(unittest.TestCase):
             self.assertEqual([e['label'] for e in relax], ['리스트 1.', '리스트 2.'])
             self.assertEqual(relax[1]['witnesses'][0]['regions'][0]['region'], 'list2-a')
             by_file = {f['filename']: e for e in entries for w in e['witnesses'] for f in w['forms']}
+            correction, = [e for e in entries if e['key'] == '1984-03/0041/subway-correction']
+            self.assertEqual([w['forms'][0]['recipe_id'] for w in correction['witnesses']],
+                             ['subway-correction', 'underground-monster'])
             hourglass = [e for e in entries if e['volume'] == '1984-03' and e['article'] == '0004']
             self.assertEqual([e['label'] for e in hourglass],
                              ['스포트라이트Ⅱ', 'FC-100', 'SPC-1000', '애플(SCRN 사용)', '애플(로직 사용)'])

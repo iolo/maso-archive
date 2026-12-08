@@ -408,6 +408,56 @@
   },
   {
     "volume": "1984-03",
+    "article": "0018",
+    "id": "ending-source-program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "ending-source-program": "assembly source"
+        },
+        "caption_block": "ending-fig-14-caption"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "ending-source-program": "assembly source"
+        },
+        "caption_block": "b-fig-14-caption"
+      }
+    ],
+    "kind": "assembly source",
+    "language": "assembly"
+  },
+  {
+    "volume": "1984-03",
+    "article": "0018",
+    "id": "ending-assembler-output",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "ending-assembler-output": "assembler printout"
+        },
+        "caption_block": "ending-fig-15-caption"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "ending-assembler-output": "assembler printout"
+        },
+        "caption_block": "b-fig-15-caption"
+      }
+    ],
+    "kind": "assembler printout",
+    "language": "assembly"
+  },
+  {
+    "volume": "1984-03",
     "article": "0020",
     "id": "test-a",
     "kind": "program",
@@ -657,5 +707,150 @@
       }
     ],
     "witness_note": "The witnesses differ in spacing and punctuation, including a comma after VTAB on line 1."
+  },
+  {
+    "volume": "1984-03",
+    "article": "0041",
+    "id": "flip-correction",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "flip-correction": "program correction"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "flip-it-ii": "program correction"
+        }
+      }
+    ],
+    "kind": "program correction",
+    "label": "FLIP-IT II",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-03",
+    "article": "0041",
+    "id": "word-correction-a",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "word-correction-a": "program correction"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "microtext": "program correction"
+        }
+      }
+    ],
+    "kind": "program correction",
+    "label": "MICROTEXT",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-03",
+    "article": "0041",
+    "id": "subway-correction",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "subway-correction": "program correction"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "underground-monster": "program correction"
+        }
+      }
+    ],
+    "kind": "program correction",
+    "label": "지하괴물잡기",
+    "language": "BASIC",
+    "witness_note": "Line 870 uses the placeholder ⟦G870⟧ in the PDF transcription and ⟦graphic⟧ in the scan transcription."
+  },
+  {
+    "volume": "1984-03",
+    "article": "0042",
+    "id": "character-listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "character-listing": "program"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "p256-a1-program": "program"
+        }
+      }
+    ],
+    "kind": "program",
+    "label": "10 FOR I=0 TO 15",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-03",
+    "article": "0042",
+    "id": "definition-and-print-example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "definition-and-print-example": "code example"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "definition-and-PRINT-example": "code example"
+        }
+      }
+    ],
+    "kind": "code example",
+    "label": "100DEFCHR$ (128)",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-03",
+    "article": "0042",
+    "id": "monitor-example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "monitor-example": "monitor command"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "p257-a3-monitor-example": "monitor command"
+        }
+      }
+    ],
+    "kind": "monitor command",
+    "label": "＊6130 : 20",
+    "witness_note": "The PDF transcription uses a fullwidth monitor prompt and the scan transcription uses an ASCII asterisk."
   }
 ]

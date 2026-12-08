@@ -12374,3 +12374,5 @@ March 1984 adds eleven BASIC listings matched across PDF and scan witnesses. Thr
 The human-readable source listing index now displays March 1984 witness differences beside each affected listing. The offline test checks that the partial PDF transcription and longer scan transcription note appears in the section for article 0035.
 
 March 1984 articles 0003 and 0004 add nine listings across eighteen paper witnesses. The platform captions identify four 추리력테스트 versions and five 모래시계 versions. Eight pairs have identical concatenated restored text. The PET version retains a documented disagreement over the GET line number. The offline test verifies the five hourglass captions in each witness.
+
+March 1984 articles 0018, 0041, and 0042 add eight paired entries. Figures 14 and 15 have separate printed captions for assembly source and assembler output. The errata and Q&A entries retain each witness's recipe identifiers, including the two distinct placeholders in corrected line 870. The offline test verifies the erratum lookup across both recipe names.
