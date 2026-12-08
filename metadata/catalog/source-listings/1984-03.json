@@ -1,6 +1,339 @@
 [
   {
     "volume": "1984-03",
+    "article": "0001",
+    "id": "interpreter-system-command-table-start",
+    "kind": "command table",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "interpreter-system-command-table-start": "command table",
+          "interpreter-system-command-table-format": "table format"
+        },
+        "caption_block": "interpreter-system-caption-3"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "a-command-table": "command table",
+          "a-command-format": "table format"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0001",
+    "id": "interpreter-system-function-table-start",
+    "kind": "function table",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "interpreter-system-function-table-start": "function table",
+          "interpreter-system-function-table-format": "table format"
+        },
+        "caption_block": "interpreter-system-caption-4"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "a-function-table": "function table",
+          "a-function-format": "table format"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0001",
+    "id": "interpreter-system-screen-listing",
+    "kind": "assembly listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "interpreter-system-screen-listing": "assembly listing"
+        },
+        "caption_block": "interpreter-system-caption-9"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "b-screen-listing": "assembly listing"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0001",
+    "id": "interpreter-system-keyboard-listing",
+    "kind": "assembly listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "interpreter-system-keyboard-listing": "assembly listing"
+        },
+        "caption_block": "interpreter-system-caption-10"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "b-keyboard-listing": "assembly listing"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0001",
+    "id": "composition-encoding-example-addresses",
+    "kind": "address example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "composition-encoding-example-addresses": "address example"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "b-example-addresses": "address example"
+        }
+      }
+    ],
+    "label": "(FC20)=13H, (FC21)=98H"
+  },
+  {
+    "volume": "1984-03",
+    "article": "0001",
+    "id": "composition-encoding-hangul-listing-header",
+    "kind": "assembly listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "composition-encoding-hangul-listing-header": "assembly listing"
+        },
+        "caption_block": "composition-encoding-caption-14"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "b-hangul-listing": "assembly listing"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0001",
+    "id": "composition-encoding-encode-listing",
+    "kind": "assembly listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "composition-encoding-encode-listing": "assembly listing"
+        },
+        "caption_block": "composition-encoding-caption-18"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "c-encode-decode-listing": "assembly listing"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0001",
+    "id": "input-output-input-listing-a",
+    "kind": "assembly listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "input-output-input-listing-a": "assembly listing"
+        },
+        "caption_block": "input-output-caption-21"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "c-input-listing": "assembly listing"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0001",
+    "id": "input-output-printer-dump",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "input-output-printer-dump": "addressed dump"
+        },
+        "caption_block": "input-output-caption-23"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "c-printer-dump": "addressed dump"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0001",
+    "id": "input-output-output-listing-a",
+    "kind": "assembly listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "input-output-output-listing-a": "assembly listing"
+        },
+        "caption_block": "input-output-caption-24"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "c-print-listing": "assembly listing"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0001",
+    "id": "input-output-initialization-listing",
+    "kind": "assembly listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "input-output-initialization-listing": "assembly listing"
+        },
+        "caption_block": "input-output-caption-25"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "d-initialization-listing": "assembly listing"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0001",
+    "id": "input-output-interpreter-patches",
+    "kind": "interpreter patches",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "input-output-interpreter-patches": "interpreter patches"
+        },
+        "caption_block": "input-output-caption-27"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "d-interpreter-changes": "interpreter patches"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0001",
+    "id": "input-output-interpreter-dump-a",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "input-output-interpreter-dump-a": "addressed dump",
+          "conclusion-support-dump-a": "support program dump"
+        },
+        "caption_block": "conclusion-caption-28"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "d-basic-dump": "addressed dump",
+          "d-support-dump": "support program dump"
+        }
+      }
+    ],
+    "witness_note": "The support dump begins C3 0C C0 C3 4D in the PDF transcription and C3 0C C0 C3 4B in the scan transcription."
+  },
+  {
+    "volume": "1984-03",
+    "article": "0001",
+    "id": "program",
+    "kind": "BASIC program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "program": "BASIC program",
+          "list-command": "listing command",
+          "session": "sample session"
+        },
+        "caption_block": "conclusion-caption-29"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "program": "BASIC program",
+          "list-command": "listing command",
+          "session": "sample session"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
     "article": "0003",
     "id": "pet",
     "kind": "program",
@@ -1461,6 +1794,23 @@
       }
     ],
     "witness_note": "The delimiters between E and F in line 11460 differ."
+  },
+  {
+    "volume": "1984-03",
+    "article": "0026",
+    "id": "guest-schema",
+    "label": "GUEST.DBF",
+    "kind": "database structure",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "p174-schema-text": "schema creation",
+          "p177-structure-text": "structure report"
+        }
+      }
+    ]
   },
   {
     "volume": "1984-03",
