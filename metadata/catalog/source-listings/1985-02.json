@@ -842,7 +842,10 @@
         "forms": {
           "list1": "source"
         },
-        "caption_block": "list1-caption"
+        "caption_block": "list1-caption",
+        "facsimile_panels": [
+          "list1-original"
+        ]
       }
     ],
     "language": "occam"
@@ -859,7 +862,10 @@
         "forms": {
           "list2": "source"
         },
-        "caption_block": "list2-caption"
+        "caption_block": "list2-caption",
+        "facsimile_panels": [
+          "list2-original"
+        ]
       }
     ],
     "language": "occam"
@@ -953,7 +959,24 @@
           "save-main": "disk save command",
           "save-tape": "tape save command"
         },
-        "caption_block": "listing1-caption"
+        "caption_block": "listing1-caption",
+        "facsimile_panels": [
+          "listing1-68-original",
+          "listing1-69-left-original",
+          "listing1-69-right-original",
+          "listing1-70-left-original",
+          "listing1-70-right-original",
+          "listing1-71-left-original",
+          "listing1-71-right-original",
+          "listing1-72-left-original",
+          "listing1-72-right-original",
+          "listing1-73-left-original",
+          "listing1-73-right-original",
+          "listing1-74-left-original",
+          "listing1-74-right-original",
+          "listing1-75-left-original",
+          "listing1-75-right-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1248,7 +1271,10 @@
           "binary88-after": "bit pattern in explanation",
           "binary88-set": "bit pattern in explanation"
         },
-        "caption_block": "list1-caption"
+        "caption_block": "list1-caption",
+        "facsimile_panels": [
+          "list1-original"
+        ]
       }
     ],
     "language": "Pascal/MT+"
@@ -1282,7 +1308,10 @@
           "list2-code": "source",
           "list2-output": "run transcript"
         },
-        "caption_block": "list2-caption"
+        "caption_block": "list2-caption",
+        "facsimile_panels": [
+          "list2-original"
+        ]
       }
     ],
     "language": "Pascal/MT+"
@@ -1412,7 +1441,10 @@
           "list3-code": "source",
           "list3-output": "run transcript"
         },
-        "caption_block": "list3-caption"
+        "caption_block": "list3-caption",
+        "facsimile_panels": [
+          "list3-original"
+        ]
       }
     ],
     "language": "Pascal/MT+"
@@ -1557,7 +1589,10 @@
         "forms": {
           "list4-code": "source"
         },
-        "caption_block": "list4-caption"
+        "caption_block": "list4-caption",
+        "facsimile_panels": [
+          "list4-original"
+        ]
       }
     ],
     "language": "Pascal/MT+"
@@ -1670,7 +1705,10 @@
         "forms": {
           "list5-code": "source"
         },
-        "caption_block": "list5-caption"
+        "caption_block": "list5-caption",
+        "facsimile_panels": [
+          "list5-original"
+        ]
       }
     ],
     "language": "Pascal/MT+"
@@ -1720,7 +1758,10 @@
           "list6-program": "source",
           "list6-output": "run transcript"
         },
-        "caption_block": "list6-caption"
+        "caption_block": "list6-caption",
+        "facsimile_panels": [
+          "list6-original"
+        ]
       }
     ],
     "language": "Pascal/MT+"
@@ -1753,7 +1794,10 @@
         "forms": {
           "list7-code": "source"
         },
-        "caption_block": "list7-caption"
+        "caption_block": "list7-caption",
+        "facsimile_panels": [
+          "list7-original"
+        ]
       }
     ],
     "language": "Pascal/MT+"
@@ -1822,7 +1866,10 @@
         "forms": {
           "list8-code": "command example"
         },
-        "caption_block": "list8-caption"
+        "caption_block": "list8-caption",
+        "facsimile_panels": [
+          "list8-original"
+        ]
       }
     ]
   },
@@ -1982,7 +2029,11 @@
           "list9-output": "run transcript",
           "list9-module": "external Pascal module"
         },
-        "caption_block": "list9-caption"
+        "caption_block": "list9-caption",
+        "facsimile_panels": [
+          "list9-original1",
+          "list9-original2"
+        ]
       }
     ],
     "language": "Pascal/MT+"
@@ -2047,7 +2098,10 @@
           "list10-output": "run transcript",
           "list10-assembly": "assembly subroutine"
         },
-        "caption_block": "list10-caption"
+        "caption_block": "list10-caption",
+        "facsimile_panels": [
+          "list10-original"
+        ]
       }
     ],
     "language": "Pascal/MT+"
@@ -2065,7 +2119,12 @@
           "list11-program": "source",
           "link102-command": "ROM link command"
         },
-        "caption_block": "list11-caption"
+        "caption_block": "list11-caption",
+        "facsimile_panels": [
+          "list11-original99",
+          "list11-original100",
+          "list11-original101"
+        ]
       }
     ],
     "language": "Pascal/MT+"
@@ -2100,7 +2159,11 @@
           "list12-read-module": "input routine",
           "list12-wnc": "output routine"
         },
-        "caption_block": "list12-caption"
+        "caption_block": "list12-caption",
+        "facsimile_panels": [
+          "list12-original102",
+          "list12-original103"
+        ]
       }
     ]
   },
@@ -2656,7 +2719,10 @@
         "forms": {
           "list1": "source"
         },
-        "caption_block": "list1-caption"
+        "caption_block": "list1-caption",
+        "facsimile_panels": [
+          "list1-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2673,7 +2739,10 @@
         "forms": {
           "list2": "source"
         },
-        "caption_block": "list2-caption"
+        "caption_block": "list2-caption",
+        "facsimile_panels": [
+          "list2-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2690,7 +2759,10 @@
         "forms": {
           "list3": "source"
         },
-        "caption_block": "list3-caption"
+        "caption_block": "list3-caption",
+        "facsimile_panels": [
+          "list3-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2707,7 +2779,10 @@
         "forms": {
           "list4": "source"
         },
-        "caption_block": "list4-caption"
+        "caption_block": "list4-caption",
+        "facsimile_panels": [
+          "list4-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2724,7 +2799,10 @@
         "forms": {
           "list5a": "source"
         },
-        "caption_block": "list5a-caption"
+        "caption_block": "list5a-caption",
+        "facsimile_panels": [
+          "list5a-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2741,7 +2819,10 @@
         "forms": {
           "list5b": "source"
         },
-        "caption_block": "list5b-caption"
+        "caption_block": "list5b-caption",
+        "facsimile_panels": [
+          "list5b-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2758,7 +2839,10 @@
         "forms": {
           "list6": "source"
         },
-        "caption_block": "list6-caption"
+        "caption_block": "list6-caption",
+        "facsimile_panels": [
+          "list6-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2775,7 +2859,10 @@
         "forms": {
           "list7": "source"
         },
-        "caption_block": "list7-caption"
+        "caption_block": "list7-caption",
+        "facsimile_panels": [
+          "list7-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2792,7 +2879,10 @@
         "forms": {
           "list8": "source"
         },
-        "caption_block": "list8-caption"
+        "caption_block": "list8-caption",
+        "facsimile_panels": [
+          "list8-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2809,7 +2899,10 @@
         "forms": {
           "list9": "source"
         },
-        "caption_block": "list9-caption"
+        "caption_block": "list9-caption",
+        "facsimile_panels": [
+          "list9-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2826,7 +2919,10 @@
         "forms": {
           "list10": "source"
         },
-        "caption_block": "list10-caption"
+        "caption_block": "list10-caption",
+        "facsimile_panels": [
+          "list10-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2844,7 +2940,10 @@
           "list11": "source",
           "list11-output": "run transcript"
         },
-        "caption_block": "list11-caption"
+        "caption_block": "list11-caption",
+        "facsimile_panels": [
+          "list11-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2862,7 +2961,10 @@
           "list1": "source",
           "save-basic": "save command"
         },
-        "caption_block": "list1-caption"
+        "caption_block": "list1-caption",
+        "facsimile_panels": [
+          "list1-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2881,7 +2983,15 @@
           "monitor-entry": "monitor entry example",
           "save-binary": "binary save command"
         },
-        "caption_block": "list2-caption"
+        "caption_block": "list2-caption",
+        "facsimile_panels": [
+          "dump-a-original",
+          "dump-b-original",
+          "dump-c-original",
+          "dump-d-original",
+          "dump-e-original",
+          "dump-f-original"
+        ]
       }
     ]
   },
@@ -2917,7 +3027,10 @@
           "command-save": "save command",
           "command-run": "load and run commands"
         },
-        "caption_block": "list1-caption"
+        "caption_block": "list1-caption",
+        "facsimile_panels": [
+          "list1-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2935,7 +3048,26 @@
           "list2": "addressed dump",
           "command-savem": "binary save command"
         },
-        "caption_block": "list2-caption"
+        "caption_block": "list2-caption",
+        "facsimile_panels": [
+          "dump-a-original",
+          "dump-b-original",
+          "dump-c-original",
+          "dump-d-original",
+          "dump-e-original",
+          "dump-f-original",
+          "dump-g-original",
+          "dump-h-original",
+          "dump-i-original",
+          "dump-j-original",
+          "dump-k-original",
+          "dump-l-original",
+          "dump-m-original",
+          "dump-n-original",
+          "dump-o-original",
+          "dump-p-original",
+          "dump-q-original"
+        ]
       }
     ]
   },

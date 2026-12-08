@@ -28,7 +28,11 @@
         "forms": {
           "program-hex": "addressed dump"
         },
-        "caption_block": "listing-p32-heading"
+        "caption_block": "listing-p32-heading",
+        "facsimile_panels": [
+          "listing-p32-panel",
+          "listing-p33-panel"
+        ]
       }
     ]
   },
@@ -1737,7 +1741,11 @@
         "forms": {
           "perspective-applesoft": "source"
         },
-        "caption_block": "p141-heading"
+        "caption_block": "p141-heading",
+        "facsimile_panels": [
+          "p141-listing-image",
+          "p142-listing-image"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1770,7 +1778,12 @@
         "catalog": "1984-12",
         "forms": {
           "msx-loader-program": "source"
-        }
+        },
+        "facsimile_panels": [
+          "p150-listing-image",
+          "p151-listing-left-image",
+          "p151-listing-right-image"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2117,7 +2130,14 @@
         "catalog": "1984-12",
         "forms": {
           "black-white-complete-listing": "source"
-        }
+        },
+        "facsimile_panels": [
+          "p220-listing-start-image",
+          "p221-listing-left-image",
+          "p221-listing-right-image",
+          "p222-listing-left-image",
+          "p222-listing-right-image"
+        ]
       }
     ],
     "language": "BASIC",
@@ -2329,7 +2349,13 @@
         "catalog": "1984-12",
         "forms": {
           "biorhythm-complete-BASIC": "source"
-        }
+        },
+        "facsimile_panels": [
+          "p234-listing-left-image",
+          "p234-listing-right-image",
+          "p235-listing-left-image",
+          "p235-listing-right-image"
+        ]
       }
     ],
     "language": "BASIC",

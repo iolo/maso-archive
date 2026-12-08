@@ -1341,7 +1341,10 @@
         "catalog": "1984-07",
         "forms": {
           "pli-creat": "source"
-        }
+        },
+        "facsimile_panels": [
+          "data-p172-listing1-image"
+        ]
       }
     ],
     "language": "PL/I",
@@ -1358,7 +1361,10 @@
         "catalog": "1984-07",
         "forms": {
           "pli-insert": "source"
-        }
+        },
+        "facsimile_panels": [
+          "data-p172-listing2-image"
+        ]
       }
     ],
     "language": "PL/I",
@@ -1375,7 +1381,10 @@
         "catalog": "1984-07",
         "forms": {
           "pli-delete": "source"
-        }
+        },
+        "facsimile_panels": [
+          "data-p173-listing3-image"
+        ]
       }
     ],
     "language": "PL/I",
@@ -1460,7 +1469,10 @@
         "catalog": "1984-07",
         "forms": {
           "pli-init": "source"
-        }
+        },
+        "facsimile_panels": [
+          "data-p174-listing5-image"
+        ]
       }
     ],
     "language": "PL/I",
@@ -1559,7 +1571,13 @@
         "catalog": "1984-07",
         "forms": {
           "monitor-program": "source"
-        }
+        },
+        "facsimile_panels": [
+          "monitor-ending-hardware-p203-monitor-listing-143-214",
+          "monitor-ending-hardware-p204-monitor-listing-215-286",
+          "monitor-ending-hardware-p205-monitor-listing-1-70",
+          "monitor-ending-hardware-p206-monitor-listing-71-142"
+        ]
       }
     ],
     "language": "Z80 assembly"
@@ -1592,7 +1610,24 @@
         "catalog": "1984-07",
         "forms": {
           "apple-thief-basic": "source"
-        }
+        },
+        "facsimile_panels": [
+          "apple-thief-opening-apple-thief-p217-listing-original",
+          "apple-thief-middle-apple-thief-p218-listing-column-1-original",
+          "apple-thief-middle-apple-thief-p218-listing-column-2-original",
+          "apple-thief-middle-apple-thief-p219-listing-column-1-original",
+          "apple-thief-middle-apple-thief-p219-listing-column-2-original",
+          "apple-thief-middle-apple-thief-p220-listing-column-1-original",
+          "apple-thief-middle-apple-thief-p220-listing-column-2-original",
+          "apple-thief-ending-apple-thief-p221-listing-column-1-original",
+          "apple-thief-ending-apple-thief-p221-listing-column-2-original",
+          "apple-thief-ending-apple-thief-p222-listing-column-1-original",
+          "apple-thief-ending-apple-thief-p222-listing-column-2-original",
+          "apple-thief-ending-apple-thief-p223-listing-column-1-original",
+          "apple-thief-ending-apple-thief-p223-listing-column-2-original",
+          "apple-thief-ending-apple-thief-p224-listing-column-1-original",
+          "apple-thief-ending-apple-thief-p224-listing-column-2-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1608,7 +1643,14 @@
         "catalog": "1984-07",
         "forms": {
           "table-tennis-basic": "source"
-        }
+        },
+        "facsimile_panels": [
+          "table-tennis-p226-listing-column-1-original",
+          "table-tennis-p227-listing-column-1-original",
+          "table-tennis-p227-listing-column-2-original",
+          "table-tennis-p228-listing-column-1-original",
+          "table-tennis-p228-listing-column-2-original"
+        ]
       }
     ],
     "language": "BASIC",
@@ -1625,7 +1667,21 @@
         "catalog": "1984-07",
         "forms": {
           "cashbook-basic": "source"
-        }
+        },
+        "facsimile_panels": [
+          "cashbook-opening-cashbook-p232-listing-column-1-original",
+          "cashbook-opening-cashbook-p232-listing-column-2-original",
+          "cashbook-ending-cashbook-p233-listing-column-1-original",
+          "cashbook-ending-cashbook-p233-listing-column-2-original",
+          "cashbook-ending-cashbook-p234-listing-column-1-original",
+          "cashbook-ending-cashbook-p234-listing-column-2-original",
+          "cashbook-ending-cashbook-p235-listing-column-1-original",
+          "cashbook-ending-cashbook-p235-listing-column-2-original",
+          "cashbook-ending-cashbook-p236-listing-column-1-original",
+          "cashbook-ending-cashbook-p236-listing-column-2-original",
+          "cashbook-ending-cashbook-p237-listing-column-1-original",
+          "cashbook-ending-cashbook-p237-listing-column-2-original"
+        ]
       }
     ],
     "language": "BASIC",
@@ -1659,7 +1715,10 @@
         "forms": {
           "qa-list-1": "source"
         },
-        "caption_block": "qa-p240-listing-1-caption"
+        "caption_block": "qa-p240-listing-1-caption",
+        "facsimile_panels": [
+          "qa-p240-listing-1-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1676,7 +1735,10 @@
         "forms": {
           "qa-list-2": "source"
         },
-        "caption_block": "qa-p240-listing-2-caption"
+        "caption_block": "qa-p240-listing-2-caption",
+        "facsimile_panels": [
+          "qa-p240-listing-2-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1693,7 +1755,10 @@
         "forms": {
           "qa-list-3": "source"
         },
-        "caption_block": "qa-p241-listing-3-caption"
+        "caption_block": "qa-p241-listing-3-caption",
+        "facsimile_panels": [
+          "qa-p241-listing-3-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1710,7 +1775,10 @@
         "forms": {
           "qa-list-4": "source"
         },
-        "caption_block": "qa-p241-listing-4-caption"
+        "caption_block": "qa-p241-listing-4-caption",
+        "facsimile_panels": [
+          "qa-p241-listing-4-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1727,7 +1795,10 @@
         "forms": {
           "qa-list-5": "source"
         },
-        "caption_block": "qa-p242-listing-5-caption"
+        "caption_block": "qa-p242-listing-5-caption",
+        "facsimile_panels": [
+          "qa-p242-listing-5-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1744,7 +1815,10 @@
         "forms": {
           "qa-list-6": "source"
         },
-        "caption_block": "qa-p242-listing-6-caption"
+        "caption_block": "qa-p242-listing-6-caption",
+        "facsimile_panels": [
+          "qa-p242-listing-6-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1761,7 +1835,10 @@
         "forms": {
           "qa-list-7": "source"
         },
-        "caption_block": "qa-p242-listing-7-caption"
+        "caption_block": "qa-p242-listing-7-caption",
+        "facsimile_panels": [
+          "qa-p242-listing-7-original"
+        ]
       }
     ],
     "language": "BASIC"

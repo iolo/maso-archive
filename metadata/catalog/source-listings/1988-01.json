@@ -960,7 +960,11 @@
         "catalog": "1988-01",
         "forms": {
           "blist10": "source"
-        }
+        },
+        "facsimile_panels": [
+          "listing1-page51-original",
+          "listing1-page52-original"
+        ]
       }
     ]
   },
@@ -1201,7 +1205,10 @@
         "catalog": "1988-01",
         "forms": {
           "a-p125-debug-dump": "source"
-        }
+        },
+        "facsimile_panels": [
+          "a-debug-dump-original"
+        ]
       }
     ]
   },

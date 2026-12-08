@@ -12584,3 +12584,5 @@ Caption and continuation review linked 257 printed panels to 122 existing listin
 September 1991 article 0018 now links all 21 printed MAYONET files to their 24 frames in article order. Lists 1, 10 and 12 each continue in a second frame. List 18 (JAMING.C) already had its frame reference in the logical-line catalog. The index uses that existing reference once. An article-level comparison verified the complete ordered sequence.
 
 A collection-wide check also found three redundant panel links in September 1991 article 0015. The index now uses the existing logical-line figure references for those three entries.
+
+The figure-identifier review linked 303 PDF panels to 129 entries in 14 dated volumes. Each panel has a listing or dump identifier and encloses at least 90 percent of a code region belonging to a single indexed listing on that PDF page. March 1984 scan articles 0019, 0035 and 0036 supplied 19 further panel references using the scan page indices and the archived dump and program records. This check covers figures identified as listings or dumps. Other figure identifiers and panels containing several listings remain under review.

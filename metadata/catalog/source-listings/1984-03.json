@@ -1261,7 +1261,11 @@
         "forms": {
           "opening-game-keyboard-dump-image-text": "keyboard code",
           "opening-game-screen-dump-image-text": "screen code"
-        }
+        },
+        "facsimile_panels": [
+          "opening-game-keyboard-dump-image",
+          "opening-game-screen-dump-image"
+        ]
       }
     ]
   },
@@ -1286,7 +1290,10 @@
         "forms": {
           "ending-snack-keyboard-dump": "keyboard code",
           "ending-snack-screen-dump-text": "screen code"
-        }
+        },
+        "facsimile_panels": [
+          "ending-snack-screen-dump"
+        ]
       }
     ]
   },
@@ -1311,7 +1318,11 @@
         "forms": {
           "ending-make-keyboard-dump-text": "keyboard code",
           "ending-make-screen-dump-text": "screen code"
-        }
+        },
+        "facsimile_panels": [
+          "ending-make-keyboard-dump",
+          "ending-make-screen-dump"
+        ]
       }
     ]
   },
@@ -2043,7 +2054,20 @@
         "catalog": "1984-03-scans",
         "forms": {
           "program": "source"
-        }
+        },
+        "facsimile_panels": [
+          "a-figure-p246-original-listing-frame-start",
+          "a-figure-p247-original-listing-frame-left",
+          "a-figure-p247-original-listing-frame-right",
+          "a-figure-p248-original-listing-frame-left",
+          "a-figure-p248-original-listing-frame-right",
+          "a-figure-p249-original-listing-frame-left",
+          "a-figure-p249-original-listing-frame-right",
+          "b-figure-p250-original-listing-frame-left",
+          "b-figure-p250-original-listing-frame-right",
+          "b-figure-p251-original-listing-frame-left",
+          "b-figure-p251-original-listing-frame-right"
+        ]
       }
     ],
     "witness_note": "The PDF export ends within the listing. The scan export continues to line 4150."
@@ -2068,7 +2092,12 @@
         "catalog": "1984-03-scans",
         "forms": {
           "tunnel-main": "source"
-        }
+        },
+        "facsimile_panels": [
+          "figure-p253-original-listing-frame-start",
+          "figure-p254-original-listing-frame-left",
+          "figure-p254-original-listing-frame-right"
+        ]
       }
     ],
     "witness_note": "The witnesses differ in spacing and punctuation, including a comma after VTAB on line 1."

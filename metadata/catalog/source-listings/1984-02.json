@@ -736,7 +736,13 @@
         "catalog": "1984-02",
         "forms": {
           "accounting": "source"
-        }
+        },
+        "facsimile_panels": [
+          "segment-02-listing-panel-132",
+          "segment-02-listing-panel-133",
+          "segment-02-listing-panel-134",
+          "segment-02-listing-panel-135"
+        ]
       }
     ],
     "machine": "CBM/PET/KIMS"
@@ -839,7 +845,11 @@
         "forms": {
           "program-loader": "source",
           "optional-shape-commands": "optional shape table additions"
-        }
+        },
+        "facsimile_panels": [
+          "segment-01-listing-panel-1",
+          "segment-01-listing-panel-2"
+        ]
       }
     ]
   },
@@ -855,7 +865,11 @@
         "catalog": "1984-02",
         "forms": {
           "program": "source"
-        }
+        },
+        "facsimile_panels": [
+          "listing-panel-1",
+          "listing-panel-2"
+        ]
       }
     ],
     "machine": "PC-8001"
@@ -956,7 +970,13 @@
         "catalog": "1984-02",
         "forms": {
           "monster": "source"
-        }
+        },
+        "facsimile_panels": [
+          "listing-panel-1",
+          "listing-panel-2",
+          "listing-panel-3",
+          "listing-panel-4"
+        ]
       }
     ],
     "machine": "SPC-1000"

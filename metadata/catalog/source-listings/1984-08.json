@@ -2062,7 +2062,11 @@
         "catalog": "1984-08",
         "forms": {
           "freefall-main-program": "source"
-        }
+        },
+        "facsimile_panels": [
+          "freefall-115-listing-left-original-p115r07",
+          "freefall-115-listing-right-original-p115r15"
+        ]
       }
     ],
     "language": "BASIC"
@@ -3234,7 +3238,19 @@
         "catalog": "1984-08",
         "forms": {
           "ufo-space-protector": "source"
-        }
+        },
+        "facsimile_panels": [
+          "ufo-247-listing-opening-left-image-p247r06",
+          "ufo-247-listing-opening-right-image-p247r09",
+          "ufo-248-listing-left-image-p248r02",
+          "ufo-248-listing-right-image-p248r05",
+          "ufo-249-listing-left-image-p249r02",
+          "ufo-249-listing-right-image-p249r07",
+          "ufo-250-listing-left-image-p250r02",
+          "ufo-250-listing-right-image-p250r05",
+          "ufo-251-listing-left-image-p251r02",
+          "ufo-251-listing-right-image-p251r07"
+        ]
       }
     ],
     "language": "BASIC",
@@ -3251,7 +3267,17 @@
         "catalog": "1984-08",
         "forms": {
           "flyboat": "source"
-        }
+        },
+        "facsimile_panels": [
+          "flyboat-253-listing-opening-left-image-p253r07",
+          "flyboat-253-listing-opening-right-image-p253r09",
+          "flyboat-254-listing-left-image-p254r02",
+          "flyboat-254-listing-right-image-p254r06",
+          "flyboat-255-listing-left-image-p255r02",
+          "flyboat-255-listing-right-image-p255r07",
+          "flyboat-256-listing-left-image-p256r02",
+          "flyboat-256-listing-right-image-p256r08"
+        ]
       }
     ],
     "language": "BASIC",
@@ -3268,7 +3294,16 @@
         "catalog": "1984-08",
         "forms": {
           "apple-ghost-frontier-soft": "source"
-        }
+        },
+        "facsimile_panels": [
+          "apple-ghost-258-listing-opening-image-p258r12",
+          "apple-ghost-259-listing-left-image-p259r02",
+          "apple-ghost-259-listing-right-image-p259r07",
+          "apple-ghost-260-listing-left-image-p260r02",
+          "apple-ghost-260-listing-right-image-p260r07",
+          "apple-ghost-261-listing-left-image-p261r02",
+          "apple-ghost-261-listing-right-image-p261r09"
+        ]
       }
     ],
     "language": "BASIC",
@@ -3331,7 +3366,10 @@
         "catalog": "1984-08",
         "forms": {
           "yut-missing-dump": "addressed dump"
-        }
+        },
+        "facsimile_panels": [
+          "debugging-room-yut-missing-dump-panel-p138r25"
+        ]
       }
     ]
   },
@@ -3365,7 +3403,14 @@
           "echo-monitor-display": "initial display",
           "echo-pass1": "first pass session",
           "echo-pass2": "second pass session"
-        }
+        },
+        "facsimile_panels": [
+          "disassembler-echo-186-dump-opening-p186r18",
+          "disassembler-echo-187-dump-left-panel-p187r02",
+          "disassembler-echo-187-dump-right-panel-p187r03",
+          "disassembler-echo-188-dump-left-panel-p188r02",
+          "disassembler-echo-188-dump-right-panel-p188r03"
+        ]
       }
     ]
   },

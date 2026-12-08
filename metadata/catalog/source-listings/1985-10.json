@@ -193,7 +193,10 @@
         "forms": {
           "bootdump": "addressed dump"
         },
-        "caption_block": "boot-dump-caption"
+        "caption_block": "boot-dump-caption",
+        "facsimile_panels": [
+          "boot-dump-annotated"
+        ]
       }
     ],
     "machine": "MSX"
@@ -1214,7 +1217,10 @@
         "forms": {
           "list3-code": "disassembly"
         },
-        "caption_block": "list3-caption"
+        "caption_block": "list3-caption",
+        "facsimile_panels": [
+          "list3-original"
+        ]
       }
     ]
   },
@@ -1230,7 +1236,10 @@
         "forms": {
           "list4-code": "disassembly"
         },
-        "caption_block": "list4-caption"
+        "caption_block": "list4-caption",
+        "facsimile_panels": [
+          "list4-original"
+        ]
       }
     ]
   },

@@ -2140,7 +2140,15 @@
         "catalog": "1992-12",
         "forms": {
           "shell-fragment": "source"
-        }
+        },
+        "facsimile_panels": [
+          "p300-listing-original",
+          "p301-listing-original",
+          "p302-listing-original",
+          "p303-listing-original",
+          "p304-listing-original",
+          "p305-listing-original"
+        ]
       }
     ],
     "language": "C"
@@ -2669,7 +2677,10 @@
         "forms": {
           "list1": "source"
         },
-        "caption_block": "c-p322-listing1-caption"
+        "caption_block": "c-p322-listing1-caption",
+        "facsimile_panels": [
+          "c-p322-listing1-panel"
+        ]
       }
     ],
     "language": "assembly"
@@ -2686,7 +2697,12 @@
         "forms": {
           "list2": "source"
         },
-        "caption_block": "c-p322-listing2-caption"
+        "caption_block": "c-p322-listing2-caption",
+        "facsimile_panels": [
+          "c-p322-listing2-panel-a",
+          "c-p322-listing2-panel-b",
+          "c-p323-listing2-panel-c"
+        ]
       }
     ],
     "language": "assembly"
@@ -2703,7 +2719,12 @@
         "forms": {
           "list3": "source"
         },
-        "caption_block": "c-p323-listing3-caption"
+        "caption_block": "c-p323-listing3-caption",
+        "facsimile_panels": [
+          "c-p323-listing3-panel-a",
+          "c-p323-listing3-panel-b",
+          "c-p324-listing3-panel-c"
+        ]
       }
     ],
     "language": "assembly"
@@ -2720,7 +2741,12 @@
         "forms": {
           "list4": "source"
         },
-        "caption_block": "c-p324-listing4-caption"
+        "caption_block": "c-p324-listing4-caption",
+        "facsimile_panels": [
+          "c-p324-listing4-panel-a",
+          "c-p324-listing4-panel-b",
+          "d-p325-listing4-panel-c"
+        ]
       }
     ],
     "language": "assembly"
@@ -2737,7 +2763,11 @@
         "forms": {
           "list5": "source"
         },
-        "caption_block": "d-p325-listing5-caption"
+        "caption_block": "d-p325-listing5-caption",
+        "facsimile_panels": [
+          "d-p325-listing5-panel-a",
+          "d-p325-listing5-panel-b"
+        ]
       }
     ],
     "language": "assembly"
@@ -3044,7 +3074,12 @@
         "forms": {
           "listing1": "source"
         },
-        "caption_block": "b-p367-listing1-caption"
+        "caption_block": "b-p367-listing1-caption",
+        "facsimile_panels": [
+          "b-p367-listing1-panel-a",
+          "b-p367-listing1-panel-b",
+          "b-p368-listing1-panel-c"
+        ]
       }
     ],
     "language": "C"
@@ -3061,7 +3096,13 @@
         "forms": {
           "listing2": "source"
         },
-        "caption_block": "b-p368-listing2-caption"
+        "caption_block": "b-p368-listing2-caption",
+        "facsimile_panels": [
+          "b-p368-listing2-panel-a",
+          "b-p368-listing2-panel-b",
+          "b-p369-listing2-panel-c",
+          "b-p369-listing2-panel-d"
+        ]
       }
     ],
     "language": "C"
@@ -3078,7 +3119,12 @@
         "forms": {
           "listing3": "source"
         },
-        "caption_block": "b-p369-listing3-caption"
+        "caption_block": "b-p369-listing3-caption",
+        "facsimile_panels": [
+          "b-p369-listing3-panel-a",
+          "b-p370-listing3-panel-b",
+          "b-p370-listing3-panel-c"
+        ]
       }
     ],
     "language": "C"
@@ -3095,7 +3141,11 @@
         "forms": {
           "listing4": "source"
         },
-        "caption_block": "b-p371-listing4-caption"
+        "caption_block": "b-p371-listing4-caption",
+        "facsimile_panels": [
+          "b-p371-listing4-panel-a",
+          "b-p371-listing4-panel-b"
+        ]
       }
     ],
     "language": "C"
@@ -3379,7 +3429,10 @@
         "forms": {
           "globals": "source"
         },
-        "caption_block": "b-p411-listing-caption"
+        "caption_block": "b-p411-listing-caption",
+        "facsimile_panels": [
+          "b-p411-listing-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -3442,7 +3495,10 @@
         "catalog": "1992-12",
         "forms": {
           "p415-listing1-code": "source"
-        }
+        },
+        "facsimile_panels": [
+          "p415-listing1-panel"
+        ]
       }
     ],
     "language": "xBase"
@@ -3458,7 +3514,10 @@
         "catalog": "1992-12",
         "forms": {
           "p415-listing2-code": "source"
-        }
+        },
+        "facsimile_panels": [
+          "p415-listing2-panel"
+        ]
       }
     ],
     "language": "xBase"
@@ -3474,7 +3533,10 @@
         "catalog": "1992-12",
         "forms": {
           "p416-listing3-code": "source"
-        }
+        },
+        "facsimile_panels": [
+          "p416-listing3-panel"
+        ]
       }
     ],
     "language": "xBase"

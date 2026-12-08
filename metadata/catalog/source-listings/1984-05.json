@@ -1245,7 +1245,14 @@
         "catalog": "1984-05",
         "forms": {
           "accounting-program": "source"
-        }
+        },
+        "facsimile_panels": [
+          "opening-listing-panel-150",
+          "opening-listing-panel-151",
+          "opening-listing-panel-152",
+          "opening-listing-panel-153",
+          "ending-listing-panel-154"
+        ]
       }
     ]
   },
@@ -1636,7 +1643,15 @@
         "forms": {
           "cat-program": "source",
           "cat-list-command": "listing command"
-        }
+        },
+        "facsimile_panels": [
+          "opening-listing-left-panel195",
+          "opening-listing-right-panel195",
+          "ending-listing-left-panel196",
+          "ending-listing-right-panel196",
+          "ending-listing-left-panel197",
+          "ending-listing-right-panel197"
+        ]
       }
     ],
     "language": "BASIC"

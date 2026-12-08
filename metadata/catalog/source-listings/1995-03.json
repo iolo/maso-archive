@@ -1438,7 +1438,14 @@
         },
         "caption_block": "b-listing-caption",
         "facsimile_panels": [
-          "b-listing-image-370-left"
+          "b-listing-image-370-left",
+          "b-listing-image-370-right",
+          "b-listing-image-371-left",
+          "b-listing-image-371-right",
+          "b-listing-image-372-left",
+          "b-listing-image-372-right",
+          "b-listing-image-373-left",
+          "b-listing-image-373-right"
         ]
       }
     ],

@@ -397,7 +397,11 @@
         "catalog": "1985-11",
         "forms": {
           "vdp-utility-routines": "source"
-        }
+        },
+        "facsimile_panels": [
+          "listing139-original",
+          "listing140-original"
+        ]
       }
     ]
   },
@@ -846,7 +850,10 @@
         "catalog": "1985-11",
         "forms": {
           "dump-code": "addressed dump"
-        }
+        },
+        "facsimile_panels": [
+          "dump-original"
+        ]
       }
     ]
   },
@@ -1227,7 +1234,10 @@
         "forms": {
           "code1": "disassembly"
         },
-        "caption_block": "caption-list1"
+        "caption_block": "caption-list1",
+        "facsimile_panels": [
+          "list1-original"
+        ]
       }
     ]
   },
@@ -1243,7 +1253,10 @@
         "forms": {
           "code2": "disassembly"
         },
-        "caption_block": "caption-list2"
+        "caption_block": "caption-list2",
+        "facsimile_panels": [
+          "list2-original"
+        ]
       }
     ]
   },
@@ -1259,7 +1272,10 @@
         "forms": {
           "code3": "disassembly"
         },
-        "caption_block": "caption-list3"
+        "caption_block": "caption-list3",
+        "facsimile_panels": [
+          "list3-original"
+        ]
       }
     ]
   },
@@ -1286,7 +1302,10 @@
         "forms": {
           "listing61": "source"
         },
-        "caption_block": "caption61"
+        "caption_block": "caption61",
+        "facsimile_panels": [
+          "listing-original"
+        ]
       }
     ],
     "language": "Pascal"

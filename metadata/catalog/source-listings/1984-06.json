@@ -27,7 +27,10 @@
         "catalog": "1984-06",
         "forms": {
           "phoneme-example": "source"
-        }
+        },
+        "facsimile_panels": [
+          "opening-listing-image"
+        ]
       }
     ],
     "language": "assembly"
@@ -43,7 +46,16 @@
         "catalog": "1984-06",
         "forms": {
           "phoneme-main": "source"
-        }
+        },
+        "facsimile_panels": [
+          "middle-main-listing-image-40",
+          "middle-main-listing-image-41",
+          "middle-main-listing-image-42",
+          "middle-main-listing-image-43",
+          "middle-main-listing-image-44",
+          "ending-main-listing-image-45",
+          "ending-main-listing-image-46"
+        ]
       }
     ],
     "language": "assembly"
@@ -61,7 +73,13 @@
         "catalog": "1984-06",
         "forms": {
           "clock-main": "source"
-        }
+        },
+        "facsimile_panels": [
+          "listing-image-left55",
+          "listing-image-right55",
+          "listing-image-left56",
+          "listing-image-right56"
+        ]
       }
     ]
   },
@@ -78,7 +96,13 @@
         "catalog": "1984-06",
         "forms": {
           "maze-main": "source"
-        }
+        },
+        "facsimile_panels": [
+          "listing-image-left58",
+          "listing-image-right58",
+          "listing-image-left59",
+          "listing-image-right59"
+        ]
       }
     ]
   },
@@ -127,7 +151,11 @@
         "catalog": "1984-06",
         "forms": {
           "orchard-main": "source"
-        }
+        },
+        "facsimile_panels": [
+          "listing-image64",
+          "listing-image65"
+        ]
       }
     ]
   },
@@ -614,7 +642,10 @@
           "listing-inline1": "instruction introduced before Listing 1",
           "listing-inline2": "instruction discussed after the register exchange"
         },
-        "caption_block": "listing1-caption"
+        "caption_block": "listing1-caption",
+        "facsimile_panels": [
+          "listing1-panel"
+        ]
       }
     ],
     "language": "Z80 assembly"
@@ -633,7 +664,10 @@
           "listing2-inline1": "subtraction instruction discussed in prose",
           "listing2-inline2": "register exchange discussed in prose"
         },
-        "caption_block": "listing2-caption"
+        "caption_block": "listing2-caption",
+        "facsimile_panels": [
+          "listing2-panel"
+        ]
       }
     ],
     "language": "Z80 assembly"
