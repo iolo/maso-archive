@@ -1,6 +1,165 @@
 [
   {
     "volume": "1984-04",
+    "article": "0003",
+    "id": "listing-a",
+    "kind": "program",
+    "language": "BASIC",
+    "label": "태양계",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "listing-a"
+      }
+    ],
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-04",
+    "article": "0004",
+    "id": "list-a",
+    "kind": "program",
+    "language": "BASIC",
+    "label": "크랩놀이",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "list-a"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0005",
+    "id": "listing",
+    "kind": "program",
+    "language": "BASIC",
+    "label": "UFO 게임",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "listing"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0006",
+    "id": "listing",
+    "kind": "program",
+    "language": "BASIC",
+    "label": "주사위놀이",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "listing"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0007",
+    "id": "list-a",
+    "kind": "program",
+    "language": "BASIC",
+    "label": "포인트 어택",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "list-a"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0009",
+    "id": "list-a",
+    "kind": "program",
+    "language": "BASIC",
+    "label": "수학 확률계산 프로그램",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "list-a"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0010",
+    "id": "list-a",
+    "kind": "program",
+    "language": "BASIC",
+    "label": "돌게임",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "list-a"
+      }
+    ],
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-04",
+    "article": "0011",
+    "id": "list-a",
+    "kind": "program",
+    "language": "BASIC",
+    "label": "로보트 게임",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "list-a"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0012",
+    "id": "listing-a",
+    "kind": "program",
+    "language": "BASIC",
+    "label": "목표는 적군의 깃발",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "listing-a"
+      }
+    ],
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-04",
+    "article": "0013",
+    "id": "music",
+    "kind": "program",
+    "language": "BASIC",
+    "label": "영어단어·숙어 테스트",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "music"
+      }
+    ],
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-04",
+    "article": "0014",
+    "id": "listing-a",
+    "kind": "program",
+    "language": "BASIC",
+    "label": "호박같은 내 얼굴",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "listing-a"
+      }
+    ],
+    "machine": "스포트라이트Ⅱ"
+  },
+  {
+    "volume": "1984-04",
     "article": "0015",
     "id": "list1-a",
     "label": "리스트 1.",
@@ -28,6 +187,21 @@
         "april_unit": "list2-a"
       }
     ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0016",
+    "id": "p77-left",
+    "kind": "program",
+    "language": "BASIC",
+    "label": "카드게임",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "p77-left"
+      }
+    ],
+    "machine": "FC-100"
   },
   {
     "volume": "1984-04",
