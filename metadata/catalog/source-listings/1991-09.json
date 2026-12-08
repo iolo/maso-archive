@@ -90,6 +90,403 @@
   },
   {
     "volume": "1991-09",
+    "article": "0011",
+    "id": "a-p250-return-schema",
+    "kind": "C declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p250-return-schema": "C declaration"
+        },
+        "caption_block": "a-p250-return-caption"
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0011",
+    "id": "a-p251-if-syntax",
+    "kind": "statement syntax",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p251-if-syntax": "statement syntax"
+        },
+        "caption_block": "a-p251-syntax-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0011",
+    "id": "a-p251-if-schema",
+    "kind": "structure declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p251-if-schema": "structure declaration"
+        },
+        "caption_block": "a-p251-if-caption"
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0011",
+    "id": "a-p251-if-example",
+    "kind": "statement example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p251-if-example": "statement example"
+        }
+      }
+    ],
+    "label": "IF A>B THEN MAX=A ELSE MAX=B",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0011",
+    "id": "a-p251-if-intermediate",
+    "kind": "intermediate code",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p251-if-intermediate": "intermediate code"
+        }
+      }
+    ],
+    "label": "SYS_TEMP=A>B"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0011",
+    "id": "a-p252-nested-if",
+    "kind": "statement syntax",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p252-nested-if": "statement syntax"
+        }
+      }
+    ],
+    "label": "IF (조건식 1) THEN IF (조건식 2) THEN 수식",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0011",
+    "id": "a-p252-dangling-if",
+    "kind": "statement syntax",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p252-dangling-if": "statement syntax"
+        }
+      }
+    ],
+    "label": "IF ( ) THEN 수식 IF ( ) THEN 수식 ELSE 수식",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0011",
+    "id": "a-p252-case-one",
+    "kind": "parse example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p252-case-one": "parse example"
+        }
+      }
+    ],
+    "label": "첫번째 경우"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0011",
+    "id": "a-p252-case-two",
+    "kind": "parse example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p252-case-two": "parse example"
+        }
+      }
+    ],
+    "label": "두번째 경우"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0011",
+    "id": "a-p252-figure1",
+    "kind": "illustrated intermediate code",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "if-intermediate-stage-1": "stage 1",
+          "if-intermediate-stage-2": "stage 2",
+          "if-intermediate-stage-3": "stage 3"
+        },
+        "caption_block": "a-p252-figure1-caption",
+        "related_figures": [
+          "a-p252-figure1-image"
+        ]
+      }
+    ]
+  },
+  {
+    "volume": "1991-09",
+    "article": "0011",
+    "id": "a-p253-figure2-text",
+    "kind": "illustrated intermediate code",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p253-figure2-text": "illustrated intermediate code"
+        },
+        "caption_block": "a-p253-figure2-caption",
+        "related_figures": [
+          "a-p253-figure2-image"
+        ]
+      }
+    ]
+  },
+  {
+    "volume": "1991-09",
+    "article": "0011",
+    "id": "a-p253-for-syntax",
+    "kind": "statement syntax",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p253-for-syntax": "statement syntax"
+        },
+        "caption_block": "a-p253-for-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0011",
+    "id": "a-p253-for-schema",
+    "kind": "structure declaration",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p253-for-schema": "structure declaration"
+        },
+        "caption_block": "a-p253-for-schema-caption"
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0011",
+    "id": "a-p253-for-example",
+    "kind": "statement example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p253-for-example": "statement example"
+        }
+      }
+    ],
+    "label": "FOR I=1 TO 10",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0011",
+    "id": "a-p253-for-intermediate",
+    "kind": "intermediate code",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p253-for-intermediate": "intermediate code"
+        }
+      }
+    ],
+    "label": "I=1"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0011",
+    "id": "a-p254-input-for",
+    "kind": "statement example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p254-input-for": "statement example"
+        },
+        "caption_block": "a-p254-input-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0011",
+    "id": "a-p254-for-intermediate",
+    "kind": "intermediate code",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p254-for-intermediate": "intermediate code"
+        },
+        "caption_block": "a-p254-intermediate-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1991-09",
+    "article": "0011",
+    "id": "a-p254-figure3-text",
+    "kind": "illustrated translation example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p254-figure3-text": "illustrated translation example"
+        },
+        "caption_block": "a-p254-figure3-caption",
+        "related_figures": [
+          "a-p254-figure3-image"
+        ]
+      }
+    ]
+  },
+  {
+    "volume": "1991-09",
+    "article": "0011",
+    "id": "a-p255-listing1-code",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p255-listing1-code": "program"
+        },
+        "caption_block": "a-p255-listing1-caption",
+        "related_figures": [
+          "a-p255-listing1-image"
+        ]
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0011",
+    "id": "a-p255-listing2-text",
+    "kind": "intermediate code and run transcript",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p255-listing2-text": "intermediate code and run transcript"
+        },
+        "caption_block": "a-p255-listing2-caption",
+        "related_figures": [
+          "a-p255-listing2-image"
+        ]
+      }
+    ]
+  },
+  {
+    "volume": "1991-09",
+    "article": "0011",
+    "id": "code3",
+    "kind": "source file",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "code3": "source file"
+        },
+        "caption_block": "b-p256-code3-caption",
+        "related_figures": [
+          "b-p256-code3-image",
+          "b-p257-code3-image",
+          "b-p258-code3-image",
+          "b-p259-code3-image"
+        ]
+      }
+    ],
+    "language": "C",
+    "printed_filename": "CODE3.C"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0011",
+    "id": "run",
+    "kind": "source file",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "run": "source file"
+        },
+        "caption_block": "b-p259-run-caption",
+        "related_figures": [
+          "b-p259-run-image",
+          "b-p260-run-image",
+          "b-p261-run-image",
+          "c-p262-run-image",
+          "c-p263-run-image"
+        ]
+      }
+    ],
+    "language": "C",
+    "printed_filename": "RUN.C"
+  },
+  {
+    "volume": "1991-09",
     "article": "0014",
     "id": "a-windows-example",
     "kind": "program",

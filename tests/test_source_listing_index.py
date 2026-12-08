@@ -24,7 +24,7 @@ class SourceListingPilotTests(unittest.TestCase):
                 ('scans', '1984-11', '0001', 'article'), ('pdf', '1991-09', '0018', 'article'), ('pdf', '1991-09', '0015', 'article'),
             ]:
                 inputs.append(f'archive/{medium}/{volume}/restoration/whole-issue/articles/{article}/{file}.json')
-            for article in ('0007', '0010', '0014', '0017', '0019', '0021', '0024', '0026'):
+            for article in ('0007', '0010', '0011', '0014', '0017', '0019', '0021', '0024', '0026'):
                 inputs.append(f'archive/pdf/1991-09/restoration/whole-issue/articles/{article}/article.json')
             for article in ('0024', '0026', '0033'):
                 for filename in ('map', 'reading'):
@@ -80,6 +80,12 @@ class SourceListingPilotTests(unittest.TestCase):
                              ['EHAN.C', 'EHAN2.C', 'COMBINE.C', 'KEY.C'])
             for number, entry in enumerate(emulator, 1):
                 self.assertEqual(entry['label'], f"〈리스트 {number}〉 {entry['printed_filename']}")
+            interpreter = [e for e in entries if e['volume'] == '1991-09' and e['article'] == '0011']
+            self.assertEqual(len(interpreter), 22)
+            stages = next(e for e in interpreter if e['id'] == 'a-p252-figure1')
+            self.assertEqual([f['role'] for f in stages['witnesses'][0]['forms']], ['stage 1', 'stage 2', 'stage 3'])
+            self.assertEqual(interpreter[-1]['printed_filename'], 'RUN.C')
+            self.assertEqual(interpreter[-1]['witnesses'][0]['regions'][-1]['region'], 'c-p263-run-right')
             batches, = [e for e in entries if e['key'] == '1991-09/0019/b-p347-listing2']
             self.assertEqual([f['role'] for f in batches['witnesses'][0]['forms']], ['CL.BAT', 'TL.BAT'])
             database = [e for e in entries if e['volume'] == '1991-09' and e['article'] == '0015']
