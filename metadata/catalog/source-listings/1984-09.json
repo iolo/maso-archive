@@ -27,6 +27,40 @@
   },
   {
     "volume": "1984-09",
+    "article": "0028",
+    "id": "chart-tool",
+    "label": "작표도구",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "chart-tool": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0030",
+    "id": "mini-monitor",
+    "label": "미니 모니터",
+    "kind": "assembly listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "mini-monitor": "source"
+        }
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1984-09",
     "article": "0032",
     "id": "hangul-variables",
     "label": "리스트 1. 한글 변수의 사용 예",
@@ -70,6 +104,229 @@
         "catalog": "1984-09",
         "forms": {
           "romitio": "program"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0034",
+    "id": "conversion-routine",
+    "label": "중간 코드와 예약어 상호 변환 루틴",
+    "kind": "assembly listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "conversion-routine": "source",
+          "conversion-routine-listing": "assembler printout"
+        }
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0034",
+    "id": "high-ascii-routine",
+    "label": "아스키 80H 이상의 한글을 사용할 수 있게 하는 루틴",
+    "kind": "assembly listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "high-ascii-routine": "source",
+          "high-ascii-routine-listing": "assembler printout"
+        }
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0034",
+    "id": "hangul-demonstration-1",
+    "label": "시범 프로그램 1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "hangul-demonstration-1": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0034",
+    "id": "list-1",
+    "label": "리스트 1",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "list-1": "addressed bytes"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0034",
+    "id": "hangul-demonstration-2",
+    "label": "시범 프로그램 2",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "hangul-demonstration-2": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0034",
+    "id": "list-2",
+    "label": "리스트 2",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "list-2": "addressed bytes"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0034",
+    "id": "list-3",
+    "label": "리스트 3",
+    "kind": "assembly listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "list-3": "source",
+          "list-3-listing": "assembler printout"
+        }
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0040",
+    "id": "telephone-file-maker",
+    "label": "리스트 1. 한글 전화번호부의 F-1 maker 수정판",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "telephone-file-maker": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0040",
+    "id": "telephone-book",
+    "label": "리스트 2. 전화걸기 프로그램",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "telephone-book": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0043",
+    "id": "keyboard-test",
+    "label": "Test Program 1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "keyboard-test": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0043",
+    "id": "fc100-scroll",
+    "label": "FC-100 화면 스크롤",
+    "kind": "assembly listing",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "fc100-scroll": "source",
+          "fc100-scroll-listing": "assembler printout"
+        }
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0043",
+    "id": "fc100-screen-test",
+    "label": "Test Program 3",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "fc100-screen-test": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0043",
+    "id": "wait-get-test",
+    "label": "Test Program 4",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "wait-get-test": "source"
         }
       }
     ],

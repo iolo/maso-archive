@@ -21,7 +21,7 @@ class SourceListingPilotTests(unittest.TestCase):
             inputs.extend(f'metadata/catalog/source-listings/{v}.json' for v in ('1984-03', '1984-04', '1984-09', '1984-10', '1984-11', '1991-09'))
             for catalog in ('1984-03', '1984-03-scans', '1984-09', '1984-10', '1984-11', '1991-09'):
                 inputs.append(f'metadata/catalog/logical-lines/{catalog}.json')
-            for article in ('0032', '0033'):
+            for article in ('0028', '0030', '0032', '0033', '0034', '0040', '0043'):
                 inputs.append(f'archive/pdf/1984-09/restoration/whole-issue/articles/{article}/article.json')
             for medium, volume, article, file in [
                 ('pdf', '1984-03', '0020', 'article'), ('scans', '1984-03', '0020', 'article'),
@@ -130,6 +130,10 @@ class SourceListingPilotTests(unittest.TestCase):
             self.assertEqual(series[2]['kind'], 'project file')
             self.assertEqual(series[17]['printed_filename'], 'JAMING.C')
             self.assertEqual(series[17]['witnesses'][0]['forms'][0]['filename'], 'e-listing18.c')
+            third, = [e for e in entries if e['key'] == '1984-09/0034/list-3']
+            source, printout = third['witnesses'][0]['forms']
+            self.assertEqual(source['regions'], printout['regions'])
+            self.assertEqual(len(source['regions']), 7)
             hangul, = [e for e in entries if e['key'] == '1984-09/0032/apple-hangul']
             form, = hangul['witnesses'][0]['forms']
             self.assertEqual(len(form['regions']), 21)
