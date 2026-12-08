@@ -13,14 +13,17 @@ from tools import source_listing_index as index
 class SourceListingPilotTests(unittest.TestCase):
     def assert_numbered_figure_coverage(self, root, entries, candidates):
         covered = defaultdict(set)
-        related = defaultdict(set)
+        references = defaultdict(list)
         for entry in entries:
             for witness in entry['witnesses']:
                 folder = Path(witness['package']).parent
                 covered[folder].update(r['region'] for r in witness['regions'])
                 for reference in witness['figure_references']:
                     covered[folder].update(reference['regions'])
-                related[folder].update(witness['related_figures'])
+                ids = [ref['figure'] for ref in witness['figure_references']]
+                self.assertEqual(len(ids), len(set(ids)), entry['key'])
+                self.assertTrue(set(witness['related_figures']).issubset(ids), entry['key'])
+                references[folder].extend(witness['figure_references'])
         for candidate in candidates:
             support = candidate.get('supporting_material')
             if support:
@@ -42,9 +45,18 @@ class SourceListingPilotTests(unittest.TestCase):
             captions = {item['id']: item.get('text', '') for item in items}
             figures = doc['figures'] + [item for item in items if item.get('kind') == 'figure']
             relative = folder.relative_to(root)
+            declared = {figure['id']: figure['region_ids'] for figure in figures}
+            regions = {region['id']: region for region in doc['regions']}
+            for reference in references[relative]:
+                figure_id = reference['figure']
+                if figure_id in declared:
+                    self.assertEqual(reference['regions'], declared[figure_id], (relative, figure_id))
+                else:
+                    self.assertEqual(reference['regions'], [figure_id], (relative, figure_id))
+                    self.assertEqual(regions[figure_id]['kind'], 'figure')
             for figure in figures:
                 caption = figure.get('caption') or captions.get(figure.get('caption_block_id'), '')
-                if not numbered.match(caption) or figure['id'] in related[relative]:
+                if not numbered.match(caption):
                     continue
                 if not figure['region_ids'] or set(figure['region_ids']) - covered[relative]:
                     unassigned.add((str(relative), figure['id']))

@@ -287,8 +287,18 @@ def witness(spec, volume, article, read=read):
         if region in ranges:
             anchors[-1]['address_range'] = ranges[region]
     figures = spec.get('related_figures', [])
-    if set(figures) - figure_regions.keys():
-        raise ValueError(f'Missing related figure in {package}')
+    recorded_figures = {reference['figure'] for reference in figure_references}
+    for figure in figures:
+        if figure in recorded_figures:
+            continue
+        related_regions = figure_regions.get(figure)
+        if not related_regions:
+            raise ValueError(f'Missing related figure regions for {figure} in {package}')
+        figure_references.append(dict(figure=figure, role='related figure', regions=related_regions))
+    for reference in figure_references:
+        for region in reference['regions']:
+            if region not in regions or regions[region].get(page_key) not in pages:
+                raise ValueError(f'Missing figure page for {region} in {package}')
     caption_block = spec.get('caption_block')
     caption = None
     if caption_block:
