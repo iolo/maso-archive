@@ -530,6 +530,16 @@ def build(output):
             )
             location = ', '.join(pages)
             lines.append(f"- {w['medium']} · {location} · {names} · `{w['package']}`")
+            if w['availability'] == 'image only':
+                for region in w['regions']:
+                    panel = f"  - `{region['region']}`"
+                    if 'address_range' in region:
+                        first_address, last_address = region['address_range']
+                        panel += f" · row addresses {first_address}–{last_address}"
+                    if 'printed_row_range' in region:
+                        first_row, last_row = region['printed_row_range']
+                        panel += f" · printed rows {first_row}–{last_row}"
+                    lines.append(panel)
         lines.append('')
     (output / 'index.md').write_text('\n'.join(lines))
 

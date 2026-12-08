@@ -287,6 +287,9 @@ class SourceListingPilotTests(unittest.TestCase):
             self.assertTrue(all(w['caption'] == e['label'] for e in hourglass for w in e['witnesses']))
             partial, = [e for e in entries if e['key'] == '1984-03/0035/program']
             human_index = (root / 'one/index.md').read_text()
+            self.assertIn('  - `p164r05` · row addresses 7160–71C0', human_index)
+            self.assertIn('  - `ending-mc200-test-code` · printed rows 4–9', human_index)
+            self.assertIn('  - `p252r09`', human_index)
             self.assertIn('scans · scan index 152, page 150 · dog-a-107', human_index)
             self.assertIn('pdf · page 293, PDF index 295 · ', human_index)
             self.assertIn('printed filename `SPECIAL`', human_index)
