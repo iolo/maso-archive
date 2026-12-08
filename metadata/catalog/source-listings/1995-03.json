@@ -1436,7 +1436,10 @@
         "forms": {
           "b-protect-listing": "source"
         },
-        "caption_block": "b-listing-caption"
+        "caption_block": "b-listing-caption",
+        "facsimile_panels": [
+          "b-listing-image-370-left"
+        ]
       }
     ],
     "language": "assembly"

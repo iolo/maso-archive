@@ -286,7 +286,18 @@
         "forms": {
           "list1": "source"
         },
-        "caption_block": "a-list1-caption208"
+        "caption_block": "a-list1-caption208",
+        "facsimile_panels": [
+          "a-list1-208-left-original",
+          "a-list1-208-middle-original",
+          "a-list1-208-right-original",
+          "a-list1-209-left-original",
+          "a-list1-209-middle-original",
+          "a-list1-209-right-original",
+          "a-list1-210-left-original",
+          "a-list1-210-middle-original",
+          "a-list1-210-right-original"
+        ]
       }
     ],
     "language": "assembly"
@@ -304,7 +315,12 @@
           "list2": "hex dump",
           "a-save-printer-object": "save command"
         },
-        "caption_block": "a-list2-caption211"
+        "caption_block": "a-list2-caption211",
+        "facsimile_panels": [
+          "a-list2-211-left-original",
+          "a-list2-211-middle-original",
+          "a-list2-211-right-original"
+        ]
       }
     ]
   },
@@ -321,7 +337,15 @@
           "list3": "hex dump",
           "a-execute-editor-command": "run command"
         },
-        "caption_block": "a-list3-caption211"
+        "caption_block": "a-list3-caption211",
+        "facsimile_panels": [
+          "a-list3-211-left-original",
+          "a-list3-211-middle-original",
+          "a-list3-211-right-original",
+          "b-list3-212-left-original",
+          "b-list3-212-middle-original",
+          "b-list3-212-right-original"
+        ]
       }
     ]
   },
@@ -338,7 +362,15 @@
           "list4": "hex dump",
           "a-execute-printer-command": "run command"
         },
-        "caption_block": "b-list4-caption212"
+        "caption_block": "b-list4-caption212",
+        "facsimile_panels": [
+          "b-list4-212-left-original",
+          "b-list4-212-middle-original",
+          "b-list4-212-right-original",
+          "b-list4-213-left-original",
+          "b-list4-213-middle-original",
+          "b-list4-213-right-original"
+        ]
       }
     ]
   },
@@ -992,7 +1024,10 @@
           "p86-save-command": "save command",
           "p86-grp-command": "usage example"
         },
-        "caption_block": "listing1-caption"
+        "caption_block": "listing1-caption",
+        "facsimile_panels": [
+          "listing1-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1040,7 +1075,10 @@
         "forms": {
           "install-bas": "source"
         },
-        "caption_block": "a-listing1-caption"
+        "caption_block": "a-listing1-caption",
+        "facsimile_panels": [
+          "a-listing1-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1057,7 +1095,11 @@
         "forms": {
           "remove-bas": "source"
         },
-        "caption_block": "a-listing2-caption"
+        "caption_block": "a-listing2-caption",
+        "facsimile_panels": [
+          "a-listing2-opening-original",
+          "a-listing2-continuation-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1074,7 +1116,10 @@
         "forms": {
           "pcmap-bas": "source"
         },
-        "caption_block": "a-listing3-caption"
+        "caption_block": "a-listing3-caption",
+        "facsimile_panels": [
+          "a-listing3-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1091,7 +1136,11 @@
         "forms": {
           "install-asm": "source"
         },
-        "caption_block": "a-listing4-caption"
+        "caption_block": "a-listing4-caption",
+        "facsimile_panels": [
+          "a-listing4-opening-original",
+          "a-listing4-continuation-original"
+        ]
       }
     ],
     "language": "assembly"
@@ -1108,7 +1157,12 @@
         "forms": {
           "remove-asm": "source"
         },
-        "caption_block": "a-listing5-caption"
+        "caption_block": "a-listing5-caption",
+        "facsimile_panels": [
+          "a-listing5-opening-original",
+          "b-listing5-continuation-original",
+          "b-listing5-ending-original"
+        ]
       }
     ],
     "language": "assembly"
@@ -1125,7 +1179,13 @@
         "forms": {
           "pcmap-asm": "source"
         },
-        "caption_block": "b-listing6-caption"
+        "caption_block": "b-listing6-caption",
+        "facsimile_panels": [
+          "b-listing6-opening-original",
+          "b-listing6-continuation1-original",
+          "b-listing6-continuation2-original",
+          "b-listing6-ending-original"
+        ]
       }
     ],
     "language": "assembly"
@@ -1188,7 +1248,12 @@
         "forms": {
           "magickey-asm": "source"
         },
-        "caption_block": "a-listing1-caption"
+        "caption_block": "a-listing1-caption",
+        "facsimile_panels": [
+          "a-listing1-opening-original",
+          "b-listing1-middle-original",
+          "b-listing1-ending-original"
+        ]
       }
     ],
     "language": "assembly"
@@ -1205,7 +1270,11 @@
         "forms": {
           "magickey-basic": "source"
         },
-        "caption_block": "b-listing2-caption"
+        "caption_block": "b-listing2-caption",
+        "facsimile_panels": [
+          "b-listing2-opening-original",
+          "b-listing2-ending-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1402,7 +1471,10 @@
         "forms": {
           "listing1-assembly": "source"
         },
-        "caption_block": "listing1-caption"
+        "caption_block": "listing1-caption",
+        "facsimile_panels": [
+          "listing1-original"
+        ]
       }
     ]
   },
@@ -1418,7 +1490,10 @@
         "forms": {
           "listing2-assembly": "source"
         },
-        "caption_block": "listing2-caption"
+        "caption_block": "listing2-caption",
+        "facsimile_panels": [
+          "listing2-original"
+        ]
       }
     ]
   },
@@ -1436,7 +1511,10 @@
           "p91-save-meot": "save command",
           "p91-run-meot": "run command"
         },
-        "caption_block": "listing3-caption"
+        "caption_block": "listing3-caption",
+        "facsimile_panels": [
+          "listing3-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1459,7 +1537,10 @@
           "p91-save-han2": "loader command",
           "p91-run-han2": "loader command"
         },
-        "caption_block": "listing4-caption"
+        "caption_block": "listing4-caption",
+        "facsimile_panels": [
+          "listing4-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2314,7 +2395,10 @@
         "forms": {
           "listing1-code": "source"
         },
-        "caption_block": "listing1-caption"
+        "caption_block": "listing1-caption",
+        "facsimile_panels": [
+          "listing1-original"
+        ]
       }
     ],
     "language": "Pascal"
@@ -2333,7 +2417,10 @@
           "listing2-xref": "cross-reference",
           "listing2-totals": "formatter report"
         },
-        "caption_block": "listing2-caption"
+        "caption_block": "listing2-caption",
+        "facsimile_panels": [
+          "listing2-original"
+        ]
       }
     ]
   },

@@ -12,7 +12,10 @@
         "forms": {
           "p229-eps-listing": "source"
         },
-        "caption_block": "p229-listing-caption"
+        "caption_block": "p229-listing-caption",
+        "facsimile_panels": [
+          "p229-eps-listing-image"
+        ]
       }
     ]
   },
@@ -422,7 +425,10 @@
         "forms": {
           "ehan": "source"
         },
-        "caption_block": "a-p245-listing-caption"
+        "caption_block": "a-p245-listing-caption",
+        "facsimile_panels": [
+          "a-p245-listing-image"
+        ]
       }
     ]
   },
@@ -440,7 +446,10 @@
         "forms": {
           "ehan2": "source"
         },
-        "caption_block": "b-p382-ehan2-caption"
+        "caption_block": "b-p382-ehan2-caption",
+        "facsimile_panels": [
+          "b-p382-ehan2-image"
+        ]
       }
     ]
   },
@@ -458,7 +467,10 @@
         "forms": {
           "combine": "source"
         },
-        "caption_block": "b-p384-combine-caption"
+        "caption_block": "b-p384-combine-caption",
+        "facsimile_panels": [
+          "b-p384-combine-image"
+        ]
       }
     ]
   },
@@ -476,7 +488,10 @@
         "forms": {
           "key": "source"
         },
-        "caption_block": "b-p384-key-caption"
+        "caption_block": "b-p384-key-caption",
+        "facsimile_panels": [
+          "b-p384-key-image"
+        ]
       }
     ]
   },
@@ -804,6 +819,9 @@
         "caption_block": "a-p255-listing1-caption",
         "related_figures": [
           "a-p255-listing1-image"
+        ],
+        "facsimile_panels": [
+          "a-p255-listing1-image"
         ]
       }
     ],
@@ -823,6 +841,9 @@
         },
         "caption_block": "a-p255-listing2-caption",
         "related_figures": [
+          "a-p255-listing2-image"
+        ],
+        "facsimile_panels": [
           "a-p255-listing2-image"
         ]
       }
@@ -846,6 +867,9 @@
           "b-p257-code3-image",
           "b-p258-code3-image",
           "b-p259-code3-image"
+        ],
+        "facsimile_panels": [
+          "b-p256-code3-image"
         ]
       }
     ],
@@ -871,6 +895,9 @@
           "b-p261-run-image",
           "c-p262-run-image",
           "c-p263-run-image"
+        ],
+        "facsimile_panels": [
+          "b-p259-run-image"
         ]
       }
     ],
@@ -1309,7 +1336,10 @@
         "forms": {
           "a-windows-example": "source"
         },
-        "caption_block": "a-p274-listing1-caption"
+        "caption_block": "a-p274-listing1-caption",
+        "facsimile_panels": [
+          "a-p274-listing1-image"
+        ]
       }
     ]
   },
@@ -1342,7 +1372,10 @@
         "forms": {
           "b-p280-def": "source"
         },
-        "caption_block": "b-p280-listing2-caption"
+        "caption_block": "b-p280-listing2-caption",
+        "facsimile_panels": [
+          "b-p280-listing2-image"
+        ]
       }
     ]
   },
@@ -1359,7 +1392,10 @@
         "forms": {
           "b-p280-make": "source"
         },
-        "caption_block": "b-p280-listing3-caption"
+        "caption_block": "b-p280-listing3-caption",
+        "facsimile_panels": [
+          "b-p280-listing3-image"
+        ]
       }
     ]
   },
@@ -1377,6 +1413,9 @@
         },
         "caption_block": "p283-listing1-caption",
         "related_figures": [
+          "p283-listing1-image"
+        ],
+        "facsimile_panels": [
           "p283-listing1-image"
         ]
       }
@@ -1397,6 +1436,9 @@
         "caption_block": "p283-listing2-caption",
         "related_figures": [
           "p283-listing2-image"
+        ],
+        "facsimile_panels": [
+          "p283-listing2-image"
         ]
       }
     ]
@@ -1416,6 +1458,9 @@
         "caption_block": "p283-listing3-caption",
         "related_figures": [
           "p283-listing3-image"
+        ],
+        "facsimile_panels": [
+          "p283-listing3-image"
         ]
       }
     ]
@@ -1432,7 +1477,10 @@
         "forms": {
           "p284-listing4-code": "search examples"
         },
-        "caption_block": "p284-listing4-caption"
+        "caption_block": "p284-listing4-caption",
+        "facsimile_panels": [
+          "p284-listing4-image"
+        ]
       }
     ]
   },
@@ -1448,7 +1496,10 @@
         "forms": {
           "p284-listing5-code": "replacement examples"
         },
-        "caption_block": "p284-listing5-caption"
+        "caption_block": "p284-listing5-caption",
+        "facsimile_panels": [
+          "p284-listing5-image"
+        ]
       }
     ]
   },
@@ -1480,7 +1531,10 @@
         "forms": {
           "p285-listing6-code": "source"
         },
-        "caption_block": "p285-listing6-caption"
+        "caption_block": "p285-listing6-caption",
+        "facsimile_panels": [
+          "p285-listing6-image"
+        ]
       }
     ]
   },
@@ -1497,7 +1551,10 @@
           "p286-listing7-a-code": "Ⓐ 프로그램 예",
           "p286-listing7-b-code": "Ⓑ 프로그램 예"
         },
-        "caption_block": "p286-listing7-caption"
+        "caption_block": "p286-listing7-caption",
+        "facsimile_panels": [
+          "p286-listing7-image"
+        ]
       }
     ]
   },
@@ -1513,7 +1570,10 @@
         "forms": {
           "multi-program": "source"
         },
-        "caption_block": "p287-listing8-caption"
+        "caption_block": "p287-listing8-caption",
+        "facsimile_panels": [
+          "p287-listing8-image"
+        ]
       }
     ],
     "printed_filename": "MULTI.UDF"
@@ -1565,7 +1625,12 @@
         "forms": {
           "menusys-program": "source"
         },
-        "caption_block": "p293-listing1-caption"
+        "caption_block": "p293-listing1-caption",
+        "facsimile_panels": [
+          "p293-listing1-image",
+          "p294-listing1-image",
+          "p295-listing1-image"
+        ]
       }
     ]
   },
@@ -1583,7 +1648,10 @@
         "forms": {
           "menusys-header": "source"
         },
-        "caption_block": "p295-listing2-caption"
+        "caption_block": "p295-listing2-caption",
+        "facsimile_panels": [
+          "p295-listing2-image"
+        ]
       }
     ]
   },
@@ -1601,7 +1669,11 @@
         "forms": {
           "dbase-program": "source"
         },
-        "caption_block": "p295-listing3-caption"
+        "caption_block": "p295-listing3-caption",
+        "facsimile_panels": [
+          "p295-listing3-image",
+          "p296-listing3-image"
+        ]
       }
     ]
   },
@@ -1706,7 +1778,11 @@
         "forms": {
           "a-listing1": "source"
         },
-        "caption_block": "a-p343-listing1-caption"
+        "caption_block": "a-p343-listing1-caption",
+        "facsimile_panels": [
+          "a-p343-listing1-frame",
+          "a-p344-listing1-frame"
+        ]
       }
     ],
     "language": "Clipper"
@@ -1756,7 +1832,10 @@
           "b-p347-cl-code": "CL.BAT",
           "b-p347-tl-code": "TL.BAT"
         },
-        "caption_block": "b-p347-listing2-caption"
+        "caption_block": "b-p347-listing2-caption",
+        "facsimile_panels": [
+          "b-p347-listing2-frame"
+        ]
       }
     ],
     "language": "DOS batch"
@@ -1802,7 +1881,10 @@
         "forms": {
           "p381-listing": "source"
         },
-        "caption_block": "p381-listing-caption"
+        "caption_block": "p381-listing-caption",
+        "facsimile_panels": [
+          "p381-listing-frame"
+        ]
       }
     ]
   },

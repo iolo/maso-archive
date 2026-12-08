@@ -354,7 +354,10 @@
         "forms": {
           "listing": "source"
         },
-        "caption_block": "listing-caption"
+        "caption_block": "listing-caption",
+        "facsimile_panels": [
+          "listing-original"
+        ]
       }
     ]
   },
@@ -370,7 +373,13 @@
         "forms": {
           "joined-calculator": "source"
         },
-        "caption_block": "a-listing1-caption"
+        "caption_block": "a-listing1-caption",
+        "facsimile_panels": [
+          "a-listing1-original",
+          "b-l1-p243-original",
+          "b-l1-p244-original",
+          "b-l1-p245-original"
+        ]
       }
     ]
   },
@@ -497,7 +506,11 @@
         "forms": {
           "b-listing2": "source"
         },
-        "caption_block": "b-listing2-caption"
+        "caption_block": "b-listing2-caption",
+        "facsimile_panels": [
+          "b-l2-p245-original",
+          "b-l2-p246-original"
+        ]
       }
     ]
   },
@@ -513,7 +526,11 @@
         "forms": {
           "b-listing3": "source"
         },
-        "caption_block": "b-listing3-caption"
+        "caption_block": "b-listing3-caption",
+        "facsimile_panels": [
+          "b-l3-p246-original",
+          "b-l3-p247-original"
+        ]
       }
     ]
   },
@@ -529,7 +546,10 @@
         "forms": {
           "b-listing4": "source"
         },
-        "caption_block": "b-listing4-caption"
+        "caption_block": "b-listing4-caption",
+        "facsimile_panels": [
+          "b-l4-p247-original"
+        ]
       }
     ]
   },
@@ -3048,7 +3068,11 @@
         "forms": {
           "b-listing1": "source"
         },
-        "caption_block": "b-listing1-caption"
+        "caption_block": "b-listing1-caption",
+        "facsimile_panels": [
+          "b-listing1-panel-a",
+          "b-listing1-panel-b"
+        ]
       }
     ]
   },
@@ -3066,7 +3090,10 @@
           "a-exehdr-command": "inspection command",
           "a-exehdr-output": "annotated output excerpt"
         },
-        "caption_block": "b-listing2-caption"
+        "caption_block": "b-listing2-caption",
+        "facsimile_panels": [
+          "b-listing2-panel"
+        ]
       }
     ]
   },
@@ -3082,7 +3109,12 @@
         "forms": {
           "b-listing3": "source"
         },
-        "caption_block": "b-listing3-caption"
+        "caption_block": "b-listing3-caption",
+        "facsimile_panels": [
+          "b-listing3-panel-a",
+          "b-listing3-panel-b",
+          "b-listing3-panel-c"
+        ]
       }
     ]
   },
@@ -3098,7 +3130,10 @@
         "forms": {
           "b-listing4": "source"
         },
-        "caption_block": "b-listing4-caption"
+        "caption_block": "b-listing4-caption",
+        "facsimile_panels": [
+          "b-listing4-panel"
+        ]
       }
     ]
   },
@@ -3288,7 +3323,12 @@
         "forms": {
           "b-listing1": "source"
         },
-        "caption_block": "b-listing1-caption"
+        "caption_block": "b-listing1-caption",
+        "facsimile_panels": [
+          "b-listing1-panel-a",
+          "b-listing1-panel-b",
+          "b-listing1-panel-c"
+        ]
       }
     ],
     "language": "C"
@@ -3305,7 +3345,11 @@
         "forms": {
           "b-listing2": "source"
         },
-        "caption_block": "b-listing2-caption"
+        "caption_block": "b-listing2-caption",
+        "facsimile_panels": [
+          "b-listing2-panel-a",
+          "b-listing2-panel-b"
+        ]
       }
     ]
   },
@@ -3321,7 +3365,10 @@
         "forms": {
           "b-listing3": "source"
         },
-        "caption_block": "b-listing3-caption"
+        "caption_block": "b-listing3-caption",
+        "facsimile_panels": [
+          "b-listing3-panel"
+        ]
       }
     ]
   },

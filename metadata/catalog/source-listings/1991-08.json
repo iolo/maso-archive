@@ -125,7 +125,10 @@
         "forms": {
           "a-p206-list1": "source"
         },
-        "caption_block": "a-p206-list1-caption"
+        "caption_block": "a-p206-list1-caption",
+        "facsimile_panels": [
+          "a-p206-list1-original"
+        ]
       }
     ],
     "language": "assembly"
@@ -142,7 +145,10 @@
         "forms": {
           "a-p206-list2": "source"
         },
-        "caption_block": "a-p206-list2-caption"
+        "caption_block": "a-p206-list2-caption",
+        "facsimile_panels": [
+          "a-p206-list2-original"
+        ]
       }
     ],
     "language": "assembly"
@@ -204,7 +210,10 @@
         "forms": {
           "p213-list1": "source"
         },
-        "caption_block": "p213-list1-caption"
+        "caption_block": "p213-list1-caption",
+        "facsimile_panels": [
+          "p213-list1-original"
+        ]
       }
     ],
     "language": "C"
@@ -637,7 +646,10 @@
         "forms": {
           "list1": "source"
         },
-        "caption_block": "a-p221-list1-caption"
+        "caption_block": "a-p221-list1-caption",
+        "facsimile_panels": [
+          "a-p221-list1-original"
+        ]
       }
     ],
     "language": "C"
@@ -655,7 +667,10 @@
           "a-p227-list1-code": "source",
           "ins-declaration": "function declaration"
         },
-        "caption_block": "a-p227-list1-caption"
+        "caption_block": "a-p227-list1-caption",
+        "facsimile_panels": [
+          "a-p227-list1-original"
+        ]
       }
     ],
     "language": "C"
@@ -673,7 +688,10 @@
           "b-p232-list2-code": "source",
           "a-p227-del-declaration": "function declaration"
         },
-        "caption_block": "b-p232-list2-caption"
+        "caption_block": "b-p232-list2-caption",
+        "facsimile_panels": [
+          "b-p232-list2-original"
+        ]
       }
     ],
     "language": "C"
@@ -980,7 +998,10 @@
         "forms": {
           "list1": "source"
         },
-        "caption_block": "b-p247-list1-caption"
+        "caption_block": "b-p247-list1-caption",
+        "facsimile_panels": [
+          "b-p247-list1-original"
+        ]
       }
     ],
     "language": "C"
@@ -1012,7 +1033,10 @@
         "forms": {
           "list2": "source"
         },
-        "caption_block": "b-p248-list2-caption"
+        "caption_block": "b-p248-list2-caption",
+        "facsimile_panels": [
+          "b-p248-list2-original"
+        ]
       }
     ],
     "language": "C++"
@@ -1029,7 +1053,11 @@
         "forms": {
           "list3": "source"
         },
-        "caption_block": "b-p248-list3-caption"
+        "caption_block": "b-p248-list3-caption",
+        "facsimile_panels": [
+          "b-p248-list3-original",
+          "b-p249-list3-original"
+        ]
       }
     ],
     "language": "C++"
@@ -1106,7 +1134,10 @@
         "forms": {
           "list1": "source"
         },
-        "caption_block": "a-p272-list1-caption"
+        "caption_block": "a-p272-list1-caption",
+        "facsimile_panels": [
+          "a-p272-list1-original"
+        ]
       }
     ]
   },
@@ -1242,7 +1273,10 @@
         "forms": {
           "list2": "source"
         },
-        "caption_block": "a-p273-list2-caption"
+        "caption_block": "a-p273-list2-caption",
+        "facsimile_panels": [
+          "a-p273-list2-original"
+        ]
       }
     ]
   },
@@ -1273,7 +1307,10 @@
         "forms": {
           "list3": "source"
         },
-        "caption_block": "a-p274-list3-caption"
+        "caption_block": "a-p274-list3-caption",
+        "facsimile_panels": [
+          "a-p274-list3-original"
+        ]
       }
     ]
   },
@@ -1379,7 +1416,10 @@
         "forms": {
           "list4": "source"
         },
-        "caption_block": "a-p275-list4-caption"
+        "caption_block": "a-p275-list4-caption",
+        "facsimile_panels": [
+          "a-p275-list4-original"
+        ]
       }
     ]
   },
@@ -1395,7 +1435,10 @@
         "forms": {
           "list5": "source"
         },
-        "caption_block": "b-p276-list5-caption"
+        "caption_block": "b-p276-list5-caption",
+        "facsimile_panels": [
+          "b-p276-list5-original"
+        ]
       }
     ]
   },
@@ -1411,7 +1454,10 @@
         "forms": {
           "list6": "source"
         },
-        "caption_block": "b-p276-list6-caption"
+        "caption_block": "b-p276-list6-caption",
+        "facsimile_panels": [
+          "b-p276-list6-original"
+        ]
       }
     ]
   },
@@ -1427,7 +1473,10 @@
         "forms": {
           "list7": "source"
         },
-        "caption_block": "b-p276-list7-caption"
+        "caption_block": "b-p276-list7-caption",
+        "facsimile_panels": [
+          "b-p276-list7-original"
+        ]
       }
     ]
   },
@@ -1443,7 +1492,10 @@
         "forms": {
           "list8": "source"
         },
-        "caption_block": "b-p277-list8-caption"
+        "caption_block": "b-p277-list8-caption",
+        "facsimile_panels": [
+          "b-p277-list8-original"
+        ]
       }
     ]
   },
@@ -1459,7 +1511,11 @@
         "forms": {
           "list9": "source"
         },
-        "caption_block": "b-p278-list9-caption"
+        "caption_block": "b-p278-list9-caption",
+        "facsimile_panels": [
+          "b-p278-list9-original",
+          "b-p279-list9-original"
+        ]
       }
     ]
   },
@@ -1506,7 +1562,10 @@
         "forms": {
           "list1": "source"
         },
-        "caption_block": "p286-list1-caption"
+        "caption_block": "p286-list1-caption",
+        "facsimile_panels": [
+          "p286-list1-original"
+        ]
       }
     ]
   },
@@ -1522,7 +1581,10 @@
         "forms": {
           "p286-list2-code": "source"
         },
-        "caption_block": "p286-list2-caption"
+        "caption_block": "p286-list2-caption",
+        "facsimile_panels": [
+          "p286-list2-original"
+        ]
       }
     ]
   },
@@ -1570,7 +1632,12 @@
         "forms": {
           "list1": "source"
         },
-        "caption_block": "himem-a-p292-list1-caption"
+        "caption_block": "himem-a-p292-list1-caption",
+        "facsimile_panels": [
+          "himem-a-p292-list1-original",
+          "himem-a-p293-list1-original",
+          "himem-b-p294-list1-original"
+        ]
       }
     ],
     "language": "assembly"
@@ -1587,7 +1654,10 @@
         "forms": {
           "list2": "source"
         },
-        "caption_block": "himem-b-p294-list2-caption"
+        "caption_block": "himem-b-p294-list2-caption",
+        "facsimile_panels": [
+          "himem-b-p294-list2-original"
+        ]
       }
     ],
     "language": "C"
@@ -1604,7 +1674,11 @@
         "forms": {
           "list3": "source"
         },
-        "caption_block": "himem-b-p294-list3-caption"
+        "caption_block": "himem-b-p294-list3-caption",
+        "facsimile_panels": [
+          "himem-b-p294-list3-original",
+          "himem-b-p295-list3-original"
+        ]
       }
     ],
     "language": "C"
@@ -1621,7 +1695,10 @@
         "forms": {
           "list4": "source"
         },
-        "caption_block": "himem-b-p296-list4-caption"
+        "caption_block": "himem-b-p296-list4-caption",
+        "facsimile_panels": [
+          "himem-b-p296-list4-original"
+        ]
       }
     ]
   },
@@ -1698,7 +1775,10 @@
         "forms": {
           "p357-list1": "source"
         },
-        "caption_block": "p357-list1-caption"
+        "caption_block": "p357-list1-caption",
+        "facsimile_panels": [
+          "p357-list1-original"
+        ]
       }
     ],
     "language": "C"
