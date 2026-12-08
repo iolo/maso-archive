@@ -149,10 +149,57 @@
         "forms": {
           "prog2": "source"
         },
-        "caption_item": "prog2caption"
+        "caption_item": "prog2caption",
+        "related_figures": [
+          "f9"
+        ]
       }
     ],
     "language": "C"
+  },
+  {
+    "volume": "1987-07",
+    "article": "0002",
+    "id": "external-scope-main",
+    "kind": "code example",
+    "label": "화일 main.c",
+    "language": "C",
+    "printed_filename": "main.c",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "source_panels": [
+          "f10"
+        ],
+        "reading_excerpt": {
+          "item": "f10",
+          "text": "main() { ⋮ } / int glb_var; / a() { extern int glb_var; ⋮ } / b() { int glb_var; ⋮ } / c() { ⋮ }"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-07",
+    "article": "0002",
+    "id": "external-scope-func",
+    "kind": "code example",
+    "label": "화일 func.c",
+    "language": "C",
+    "printed_filename": "func.c",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "source_panels": [
+          "f10"
+        ],
+        "reading_excerpt": {
+          "item": "f10",
+          "text": "extern int glb_var; / int d() { ⋮ } / e() { ⋮ }"
+        }
+      }
+    ]
   },
   {
     "volume": "1987-07",

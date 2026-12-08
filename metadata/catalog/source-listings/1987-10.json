@@ -447,7 +447,10 @@
         "reading_items": true,
         "forms": {
           "choices": "source"
-        }
+        },
+        "related_figures": [
+          "fig1"
+        ]
       }
     ],
     "language": "C"
@@ -651,7 +654,10 @@
         "reading_items": true,
         "forms": {
           "compare": "source"
-        }
+        },
+        "related_figures": [
+          "fig2"
+        ]
       }
     ],
     "language": "C"
@@ -755,7 +761,10 @@
         "reading_items": true,
         "forms": {
           "quick": "source"
-        }
+        },
+        "related_figures": [
+          "fig3"
+        ]
       }
     ],
     "language": "C"
@@ -958,6 +967,28 @@
         "reading_items": true,
         "forms": {
           "msc": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-10",
+    "article": "0005",
+    "id": "program-c-link-example",
+    "kind": "code example",
+    "language": "C",
+    "printed_filename": "program.c",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "source_panels": [
+          "fig4"
+        ],
+        "caption_item": "cap4",
+        "reading_excerpt": {
+          "item": "fig4",
+          "text": "#include〈stdio.h〉 main() { ⋮ sort(); ⋮ printf(); ⋮ } sort() { ⋮ }"
         }
       }
     ]
