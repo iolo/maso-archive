@@ -12314,3 +12314,7 @@ Then run fresh focused regressions, audit every closeout requirement and record
 July issue closeout. Preserve153 classification pins, thirty frozen assembly
 adapters, three local OCR adapters, the cover evidence and all prior files.
 No inferred CD3 association, reader rebuild or deployment.
+
+### Source listing index coverage pass
+
+The archive-only build accounted for 7,756 export candidates across 43 dated volumes. The reviewed catalog contains 59 printed listings and 65 paper witnesses, including two image-only listings. It associates 71 exports with listings. The other 7,685 exports await disposition. Run `python3 tools/source_listing_index.py` to regenerate the volume breakdown in `work/source-listing-index/coverage.json`. The offline pilot test reproduced the coverage report byte for byte.

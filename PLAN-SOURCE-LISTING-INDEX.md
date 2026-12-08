@@ -1,6 +1,6 @@
 # Archive-derived source listing index
 
-**Status — proposed.** Build an index that lets a reader find a printed listing by volume, article, printed label, or known filename and trace it to the preserved restoration. The index must build from versioned metadata and restored text with the original PDFs, page images, and CDs offline. The reading room may consume the resulting index.
+**Status — pilot implemented, collection-wide review in progress.** Build an index that lets a reader find a printed listing by volume, article, printed label, or known filename and trace it to the preserved restoration. The index must build from versioned metadata and restored text with the original PDFs, page images, and CDs offline. The reading room may consume the resulting index.
 
 The completed logical-line pass supplies reviewed listing boundaries, export recipes, and source references. Its 7,756 paper exports across 1,024 article witnesses and 43 dated volumes provide a baseline for checking coverage. The number of distinct printed listings will emerge from the index review. CD restorations remain verification material. [Logical-line restoration plan and completion record](PLAN-CODE-LINE-WRAPPING.md)
 

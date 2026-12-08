@@ -160,6 +160,26 @@ def listing_definitions():
                 raise ValueError(f'Printed listing sequence differs in {folder}')
 
 
+def volume_coverage(entries, candidates):
+    volumes = sorted({row['volume'] for row in entries + candidates})
+    rows = {v: dict(listings=0, paper_witnesses=0, image_only_listings=0,
+                    export_candidates=0, associated_exports=0, pending_exports=0)
+            for v in volumes}
+    for entry in entries:
+        row = rows[entry['volume']]
+        witnesses = entry['witnesses']
+        row['listings'] += 1
+        row['paper_witnesses'] += len(witnesses)
+        if all(w['availability'] == 'image only' for w in witnesses):
+            row['image_only_listings'] += 1
+    for candidate in candidates:
+        row = rows[candidate['volume']]
+        row['export_candidates'] += 1
+        field = 'pending_exports' if candidate['listing_key'] is None else 'associated_exports'
+        row[field] += 1
+    return rows
+
+
 def build(output):
     entries = []
     seen = set()
@@ -174,6 +194,8 @@ def build(output):
                             witnesses=witnesses))
     output.mkdir(parents=True, exist_ok=True)
     candidates = candidate_inventory(entries)
+    coverage = volume_coverage(entries, candidates)
+    (output / 'coverage.json').write_text(json.dumps(coverage, indent=2) + '\n')
     (output / 'export-candidates.json').write_text(json.dumps(candidates, ensure_ascii=False, indent=2) + '\n')
     (output / 'index.json').write_text(json.dumps(entries, ensure_ascii=False, indent=2) + '\n')
     lines = ['# Paper source listings', '', 'Reviewed listings in printed order.', '']
