@@ -117,6 +117,9 @@ class SourceListingPilotTests(unittest.TestCase):
             self.assertEqual(relax[1]['witnesses'][0]['regions'][0]['region'], 'list2-a')
             by_file = {f['filename']: e for e in entries for w in e['witnesses'] for f in w['forms']}
             partial, = [e for e in entries if e['key'] == '1984-03/0035/program']
+            human_index = (root / 'one/index.md').read_text()
+            section = human_index.split('## 1984-03 · 0035 · ', 1)[1].split('\n## ', 1)[0]
+            self.assertIn(partial['witness_note'], section)
             self.assertEqual([w['forms'][0]['role'] for w in partial['witnesses']], ['partial source', 'source'])
             march = [e for e in entries if e['volume'] == '1984-03' and e['article'] == '0020']
             self.assertEqual([e['id'] for e in march],

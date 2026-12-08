@@ -306,6 +306,8 @@ def build(output):
             previous = article
         heading = ' '.join(entry['label'].splitlines())
         lines.extend([f"### {heading}", ''])
+        if entry.get('witness_note'):
+            lines.extend([entry['witness_note'], ''])
         for w in entry['witnesses']:
             names = ', '.join(f"{f['filename']} ({f['role']})" for f in w['forms']) or w['availability']
             pages = dict.fromkeys(str(r['printed_page']) for r in w['regions'] if r['printed_page'])

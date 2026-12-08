@@ -12370,3 +12370,5 @@ November 1983 article 0029, 파스칼 프로그램 1(연재), adds twenty separa
 The November 1983 export review accounts for all 107 recipes. The final 39 include spreadsheet keystroke sequences and graphics examples. The program-generator main menu and robot article's PIO mode reference have article-level supporting dispositions. The offline test verifies 105 associated exports, two supporting exports, and zero pending. Figure-only candidate discovery remains open.
 
 March 1984 adds eleven BASIC listings matched across PDF and scan witnesses. Three pairs have identical concatenated restored block text. Eight entries record differences in transcription or extent. In article 0035 the PDF export ends within the word-processor listing and the scan export continues to line 4150. Both export references remain independently accessible. The offline test verifies 34 March witnesses across the seventeen reviewed entries.
+
+The human-readable source listing index now displays March 1984 witness differences beside each affected listing. The offline test checks that the partial PDF transcription and longer scan transcription note appears in the section for article 0035.
