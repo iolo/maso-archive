@@ -70,6 +70,8 @@ verify absence; the transitional Worker filename block can then be removed.
 Keep the upload exclusion. This final cleanup is **not to run now**; unique OCR
 evidence must first be preserved in the migrated archive representation.
 
+The December 8, 2026 volunteer release published the paper listing index and rotated the share link. Retrieve the current link with the private `--show-link` command below. [December 8 deployment receipt](../metadata/catalog/reading-room-cloudflare-2026-12-08.json)
+
 The December 2, 2026 volunteer deployment retained the share link and verified
 all 413,483 publishable files. [December 2 deployment receipt](../metadata/catalog/reading-room-cloudflare-2026-12-02.json)
 
@@ -155,15 +157,16 @@ into chat, commit them, or run the deployment with shell tracing (`set -x`).
 ## Validate and deploy
 
 Use the directory containing the verified **data export and frontend**. For the
-prepared December 2 release, set this shell variable from the repository root:
+prepared December 8 volunteer release, set this shell variable from the repository root:
 
 ```sh
-reader=dist/reading-room-volunteer-20261202
+reader=dist/reading-room-volunteer
 ```
 
 To rebuild from archive inputs, use a fresh directory for both commands below.
 The first command builds the combined CD, PDF and JPEG catalog. The second
-compiles the frontend and preserves the data already in that directory.
+exports the reviewed logical lines, adds the paper listing index to the data
+manifest and compiles the frontend against that index.
 
 ```sh
 reader=dist/reading-room-volunteer-rebuild
@@ -180,7 +183,7 @@ python3 tools/reading_room/deploy_cloudflare.py --output "$reader"
 It validates every staged data file against `data/manifest.json`, excludes OCR
 ZIPs from the upload inventory, verifies that the entry page uses relative asset
 URLs, and prints the upload size and file count. It makes no
-network requests, uploads nothing, and creates no secret. For the December 2
+network requests, uploads nothing, and creates no secret. For the December 8
 release the preflight should report **5,059 articles, including 889 JPEG
 articles from 23 volumes**. It checks the selection and per-volume article
 counts before the full local hash pass.

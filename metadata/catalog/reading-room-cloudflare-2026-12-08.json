@@ -1,0 +1,16 @@
+{
+  "build": "reading-room-volunteer-20261208",
+  "sourceCommit": "7a128b98",
+  "origin": "https://maso-archive-reading-room-volunteer.iolo.workers.dev",
+  "dataManifestSha256": "56215663aa2da61bb3d78ece996c452aa50bf33b560723faa19cfa4ce9251e1a",
+  "previousManifestSha256": "4837c40fc1ca79689b859c5989dd360bf5d23916ac8dedce936fedb224fa4b4b",
+  "upload": {
+    "uploaded": 1207,
+    "unchanged": 413481,
+    "deleted": 0
+  },
+  "paperListings": 6237,
+  "articlesWithPaperListings": 997,
+  "existingShareLinkPreserved": false,
+  "verificationScope": "Hosted entry page, catalog, 23 scan volume documents and their page indexes matched the build. The hosted paper listing index and a sampled April 1984 listing document also matched. The previous share link and a catalog request without a token returned HTTP 404."
+}

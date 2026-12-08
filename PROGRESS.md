@@ -1,5 +1,9 @@
 # Progress
 
+## 2026-12-08 — Published paper source listings in the volunteer reading room
+
+The hosted index covers 6,237 paper listings in 997 articles. In the April 1984 휴식의 시간 browser pilot, both Copy and Download reproduced the 11,024-byte List 2 export. The deployment rotated the volunteer share link and verified the previous link returned HTTP 404. [Deployment receipt](metadata/catalog/reading-room-cloudflare-2026-12-08.json)
+
 ## 2026-11-25 — Published the combined volunteer reader
 
 Published the November 25 build to the existing volunteer share link. The hosted catalog has 5,059 article records, including 889 JPEG restorations across 23 volumes. The January 1987 volume now has 41 linked articles alongside its 49 contents entries. A browser check opened 붓한자루 from the volume screen and displayed the restored text. [Deployment receipt](metadata/catalog/reading-room-cloudflare-2026-11-25.json)
