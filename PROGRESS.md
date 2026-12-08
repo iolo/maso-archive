@@ -12556,3 +12556,5 @@ January 1988 export reconciliation covers all 206 recipes across 150 entries. Th
 August 1991 export reconciliation covers all 116 recipes across 107 entries. The B+ tree article links the printed InsKey and DelKey listings to their respective declarations. The extended memory article retains separate entries for HITEST.ASM, the C header, HITEST.C and the makefile. The collection build and offline regeneration test passed.
 
 December 1992 export reconciliation covers all 237 recipes across 221 entries. Article 0015 pairs the header and implementation for each of clrctrl, sspace and sobject under the corresponding printed caption. The AUTOPATH article keeps the hex and ASCII columns of Figure 4 together. The collection build and offline regeneration test passed.
+
+March 1993 export reconciliation covers all 185 recipes across 173 entries. Each of the two numbered interprocess communication listings links its source, display command and execution transcript. The DOSINFO.ASM entry includes its MASM and TASM build commands. The collection build and offline regeneration test passed.
