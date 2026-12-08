@@ -78,6 +78,15 @@ def witness(spec, volume, article):
         for key, role in spec['forms'].items():
             form = recipes[key]
             if spec.get('reading_items'):
+                if form.get('from_figure_caption'):
+                    captions = [item for item in items.values() if item['kind'] == 'caption'
+                                and form['region'] in item['region_ids']]
+                    caption, = captions
+                    ids.append(form['region'])
+                    forms.append(dict(role=role, filename=form.get('basename', key) + '.' + form['format'],
+                                      recipe_id=key, reading=str(reading_path), items=[caption['id']],
+                                      regions=[form['region']]))
+                    continue
                 item_ids = form['items'] if 'items' in form else [form['block']]
                 for item_id in item_ids:
                     ids.extend(items[item_id]['region_ids'])

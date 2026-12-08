@@ -72,6 +72,10 @@ class SourceListingPilotTests(unittest.TestCase):
             embedded, = [e for e in entries if e['key'] == '1984-04/0001/p21-left-4']
             form, = embedded['witnesses'][0]['forms']
             self.assertEqual((form['prose_item'], form['filename']), ('p21-left-4', 'p21-left-4.bas'))
+            self.assertEqual(coverage['1983-12']['associated_exports'], 91)
+            self.assertEqual(coverage['1983-12']['pending_exports'], 0)
+            screen, = [e for e in entries if e['key'] == '1983-12/0049/screen-session']
+            self.assertEqual([f['items'] for f in screen['witnesses'][0]['forms']], [['screen-116']] * 3)
             rabbit = [e for e in entries if e['volume'] == '1983-12' and e['article'] == '0015']
             self.assertEqual([e['label'].split('.')[0] for e in rabbit], [f'리스트 {i}' for i in range(1, 5)])
             life, = [e for e in entries if e['key'] == '1983-12/0009/program']

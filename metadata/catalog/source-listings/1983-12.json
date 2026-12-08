@@ -288,6 +288,114 @@
   },
   {
     "volume": "1983-12",
+    "article": "0020",
+    "id": "list1-40",
+    "label": "5 REM BASIC EDUCATIONAL PROGRAM",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "list1-40": "program"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0020",
+    "id": "comments-61",
+    "label": "810 PRINT “GOOD JOB,” N$,“KEEP IT UP !” : RETURN",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "comments-61": "code example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0020",
+    "id": "list2-71",
+    "label": "1 REM BETTER EDUCATIONAL PROGRAM",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "list2-71": "program"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0020",
+    "id": "mult-80",
+    "label": "2000 M1 = INT (RND (1) ＊11)",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "mult-80": "code example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0020",
+    "id": "density-83",
+    "label": "2000 D = INT (RND (1) ＊1930 + 1) / 100",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "density-83": "code example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0020",
+    "id": "list3-a-118",
+    "label": "1 REM MATH TUTORIAL PROGRAM TO",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "list3-a-118": "program"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-12",
     "article": "0021",
     "id": "program",
     "kind": "program",
@@ -432,6 +540,132 @@
   },
   {
     "volume": "1983-12",
+    "article": "0031",
+    "id": "types-46",
+    "label": "100 A$=“THIS IS A STRING”",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "types-46": "code example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0031",
+    "id": "multi-50",
+    "label": "100 IF A=1 THEN GOSUB 1000: GOTO 50",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "multi-50": "code example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0031",
+    "id": "single-52",
+    "label": "100 IF A=1 THEN 115",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "single-52": "code example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0031",
+    "id": "input-83",
+    "label": "10 INPUT “ENTER A NUMBER”; A",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "input-83": "code example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0031",
+    "id": "prompt-85",
+    "label": "10 PRINT “ENTER A NUMBER ?”;",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "prompt-85": "code example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0031",
+    "id": "poll-87",
+    "label": "10 A$=INKEY$",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "poll-87": "code example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0031",
+    "id": "apple-89",
+    "label": "10 A=PEEK(49152)",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "apple-89": "code example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-12",
     "article": "0032",
     "id": "program",
     "kind": "program",
@@ -465,6 +699,330 @@
         }
       }
     ]
+  },
+  {
+    "volume": "1983-12",
+    "article": "0034",
+    "id": "rainbow-20",
+    "label": "RAINBOW = (RED, ORANGE, YELLOW, GREEN, BLUE,",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "rainbow-20": "code example"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0034",
+    "id": "suits-24",
+    "label": "CLUB, DIAMOND, HEART, SPADE : INTEGER",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "suits-24": "code example"
+        }
+      }
+    ],
+    "language": "Fortran"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0034",
+    "id": "color-26",
+    "label": "FOR COLOR := RED TO VIOLET DO",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "color-26": "code example"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0034",
+    "id": "ages-29",
+    "label": "AGES : 0..100;",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "ages-29": "code example"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0034",
+    "id": "calendar-32",
+    "label": "calendar = RECORD",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "calendar-32": "code example"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0034",
+    "id": "access-34",
+    "label": "member [13]. name",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "access-34": "code example"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0034",
+    "id": "watch-38",
+    "label": "watch = (rolex, omega, rado)",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "watch-38": "code example"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0034",
+    "id": "subsets-40",
+    "label": "[ ] ;                (* empty set of watch *)",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "subsets-40": "code example"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0034",
+    "id": "union-42",
+    "label": "+ : 합집합",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "union-42": "code example"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0034",
+    "id": "diff-44",
+    "label": "− : 차집합",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "diff-44": "code example"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0034",
+    "id": "inter-46",
+    "label": "＊ : 교집합",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "inter-46": "code example"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0034",
+    "id": "subset-test-49",
+    "label": "['A','B'] <= ['A','B','C']",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "subset-test-49": "code example"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0034",
+    "id": "eq-test-51",
+    "label": "A = B",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "eq-test-51": "code example"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0034",
+    "id": "member-test-53",
+    "label": "'C' IN A",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "member-test-53": "code example"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0034",
+    "id": "factorial-61",
+    "label": "PROGRAM test( );",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "factorial-61": "program"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0034",
+    "id": "suittype-72",
+    "label": "TYPE suits = (spade, club, heart, diamond);",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "suittype-72": "code example"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0034",
+    "id": "suitstep-74",
+    "label": "PRED [club] → spade",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "suitstep-74": "code example"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0034",
+    "id": "intstep-76",
+    "label": "PRED (I) → I − 1",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "intstep-76": "code example"
+        }
+      }
+    ],
+    "language": "Pascal"
   },
   {
     "volume": "1983-12",
@@ -649,6 +1207,40 @@
   },
   {
     "volume": "1983-12",
+    "article": "0043",
+    "id": "dump-l-99",
+    "label": "E000: FE FE FE FE FE FE FE 00 FF FF FF FF FF FF FF 00",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "dump-l-99": "addressed dump"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1983-12",
+    "article": "0043",
+    "id": "asm1-141",
+    "label": "0010 ;",
+    "kind": "assembler printout",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "asm1-141": "assembler printout"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1983-12",
     "article": "0045",
     "id": "program",
     "kind": "code example",
@@ -682,6 +1274,278 @@
         }
       }
     ]
+  },
+  {
+    "volume": "1983-12",
+    "article": "0048",
+    "id": "emem-47",
+    "label": "LD A,(HL)",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "emem-47": "code example"
+        }
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0048",
+    "id": "emem-49",
+    "label": "LD (HL),A",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "emem-49": "code example"
+        }
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0048",
+    "id": "eio-56",
+    "label": "IN A,(n); read",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "eio-56": "code example"
+        }
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0048",
+    "id": "eio-57",
+    "label": "OUT (n), A: write",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "eio-57": "code example"
+        }
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0049",
+    "id": "screen-session",
+    "label": "한글 베이직",
+    "kind": "illustrated BASIC session",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "screen-english-basic": "English BASIC source",
+          "screen-korean-basic": "Korean BASIC source",
+          "screen-session": "interactive session"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0049",
+    "id": "example-a-16",
+    "label": "10 FOR I=1 TO 100",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "example-a-16": "code example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0049",
+    "id": "example-a-19",
+    "label": "10 변화 I=1 부터 100",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "example-a-19": "code example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0049",
+    "id": "grammar-57",
+    "label": "10 GOTO 100",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "grammar-57": "code example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0049",
+    "id": "grammar-59",
+    "label": "10 100으로 (가라)",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "grammar-59": "code example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0049",
+    "id": "examples-64",
+    "label": "10 GOTO 100",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "examples-64": "code example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0049",
+    "id": "examples-66",
+    "label": "10 진행 100",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "examples-66": "code example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0049",
+    "id": "examples-68",
+    "label": "10 으로 100",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "examples-68": "code example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0049",
+    "id": "examples-70",
+    "label": "10 FOR I=1 TO 100",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "examples-70": "code example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0049",
+    "id": "examples-72",
+    "label": "10 반복 I=1 까지 100",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "examples-72": "code example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1983-12",
+    "article": "0049",
+    "id": "examples-74",
+    "label": "10 반복 I=1 부터 100",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1983-12",
+        "reading_items": true,
+        "forms": {
+          "examples-74": "code example"
+        }
+      }
+    ],
+    "language": "BASIC"
   },
   {
     "volume": "1983-12",
