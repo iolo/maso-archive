@@ -24,7 +24,7 @@ class SourceListingPilotTests(unittest.TestCase):
                 ('scans', '1984-11', '0001', 'article'), ('pdf', '1991-09', '0018', 'article'), ('pdf', '1991-09', '0015', 'article'),
             ]:
                 inputs.append(f'archive/{medium}/{volume}/restoration/whole-issue/articles/{article}/{file}.json')
-            for article in ('0007', '0010', '0014', '0017', '0024'):
+            for article in ('0007', '0010', '0014', '0017', '0021', '0024', '0026'):
                 inputs.append(f'archive/pdf/1991-09/restoration/whole-issue/articles/{article}/article.json')
             for article in ('0024', '0026', '0033'):
                 for filename in ('map', 'reading'):

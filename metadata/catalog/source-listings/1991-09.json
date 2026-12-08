@@ -108,6 +108,23 @@
   {
     "volume": "1991-09",
     "article": "0014",
+    "id": "b-p279-asm",
+    "kind": "assembly example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "b-p279-asm": "assembly example"
+        }
+      }
+    ],
+    "language": "x86 assembly",
+    "label": "PUSH DS"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0014",
     "id": "b-p280-def",
     "kind": "module definition",
     "witnesses": [
@@ -296,6 +313,39 @@
   {
     "volume": "1991-09",
     "article": "0017",
+    "id": "p293-link-command",
+    "kind": "link command",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "p293-link-command": "link command"
+        }
+      }
+    ],
+    "label": "RTLINK FI DBASE.OBJ+MENUSYS.OBJ LIB NANFOR"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0017",
+    "id": "p293-example-call",
+    "kind": "annotated function call",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "p293-example-call": "annotated function call"
+        }
+      }
+    ],
+    "language": "Clipper",
+    "label": "FillMenu"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0017",
     "id": "menusys-program",
     "kind": "program",
     "language": "Clipper",
@@ -406,6 +456,22 @@
   },
   {
     "volume": "1991-09",
+    "article": "0021",
+    "id": "a-p351-config",
+    "kind": "configuration example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p351-config": "configuration example"
+        },
+        "caption_block": "a-p351-config-label"
+      }
+    ]
+  },
+  {
+    "volume": "1991-09",
     "article": "0024",
     "id": "p381-listing",
     "kind": "program",
@@ -421,5 +487,37 @@
         "caption_block": "p381-listing-caption"
       }
     ]
+  },
+  {
+    "volume": "1991-09",
+    "article": "0026",
+    "id": "a-p391-sys-command",
+    "kind": "command syntax",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p391-sys-command": "command syntax"
+        }
+      }
+    ],
+    "label": "SYS"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0026",
+    "id": "a-p392-setbk-command",
+    "kind": "function syntax",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p392-setbk-command": "function syntax"
+        }
+      }
+    ],
+    "label": "setbkcolor"
   }
 ]
