@@ -82,6 +82,15 @@ def witness(spec, volume, article, read=read):
             form = recipes[key]
             filename = form.get('basename', key) + '.' + form.get('format', 'bas')
             if spec.get('reading_items'):
+                if 'figure_rows' in form and 'caption' in form:
+                    region = form['region']
+                    caption = items[form['caption']]
+                    if regions[region]['kind'] != 'figure' or caption['kind'] != 'caption':
+                        raise ValueError(f'Invalid figure or caption for {key} in {reading_path}')
+                    ids.append(region)
+                    forms.append(dict(role=role, filename=filename, recipe_id=key,
+                                      reading=str(reading_path), items=[caption['id']], regions=[region]))
+                    continue
                 if form.get('from_figure_caption'):
                     captions = [item for item in items.values() if item['kind'] == 'caption'
                                 and form['region'] in item['region_ids']]
