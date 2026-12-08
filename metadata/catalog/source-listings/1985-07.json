@@ -1,6 +1,609 @@
 [
   {
     "volume": "1985-07",
+    "article": "0001",
+    "id": "line-input-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "line-input-1": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
+    "id": "tab4-dump",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "tab4-dump": "addressed dump"
+        }
+      }
+    ],
+    "machine": "MSX",
+    "label": "표 4"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
+    "id": "tab6-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "tab6-1": "source"
+        },
+        "caption_item": "cap6-1"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
+    "id": "tab7-dump",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "tab7-dump": "addressed dump"
+        }
+      }
+    ],
+    "machine": "MSX",
+    "label": "표 7"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
+    "id": "tab8-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "tab8-1": "source"
+        },
+        "caption_item": "cap8-1"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
+    "id": "fig10-dump",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "fig10-dump": "addressed dump"
+        }
+      }
+    ],
+    "machine": "MSX",
+    "label": "그림 10"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
+    "id": "tab9-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "tab9-1": "source"
+        },
+        "caption_item": "cap9-1"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
+    "id": "fig12-dump",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "fig12-dump": "addressed dump"
+        }
+      }
+    ],
+    "machine": "MSX",
+    "label": "그림 12"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
+    "id": "fig13-dump",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "fig13-dump": "addressed dump"
+        }
+      }
+    ],
+    "machine": "MSX",
+    "label": "그림 13"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
+    "id": "phone-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "phone-1": "source",
+          "memory124-dump": "program memory dump",
+          "memory124-dump-string": "string storage dump"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
+    "id": "tab10-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "tab10-1": "source"
+        },
+        "caption_item": "cap10-1"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
+    "id": "before-dump",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "before-dump": "addressed dump"
+        }
+      }
+    ],
+    "machine": "MSX",
+    "label": "NEW 시키기 전"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
+    "id": "after-dump",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "after-dump": "addressed dump"
+        }
+      }
+    ],
+    "machine": "MSX",
+    "label": "〈NEW 실행 후〉"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
+    "id": "recover-code-1",
+    "kind": "assembly routine",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "recover-code-1": "source"
+        }
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
+    "id": "tab11-code-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "tab11-code-1": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
+    "id": "sample128-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "sample128-1": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
+    "id": "direct128-1",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "direct128-1": "command example"
+        }
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
+    "id": "tab14-dump",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "tab14-dump": "addressed dump"
+        }
+      }
+    ],
+    "machine": "MSX",
+    "label": "〈표14〉 프로그램"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
+    "id": "msgcode-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "msgcode-1": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
+    "id": "tab15-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "tab15-1": "source"
+        },
+        "caption_item": "cap15-1"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
+    "id": "tab16a-1",
+    "kind": "disassembly",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "tab16a-1": "disassembly"
+        },
+        "caption_item": "cap16-1"
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
+    "id": "for132-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "for132-1": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
+    "id": "bbb",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "bbb": "source",
+          "tape-session": "cassette save and reload",
+          "bbb-loaded": "reloaded listing",
+          "bbb-run": "run transcript"
+        },
+        "caption_item": "cap17-1"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
+    "id": "tab18-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "tab18-1": "source"
+        },
+        "caption_item": "cap18-1"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
+    "id": "cassette-save-command",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "cassette-save-command": "command example",
+          "cassette-reload-session": "reload session"
+        }
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
+    "id": "loop133-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "loop133-1": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
+    "id": "damaged-line-comparison",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "damaged-line-comparison": "addressed dump"
+        }
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
+    "id": "pointers134-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "pointers134-1": "source",
+          "pointers-corrected": "corrected BASIC source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
+    "id": "save134-1",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "save134-1": "command example"
+        }
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
+    "id": "clock136-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "clock136-1": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
+    "id": "no-list21-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "no-list21-1": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
+    "id": "no-list22-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "no-list22-1": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
+    "id": "no-list23-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "no-list23-1": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-07",
     "article": "0002",
     "id": "list1-1",
     "kind": "program",
@@ -155,6 +758,396 @@
       }
     ],
     "language": "BASIC"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0004",
+    "id": "r1p1a-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "r1p1a-1": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "label": "PROGRAM 1"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0004",
+    "id": "r1p2-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "r1p2-1": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "label": "PROGRAM 2"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0004",
+    "id": "r1p3a-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "r1p3a-1": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "label": "PROGRAM 3"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0004",
+    "id": "r1p4a-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "r1p4a-1": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "label": "PROGRAM 6-4"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0004",
+    "id": "r1p5-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "r1p5-1": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "label": "PROGRAM 6-5"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0004",
+    "id": "r1p6-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "r1p6-1": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "label": "PROGRAM6"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0004",
+    "id": "msx1-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "msx1-1": "source"
+        },
+        "caption_item": "msx1label-1"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0004",
+    "id": "apple1-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "apple1-1": "source"
+        },
+        "caption_item": "apple1label-1"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "Apple"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0004",
+    "id": "spc1-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "spc1-1": "source"
+        },
+        "caption_item": "spc1label-1"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0004",
+    "id": "msx2-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "msx2-1": "source"
+        },
+        "caption_item": "msx2label-1"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0004",
+    "id": "apple2a-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "apple2a-1": "source"
+        },
+        "caption_item": "apple2label-1"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "Apple"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0004",
+    "id": "spc2-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "spc2-1": "source"
+        },
+        "caption_item": "spc2label-1"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0004",
+    "id": "msx3-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "msx3-1": "source"
+        },
+        "caption_item": "msx3label-1"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0004",
+    "id": "apple3a-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "apple3a-1": "source"
+        },
+        "caption_item": "apple3label-1"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "Apple"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0004",
+    "id": "spc3a-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "spc3a-1": "source"
+        },
+        "caption_item": "spc3label-1"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0004",
+    "id": "msx4a-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "msx4a-1": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0004",
+    "id": "apple4a-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "apple4a-1": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "Apple"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0004",
+    "id": "spc4a-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "spc4a-1": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0004",
+    "id": "msx5a-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "msx5a-1": "source"
+        },
+        "caption_item": "msx5label-1"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0004",
+    "id": "apple5a-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "apple5a-1": "source"
+        },
+        "caption_item": "apple5label-1"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "Apple"
+  },
+  {
+    "volume": "1985-07",
+    "article": "0004",
+    "id": "spc5-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-07",
+        "reading_items": true,
+        "forms": {
+          "spc5-1": "source"
+        },
+        "caption_item": "spc5label-1"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "SPC-1000"
   },
   {
     "volume": "1985-07",
