@@ -20,6 +20,30 @@
   {
     "volume": "1987-11",
     "article": "0002",
+    "id": "standard-io-redirection",
+    "label": "그림 1 : 표준 입·출력의 방향 바꿈",
+    "kind": "code example",
+    "language": "C",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "source_panels": [
+          "fig1"
+        ],
+        "reading_excerpt": {
+          "item": "fig1",
+          "fragments": [
+            "scanf(\"%d\", &a);",
+            "printf(\"%d\", a);"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-11",
+    "article": "0002",
     "id": "struct1",
     "kind": "code example",
     "witnesses": [

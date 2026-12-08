@@ -113,9 +113,25 @@ class SourceListingPilotTests(unittest.TestCase):
             self.assertEqual(coverage['1984-09']['image_only_listings'], 5)
             self.assertEqual(coverage['1984-11']['open_identity_questions'],
                              ['1984-11/0027/unassigned-basic-panel'])
+            entries = json.loads((root / 'one/index.json').read_text())
+            self.assertEqual(set(coverage), {e['volume'] for e in entries} | {c['volume'] for c in candidates})
             for volume, counts in coverage.items():
-                total = sum(c['volume'] == volume for c in candidates)
-                self.assertEqual(total, counts['associated_exports'] + counts['supporting_exports'] + counts['pending_exports'])
+                listings = [e for e in entries if e['volume'] == volume]
+                exports = [c for c in candidates if c['volume'] == volume]
+                witnesses = [w for e in listings for w in e['witnesses']]
+                with self.subTest(volume=volume):
+                    self.assertEqual(counts['listings'], len(listings))
+                    self.assertEqual(counts['paper_witnesses'], len(witnesses))
+                    self.assertEqual(counts['image_only_listings'], sum(
+                        {w['availability'] for w in e['witnesses']} == {'image only'} for e in listings))
+                    self.assertEqual(counts['open_identity_questions'],
+                                     [e['key'] for e in listings if e.get('open_identity_question')])
+                    self.assertEqual(counts['export_candidates'], len(exports))
+                    self.assertEqual(counts['associated_exports'],
+                                     sum(bool(c['listing_key'] or c.get('listing_keys')) for c in exports))
+                    self.assertEqual(counts['supporting_exports'], sum('supporting_material' in c for c in exports))
+                    self.assertEqual(len(exports), counts['associated_exports'] + counts['supporting_exports']
+                                     + counts['pending_exports'])
             shell, = [c for c in candidates if c['recipe_id'] == 'b-p346-shell-example' and c['volume'] == '1991-09']
             self.assertEqual(shell['supporting_material']['context_block'], 'b-p346-shell-prose')
             self.assertIsNone(shell['listing_key'])
@@ -124,7 +140,6 @@ class SourceListingPilotTests(unittest.TestCase):
             self.assertEqual(len(coverage), 43)
             self.assertEqual(len(candidates), 7756)
             self.assertTrue(all(c['pending_exports'] == 0 for c in coverage.values()))
-            entries = json.loads((root / 'one/index.json').read_text())
             self.assert_numbered_figure_coverage(root, entries, candidates)
             cpp_pair, = [e for e in entries if 'clrctrl.hpp' in e['printed_filenames']]
             self.assertEqual(cpp_pair['printed_filenames'], ['clrctrl.hpp', 'clrctrl.cpp'])
