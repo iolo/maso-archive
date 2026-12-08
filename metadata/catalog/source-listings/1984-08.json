@@ -949,6 +949,462 @@
   },
   {
     "volume": "1984-08",
+    "article": "0014",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "cpm-91-startup-console",
+      "context_block": "opening-cpm-91-startup-console-p91r03",
+      "reason": "BASIC-80 startup banner."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0014",
+    "id": "cpm-91-general-start-syntax",
+    "kind": "command example",
+    "language": "CP/M command",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "cpm-91-general-start-syntax": "worked example",
+          "cpm-91-datack-command": "worked startup command",
+          "cpm-91-inventory-command": "worked startup command",
+          "cpm-91-memory-command": "worked startup command",
+          "cpm-91-payroll-command": "worked startup command"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0014",
+    "id": "cpm-92-radix-examples",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "cpm-92-radix-examples": "worked example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0014",
+    "id": "cpm-92-save-command",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "cpm-92-save-command": "worked example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0014",
+    "id": "cpm-92-input-command",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "cpm-92-input-command": "worked example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0014",
+    "id": "cpm-93-print-example1-program",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "cpm-93-print-example1-program": "worked example",
+          "cpm-93-print-example1-console": "sample output"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0014",
+    "id": "cpm-93-print-example2-program",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "cpm-93-print-example2-program": "worked example",
+          "cpm-93-print-example2-console": "sample output"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0014",
+    "id": "cpm-93-print-example3-console",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "cpm-93-print-example3-console": "worked example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0014",
+    "id": "cpm-93-print-example4-console",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "cpm-93-print-example4-console": "worked example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0014",
+    "id": "cpm-93-print-example5-console",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "cpm-93-print-example5-console": "worked example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0014",
+    "id": "cpm-93-print-example6-console",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "cpm-93-print-example6-console": "worked example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0014",
+    "id": "cpm-93-if-example-program",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "cpm-93-if-example-program": "worked example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0014",
+    "id": "cpm-93-call-examples",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "cpm-93-call-examples": "worked example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0014",
+    "id": "cpm-93-resume-example",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "cpm-93-resume-example": "worked example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0014",
+    "id": "cpm-94-save-commands",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "cpm-94-save-commands": "worked example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0014",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "cpm-94-save-error-message",
+      "context_block": "opening-cpm-94-save-error-message-p94r08",
+      "reason": "Disk error message shown during the SAVE discussion."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0014",
+    "id": "cpm-94-substring-program",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "cpm-94-substring-program": "worked example",
+          "cpm-94-substring-console": "sample output"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0014",
+    "id": "cpm-94-def-fn-program",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "cpm-94-def-fn-program": "worked example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0014",
+    "id": "cpm-95-erase-program",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "cpm-95-erase-program": "worked example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0014",
+    "id": "cpm-96-hplot-example",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "cpm-96-hplot-example": "worked example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0014",
+    "id": "cpm-96-hscrn-example",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "cpm-96-hscrn-example": "worked example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0014",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "cpm-96-unsupported-shape-commands",
+      "context_block": "ending-cpm-96-unsupported-shape-commands-p96r07",
+      "reason": "Reference list of unsupported shape commands."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0014",
+    "id": "cpm-96-open-mbasic-example",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "cpm-96-open-mbasic-example": "worked example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0014",
+    "id": "cpm-96-open-applesoft-example",
+    "kind": "program example",
+    "language": "Applesoft BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "cpm-96-open-applesoft-example": "worked example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0014",
+    "id": "cpm-96-two-file-example",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "cpm-96-two-file-example": "worked example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0014",
+    "id": "cpm-97-close-example",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "cpm-97-close-example": "worked example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0014",
+    "id": "cpm-97-print-hash-example",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "cpm-97-print-hash-example": "worked example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0014",
+    "id": "cpm-97-lprint-example",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "cpm-97-lprint-example": "worked example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0014",
+    "id": "cpm-97-merge-session",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "cpm-97-merge-session": "worked example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
     "article": "0015",
     "id": "graphics-circle-program",
     "kind": "program example",
@@ -1080,6 +1536,516 @@
       }
     ],
     "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-106-fort1-files",
+      "context_block": "opening-fortran-106-fort1-files-p106r03",
+      "reason": "System disk file inventory."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-106-fort2-files",
+      "context_block": "opening-fortran-106-fort2-files-p106r05",
+      "reason": "System disk file inventory."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-106-welcome-command",
+      "context_block": "opening-fortran-106-welcome-command-p106r10",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-106-welcome-message",
+      "context_block": "opening-fortran-106-welcome-message-p106r11",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-106-welcome-copyright",
+      "context_block": "opening-fortran-106-welcome-copyright-p106r12",
+      "reason": "Copyright notice on the startup screen."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-106-transfer-prompt",
+      "context_block": "opening-fortran-106-transfer-prompt-p106r16",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-106-destination-prompt",
+      "context_block": "opening-fortran-106-destination-prompt-p106r19",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-106-insert-fort1-prompt",
+      "context_block": "opening-fortran-106-insert-fort1-prompt-p106r22",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-106-remove-prompt",
+      "context_block": "opening-fortran-106-remove-prompt-p106r25",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-106-removed-prompt",
+      "context_block": "opening-fortran-106-removed-prompt-p106r28",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-107-crunch-prompt",
+      "context_block": "opening-fortran-107-crunch-prompt-p107r03",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-107-crunch-block-prompt",
+      "context_block": "opening-fortran-107-crunch-block-prompt-p107r06",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-107-startup-prompt",
+      "context_block": "opening-fortran-107-startup-prompt-p107r11",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-107-welcome-command",
+      "context_block": "opening-fortran-107-welcome-command-p107r14",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-107-welcome-message",
+      "context_block": "opening-fortran-107-welcome-message-p107r15",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-107-welcome-copyright",
+      "context_block": "opening-fortran-107-welcome-copyright-p107r16",
+      "reason": "Copyright notice on the startup screen."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-107-edit-file-prompt",
+      "context_block": "opening-fortran-107-edit-file-prompt-p107r19",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-107-edit-menu",
+      "context_block": "opening-fortran-107-edit-menu-p107r22",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-107-insert-menu",
+      "context_block": "opening-fortran-107-insert-menu-p107r25",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-108-end-screen",
+      "context_block": "opening-fortran-108-end-screen-p108r23",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-109-end-nextline",
+      "context_block": "opening-fortran-109-end-nextline-p109r03",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-109-end-ctrl-c",
+      "context_block": "opening-fortran-109-end-ctrl-c-p109r06",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-109-end-e-position",
+      "context_block": "opening-fortran-109-end-e-position-p109r09",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-109-complete-program-insert-menu",
+      "context_block": "opening-fortran-109-complete-program-insert-menu-p109r15",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "id": "fortran-complete-triangle-program",
+    "kind": "program",
+    "language": "Fortran",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "fortran-complete-triangle-program": "source",
+          "fortran-110-compiler-source-rows": "compiler listing",
+          "fortran-110-compiler-summary": "compiler summary",
+          "fortran-110-compiler-symbols": "symbol table",
+          "fortran-110-execution-termination": "run termination",
+          "fortran-110-execution-values": "sample output",
+          "fortran-110-linked-output": "linker output",
+          "fortran-triangle-area-assignment": "source excerpt",
+          "fortran-triangle-assignment-example": "source excerpt",
+          "fortran-triangle-program-start": "source excerpt"
+        }
+      }
+    ],
+    "label": "works"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-109-quit-menu",
+      "context_block": "opening-fortran-109-quit-menu-p109r19",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-109-write-file-prompt",
+      "context_block": "opening-fortran-109-write-file-prompt-p109r22",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-109-control-arrow",
+      "context_block": "opening-fortran-109-control-arrow-p109r25",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-109-writing-prompt",
+      "context_block": "opening-fortran-109-writing-prompt-p109r28",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-109-compile-prompt",
+      "context_block": "opening-fortran-109-compile-prompt-p109r34",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-110-codefile-prompt",
+      "context_block": "opening-fortran-110-codefile-prompt-p110r03",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-110-listing-file-prompt",
+      "context_block": "opening-fortran-110-listing-file-prompt-p110r06",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-110-linker-host-prompt",
+      "context_block": "opening-fortran-110-linker-host-prompt-p110r16",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-110-opening-code-prompt",
+      "context_block": "opening-fortran-110-opening-code-prompt-p110r20",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-110-opening-library-prompt",
+      "context_block": "opening-fortran-110-opening-library-prompt-p110r23",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-110-map-file-prompt",
+      "context_block": "opening-fortran-110-map-file-prompt-p110r26",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-110-reading-prompt",
+      "context_block": "opening-fortran-110-reading-prompt-p110r29",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-110-execute-prompt",
+      "context_block": "opening-fortran-110-execute-prompt-p110r36",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-111-execute-formatter-prompt",
+      "context_block": "ending-fortran-111-execute-formatter-prompt-p111r06",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-111-formatter-disk-prompt",
+      "context_block": "ending-fortran-111-formatter-disk-prompt-p111r09",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-111-system-disk-prompt",
+      "context_block": "ending-fortran-111-system-disk-prompt-p111r13",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-111-transfer-prompt",
+      "context_block": "ending-fortran-111-transfer-prompt-p111r16",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-111-destination-prompt",
+      "context_block": "ending-fortran-111-destination-prompt-p111r19",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-111-insert-blank-prompt",
+      "context_block": "ending-fortran-111-insert-blank-prompt-p111r22",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
+  },
+  {
+    "volume": "1984-08",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-08",
+      "recipe_id": "fortran-111-insert-fort1-prompt",
+      "context_block": "ending-fortran-111-insert-fort1-prompt-p111r25",
+      "reason": "Operating-system or development-tool display in the Fortran walkthrough."
+    }
   },
   {
     "volume": "1984-08",
