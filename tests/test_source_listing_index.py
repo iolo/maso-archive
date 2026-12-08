@@ -24,7 +24,7 @@ class SourceListingPilotTests(unittest.TestCase):
                 ('scans', '1984-11', '0001', 'article'), ('pdf', '1991-09', '0018', 'article'), ('pdf', '1991-09', '0015', 'article'),
             ]:
                 inputs.append(f'archive/{medium}/{volume}/restoration/whole-issue/articles/{article}/{file}.json')
-            for article in ('0007', '0010', '0014', '0017', '0021', '0024', '0026'):
+            for article in ('0007', '0010', '0014', '0017', '0019', '0021', '0024', '0026'):
                 inputs.append(f'archive/pdf/1991-09/restoration/whole-issue/articles/{article}/article.json')
             for article in ('0024', '0026', '0033'):
                 for filename in ('map', 'reading'):
@@ -43,7 +43,10 @@ class SourceListingPilotTests(unittest.TestCase):
             self.assertEqual(coverage['1984-09']['image_only_listings'], 2)
             for volume, counts in coverage.items():
                 total = sum(c['volume'] == volume for c in candidates)
-                self.assertEqual(total, counts['associated_exports'] + counts['pending_exports'])
+                self.assertEqual(total, counts['associated_exports'] + counts['supporting_exports'] + counts['pending_exports'])
+            shell, = [c for c in candidates if c['recipe_id'] == 'b-p346-shell-example' and c['volume'] == '1991-09']
+            self.assertEqual(shell['supporting_material']['context_block'], 'b-p346-shell-prose')
+            self.assertIsNone(shell['listing_key'])
             paired = [c for c in candidates if c['listing_key'] == '1984-03/0020/binary-a']
             self.assertEqual({c['medium'] for c in paired}, {'pdf', 'scans'})
             self.assertTrue(any(c['listing_key'] is None for c in candidates))
@@ -77,6 +80,8 @@ class SourceListingPilotTests(unittest.TestCase):
                              ['EHAN.C', 'EHAN2.C', 'COMBINE.C', 'KEY.C'])
             for number, entry in enumerate(emulator, 1):
                 self.assertEqual(entry['label'], f"〈리스트 {number}〉 {entry['printed_filename']}")
+            batches, = [e for e in entries if e['key'] == '1991-09/0019/b-p347-listing2']
+            self.assertEqual([f['role'] for f in batches['witnesses'][0]['forms']], ['CL.BAT', 'TL.BAT'])
             database = [e for e in entries if e['volume'] == '1991-09' and e['article'] == '0015']
             self.assertEqual(len(database), 9)
             self.assertEqual(database[-1]['printed_filename'], 'MULTI.UDF')

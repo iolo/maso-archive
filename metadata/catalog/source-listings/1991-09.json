@@ -456,6 +456,116 @@
   },
   {
     "volume": "1991-09",
+    "article": "0019",
+    "id": "a-p341-dos",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p341-dos": "command sequence"
+        }
+      }
+    ],
+    "label": "A>dkby"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0019",
+    "id": "a-p342-config",
+    "kind": "configuration example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p342-config": "configuration directives"
+        }
+      }
+    ],
+    "label": "FILES=30"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0019",
+    "id": "a-listing1",
+    "kind": "function",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-listing1": "source"
+        },
+        "caption_block": "a-p343-listing1-caption"
+      }
+    ],
+    "language": "Clipper"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0019",
+    "id": "b-p347-plink-command",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "b-p347-plink-command": "batch invocation"
+        },
+        "caption_block": "b-p347-plink-heading"
+      }
+    ]
+  },
+  {
+    "volume": "1991-09",
+    "article": "0019",
+    "id": "b-p347-tlink-command",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "b-p347-tlink-command": "batch invocation"
+        },
+        "caption_block": "b-p347-tlink-heading"
+      }
+    ]
+  },
+  {
+    "volume": "1991-09",
+    "article": "0019",
+    "id": "b-p347-listing2",
+    "kind": "batch files",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "b-p347-cl-code": "CL.BAT",
+          "b-p347-tl-code": "TL.BAT"
+        },
+        "caption_block": "b-p347-listing2-caption"
+      }
+    ],
+    "language": "DOS batch"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0019",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1991-09",
+      "recipe_id": "b-p346-shell-example",
+      "reason": "The displayed exit hint and prompt illustrate the running DOS shell.",
+      "context_block": "b-p346-shell-prose"
+    }
+  },
+  {
+    "volume": "1991-09",
     "article": "0021",
     "id": "a-p351-config",
     "kind": "configuration example",

@@ -104,7 +104,7 @@ def export_candidates():
                        recipe_id=group, filename=f"{group}.{unit['format']}")
 
 
-def candidate_inventory(entries):
+def candidate_inventory(entries, supporting):
     owners = {}
     for entry in entries:
         for witness_record in entry['witnesses']:
@@ -126,7 +126,13 @@ def candidate_inventory(entries):
         if owner and candidate['filename'] != owner[1]:
             raise ValueError(f'Export filename differs for {key}')
         candidate['listing_key'] = owner[0] if owner else None
+        if key in supporting:
+            if owner:
+                raise ValueError(f'Supporting export also has a listing owner: {key}')
+            candidate['supporting_material'] = supporting.pop(key)
         candidates.append(candidate)
+    if supporting:
+        raise ValueError(f'Supporting records reference missing exports: {sorted(supporting)}')
     if owners:
         raise ValueError(f'Listings reference missing export recipes: {sorted(owners)}')
     return candidates
@@ -163,7 +169,7 @@ def listing_definitions():
 def volume_coverage(entries, candidates):
     volumes = sorted({row['volume'] for row in entries + candidates})
     rows = {v: dict(listings=0, paper_witnesses=0, image_only_listings=0,
-                    export_candidates=0, associated_exports=0, pending_exports=0)
+                    export_candidates=0, associated_exports=0, supporting_exports=0, pending_exports=0)
             for v in volumes}
     for entry in entries:
         row = rows[entry['volume']]
@@ -176,6 +182,8 @@ def volume_coverage(entries, candidates):
         row = rows[candidate['volume']]
         row['export_candidates'] += 1
         field = 'pending_exports' if candidate['listing_key'] is None else 'associated_exports'
+        if 'supporting_material' in candidate:
+            field = 'supporting_exports'
         row[field] += 1
     return rows
 
@@ -183,8 +191,20 @@ def volume_coverage(entries, candidates):
 def build(output):
     entries = []
     seen = set()
+    supporting = {}
     for item in listing_definitions():
         volume, article = item['volume'], item['article']
+        if 'supporting_export' in item:
+            spec = item['supporting_export']
+            key = spec['recipe_id']
+            record = witness(dict(spec, forms={key: 'supporting material'},
+                                  caption_block=spec['context_block']), volume, article)
+            identity = (record['review_record'], article, key)
+            if identity in supporting:
+                raise ValueError(f'Duplicate supporting export {identity}')
+            supporting[identity] = dict(reason=spec['reason'], package=record['package'],
+                                        regions=record['regions'], context_block=spec['context_block'])
+            continue
         key = '/'.join([volume, article, item['id']])
         if key in seen:
             raise ValueError(f'Duplicate listing {key}')
@@ -193,7 +213,7 @@ def build(output):
         entries.append(dict(item, label=item.get('label') or witnesses[0]['caption'], key=key, language=item.get('language'), machine=item.get('machine'),
                             witnesses=witnesses))
     output.mkdir(parents=True, exist_ok=True)
-    candidates = candidate_inventory(entries)
+    candidates = candidate_inventory(entries, supporting)
     coverage = volume_coverage(entries, candidates)
     (output / 'coverage.json').write_text(json.dumps(coverage, indent=2) + '\n')
     (output / 'export-candidates.json').write_text(json.dumps(candidates, ensure_ascii=False, indent=2) + '\n')
