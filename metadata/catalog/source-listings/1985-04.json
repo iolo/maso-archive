@@ -946,6 +946,661 @@
   },
   {
     "volume": "1985-04",
+    "article": "0026",
+    "id": "renum-list-1",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "renum-list-1": "source",
+          "renum-list-4": "console transcript",
+          "renum-list-8": "renumbered source",
+          "renum-list-11": "console transcript"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "assign",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "assign": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "circle-line",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "circle-line": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "var-list-2",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "var-list-1": "console transcript",
+          "var-list-2": "source",
+          "var-list-8": "console transcript"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "inputs",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "inputs": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "prompt",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "prompt": "command example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "input-prompt",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "input-prompt": "command example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "three-prompts",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "three-prompts": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "renum2-2",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "renum2-1": "console transcript",
+          "renum2-2": "source",
+          "renum2-8": "console transcript",
+          "renum-repeat-1": "console transcript",
+          "renum-repeat-2": "repeated source",
+          "renum-repeat-8": "console transcript"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "circle-syntax",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "circle-syntax": "command example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "fixed-color",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "fixed-color": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "var-color",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "var-color": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "color-input",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "color-input": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "paint-format",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "paint-format": "command example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "paint-line",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "paint-line": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "outside",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "outside": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "defaults",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "defaults": "command example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "concentric",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "concentric": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "step",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "step": "command example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "use-loop-2",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "use-loop-1": "console transcript",
+          "use-loop-2": "source",
+          "use-loop-9": "console transcript"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "auto-cmd",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "auto-cmd": "command example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "auto-first-2",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "auto-first-1": "console transcript",
+          "auto-first-2": "source",
+          "auto-first-3": "console transcript"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "x-loop-2",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "x-loop-1": "console transcript",
+          "x-loop-2": "source",
+          "x-loop-9": "console transcript"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "step-input",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "step-input": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "cone-program-2",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "cone-program-1": "console transcript",
+          "cone-program-2": "source",
+          "cone-program-8": "console transcript"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "aspect",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "aspect": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "draw-fill",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "draw-fill": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "random-x",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "random-x": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "random-y",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "random-y": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "random-r",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "random-r": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "random-c",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "random-c": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "goto",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "goto": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "screen-line",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "screen-line": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "seed",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "seed": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "finished-2",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "finished-1": "console transcript",
+          "finished-2": "source",
+          "finished-11": "console transcript",
+          "loaded-1": "console transcript",
+          "loaded-5": "repeated source",
+          "loaded-14": "console transcript"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "verify-short",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "verify-short": "command example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "id": "verify-name",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "verify-name": "command example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-04",
+    "article": "0026",
+    "supporting_export": {
+      "medium": "scans",
+      "catalog": "1985-04",
+      "reading_items": true,
+      "recipe_id": "result",
+      "context_item": "result-1",
+      "reason": "Cassette verification response identifying the CIRCLE program."
+    }
+  },
+  {
+    "volume": "1985-04",
     "article": "0028",
     "id": "standard",
     "kind": "disassembly",
@@ -1506,6 +2161,1037 @@
         "forms": {
           "hungry-pacman": "source"
         }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "primary-q08-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "primary-q08-program": "source",
+          "primary-q08-choices": "answer choices"
+        },
+        "caption_item": "primary-q08"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "primary-q21-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "primary-q21-program": "source",
+          "primary-q21-choices": "answer choices"
+        },
+        "caption_item": "primary-q21"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "primary-q22-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "primary-q22-program": "source",
+          "primary-q22-choices": "answer choices"
+        },
+        "caption_item": "primary-q22"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "primary-q23-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "primary-q23-program": "source",
+          "primary-q23-choices": "answer choices"
+        },
+        "caption_item": "primary-q23"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "primary-q24-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "primary-q24-program": "source",
+          "primary-q24-choices": "answer choices"
+        },
+        "caption_item": "primary-q24"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "primary-q25-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "primary-q25-program": "source",
+          "primary-q25-choices": "answer choices"
+        },
+        "caption_item": "primary-q25"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "primary-q27-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "primary-q27-program": "source",
+          "primary-q27-choices": "answer choices"
+        },
+        "caption_item": "primary-q27"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "primary-q28-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "primary-q28-program": "source",
+          "primary-q28-choices": "answer choices"
+        },
+        "caption_item": "primary-q28"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "primary-q29-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "primary-q29-program": "source",
+          "primary-q29-choices": "answer choices"
+        },
+        "caption_item": "primary-q29"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "primary-q30-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "primary-q30-program": "source",
+          "primary-q30-choices": "answer choices"
+        },
+        "caption_item": "primary-q30"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "primary-q31-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "primary-q31-program": "source",
+          "primary-q31-choices": "answer choices"
+        },
+        "caption_item": "primary-q31"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "primary-q32-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "primary-q32-program": "source",
+          "primary-q32-choices": "answer choices"
+        },
+        "caption_item": "primary-q32"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "primary-q33-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "primary-q33-program": "source",
+          "primary-q33-choices": "answer choices"
+        },
+        "caption_item": "primary-q33"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "middle-q01-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "middle-q01-program": "source",
+          "middle-q01-choices": "answer choices"
+        },
+        "caption_item": "middle-q01"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "middle-q07-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "middle-q07-program": "source",
+          "middle-q07-choices": "answer choices"
+        },
+        "caption_item": "middle-q07"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "middle-q15-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "middle-q15-program": "source",
+          "middle-q15-choices": "answer choices"
+        },
+        "caption_item": "middle-q15"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "middle-q16-question",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "middle-q16-question": "BASIC alternatives"
+        },
+        "caption_item": "middle-q16"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "middle-q20-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "middle-q20-program": "source",
+          "middle-q20-choices": "answer choices"
+        },
+        "caption_item": "middle-q20"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "middle-q24-question",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "middle-q24-question": "BASIC alternatives"
+        },
+        "caption_item": "middle-q24"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "middle-q25-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "middle-q25-program": "source",
+          "middle-q25-choices": "answer choices"
+        },
+        "caption_item": "middle-q25"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "middle-q26-question",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "middle-q26-question": "BASIC alternatives"
+        },
+        "caption_item": "middle-q26"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "middle-q27-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "middle-q27-program": "source",
+          "middle-q27-choices": "answer choices"
+        },
+        "caption_item": "middle-q27"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "middle-q28-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "middle-q28-program": "source",
+          "middle-q28-choices": "answer choices"
+        },
+        "caption_item": "middle-q28"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "middle-q30-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "middle-q30-program": "source",
+          "middle-q30-choices": "answer choices"
+        },
+        "caption_item": "middle-q30"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "middle-q31-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "middle-q31-program": "source",
+          "middle-q31-choices": "answer choices"
+        },
+        "caption_item": "middle-q31"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "middle-q32-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "middle-q32-program": "source",
+          "middle-q32-choices": "answer choices"
+        },
+        "caption_item": "middle-q32"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "high-q04-question",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "high-q04-question": "BASIC alternatives"
+        },
+        "caption_item": "high-q04"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "high-q07-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "high-q07-program": "source",
+          "high-q07-choices": "answer choices"
+        },
+        "caption_item": "high-q07"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "high-q10-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "high-q10-program": "source",
+          "high-q10-choices": "answer choices"
+        },
+        "caption_item": "high-q10"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "high-q11-question",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "high-q11-question": "BASIC alternatives"
+        },
+        "caption_item": "high-q11"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "high-q18-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "high-q18-program": "source",
+          "high-q18-choices": "answer choices"
+        },
+        "caption_item": "high-q18"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "high-q19-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "high-q19-program": "source",
+          "high-q19-choices": "answer choices"
+        },
+        "caption_item": "high-q19"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "high-q20-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "high-q20-program": "source",
+          "high-q20-choices": "answer choices"
+        },
+        "caption_item": "high-q20"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "high-q22-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "high-q22-program": "source",
+          "high-q22-choices": "answer choices"
+        },
+        "caption_item": "high-q22"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "high-q24-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "high-q24-program": "source",
+          "high-q24-choices": "answer choices"
+        },
+        "caption_item": "high-q24"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "high-q25-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "high-q25-program": "source",
+          "high-q25-choices": "answer choices"
+        },
+        "caption_item": "high-q25"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "high-q28-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "high-q28-program": "source",
+          "high-q28-choices": "answer choices"
+        },
+        "caption_item": "high-q28"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "high-q29-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "high-q29-program": "source",
+          "high-q29-choices": "answer choices"
+        },
+        "caption_item": "high-q29"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "high-q31-question",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "high-q31-question": "BASIC alternatives"
+        },
+        "caption_item": "high-q31"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "high-q33-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "high-q33-program": "source",
+          "high-q33-choices": "answer choices"
+        },
+        "caption_item": "high-q33"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "open-q02-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "open-q02-program": "source",
+          "open-q02-choices": "answer choices"
+        },
+        "caption_item": "open-q02"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "open-q04-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "open-q04-program": "source",
+          "open-q04-choices": "answer choices"
+        },
+        "caption_item": "open-q04"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "open-q07-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "open-q07-program": "source",
+          "open-q07-choices": "answer choices"
+        },
+        "caption_item": "open-q07"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "open-q10-question",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "open-q10-question": "BASIC alternatives"
+        },
+        "caption_item": "open-q10"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "open-q13-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "open-q13-input": "input table",
+          "open-q13-program": "source",
+          "open-q13-choices": "answer choices"
+        },
+        "caption_item": "open-q13"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "open-q17-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "open-q17-program": "source",
+          "open-q17-choices": "answer choices"
+        },
+        "caption_item": "open-q17"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "open-q19-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "open-q19-program": "source",
+          "open-q19-choices": "answer choices"
+        },
+        "caption_item": "open-q19"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "open-q20-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "open-q20-program": "source",
+          "open-q20-choices": "answer choices"
+        },
+        "caption_item": "open-q20"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "supporting_export": {
+      "medium": "scans",
+      "catalog": "1985-04",
+      "reading_items": true,
+      "recipe_id": "open-q21-separator",
+      "context_item": "open-q21",
+      "reason": "Printed divider between the two programs compared in question 21."
+    }
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "open-q21-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "open-q21-program": "source"
+        },
+        "caption_item": "open-q21"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "open-q21-second-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "open-q21-second-program": "second program with blank statement",
+          "open-q21-choices": "answer choices"
+        },
+        "caption_item": "open-q21"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "open-q22-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "open-q22-program": "source",
+          "open-q22-choices": "answer choices"
+        },
+        "caption_item": "open-q22"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "open-q23-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "open-q23-program": "source",
+          "open-q23-choices": "answer choices"
+        },
+        "caption_item": "open-q23"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "open-q28-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "open-q28-program": "source",
+          "open-q28-choices": "answer choices"
+        },
+        "caption_item": "open-q28"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-04",
+    "article": "0047",
+    "id": "open-q30-program",
+    "kind": "exam example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-04",
+        "reading_items": true,
+        "forms": {
+          "open-q30-program": "source",
+          "open-q30-choices": "answer choices"
+        },
+        "caption_item": "open-q30"
       }
     ],
     "language": "BASIC"
