@@ -723,7 +723,10 @@
         "forms": {
           "listing2": "source"
         },
-        "caption_block": "caption2"
+        "caption_block": "caption2",
+        "facsimile_panels": [
+          "listing-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -740,7 +743,10 @@
         "forms": {
           "listing3": "hex dump"
         },
-        "caption_block": "caption3"
+        "caption_block": "caption3",
+        "facsimile_panels": [
+          "listing-original"
+        ]
       }
     ]
   },

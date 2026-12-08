@@ -1344,7 +1344,8 @@
         },
         "facsimile_panels": [
           "data-p172-listing1-image"
-        ]
+        ],
+        "caption_block": "data-p172-listing1-caption"
       }
     ],
     "language": "PL/I",
@@ -1364,7 +1365,8 @@
         },
         "facsimile_panels": [
           "data-p172-listing2-image"
-        ]
+        ],
+        "caption_block": "data-p172-listing2-caption"
       }
     ],
     "language": "PL/I",
@@ -1384,7 +1386,8 @@
         },
         "facsimile_panels": [
           "data-p173-listing3-image"
-        ]
+        ],
+        "caption_block": "data-p173-listing3-caption"
       }
     ],
     "language": "PL/I",
@@ -1393,70 +1396,25 @@
   {
     "volume": "1984-07",
     "article": "0024",
-    "id": "pli-adds",
-    "kind": "procedure",
+    "id": "pli-stack-queue",
+    "kind": "procedure collection",
     "witnesses": [
       {
         "medium": "pdf",
         "catalog": "1984-07",
         "forms": {
-          "pli-adds": "source"
-        }
+          "pli-adds": "ADDS procedure",
+          "pli-deletes": "DELETES procedure",
+          "pli-addq": "ADDQ procedure",
+          "pli-deleteq": "DELETEQ procedure"
+        },
+        "facsimile_panels": [
+          "data-p173-listing4-image"
+        ],
+        "caption_block": "data-p173-listing4-caption"
       }
     ],
-    "language": "PL/I",
-    "label": "ADDS"
-  },
-  {
-    "volume": "1984-07",
-    "article": "0024",
-    "id": "pli-deletes",
-    "kind": "procedure",
-    "witnesses": [
-      {
-        "medium": "pdf",
-        "catalog": "1984-07",
-        "forms": {
-          "pli-deletes": "source"
-        }
-      }
-    ],
-    "language": "PL/I",
-    "label": "DELETES"
-  },
-  {
-    "volume": "1984-07",
-    "article": "0024",
-    "id": "pli-addq",
-    "kind": "procedure",
-    "witnesses": [
-      {
-        "medium": "pdf",
-        "catalog": "1984-07",
-        "forms": {
-          "pli-addq": "source"
-        }
-      }
-    ],
-    "language": "PL/I",
-    "label": "ADDQ"
-  },
-  {
-    "volume": "1984-07",
-    "article": "0024",
-    "id": "pli-deleteq",
-    "kind": "procedure",
-    "witnesses": [
-      {
-        "medium": "pdf",
-        "catalog": "1984-07",
-        "forms": {
-          "pli-deleteq": "source"
-        }
-      }
-    ],
-    "language": "PL/I",
-    "label": "DELETEQ"
+    "language": "PL/I"
   },
   {
     "volume": "1984-07",
@@ -1472,7 +1430,8 @@
         },
         "facsimile_panels": [
           "data-p174-listing5-image"
-        ]
+        ],
+        "caption_block": "data-p174-listing5-caption"
       }
     ],
     "language": "PL/I",

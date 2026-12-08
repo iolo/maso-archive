@@ -543,7 +543,11 @@
         "forms": {
           "listing1": "source"
         },
-        "caption_block": "listing1-caption"
+        "caption_block": "listing1-caption",
+        "related_figures": [
+          "listing3-original",
+          "listing4-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -560,7 +564,11 @@
         "forms": {
           "listing2": "source"
         },
-        "caption_block": "listing2-caption"
+        "caption_block": "listing2-caption",
+        "related_figures": [
+          "listing3-original",
+          "listing4-original"
+        ]
       }
     ],
     "language": "BASIC"

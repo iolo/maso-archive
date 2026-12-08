@@ -12586,3 +12586,7 @@ September 1991 article 0018 now links all 21 printed MAYONET files to their 24 f
 A collection-wide check also found three redundant panel links in September 1991 article 0015. The index now uses the existing logical-line figure references for those three entries.
 
 The figure-identifier review linked 303 PDF panels to 129 entries in 14 dated volumes. Each panel has a listing or dump identifier and encloses at least 90 percent of a code region belonging to a single indexed listing on that PDF page. March 1984 scan articles 0019, 0035 and 0036 supplied 19 further panel references using the scan page indices and the archived dump and program records. This check covers figures identified as listings or dumps. Other figure identifiers and panels containing several listings remain under review.
+
+July 1984 article 0024 identifies four stack and queue procedures as one printed List 4. The index groups ADDS, DELETES, ADDQ and DELETEQ under that caption and retains each procedure's export. This corrects the collection count from 6,194 to 6,191 entries. November 1985 article 0017 has the reverse arrangement: one preserved panel contains two separately captioned listings, each with its own indexed source.
+
+February 1985 article 0026 describes Lists 3 and 4 as explanations of the INPUT routine's structure and variables. Both implementations now link those supporting figures. March 1985 article 0039 explicitly identifies List 2 as List 1's printer output. All six output panels now link to List 1, and the entry-point table remains a supporting export.
