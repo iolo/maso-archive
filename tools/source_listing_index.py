@@ -366,11 +366,14 @@ def listing_definitions(read=read):
 def volume_coverage(entries, candidates):
     volumes = sorted({row['volume'] for row in entries + candidates})
     rows = {v: dict(listings=0, paper_witnesses=0, image_only_listings=0,
-                    export_candidates=0, associated_exports=0, supporting_exports=0, pending_exports=0)
+                    export_candidates=0, associated_exports=0, supporting_exports=0, pending_exports=0,
+                    open_identity_questions=[])
             for v in volumes}
     for entry in entries:
         row = rows[entry['volume']]
         witnesses = entry['witnesses']
+        if entry.get('open_identity_question'):
+            row['open_identity_questions'].append(entry['key'])
         row['listings'] += 1
         row['paper_witnesses'] += len(witnesses)
         if all(w['availability'] == 'image only' for w in witnesses):
@@ -427,10 +430,21 @@ def build(output):
             previous = article
         heading = ' '.join(entry['label'].splitlines()) if entry['label'] else f"Untitled listing ({entry['id']})"
         lines.extend([f"### {heading}", ''])
+        details = [entry['kind']]
+        for field in ('language', 'machine'):
+            if entry.get(field):
+                details.append(entry[field])
+        if entry.get('printed_filename') and entry['printed_filename'] not in heading:
+            details.append(f"printed filename `{entry['printed_filename']}`")
+        lines.extend([' · '.join(details), ''])
         if entry.get('witness_note'):
             lines.extend([entry['witness_note'], ''])
+        if entry.get('open_identity_question'):
+            lines.extend([entry['open_identity_question'], ''])
         for w in entry['witnesses']:
-            names = ', '.join(f"{f['filename']} ({f['role']})" for f in w['forms']) or w['availability']
+            names = ', '.join(f"{f['filename']} ({f['role']})" for f in w['forms'])
+            if w['availability'] == 'image only':
+                names = ' · '.join(filter(None, ['image-only source', names]))
             pages = dict.fromkeys(str(r['printed_page']) for r in w['regions'] if r['printed_page'])
             location = ', '.join(pages) or 'unprinted'
             lines.append(f"- {w['medium']} · pages {location} · {names} · `{w['package']}`")

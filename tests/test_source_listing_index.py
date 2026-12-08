@@ -33,6 +33,8 @@ class SourceListingPilotTests(unittest.TestCase):
             coverage = json.loads((root / 'one/coverage.json').read_text())
             self.assertEqual(coverage['1984-03']['paper_witnesses'], 175)
             self.assertEqual(coverage['1984-09']['image_only_listings'], 5)
+            self.assertEqual(coverage['1984-11']['open_identity_questions'],
+                             ['1984-11/0027/unassigned-basic-panel'])
             for volume, counts in coverage.items():
                 total = sum(c['volume'] == volume for c in candidates)
                 self.assertEqual(total, counts['associated_exports'] + counts['supporting_exports'] + counts['pending_exports'])
@@ -186,6 +188,8 @@ class SourceListingPilotTests(unittest.TestCase):
             self.assertTrue(all(w['caption'] == e['label'] for e in hourglass for w in e['witnesses']))
             partial, = [e for e in entries if e['key'] == '1984-03/0035/program']
             human_index = (root / 'one/index.md').read_text()
+            self.assertIn('printed filename `SPECIAL`', human_index)
+            self.assertIn('image-only source · output3.bas (LIST output before patch)', human_index)
             section = human_index.split('## 1984-03 · 0035 · ', 1)[1].split('\n## ', 1)[0]
             self.assertIn(partial['witness_note'], section)
             self.assertEqual([w['forms'][0]['role'] for w in partial['witnesses']], ['partial source', 'source'])
