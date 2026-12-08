@@ -715,6 +715,109 @@
   },
   {
     "volume": "1984-10",
+    "article": "0017",
+    "id": "basic-test",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "basic-test": "source",
+          "cp106-compiler-output": "compiler output",
+          "cp106-fatal-output": "printed compiler report",
+          "cp106-link-summary": "linker summary",
+          "cp106-assembly-listing": "compiler assembly listing",
+          "compiled-home-source": "first BASIC statement",
+          "compiled-home-calls": "translated calls"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0017",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-10",
+      "recipe_id": "cp106-link-logo",
+      "context_block": "opening-link-instructions",
+      "reason": "Linker startup display."
+    }
+  },
+  {
+    "volume": "1984-10",
+    "article": "0017",
+    "id": "dim-example",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "dim-example": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0017",
+    "id": "overflow-example",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "overflow-example": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0017",
+    "id": "switch-c-entry-order",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "switch-c-entry-order": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0017",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-10",
+      "recipe_id": "cp109-errors",
+      "context_block": "ending-error-caption",
+      "reason": "Compiler error code reference table."
+    }
+  },
+  {
+    "volume": "1984-10",
+    "article": "0017",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-10",
+      "recipe_id": "cp110-undefined-output",
+      "context_block": "ending-global-modules-and-saving",
+      "reason": "Linker diagnostic in the discussion of unresolved symbols."
+    }
+  },
+  {
+    "volume": "1984-10",
     "article": "0018",
     "id": "function-key-pattern-1",
     "kind": "character pattern",
@@ -1066,6 +1169,224 @@
     ],
     "language": "Z80 assembly",
     "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0029",
+    "id": "ph207-rem-code",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "ph207-rem-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0029",
+    "id": "ph207-listing1",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "ph207-listing1": "source"
+        },
+        "caption_block": "opening-listing1-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0029",
+    "id": "ph207-listing2",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "ph207-listing2": "source"
+        },
+        "caption_block": "opening-listing2-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0029",
+    "id": "ph207-listing3",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "ph207-listing3": "source"
+        },
+        "caption_block": "opening-listing3-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0029",
+    "id": "ph207-listing4",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "ph207-listing4": "addressed dump"
+        },
+        "caption_block": "opening-listing4-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-10",
+    "article": "0029",
+    "id": "ph207-memory-code",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "ph207-memory-code": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-10",
+    "article": "0029",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-10",
+      "recipe_id": "ph208-figure1",
+      "context_block": "opening-figure1-caption",
+      "reason": "Diagram of the digit positions displayed by the monitor."
+    }
+  },
+  {
+    "volume": "1984-10",
+    "article": "0029",
+    "id": "ph208-integer-code",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "ph208-integer-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0029",
+    "id": "ph209-listing5",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "ph209-listing5": "source",
+          "ph209-p0-inline": "execution example",
+          "ph209-figure4": "sample output",
+          "ph209-poke-inline": "follow-up direct command"
+        },
+        "caption_block": "ending-listing5-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0029",
+    "id": "ph209-listing6",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "ph209-listing6": "source",
+          "ph209-figure5": "line-number change"
+        },
+        "caption_block": "ending-listing6-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0029",
+    "id": "ph210-listing7",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "ph210-listing7": "source"
+        },
+        "caption_block": "ending-listing7-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0029",
+    "id": "ph211-listing8",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "ph211-listing8": "source",
+          "ph211-figure8": "sample run"
+        },
+        "caption_block": "ending-listing8-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0029",
+    "id": "ph211-listing9",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "ph211-listing9": "source",
+          "ph211-figure9": "sample run",
+          "ph211-figure10": "memory before execution",
+          "ph211-figure11": "memory after execution"
+        },
+        "caption_block": "ending-listing9-caption"
+      }
+    ],
+    "language": "BASIC"
   },
   {
     "volume": "1984-10",
