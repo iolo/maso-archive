@@ -116,7 +116,12 @@ def witness(spec, volume, article, read=read):
                                       recipe_id=key, corrected_from=original['recipe_id'],
                                       reading=str(path), items=[corrected_item['id']]))
                     continue
-                item_ids = form['items'] if 'items' in form else [form['block']]
+                if 'copy_con' in form:
+                    session_key = Path(form['session']).stem
+                    item_id, = recipes[session_key]['items']
+                    item_ids = [item_id]
+                else:
+                    item_ids = form['items'] if 'items' in form else [form['block']]
                 shared_items = spec.get('export_sections', {}).get(key)
                 if shared_items is not None:
                     if not shared_items or any(item not in item_ids for item in shared_items):
@@ -130,6 +135,16 @@ def witness(spec, volume, article, read=read):
                     ids.extend(items[item_id]['region_ids'])
                 record = dict(role=role, filename=filename,
                               recipe_id=key, reading=str(reading_path), items=item_ids)
+                if 'copy_con' in form:
+                    lines = items[item_id]['text'].splitlines()
+                    command = form['copy_con']
+                    if lines.count(command) != 1:
+                        raise ValueError(f'Ambiguous COPY CON command for {key} in {reading_path}')
+                    start = lines.index(command) + 1
+                    end = lines.index('^Z', start)
+                    if start == end or any(line.startswith('B>') for line in lines[start:end]):
+                        raise ValueError(f'Incomplete COPY CON input for {key} in {reading_path}')
+                    record.update(derived_from=session_key, prose_rows=[start + 1, end])
                 if shared_items is not None:
                     record['export_items'] = export_items
                 if 'prose_rows' in form:
