@@ -12,77 +12,18 @@ class SourceListingPilotTests(unittest.TestCase):
     def test_clean_offline_builds_and_reference_lookups(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
-            inputs = ['archive/scans/1984-11/restoration/whole-issue/articles/0001/corrections.json',
-                      'metadata/catalog/scan-restoration/1984-04/logical-lines.json',
-                      'metadata/catalog/logical-lines/evidence/1984-09-sam-reciter-boundaries.json']
-            inputs.append('metadata/catalog/logical-lines/evidence/1984-10-memory-test-boundaries.json')
-            for filename in ('article', 'corrections'):
-                inputs.append(f'archive/pdf/1984-10/restoration/whole-issue/articles/0027/{filename}.json')
-            inputs.extend(f'metadata/catalog/source-listings/{v}.json' for v in ('1984-03', '1984-04', '1984-09', '1984-10', '1984-11', '1991-09'))
-            for volume in ('1984-05', '1984-06', '1984-07', '1984-08', '1984-12'):
-                catalog = f'metadata/catalog/source-listings/{volume}.json'
-                inputs.extend([catalog, f'metadata/catalog/logical-lines/{volume}.json'])
-                for article in sorted({e['article'] for e in json.loads((index.ROOT / catalog).read_text())}):
-                    package = f'archive/pdf/{volume}/restoration/whole-issue/articles/{article}'
-                    inputs.extend([package + '/article.json', package + '/corrections.json'])
-            november = json.loads((index.ROOT / 'metadata/catalog/source-listings/1984-11.json').read_text())
-            for article in sorted({e['article'] for e in november}):
-                package = f'archive/scans/1984-11/restoration/whole-issue/articles/{article}'
-                inputs.extend([package + '/article.json', package + '/corrections.json'])
-            october = json.loads((index.ROOT / 'metadata/catalog/source-listings/1984-10.json').read_text())
-            for article in sorted({e['article'] for e in october}):
-                inputs.append(f'archive/pdf/1984-10/restoration/whole-issue/articles/{article}/article.json')
-            february_catalog = 'metadata/catalog/source-listings/1984-02.json'
-            inputs.extend([february_catalog, 'metadata/catalog/logical-lines/1984-02.json'])
-            for article in sorted({e['article'] for e in json.loads((index.ROOT / february_catalog).read_text())}):
-                inputs.append(f'archive/pdf/1984-02/restoration/whole-issue/articles/{article}/article.json')
-            november_catalog = 'metadata/catalog/source-listings/1983-11.json'
-            inputs.extend([november_catalog, 'metadata/catalog/logical-lines/1983-11.json'])
-            for article in sorted({e['article'] for e in json.loads((index.ROOT / november_catalog).read_text())}):
-                inputs.append(f'archive/pdf/1983-11/restoration/whole-issue/articles/{article}/article.json')
-            for article in ('0001', '0003', '0004', '0006', '0007', '0008', '0009', '0010', '0011', '0012', '0013', '0015', '0018', '0019', '0021', '0023', '0025', '0028', '0030', '0032', '0033', '0035', '0036', '0041', '0042'):
-                for medium in ('pdf', 'scans'):
-                    inputs.append(f'archive/{medium}/1984-03/restoration/whole-issue/articles/{article}/article.json')
-            inputs.append('archive/scans/1984-03/restoration/whole-issue/articles/0026/article.json')
-            inputs.extend(['metadata/catalog/source-listings/1987-12.json', 'metadata/catalog/logical-lines/1987-12.json'])
-            for article in ('0001', '0002', '0003', '0005', '0006', '0007', '0008', '0017', '0021', '0022', '0024', '0025', '0026', '0027', '0028', '0038'):
-                for filename in ('map', 'reading'):
-                    inputs.append(f'archive/scans/1987-12/restoration/whole-issue/articles/{article}/{filename}.json')
-            inputs.extend(['metadata/catalog/source-listings/1987-11.json', 'metadata/catalog/logical-lines/1987-11.json'])
-            for article in ('0002', '0003', '0004', '0005', '0019', '0023', '0024', '0025', '0027', '0029', '0030', '0031', '0032', '0035', '0036'):
-                for filename in ('map', 'reading'):
-                    inputs.append(f'archive/scans/1987-11/restoration/whole-issue/articles/{article}/{filename}.json')
-            inputs.extend(['metadata/catalog/source-listings/1985-09.json', 'metadata/catalog/logical-lines/1985-09.json'])
-            for article in ('0001', '0002', '0005', '0006', '0007', '0008', '0009', '0010', '0011', '0012', '0013', '0016', '0018', '0019', '0020', '0024', '0026', '0038', '0040', '0042', '0043'):
-                for filename in ('map', 'reading'):
-                    inputs.append(f'archive/scans/1985-09/restoration/whole-issue/articles/{article}/{filename}.json')
-            december = json.loads((index.ROOT / 'metadata/catalog/source-listings/1983-12.json').read_text())
-            inputs.extend(['metadata/catalog/source-listings/1983-12.json', 'metadata/catalog/logical-lines/1983-12.json'])
-            for article in sorted({entry['article'] for entry in december}):
-                for filename in ('reading', 'map'):
-                    inputs.append(f"archive/scans/1983-12/restoration/whole-issue/articles/{article}/{filename}.json")
-            for catalog in ('1984-03', '1984-03-scans', '1984-09', '1984-10', '1984-11', '1991-09'):
-                inputs.append(f'metadata/catalog/logical-lines/{catalog}.json')
-            for article in ('0006', '0007', '0008', '0009', '0010', '0011', '0013', '0014', '0015', '0017', '0018', '0019', '0020', '0024',
-                            '0027', '0028', '0030', '0032', '0033', '0034', '0040', '0043'):
-                inputs.append(f'archive/pdf/1984-09/restoration/whole-issue/articles/{article}/article.json')
-            for medium, volume, article, file in [
-                ('pdf', '1984-03', '0020', 'article'), ('scans', '1984-03', '0020', 'article'),
-                ('scans', '1984-04', '0015', 'map'), ('pdf', '1984-09', '0026', 'article'),
-                ('scans', '1984-11', '0001', 'article'), ('pdf', '1991-09', '0018', 'article'), ('pdf', '1991-09', '0015', 'article'),
-            ]:
-                inputs.append(f'archive/{medium}/{volume}/restoration/whole-issue/articles/{article}/{file}.json')
-            for article in ('0007', '0008', '0010', '0011', '0012', '0014', '0017', '0019', '0021', '0024', '0026'):
-                inputs.append(f'archive/pdf/1991-09/restoration/whole-issue/articles/{article}/article.json')
-            for article in ('0001', '0008', '0022', '0032', '0021', '0030', '0027', '0029', '0031', '0039', '0040', '0041', '0048', '0003', '0004', '0005', '0006', '0007', '0009', '0010', '0011',
-                            '0012', '0013', '0014', '0016', '0020', '0025', '0036', '0037'):
-                inputs.append(f'archive/scans/1984-04/restoration/whole-issue/articles/{article}/map.json')
-            for article in ('0019', '0023', '0024', '0026', '0033', '0035'):
-                for filename in ('map', 'reading'):
-                    inputs.append(f'archive/scans/1984-04/restoration/whole-issue/articles/{article}/{filename}.json')
-            for file in inputs:
-                (root / file).parent.mkdir(parents=True, exist_ok=True)
-                shutil.copyfile(index.ROOT / file, root / file)
+            patterns = [
+                'metadata/catalog/source-listings/*.json',
+                'metadata/catalog/logical-lines/**/*.json',
+                'metadata/catalog/scan-restoration/1984-04/logical-lines.json',
+            ]
+            for filename in ('article', 'map', 'reading', 'corrections'):
+                patterns.append(f'archive/*/*/restoration/whole-issue/articles/*/{filename}.json')
+            for pattern in patterns:
+                for source in index.ROOT.glob(pattern):
+                    target = root / source.relative_to(index.ROOT)
+                    target.parent.mkdir(parents=True, exist_ok=True)
+                    shutil.copyfile(source, target)
             with patch.object(index, 'ROOT', root):
                 index.build(root / 'one')
                 index.build(root / 'nested/two')
@@ -100,8 +41,19 @@ class SourceListingPilotTests(unittest.TestCase):
             self.assertIsNone(shell['listing_key'])
             paired = [c for c in candidates if c['listing_key'] == '1984-03/0020/binary-a']
             self.assertEqual({c['medium'] for c in paired}, {'pdf', 'scans'})
-            self.assertTrue(any(c['listing_key'] is None for c in candidates))
+            self.assertEqual(len(coverage), 43)
+            self.assertEqual(len(candidates), 7756)
+            self.assertTrue(all(c['pending_exports'] == 0 for c in coverage.values()))
             entries = json.loads((root / 'one/index.json').read_text())
+            source_regions = {
+                (entry['volume'], entry['article'], witness['medium'], anchor['region'])
+                for entry in entries for witness in entry['witnesses'] for anchor in witness['regions']
+            }
+            for path in (root / 'metadata/catalog/logical-lines').glob('*.json'):
+                review = json.loads(path.read_text())
+                for article, regions in review.get('figure_code_regions', {}).items():
+                    for region in regions:
+                        self.assertIn((review['volume'], article, review['source'], region), source_regions)
             self.assertEqual(coverage['1984-04']['associated_exports'], 93)
             self.assertEqual(coverage['1984-04']['pending_exports'], 0)
             scores, = [e for e in entries if e['key'] == '1984-04/0021/program']
