@@ -394,6 +394,144 @@
   },
   {
     "volume": "1985-09",
+    "article": "0005",
+    "id": "rom-screen-a-1",
+    "kind": "monitor session",
+    "machine": "Apple II",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "rom-screen-a-1": "command transcript"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0005",
+    "id": "modification-1",
+    "kind": "monitor session",
+    "machine": "Apple II",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "modification-1": "command transcript"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0005",
+    "id": "listing-1",
+    "kind": "program",
+    "machine": "Apple II",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "listing-1": "disassembly",
+          "apple-bytes-1": "monitor byte entry"
+        },
+        "caption_item": "list1-caption-1"
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0005",
+    "id": "spc-screen-1",
+    "kind": "monitor session",
+    "machine": "SPC-1000",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "spc-screen-1": "command transcript"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0005",
+    "id": "spc-bytes-1",
+    "kind": "program",
+    "machine": "SPC-1000",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "spc-bytes-1": "machine-code byte entry"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0005",
+    "id": "msx-screen-1",
+    "kind": "monitor session",
+    "machine": "MSX",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "msx-screen-1": "command transcript"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0005",
+    "id": "msx-write-1",
+    "kind": "monitor session",
+    "machine": "MSX",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "msx-write-1": "command transcript"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0005",
+    "id": "msx-bytes-1",
+    "kind": "program",
+    "machine": "MSX",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "msx-bytes-1": "machine-code byte entry"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
     "article": "0006",
     "id": "basic1a-1",
     "kind": "program",
@@ -595,6 +733,118 @@
     ],
     "language": "BASIC",
     "label": "UNION"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0009",
+    "id": "basic-1",
+    "kind": "program",
+    "machine": "MSX",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "basic-1": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0009",
+    "id": "ram-intro-1",
+    "kind": "program",
+    "machine": "MSX",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "ram-intro-1": "source"
+        },
+        "caption_item": "label1-1"
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0009",
+    "id": "machine2-1",
+    "kind": "program",
+    "machine": "MSX",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "machine2-1": "source"
+        },
+        "caption_item": "label2-1"
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0009",
+    "id": "dump1-1",
+    "kind": "addressed dump",
+    "machine": "MSX",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "dump1-1": "addressed dump"
+        },
+        "caption_item": "dump1-label-1"
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0009",
+    "id": "machine3-1",
+    "kind": "program",
+    "machine": "MSX",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "machine3-1": "source",
+          "short-dump-1": "relocated machine-code excerpt"
+        },
+        "caption_item": "label3-1"
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0009",
+    "id": "big-dump-1",
+    "kind": "addressed dump",
+    "machine": "MSX",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "big-dump-1": "addressed dump"
+        },
+        "caption_item": "dump3-label-1"
+      }
+    ]
   },
   {
     "volume": "1985-09",
