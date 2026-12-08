@@ -19,6 +19,10 @@ class SourceListingPilotTests(unittest.TestCase):
             for filename in ('article', 'corrections'):
                 inputs.append(f'archive/pdf/1984-10/restoration/whole-issue/articles/0027/{filename}.json')
             inputs.extend(f'metadata/catalog/source-listings/{v}.json' for v in ('1984-03', '1984-04', '1984-09', '1984-10', '1984-11', '1991-09'))
+            november_catalog = 'metadata/catalog/source-listings/1983-11.json'
+            inputs.extend([november_catalog, 'metadata/catalog/logical-lines/1983-11.json'])
+            for article in sorted({e['article'] for e in json.loads((index.ROOT / november_catalog).read_text())}):
+                inputs.append(f'archive/pdf/1983-11/restoration/whole-issue/articles/{article}/article.json')
             december = json.loads((index.ROOT / 'metadata/catalog/source-listings/1983-12.json').read_text())
             inputs.extend(['metadata/catalog/source-listings/1983-12.json', 'metadata/catalog/logical-lines/1983-12.json'])
             for article in sorted({entry['article'] for entry in december}):
@@ -76,6 +80,9 @@ class SourceListingPilotTests(unittest.TestCase):
             self.assertEqual(coverage['1983-12']['pending_exports'], 0)
             screen, = [e for e in entries if e['key'] == '1983-12/0049/screen-session']
             self.assertEqual([f['items'] for f in screen['witnesses'][0]['forms']], [['screen-116']] * 3)
+            submarine, = [e for e in entries if e['key'] == '1983-11/0017/submarine']
+            self.assertEqual(submarine['label'], '잠수함 게임')
+            self.assertEqual(len(submarine['witnesses'][0]['forms'][0]['blocks']), 17)
             rabbit = [e for e in entries if e['volume'] == '1983-12' and e['article'] == '0015']
             self.assertEqual([e['label'].split('.')[0] for e in rabbit], [f'리스트 {i}' for i in range(1, 5)])
             life, = [e for e in entries if e['key'] == '1983-12/0009/program']

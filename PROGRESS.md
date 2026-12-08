@@ -12360,3 +12360,5 @@ The December 1983 single-program recipe review linked 21 BASIC exports. Each ent
 December 1983 articles 0014, 0015, 0035, 0038, 0040, and 0053 add nineteen entries covering twenty exports. The three 황금풍뎅이의 비밀 versions retain their printed platform headings. The parking-management program links its optional receipts-total modification. The offline test verifies the four numbered captions in article 0015, including the Tootle disassembly and Tune dump.
 
 The December 1983 export review accounts for all 91 recipes. The final 50 exports include the Pascal examples in article 0034 and the bilingual screen in article 0049. The screen entry links the English and Korean BASIC forms and the full interactive session to caption item screen-116. The offline build test verifies all three references and zero pending December exports. Figure-only discovery remains open.
+
+November 1983 has eleven single-recipe articles with BASIC listings in restored PDF article blocks. The 잠수함 게임 entry retains all seventeen blocks in recipe order. The offline build verifies its printed heading and block count. November has 11 associated exports and 96 pending.

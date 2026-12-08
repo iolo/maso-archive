@@ -1,0 +1,189 @@
+[
+  {
+    "volume": "1983-11",
+    "article": "0012",
+    "id": "program",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "program": "source"
+        }
+      }
+    ],
+    "label": "숨겨진 미로"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0014",
+    "id": "program",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "program": "source"
+        },
+        "caption_block": "r08-text"
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0015",
+    "id": "program",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "program": "source"
+        }
+      }
+    ],
+    "label": "REVERSE"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0017",
+    "id": "submarine",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "submarine": "source"
+        },
+        "caption_block": "r12-text"
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0018",
+    "id": "program",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "program": "source"
+        }
+      }
+    ],
+    "label": "체커"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0019",
+    "id": "program",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "program": "source"
+        }
+      }
+    ],
+    "label": "AWARI"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0020",
+    "id": "program",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "program": "source"
+        }
+      }
+    ],
+    "label": "당신의 심장을 진단해 드립니다"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0022",
+    "id": "program",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "program": "source"
+        },
+        "caption_block": "r09-text"
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0025",
+    "id": "program",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "program": "source"
+        }
+      }
+    ],
+    "label": "유효숫자를 18로"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0030",
+    "id": "gil-editor",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "gil-editor": "source"
+        }
+      }
+    ],
+    "label": "에디터를 만드는 법"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0035",
+    "id": "mailing",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "mailing": "source"
+        }
+      }
+    ],
+    "label": "메일링 프로그램"
+  }
+]
