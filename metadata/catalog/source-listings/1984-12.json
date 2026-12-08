@@ -187,6 +187,300 @@
   },
   {
     "volume": "1984-12",
+    "article": "0011",
+    "id": "basic-speed-list1",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "basic-speed-list1": "source"
+        },
+        "caption_block": "opening-p103-list1-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0011",
+    "id": "basic-speed-list2",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "basic-speed-list2": "source"
+        },
+        "caption_block": "opening-p103-list2-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0011",
+    "id": "basic-speed-list3",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "basic-speed-list3": "source"
+        },
+        "caption_block": "opening-p104-list3-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0011",
+    "id": "basic-speed-list4",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "basic-speed-list4": "source"
+        },
+        "caption_block": "opening-p104-list4-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0011",
+    "id": "p105-example1",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p105-example1": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0011",
+    "id": "p105-example2",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p105-example2": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0011",
+    "id": "p105-example3",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p105-example3": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0011",
+    "id": "p105-example4",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p105-example4": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0011",
+    "id": "p105-example5",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p105-example5": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0011",
+    "id": "p106-example1",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p106-example1": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0011",
+    "id": "p106-example2",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p106-example2": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0011",
+    "id": "p106-example3",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p106-example3": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0011",
+    "id": "p106-example4",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p106-example4": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0011",
+    "id": "p106-example5",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p106-example5": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0011",
+    "id": "p106-example6",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p106-example6": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0011",
+    "id": "p106-example7",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p106-example7": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0011",
+    "id": "basic-speed-list5",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "basic-speed-list5": "source"
+        },
+        "caption_block": "ending-p108-list5-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0011",
+    "id": "basic-speed-list6",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "basic-speed-list6": "source"
+        },
+        "caption_block": "ending-p108-list6-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
     "article": "0013",
     "id": "drawing-sequence",
     "kind": "command example",
@@ -297,6 +591,60 @@
       }
     ],
     "language": "BASIC"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0017",
+    "id": "p168-code",
+    "kind": "program example",
+    "language": "Applesoft BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p168-code": "source",
+          "p169-example-1": "group 1 replacement lines",
+          "p169-example-2": "group 2 replacement lines",
+          "p169-example-3": "group 3 replacement lines",
+          "p169-example-4": "group 4 replacement lines",
+          "p169-example-5": "group 5 replacement lines",
+          "p169-example-6": "group 6 replacement lines"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0017",
+    "id": "p170-code",
+    "kind": "program example",
+    "language": "Applesoft BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p170-code": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0017",
+    "id": "p171-code",
+    "kind": "program example",
+    "language": "Applesoft BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p171-code": "source"
+        }
+      }
+    ]
   },
   {
     "volume": "1984-12",
@@ -532,6 +880,123 @@
     ],
     "language": "BASIC",
     "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0027",
+    "id": "p226-basic-example",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p226-basic-example": "source",
+          "fig1-basic": "statement repeated in Figure 1"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0027",
+    "id": "p227-counter-code",
+    "kind": "program example",
+    "language": "Z80 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p227-counter-code": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0027",
+    "id": "p227-install-code",
+    "kind": "program example",
+    "language": "Z80 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p227-install-code": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0027",
+    "id": "p228-home-code",
+    "kind": "program example",
+    "language": "Z80 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p228-home-code": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0027",
+    "id": "fig4-basic",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "fig4-basic": "source",
+          "fig4-hlftch": "instruction excerpt in Figure 4"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0027",
+    "id": "spc-clock-assembly-list1",
+    "kind": "assembler printout",
+    "language": "Z80 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "spc-clock-assembly-list1": "source"
+        },
+        "caption_block": "p230-list1-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0027",
+    "id": "spc-clock-basic-list2",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "spc-clock-basic-list2": "source",
+          "p226-poke-fields": "POKE statements discussed in the text"
+        },
+        "caption_block": "p231-list2-caption"
+      }
+    ]
   },
   {
     "volume": "1984-12",
