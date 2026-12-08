@@ -18,6 +18,398 @@
   },
   {
     "volume": "1991-09",
+    "article": "0008",
+    "id": "a-example",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-example": "source"
+        }
+      }
+    ],
+    "language": "C++",
+    "label": "void example(void) {"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0008",
+    "id": "a-constexam",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-constexam": "source"
+        }
+      }
+    ],
+    "language": "C++",
+    "label": "#include <iostream.h>"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0008",
+    "id": "a-p235-constexam-usage",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p235-constexam-usage": "source"
+        }
+      }
+    ],
+    "language": "C++",
+    "label": "ConstExam GlobClass1; // → ①"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0008",
+    "id": "a-p236-inheritance",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p236-inheritance": "source"
+        }
+      }
+    ],
+    "language": "C++",
+    "label": "class BaseClass {"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0008",
+    "id": "a-p236-int-initializer",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p236-int-initializer": "source"
+        }
+      }
+    ],
+    "language": "C++",
+    "label": "int a(1); // 이것은 int a=1;과 같다."
+  },
+  {
+    "volume": "1991-09",
+    "article": "0008",
+    "id": "a-p236-member-initializer",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p236-member-initializer": "source"
+        }
+      }
+    ],
+    "language": "C++",
+    "label": "DerivedClass(int i,int j) : BaseClass(i), DerivedInt(j) {}"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0008",
+    "id": "a-p236-out-of-line",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p236-out-of-line": "source"
+        }
+      }
+    ],
+    "language": "C++",
+    "label": "DerivedClass(int i,int j) : BaseClass(1) {"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0008",
+    "id": "a-p236-build",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p236-build": "source"
+        }
+      }
+    ],
+    "language": "C++",
+    "label": "class Build {"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0008",
+    "id": "a-p237-lifecycle",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p237-lifecycle": "source",
+          "a-p237-lifecycle-output": "run transcript"
+        }
+      }
+    ],
+    "language": "C++",
+    "label": "#include <iostream.h>"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0008",
+    "id": "a-block-scope-example",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-block-scope-example": "source"
+        }
+      }
+    ],
+    "language": "C++",
+    "label": "{ // 블럭의 시작"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0008",
+    "id": "a-p237-malloc",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p237-malloc": "source"
+        }
+      }
+    ],
+    "language": "C++",
+    "label": "int iarray[10]; // 정적 할당 (static allocation) : 정적"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0008",
+    "id": "a-p238-new-delete",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p238-new-delete": "source"
+        }
+      }
+    ],
+    "language": "C++",
+    "label": "int* isingle=new int; // int형의 할당"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0008",
+    "id": "a-p238-delete-array-template",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p238-delete-array-template": "source"
+        }
+      }
+    ],
+    "language": "C++",
+    "label": "delete[크기] 포인터;"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0008",
+    "id": "a-p238-reference",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p238-reference": "source"
+        }
+      }
+    ],
+    "language": "C++",
+    "label": "int gInt=1; // 일반 변수"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0008",
+    "id": "a-p239-swap-pointer",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p239-swap-pointer": "source"
+        }
+      }
+    ],
+    "language": "C++",
+    "label": "void swapPtr(int* x,int* y) {"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0008",
+    "id": "a-p239-swap-reference",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p239-swap-reference": "source"
+        }
+      }
+    ],
+    "language": "C++",
+    "label": "void swapRef(int& x,int& y) {"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0008",
+    "id": "a-p239-swap-call",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p239-swap-call": "source"
+        }
+      }
+    ],
+    "language": "C++",
+    "label": "int first=0, second=1;"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0008",
+    "id": "a-p239-scanf",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p239-scanf": "source"
+        }
+      }
+    ],
+    "language": "C++",
+    "label": "int i;"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0008",
+    "id": "b-p240-reftest",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "b-p240-reftest": "source"
+        }
+      }
+    ],
+    "language": "C++",
+    "label": "void RefTest(int x,int& y) {"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0008",
+    "id": "b-p240-parameter-bindings",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "b-p240-parameter-bindings": "source"
+        }
+      }
+    ],
+    "language": "C++",
+    "label": "int x=input;"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0008",
+    "id": "b-p240-dynamic-reference",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "b-p240-dynamic-reference": "source"
+        }
+      }
+    ],
+    "language": "C++",
+    "label": "tClass& tClassRef=*new tClass;"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0008",
+    "id": "b-p240-initialization",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "b-p240-initialization": "source"
+        }
+      }
+    ],
+    "language": "C++",
+    "label": "int I;"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0008",
+    "id": "b-p240-const-prototype",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "b-p240-const-prototype": "source"
+        }
+      }
+    ],
+    "language": "C++",
+    "label": "int PrintAddr(const Addr& adr); // Addr이라는 클래"
+  },
+  {
+    "volume": "1991-09",
     "article": "0010",
     "id": "ehan",
     "kind": "program",
@@ -484,6 +876,425 @@
     ],
     "language": "C",
     "printed_filename": "RUN.C"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0012",
+    "id": "a-p265-figure2-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p265-figure2-code": "source"
+        },
+        "caption_block": "a-p265-figure2-caption"
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0012",
+    "id": "a-p266-search-reference-declaration",
+    "kind": "function reference",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p266-search-reference-declaration": "source"
+        }
+      }
+    ],
+    "language": "C",
+    "label": "SearchKey()"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0012",
+    "id": "a-p266-first-reference-declaration",
+    "kind": "function reference",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p266-first-reference-declaration": "source"
+        }
+      }
+    ],
+    "language": "C",
+    "label": "FirstKey()"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0012",
+    "id": "a-p266-last-reference-declaration",
+    "kind": "function reference",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p266-last-reference-declaration": "source"
+        }
+      }
+    ],
+    "language": "C",
+    "label": "LastKey()"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0012",
+    "id": "a-p266-before-reference-declaration",
+    "kind": "function reference",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p266-before-reference-declaration": "source"
+        }
+      }
+    ],
+    "language": "C",
+    "label": "BeforeKey()"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0012",
+    "id": "a-p266-next-reference-declaration",
+    "kind": "function reference",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p266-next-reference-declaration": "source"
+        }
+      }
+    ],
+    "language": "C",
+    "label": "NextKey()"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0012",
+    "id": "a-p266-part-reference-declaration",
+    "kind": "function reference",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p266-part-reference-declaration": "source"
+        }
+      }
+    ],
+    "language": "C",
+    "label": "PartKey()"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0012",
+    "id": "a-beforepart-reference-declaration",
+    "kind": "function reference",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-beforepart-reference-declaration": "source"
+        }
+      }
+    ],
+    "language": "C",
+    "label": "BeforePartKey()"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0012",
+    "id": "a-p267-nextpart-reference-declaration",
+    "kind": "function reference",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p267-nextpart-reference-declaration": "source"
+        }
+      }
+    ],
+    "language": "C",
+    "label": "NextPartKey()"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0012",
+    "id": "a-p268-project-code",
+    "kind": "project file",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p268-project-code": "source"
+        },
+        "caption_block": "a-p268-listing1-caption"
+      }
+    ],
+    "printed_filename": "SAMPLE.PRJ"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0012",
+    "id": "a-p268-init-reference-declaration",
+    "kind": "function reference",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p268-init-reference-declaration": "source"
+        }
+      }
+    ],
+    "language": "C",
+    "label": "InitIndex()"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0012",
+    "id": "a-p268-make-reference-declaration",
+    "kind": "function reference",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p268-make-reference-declaration": "source"
+        }
+      }
+    ],
+    "language": "C",
+    "label": "MakeIndexFile()"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0012",
+    "id": "a-open-reference-declaration",
+    "kind": "function reference",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-open-reference-declaration": "source"
+        }
+      }
+    ],
+    "language": "C",
+    "label": "OpenIndexFile()"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0012",
+    "id": "a-p268-table1-code",
+    "kind": "function reference table",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p268-table1-code": "source"
+        },
+        "caption_block": "a-p268-table1-caption"
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0012",
+    "id": "a-p269-close-reference-declaration",
+    "kind": "function reference",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p269-close-reference-declaration": "source"
+        }
+      }
+    ],
+    "language": "C",
+    "label": "CloseIndexFile()"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0012",
+    "id": "a-p269-ins-reference-declaration",
+    "kind": "function reference",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p269-ins-reference-declaration": "source"
+        }
+      }
+    ],
+    "language": "C",
+    "label": "InsKey()"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0012",
+    "id": "a-p269-del-reference-declaration",
+    "kind": "function reference",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-p269-del-reference-declaration": "source"
+        }
+      }
+    ],
+    "language": "C",
+    "label": "DelKey()"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0012",
+    "id": "a-find-reference-declaration",
+    "kind": "function reference",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-find-reference-declaration": "source"
+        }
+      }
+    ],
+    "language": "C",
+    "label": "FindKey()"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0012",
+    "id": "b-p270-pointer-code",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "b-p270-pointer-code": "source"
+        }
+      }
+    ],
+    "language": "C",
+    "label": "DataRef=FirstKey(f);"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0012",
+    "id": "b-p270-make-command",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "b-p270-make-command": "source"
+        }
+      }
+    ],
+    "label": "C:\\BTREE> MakeNdx SAMPLE.X01 90 ↵"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0012",
+    "id": "b-p270-ins-command",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "b-p270-ins-command": "source"
+        }
+      }
+    ],
+    "label": "C:\\BTREE> InsKey SAMPLE.X01 A 100 ↵"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0012",
+    "id": "b-p270-listtree-command",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "b-p270-listtree-command": "source"
+        }
+      }
+    ],
+    "label": "C:\\BTREE> ListTree SAMPLE.X01 ↵"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0012",
+    "id": "b-p270-listnode-command",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "b-p270-listnode-command": "source"
+        }
+      }
+    ],
+    "label": "C:\\BTREE> ListNode SAMPLE.X01 1 ↵"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0012",
+    "id": "b-p270-find-command",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "b-p270-find-command": "source"
+        }
+      }
+    ],
+    "label": "C:\\BTREE> FindKey SAMPLE.X01 A ↵"
+  },
+  {
+    "volume": "1991-09",
+    "article": "0012",
+    "id": "b-p270-del-command",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "b-p270-del-command": "source"
+        }
+      }
+    ],
+    "label": "C:\\BTREE> DelKey SAMPLE.X01 A 100 ↵"
   },
   {
     "volume": "1991-09",

@@ -24,7 +24,7 @@ class SourceListingPilotTests(unittest.TestCase):
                 ('scans', '1984-11', '0001', 'article'), ('pdf', '1991-09', '0018', 'article'), ('pdf', '1991-09', '0015', 'article'),
             ]:
                 inputs.append(f'archive/{medium}/{volume}/restoration/whole-issue/articles/{article}/{file}.json')
-            for article in ('0007', '0010', '0011', '0014', '0017', '0019', '0021', '0024', '0026'):
+            for article in ('0007', '0008', '0010', '0011', '0012', '0014', '0017', '0019', '0021', '0024', '0026'):
                 inputs.append(f'archive/pdf/1991-09/restoration/whole-issue/articles/{article}/article.json')
             for article in ('0024', '0026', '0033'):
                 for filename in ('map', 'reading'):
@@ -80,6 +80,10 @@ class SourceListingPilotTests(unittest.TestCase):
                              ['EHAN.C', 'EHAN2.C', 'COMBINE.C', 'KEY.C'])
             for number, entry in enumerate(emulator, 1):
                 self.assertEqual(entry['label'], f"〈리스트 {number}〉 {entry['printed_filename']}")
+            self.assertEqual(coverage['1991-09']['pending_exports'], 0)
+            self.assertEqual(coverage['1991-09']['export_candidates'], 132)
+            lifecycle, = [e for e in entries if e['key'] == '1991-09/0008/a-p237-lifecycle']
+            self.assertEqual([f['role'] for f in lifecycle['witnesses'][0]['forms']], ['source', 'run transcript'])
             interpreter = [e for e in entries if e['volume'] == '1991-09' and e['article'] == '0011']
             self.assertEqual(len(interpreter), 22)
             stages = next(e for e in interpreter if e['id'] == 'a-p252-figure1')
