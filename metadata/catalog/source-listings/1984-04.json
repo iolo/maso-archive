@@ -86,6 +86,38 @@
   },
   {
     "volume": "1984-04",
+    "article": "0008",
+    "id": "disasm-a",
+    "kind": "disassembly",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "disasm-a"
+      }
+    ],
+    "language": "6502 assembly",
+    "label": "0300-  2C 54 C0   BIT   $C054"
+  },
+  {
+    "volume": "1984-04",
+    "article": "0008",
+    "id": "listing",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "listing",
+        "additional_forms": {
+          "save": "optional save modification",
+          "load": "optional load modification"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "label": "황홀경"
+  },
+  {
+    "volume": "1984-04",
     "article": "0009",
     "id": "list-a",
     "kind": "program",
@@ -426,6 +458,47 @@
     ],
     "label": "SUNG-JUK PROGRAM(T)",
     "language": "BASIC"
+  },
+  {
+    "volume": "1984-04",
+    "article": "0022",
+    "id": "poke1",
+    "kind": "direct command",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "poke1"
+      }
+    ],
+    "language": "BASIC",
+    "label": "POKE −17312, 254"
+  },
+  {
+    "volume": "1984-04",
+    "article": "0022",
+    "id": "poke2",
+    "kind": "direct command",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "poke2"
+      }
+    ],
+    "language": "BASIC",
+    "label": "POKE −18031, 223"
+  },
+  {
+    "volume": "1984-04",
+    "article": "0022",
+    "id": "monitor",
+    "kind": "monitor command sequence",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "monitor"
+      }
+    ],
+    "label": "A4E2 : 6C DF BC"
   },
   {
     "volume": "1984-04",
@@ -825,6 +898,48 @@
   },
   {
     "volume": "1984-04",
+    "article": "0032",
+    "id": "query",
+    "kind": "query example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "query"
+      }
+    ],
+    "language": "dBASE II",
+    "label": "LIST FOR"
+  },
+  {
+    "volume": "1984-04",
+    "article": "0032",
+    "id": "bad-query",
+    "kind": "incorrect query example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "bad-query"
+      }
+    ],
+    "language": "dBASE II",
+    "label": "LI3T FOR"
+  },
+  {
+    "volume": "1984-04",
+    "article": "0032",
+    "id": "replace-a",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "replace-a"
+      }
+    ],
+    "language": "dBASE II",
+    "label": "REPLACE salary"
+  },
+  {
+    "volume": "1984-04",
     "article": "0033",
     "id": "cash-a1",
     "kind": "program",
@@ -850,6 +965,102 @@
         "caption_item": "month-head-1"
       }
     ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0035",
+    "id": "up",
+    "kind": "disassembly",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "up",
+        "caption_item": "l1-1"
+      }
+    ],
+    "language": "6502 assembly"
+  },
+  {
+    "volume": "1984-04",
+    "article": "0035",
+    "id": "down-code",
+    "kind": "disassembly",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "down-code",
+        "caption_item": "l2-1"
+      }
+    ],
+    "language": "6502 assembly"
+  },
+  {
+    "volume": "1984-04",
+    "article": "0035",
+    "id": "entry",
+    "kind": "entry point table",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "entry"
+      }
+    ],
+    "label": "SCROLL UP / SCROLL DOWN / SCROLL RIGHT / SCROLL LEFT"
+  },
+  {
+    "volume": "1984-04",
+    "article": "0035",
+    "id": "right1",
+    "kind": "disassembly",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "right1",
+        "caption_item": "l3-1"
+      }
+    ],
+    "language": "6502 assembly"
+  },
+  {
+    "volume": "1984-04",
+    "article": "0035",
+    "id": "left-code",
+    "kind": "disassembly",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "left-code",
+        "caption_item": "l4-1"
+      }
+    ],
+    "language": "6502 assembly"
+  },
+  {
+    "volume": "1984-04",
+    "article": "0035",
+    "id": "dump",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "dump",
+        "caption_item": "l5-1"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0035",
+    "id": "basic1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "basic1",
+        "caption_item": "l6-1"
+      }
+    ],
+    "language": "BASIC"
   },
   {
     "volume": "1984-04",
