@@ -1,6 +1,330 @@
 [
   {
     "volume": "1984-07",
+    "article": "0003",
+    "id": "applesound-table1-basic",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "applesound-table1-basic": "source"
+        },
+        "caption_block": "opening-applesound-p43-table1-caption"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "Apple II"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0003",
+    "id": "applesound-table2-assembly",
+    "kind": "disassembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "applesound-table2-assembly": "monitor disassembly"
+        },
+        "caption_block": "opening-applesound-p43-table2-caption"
+      }
+    ],
+    "language": "6502 assembly",
+    "machine": "Apple II"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0003",
+    "id": "applesound-table3-assembly",
+    "kind": "disassembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "applesound-table3-assembly": "monitor disassembly"
+        },
+        "caption_block": "opening-applesound-p44-table3-caption"
+      }
+    ],
+    "language": "6502 assembly",
+    "machine": "Apple II"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0003",
+    "id": "applesound-table4-assembly",
+    "kind": "disassembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "applesound-table4-assembly": "monitor disassembly"
+        },
+        "caption_block": "opening-applesound-p45-table4-caption"
+      }
+    ],
+    "language": "6502 assembly",
+    "machine": "Apple II"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0003",
+    "id": "applesound-table5-assembly",
+    "kind": "disassembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "applesound-table5-assembly": "monitor disassembly"
+        },
+        "caption_block": "opening-applesound-p45-table5-caption"
+      }
+    ],
+    "language": "6502 assembly",
+    "machine": "Apple II"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0003",
+    "id": "applesound-table6",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "applesound-table6": "source"
+        },
+        "caption_block": "conclusion-applesound-p46-table6-caption"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "Apple II"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0003",
+    "id": "applesound-table7",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "applesound-table7": "source"
+        },
+        "caption_block": "conclusion-applesound-p46-table7-caption"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "Apple II"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0003",
+    "id": "applesound-table8",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "applesound-table8": "source"
+        },
+        "caption_block": "conclusion-applesound-p46-table8-caption"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "Apple II"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0003",
+    "id": "applesound-table9",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "applesound-table9": "source"
+        },
+        "caption_block": "conclusion-applesound-p46-table9-caption"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "Apple II"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0003",
+    "id": "applesound-table10",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "applesound-table10": "source"
+        },
+        "caption_block": "conclusion-applesound-p46-table10-caption"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "Apple II"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0003",
+    "id": "applesound-table12",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "applesound-table12": "source"
+        },
+        "caption_block": "conclusion-applesound-p47-table12-caption"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "Apple II"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0003",
+    "id": "applesound-table13",
+    "kind": "disassembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "applesound-table13": "monitor disassembly"
+        },
+        "caption_block": "conclusion-applesound-p47-table13-caption"
+      }
+    ],
+    "language": "6502 assembly",
+    "machine": "Apple II"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0003",
+    "id": "applesound-table14",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "applesound-table14": "source"
+        },
+        "caption_block": "conclusion-applesound-p48-table14-caption"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "Apple II"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0003",
+    "id": "applesound-table15",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "applesound-table15": "source"
+        },
+        "caption_block": "conclusion-applesound-p48-table15-caption"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "Apple II"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0003",
+    "id": "applesound-table16",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "applesound-table16": "source"
+        },
+        "caption_block": "conclusion-applesound-p48-table16-caption"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "Apple II"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0003",
+    "id": "applesound-table17",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "applesound-table17": "source"
+        },
+        "caption_block": "conclusion-applesound-p48-table17-caption"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "Apple II"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0003",
+    "id": "applesound-table18",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "applesound-table18": "source"
+        },
+        "caption_block": "conclusion-applesound-p48-table18-caption"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "Apple II"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0003",
+    "id": "applesound-table19",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "applesound-table19": "source"
+        },
+        "caption_block": "conclusion-applesound-p49-table19-caption"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "Apple II"
+  },
+  {
+    "volume": "1984-07",
     "article": "0004",
     "id": "spc1000-sound-test",
     "kind": "program",
@@ -103,6 +427,38 @@
   },
   {
     "volume": "1984-07",
+    "article": "0010",
+    "id": "digger-apple",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "digger-apple": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0010",
+    "id": "digger-hex",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "digger-hex": "addressed dump",
+          "digger-monitor": "monitor range command"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-07",
     "article": "0011",
     "id": "boat-spc1000",
     "kind": "program",
@@ -154,6 +510,208 @@
   },
   {
     "volume": "1984-07",
+    "article": "0014",
+    "id": "music",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "music": "source"
+        },
+        "caption_block": "autotape-p89-figure-2-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0014",
+    "id": "characters",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "characters": "source"
+        },
+        "caption_block": "autotape-p90-figure-5-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0014",
+    "id": "fib-before",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "fib-before": "addressed dump"
+        },
+        "caption_block": "autotape-p91-figure-6-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-07",
+    "article": "0014",
+    "id": "fib-after",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "fib-after": "addressed dump"
+        },
+        "caption_block": "autotape-p91-figure-7-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-07",
+    "article": "0014",
+    "id": "assembly",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "assembly": "source"
+        },
+        "caption_block": "autotape-p91-figure-8-caption"
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0014",
+    "id": "patch",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "patch": "source"
+        },
+        "caption_block": "autotape-p91-figure-9-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-07",
+    "article": "0016",
+    "id": "jengu",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "jengu": "source"
+        }
+      }
+    ],
+    "language": "Logo",
+    "label": "JENGU"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0016",
+    "id": "crystal",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "crystal": "source"
+        }
+      }
+    ],
+    "language": "Logo",
+    "label": "CRYSTAL"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0016",
+    "id": "shape",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "shape": "source"
+        }
+      }
+    ],
+    "language": "Logo",
+    "label": "SHAPE"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0016",
+    "id": "rectangle",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "rectangle": "source",
+          "pause-console": "pause prompt",
+          "pause-query": "parameter query"
+        }
+      }
+    ],
+    "language": "Logo",
+    "label": "RECTANGLE"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0016",
+    "id": "flag",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "flag": "source"
+        }
+      }
+    ],
+    "language": "Logo",
+    "label": "FLAG"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0016",
+    "id": "throw",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "throw": "source"
+        }
+      }
+    ],
+    "language": "Logo"
+  },
+  {
+    "volume": "1984-07",
     "article": "0017",
     "id": "charles-law-basic",
     "kind": "program",
@@ -167,6 +725,356 @@
       }
     ],
     "language": "BASIC"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0018",
+    "id": "directory-all",
+    "kind": "CP/M command session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "directory-all": "session transcript"
+        },
+        "caption_block": "opening-cpm-p105-figure-6-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-07",
+    "article": "0018",
+    "id": "directory-b",
+    "kind": "CP/M command session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "directory-b": "session transcript"
+        },
+        "caption_block": "opening-cpm-p105-figure-7-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-07",
+    "article": "0018",
+    "id": "directory-com",
+    "kind": "CP/M command session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "directory-com": "session transcript"
+        },
+        "caption_block": "opening-cpm-p105-figure-8-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-07",
+    "article": "0018",
+    "id": "dump-excerpt",
+    "kind": "CP/M command session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "dump-excerpt": "session transcript"
+        },
+        "caption_block": "opening-cpm-p106-figure-9-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-07",
+    "article": "0018",
+    "id": "ddt",
+    "kind": "CP/M command session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "ddt": "session transcript"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-07",
+    "article": "0018",
+    "id": "stat-mft",
+    "kind": "CP/M command session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "stat-mft": "session transcript"
+        },
+        "caption_block": "conclusion-cpm-p108-figure-12-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-07",
+    "article": "0018",
+    "id": "stat-remap",
+    "kind": "CP/M command session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "stat-remap": "session transcript"
+        },
+        "caption_block": "conclusion-cpm-p108-figure-14-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-07",
+    "article": "0018",
+    "id": "stat-val",
+    "kind": "CP/M command session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "stat-val": "session transcript"
+        },
+        "caption_block": "conclusion-cpm-p109-figure-13-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-07",
+    "article": "0018",
+    "id": "stat-dsk",
+    "kind": "CP/M command session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "stat-dsk": "session transcript"
+        },
+        "caption_block": "conclusion-cpm-p109-figure-15-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-07",
+    "article": "0018",
+    "id": "pip-echo",
+    "kind": "CP/M command session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "pip-echo": "session transcript"
+        },
+        "caption_block": "conclusion-cpm-p110-figure-16-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-07",
+    "article": "0018",
+    "id": "pip-stat",
+    "kind": "CP/M command session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "pip-stat": "session transcript"
+        },
+        "caption_block": "conclusion-cpm-p110-figure-17-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-07",
+    "article": "0018",
+    "id": "pip-console",
+    "kind": "CP/M command session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "pip-console": "session transcript"
+        },
+        "caption_block": "conclusion-cpm-p111-figure-18-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-07",
+    "article": "0018",
+    "id": "submit",
+    "kind": "CP/M command session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "submit": "session transcript"
+        },
+        "caption_block": "conclusion-cpm-p111-figure-19-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-07",
+    "article": "0018",
+    "id": "cat",
+    "kind": "CP/M command session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "cat": "session transcript"
+        },
+        "caption_block": "conclusion-cpm-p113-figure-20-1-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-07",
+    "article": "0018",
+    "id": "cat-com",
+    "kind": "CP/M command session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "cat-com": "session transcript"
+        },
+        "caption_block": "conclusion-cpm-p113-figure-20-2-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-07",
+    "article": "0018",
+    "id": "cat-mbasic",
+    "kind": "CP/M command session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "cat-mbasic": "session transcript"
+        },
+        "caption_block": "conclusion-cpm-p113-figure-20-3-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-07",
+    "article": "0018",
+    "id": "mft",
+    "kind": "CP/M command session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "mft": "session transcript"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-07",
+    "article": "0019",
+    "id": "add-examples",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "add-examples": "source"
+        }
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0019",
+    "id": "adc-examples",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "adc-examples": "source"
+        }
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0019",
+    "id": "alphabet",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "alphabet": "source"
+        }
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0019",
+    "id": "binary",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "binary": "source"
+        }
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0019",
+    "id": "logic-operation-samples",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "logic-operation-samples": "source"
+        }
+      }
+    ],
+    "language": "Z80 assembly"
   },
   {
     "volume": "1984-07",
@@ -287,6 +1195,124 @@
     ],
     "language": "BASIC",
     "machine": "애플 컴패티블"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0021",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-07",
+      "recipe_id": "screen-1",
+      "context_block": "fortran-p138-screen-1-caption",
+      "reason": "System or editor prompt display in the program-entry tutorial."
+    }
+  },
+  {
+    "volume": "1984-07",
+    "article": "0021",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-07",
+      "recipe_id": "screen-2",
+      "context_block": "fortran-p138-screen-2-caption",
+      "reason": "System or editor prompt display in the program-entry tutorial."
+    }
+  },
+  {
+    "volume": "1984-07",
+    "article": "0021",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-07",
+      "recipe_id": "screen-3",
+      "context_block": "fortran-p139-screen-3-caption",
+      "reason": "System or editor prompt display in the program-entry tutorial."
+    }
+  },
+  {
+    "volume": "1984-07",
+    "article": "0021",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-07",
+      "recipe_id": "screen-4",
+      "context_block": "fortran-p139-screen-4-caption",
+      "reason": "System or editor prompt display in the program-entry tutorial."
+    }
+  },
+  {
+    "volume": "1984-07",
+    "article": "0021",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-07",
+      "recipe_id": "screen-5",
+      "context_block": "fortran-p139-screen-5-caption",
+      "reason": "System or editor prompt display in the program-entry tutorial."
+    }
+  },
+  {
+    "volume": "1984-07",
+    "article": "0021",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-07",
+      "recipe_id": "screen-6",
+      "context_block": "fortran-p139-screen-6-caption",
+      "reason": "System or editor prompt display in the program-entry tutorial."
+    }
+  },
+  {
+    "volume": "1984-07",
+    "article": "0021",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-07",
+      "recipe_id": "screen-7",
+      "context_block": "fortran-p139-screen-7-caption",
+      "reason": "System or editor prompt display in the program-entry tutorial."
+    }
+  },
+  {
+    "volume": "1984-07",
+    "article": "0021",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-07",
+      "recipe_id": "screen-8",
+      "context_block": "fortran-p139-screen-8-caption",
+      "reason": "System or editor prompt display in the program-entry tutorial."
+    }
+  },
+  {
+    "volume": "1984-07",
+    "article": "0021",
+    "id": "handwritten-fortran",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "handwritten-fortran": "source",
+          "screen-9": "editor display of program input",
+          "compiler-error": "compiler error listing",
+          "compiler-success": "successful compiler listing"
+        }
+      }
+    ],
+    "language": "Fortran"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0021",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-07",
+      "recipe_id": "screen-10",
+      "context_block": "fortran-p140-screen-10-caption",
+      "reason": "Compiler prompt display."
+    }
   },
   {
     "volume": "1984-07",
@@ -488,6 +1514,55 @@
         }
       }
     ]
+  },
+  {
+    "volume": "1984-07",
+    "article": "0028",
+    "id": "key-input-subroutine",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "key-input-subroutine": "source"
+        },
+        "caption_block": "hardware-opening-hardware-p199-figure9-caption"
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0028",
+    "id": "loop-example",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "loop-example": "source"
+        }
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0028",
+    "id": "monitor-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "monitor-program": "source"
+        }
+      }
+    ],
+    "language": "Z80 assembly"
   },
   {
     "volume": "1984-07",
