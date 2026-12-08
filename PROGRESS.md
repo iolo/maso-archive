@@ -12476,3 +12476,5 @@ November 1984 export reconciliation covers all 184 candidates. The pilot article
 December 1984 reconciliation accounts for 39 exports across 36 listings. The Monte Carlo example includes its printed run, and the 64-column assembler printout and source-only export share one entry. The three separately captioned relocator dumps retain their printed order. The offline test and collection build passed with 135 December exports pending.
 
 December 1984 articles 0011, 0017 and 0027 account for 37 more exports. The Applesoft memory example links to all six groups of replacement lines. The SPC-CLOCK BASIC listing links to the POKE statements quoted in the article. The offline test and collection build passed with 98 December exports pending.
+
+December 1984 articles 0004 and 0035 account for 33 additional exports. The offline test and collection build passed. The volume now has 84 indexed listings and 109 associated exports. Article 0012 accounts for the remaining 65 export candidates.

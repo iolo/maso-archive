@@ -49,6 +49,245 @@
   },
   {
     "volume": "1984-12",
+    "article": "0004",
+    "id": "opening-p48-load-code",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "opening-p48-load-code": "source"
+        }
+      }
+    ],
+    "language": "6502 assembly"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0004",
+    "id": "opening-p48-store-code",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "opening-p48-store-code": "source"
+        }
+      }
+    ],
+    "language": "6502 assembly"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0004",
+    "id": "opening-p49-draw-pair",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "opening-p49-draw-pair": "source"
+        }
+      }
+    ],
+    "language": "6502 assembly"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0004",
+    "id": "opening-p50-getadr",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "opening-p50-getadr": "source"
+        }
+      }
+    ],
+    "language": "6502 assembly"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0004",
+    "id": "opening-p50-setup",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "opening-p50-setup": "source"
+        }
+      }
+    ],
+    "language": "6502 assembly"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0004",
+    "id": "opening-p51-draw",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "opening-p51-draw": "source"
+        }
+      }
+    ],
+    "language": "6502 assembly"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0004",
+    "id": "middle-p53-xdraw",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "middle-p53-xdraw": "source"
+        }
+      }
+    ],
+    "language": "6502 assembly"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0004",
+    "id": "middle-p55-setup",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "middle-p55-setup": "source",
+          "middle-p55-xbase": "horizontal byte offsets",
+          "middle-p55-xoff": "shape indices",
+          "middle-p55-shplo": "shape address low bytes",
+          "middle-p56-xbase": "alternate byte offsets",
+          "middle-p56-xoff": "alternate shape indices",
+          "middle-p56-shplo": "alternate low bytes",
+          "middle-p56-shphi": "alternate high bytes",
+          "middle-p56-patch": "replacement setup instructions"
+        }
+      }
+    ],
+    "language": "6502 assembly"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0004",
+    "id": "middle-p56-list1",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "middle-p56-list1": "assembler printout"
+        },
+        "caption_block": "middle-p56-list1-caption"
+      }
+    ],
+    "language": "6502 assembly",
+    "printed_filename": "S.LIST-1"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0004",
+    "id": "middle-p56-list2",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "middle-p56-list2": "assembler printout"
+        },
+        "caption_block": "middle-p56-list2-caption"
+      }
+    ],
+    "language": "6502 assembly",
+    "printed_filename": "S.LIST-2"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0004",
+    "id": "middle-p57-clear-code",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "middle-p57-clear-code": "source"
+        }
+      }
+    ],
+    "language": "6502 assembly"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0004",
+    "id": "middle-p58-clear-line-code",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "middle-p58-clear-line-code": "source"
+        }
+      }
+    ],
+    "language": "6502 assembly"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0004",
+    "id": "ending-p59-draw",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "ending-p59-draw": "source"
+        }
+      }
+    ],
+    "language": "6502 assembly"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0004",
+    "id": "ending-list3-assembly",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "ending-list3-assembly": "assembler printout",
+          "ending-p62-basic": "BASIC driver printed under Listing 3"
+        },
+        "caption_block": "ending-p62-list-caption"
+      }
+    ],
+    "language": "6502 assembly",
+    "printed_filename": "SPECIAL"
+  },
+  {
+    "volume": "1984-12",
     "article": "0006",
     "id": "christmas-card-basic",
     "kind": "program",
@@ -1065,5 +1304,103 @@
     ],
     "language": "BASIC",
     "machine": "MSX"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0035",
+    "id": "p237-question-machine",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p237-question-machine": "source",
+          "p237-answer-machine": "answer showing byte separation"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0035",
+    "id": "p238-q3-in",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p238-q3-in": "source"
+        }
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0035",
+    "id": "p238-q3-ldc",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p238-q3-ldc": "source",
+          "p238-a3-ldc": "repeated in the answer"
+        }
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0035",
+    "id": "p238-q3-ldbc",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p238-q3-ldbc": "source",
+          "p238-a3-ldbc": "repeated in the answer",
+          "p238-a3-explicit-ldbc": "explicit hexadecimal notation"
+        }
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0035",
+    "id": "p238-a3-example",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p238-a3-example": "source"
+        }
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0035",
+    "id": "p239-monitor-command",
+    "kind": "monitor command",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p239-monitor-command": "source"
+        }
+      }
+    ]
   }
 ]
