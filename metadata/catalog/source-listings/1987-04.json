@@ -47,7 +47,12 @@
         "forms": {
           "ADBUG": "source"
         },
-        "caption_item": "srcCaption"
+        "caption_item": "srcCaption",
+        "related_figures": [
+          "fig9",
+          "fig10",
+          "fig11"
+        ]
       }
     ],
     "language": "assembly"

@@ -548,7 +548,10 @@
         "forms": {
           "basic2": "source",
           "basic2-session": "run transcript"
-        }
+        },
+        "related_figures": [
+          "regs"
+        ]
       }
     ],
     "language": "BASIC"

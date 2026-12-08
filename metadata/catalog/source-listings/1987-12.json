@@ -1106,7 +1106,10 @@
         "reading_items": true,
         "forms": {
           "SED": "source"
-        }
+        },
+        "related_figures": [
+          "p217-02"
+        ]
       }
     ],
     "language": "Pascal"

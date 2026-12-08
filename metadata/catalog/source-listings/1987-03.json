@@ -4645,7 +4645,10 @@
         "forms": {
           "dir": "source"
         },
-        "caption_item": "l4title"
+        "caption_item": "l4title",
+        "related_figures": [
+          "fig2"
+        ]
       }
     ],
     "language": "Pascal"
@@ -4787,7 +4790,13 @@
           "MTSE": "source",
           "MTSE-erratum": "corrected source"
         },
-        "caption_item": "cap2"
+        "caption_item": "cap2",
+        "related_figures": [
+          "fig5",
+          "fig6",
+          "fig7",
+          "fig8"
+        ]
       }
     ],
     "language": "Pascal",

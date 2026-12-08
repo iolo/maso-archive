@@ -750,7 +750,11 @@
         "forms": {
           "panel1": "source"
         },
-        "caption_item": "cap"
+        "caption_item": "cap",
+        "related_figures": [
+          "f1",
+          "f2"
+        ]
       }
     ],
     "language": "assembly"

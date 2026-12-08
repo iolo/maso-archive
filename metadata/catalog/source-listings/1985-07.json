@@ -2,6 +2,22 @@
   {
     "volume": "1985-07",
     "article": "0001",
+    "id": "auto-keyword-bytes",
+    "label": "AUTO",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "reading_excerpt": {
+          "item": "auto"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-07",
+    "article": "0001",
     "id": "line-input-1",
     "kind": "program",
     "witnesses": [
@@ -85,7 +101,10 @@
         "forms": {
           "tab8-1": "source"
         },
-        "caption_item": "cap8-1"
+        "caption_item": "cap8-1",
+        "related_figures": [
+          "bcd"
+        ]
       }
     ],
     "language": "BASIC",
@@ -471,7 +490,11 @@
         "reading_items": true,
         "forms": {
           "loop133-1": "source"
-        }
+        },
+        "related_figures": [
+          "pointers",
+          "f6c2"
+        ]
       }
     ],
     "language": "BASIC",
