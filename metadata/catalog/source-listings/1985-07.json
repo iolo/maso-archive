@@ -1770,7 +1770,13 @@
         "reading_items": true,
         "forms": {
           "program-1": "source"
-        }
+        },
+        "facsimile_panels": [
+          "program-art"
+        ],
+        "related_figures": [
+          "results"
+        ]
       }
     ],
     "language": "BASIC"

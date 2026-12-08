@@ -978,7 +978,12 @@
         "forms": {
           "sample": "source",
           "sample-assembler-listing": "assembler printout"
-        }
+        },
+        "related_figures": [
+          "hex",
+          "com",
+          "hello"
+        ]
       }
     ],
     "language": "assembly"

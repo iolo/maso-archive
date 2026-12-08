@@ -27,10 +27,16 @@ def witness(spec, volume, article, read=read):
     ranges = {}
     numbered_rows = {}
     figure_references = []
+    figure_regions = {f['id']: f['region_ids'] for f in doc['figures']}
+    if spec.get('reading_items'):
+        reading_path = folder / 'reading.json'
+        items = {item['id']: item for item in read(reading_path)['items']}
+        for item in items.values():
+            if item['kind'] == 'figure':
+                figure_regions[item['id']] = item['region_ids']
     if spec.get('source_panels'):
-        figures = {f['id']: f['region_ids'] for f in doc['figures']}
         for panel in spec['source_panels']:
-            anchors = figures[panel]
+            anchors = figure_regions[panel]
             if not anchors or any(regions[r]['kind'] != 'figure' for r in anchors):
                 raise ValueError(f'Missing source panel regions for {panel} in {package}')
             ids.extend(anchors)
@@ -85,9 +91,6 @@ def witness(spec, volume, article, read=read):
         catalog = read(recipe)
         recipes = catalog['articles'][article]
         blocks = {b['id']: b for b in doc['blocks']}
-        if spec.get('reading_items'):
-            reading_path = folder / 'reading.json'
-            items = {item['id']: item for item in read(reading_path)['items']}
         for key, role in spec['forms'].items():
             form = recipes[key]
             filename = form.get('basename', key) + '.' + form.get('format', 'bas')
@@ -195,8 +198,8 @@ def witness(spec, volume, article, read=read):
             if panels is not None:
                 panel_regions = [f"{panel['segment']}-{panel['region']}" if 'segment' in panel
                                  else panel['region'] for panel in panels]
-                figure_regions = {r for figure in doc['figures'] for r in figure['region_ids']}
-                if set(panel_regions) - figure_regions:
+                mapped_regions = {r for anchors in figure_regions.values() for r in anchors}
+                if set(panel_regions) - mapped_regions:
                     raise ValueError(f'Unmapped figure panel in {recipe}: {key}')
                 ids.extend(panel_regions)
                 forms.append(dict(role=role, filename=filename,
@@ -228,7 +231,6 @@ def witness(spec, volume, article, read=read):
             forms.append(record)
         filenames = {form['filename'] for form in forms}
         block_ids = {block for form in forms for block in form.get('blocks', [])}
-        figure_regions = {f['id']: f['region_ids'] for f in doc['figures']}
         for figure, ref in catalog.get('figure_listing_references', {}).get(article, {}).items():
             if filenames.isdisjoint(ref.get('files', [])) and block_ids.isdisjoint(ref.get('blocks', [])):
                 continue
@@ -239,9 +241,8 @@ def witness(spec, volume, article, read=read):
                 raise ValueError(f'Missing regions for referenced figure {figure} in {package}')
             figure_references.append(dict(figure=figure, role=ref['role'], regions=anchors))
     if spec.get('facsimile_panels'):
-        panels = {figure['id']: figure['region_ids'] for figure in doc['figures']}
         for panel in spec['facsimile_panels']:
-            panel_regions = panels[panel]
+            panel_regions = figure_regions[panel]
             if not panel_regions or set(panel_regions) - regions.keys():
                 raise ValueError(f'Missing panel regions for {panel} in {package}')
             figure_references.append(dict(figure=panel, role='printed listing panel', regions=panel_regions))
@@ -256,7 +257,7 @@ def witness(spec, volume, article, read=read):
         if region in ranges:
             anchors[-1]['address_range'] = ranges[region]
     figures = spec.get('related_figures', [])
-    if set(figures) - {f['id'] for f in doc['figures']}:
+    if set(figures) - figure_regions.keys():
         raise ValueError(f'Missing related figure in {package}')
     caption_block = spec.get('caption_block')
     caption = None
