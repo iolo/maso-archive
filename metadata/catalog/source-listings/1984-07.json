@@ -1,0 +1,694 @@
+[
+  {
+    "volume": "1984-07",
+    "article": "0004",
+    "id": "spc1000-sound-test",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "spc1000-sound-test": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0005",
+    "id": "rebellion-fc100",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "rebellion-fc100": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0006",
+    "id": "sixth-sense-fc100",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "sixth-sense-fc100": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0007",
+    "id": "dodgem-fc100",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "dodgem-fc100": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0008",
+    "id": "sum15-fc100-basic",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "sum15-fc100-basic": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0009",
+    "id": "hostage-apple",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "hostage-apple": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "트라이젬"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0011",
+    "id": "boat-spc1000",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "boat-spc1000": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0012",
+    "id": "kangaroo-spc1000",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "kangaroo-spc1000": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0013",
+    "id": "driving-msx-basic",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "driving-msx-basic": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0017",
+    "id": "charles-law-basic",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "charles-law-basic": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0020",
+    "id": "frame",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "frame": "source",
+          "diagonals": "additional lines drawing the diagonals"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "애플 컴패티블"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0020",
+    "id": "cube",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "cube": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "애플 컴패티블"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0020",
+    "id": "linegraph",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "linegraph": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "애플 컴패티블"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0020",
+    "id": "bargraph",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "bargraph": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "애플 컴패티블"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0020",
+    "id": "bar3d",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "bar3d": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "애플 컴패티블"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0020",
+    "id": "sine",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "sine": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "애플 컴패티블"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0020",
+    "id": "circle",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "circle": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "애플 컴패티블"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0023",
+    "id": "visicalc-commands",
+    "kind": "spreadsheet commands",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "visicalc-commands": "source"
+        }
+      }
+    ],
+    "language": "VisiCalc"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0024",
+    "id": "pli-creat",
+    "kind": "procedure",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "pli-creat": "source"
+        }
+      }
+    ],
+    "language": "PL/I",
+    "label": "CREAT"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0024",
+    "id": "pli-insert",
+    "kind": "procedure",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "pli-insert": "source"
+        }
+      }
+    ],
+    "language": "PL/I",
+    "label": "INSERT"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0024",
+    "id": "pli-delete",
+    "kind": "procedure",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "pli-delete": "source"
+        }
+      }
+    ],
+    "language": "PL/I",
+    "label": "DELETE"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0024",
+    "id": "pli-adds",
+    "kind": "procedure",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "pli-adds": "source"
+        }
+      }
+    ],
+    "language": "PL/I",
+    "label": "ADDS"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0024",
+    "id": "pli-deletes",
+    "kind": "procedure",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "pli-deletes": "source"
+        }
+      }
+    ],
+    "language": "PL/I",
+    "label": "DELETES"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0024",
+    "id": "pli-addq",
+    "kind": "procedure",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "pli-addq": "source"
+        }
+      }
+    ],
+    "language": "PL/I",
+    "label": "ADDQ"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0024",
+    "id": "pli-deleteq",
+    "kind": "procedure",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "pli-deleteq": "source"
+        }
+      }
+    ],
+    "language": "PL/I",
+    "label": "DELETEQ"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0024",
+    "id": "pli-init",
+    "kind": "procedure",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "pli-init": "source"
+        }
+      }
+    ],
+    "language": "PL/I",
+    "label": "INIT"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0024",
+    "id": "pli-getnode",
+    "kind": "procedure",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "pli-getnode": "source"
+        }
+      }
+    ],
+    "language": "PL/I",
+    "label": "GETNODE"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0024",
+    "id": "pli-ret",
+    "kind": "procedure",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "pli-ret": "source"
+        }
+      }
+    ],
+    "language": "PL/I",
+    "label": "RET"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0027",
+    "id": "music-card-hex",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "music-card-hex": "addressed dump"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-07",
+    "article": "0030",
+    "id": "yut-hex-dump",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "yut-hex-dump": "addressed dump",
+          "monitor-range-command": "monitor range command"
+        }
+      }
+    ],
+    "machine": "애플 컴패티블"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0031",
+    "id": "apple-thief-basic",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "apple-thief-basic": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0032",
+    "id": "table-tennis-basic",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "table-tennis-basic": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0033",
+    "id": "cashbook-basic",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "cashbook-basic": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "애플 컴패티블"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0041",
+    "id": "qa-while-template",
+    "kind": "syntax example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "qa-while-template": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0041",
+    "id": "qa-list-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "qa-list-1": "source"
+        },
+        "caption_block": "qa-p240-listing-1-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0041",
+    "id": "qa-list-2",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "qa-list-2": "source"
+        },
+        "caption_block": "qa-p240-listing-2-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0041",
+    "id": "qa-list-3",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "qa-list-3": "source"
+        },
+        "caption_block": "qa-p241-listing-3-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0041",
+    "id": "qa-list-4",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "qa-list-4": "source"
+        },
+        "caption_block": "qa-p241-listing-4-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0041",
+    "id": "qa-list-5",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "qa-list-5": "source"
+        },
+        "caption_block": "qa-p242-listing-5-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0041",
+    "id": "qa-list-6",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "qa-list-6": "source"
+        },
+        "caption_block": "qa-p242-listing-6-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-07",
+    "article": "0041",
+    "id": "qa-list-7",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-07",
+        "forms": {
+          "qa-list-7": "source"
+        },
+        "caption_block": "qa-p242-listing-7-caption"
+      }
+    ],
+    "language": "BASIC"
+  }
+]
