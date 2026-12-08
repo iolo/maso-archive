@@ -2639,6 +2639,27 @@
   {
     "volume": "1987-06",
     "article": "0042",
+    "id": "cpmxfer-loader",
+    "kind": "program",
+    "language": "Applesoft BASIC",
+    "printed_filename": "CPMXFER",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "source_panels": [
+          "fig11"
+        ],
+        "reading_excerpt": {
+          "item": "fig11",
+          "text": "10 PRINT CHR$(4)\"BRUN CPMXFR,A$803\""
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-06",
+    "article": "0042",
     "id": "src1",
     "kind": "program",
     "witnesses": [
@@ -2651,7 +2672,15 @@
           "calculator-erratum": "corrected source",
           "j-example-2": "usage example"
         },
-        "caption_item": "cap3"
+        "caption_item": "cap3",
+        "related_figures": [
+          "fig1",
+          "fig2",
+          "fig3",
+          "fig4",
+          "fig5",
+          "fig7"
+        ]
       }
     ],
     "language": "assembly"
@@ -2669,7 +2698,11 @@
         "forms": {
           "calculator-dump": "hex dump"
         },
-        "caption_item": "cap4"
+        "caption_item": "cap4",
+        "related_figures": [
+          "fig9",
+          "fig10"
+        ]
       }
     ]
   },

@@ -1717,7 +1717,11 @@
           "home": "source",
           "first": "first monitor trace",
           "second": "second monitor trace"
-        }
+        },
+        "related_figures": [
+          "fig2",
+          "fig3"
+        ]
       }
     ]
   },
@@ -1733,6 +1737,27 @@
         "reading_items": true,
         "forms": {
           "rom": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-04",
+    "article": "0011",
+    "id": "machine-language-pop",
+    "kind": "code example",
+    "label": "그림 4 : 기계어에서의 POP 구현",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "source_panels": [
+          "fig4"
+        ],
+        "reading_excerpt": {
+          "item": "fig4",
+          "text": "JSR $2000, RTS. LDA #$20, JSR $4000. LDA #$30 … PLA, PLA, RTS"
         }
       }
     ]
