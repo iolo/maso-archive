@@ -1,6 +1,392 @@
 [
   {
     "volume": "1984-09",
+    "article": "0006",
+    "id": "destroy-the-meteor",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "destroy-the-meteor": "source"
+        }
+      }
+    ],
+    "label": "운석격파",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0007",
+    "id": "montage-basic",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "montage-basic": "source"
+        }
+      }
+    ],
+    "label": "몽타쥬",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0008",
+    "id": "barricade-basic",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "barricade-basic": "source"
+        }
+      }
+    ],
+    "label": "바리케이드",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0009",
+    "id": "crabs-msx-basic",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "crabs-msx-basic": "source"
+        }
+      }
+    ],
+    "label": "공포의 게떼",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0010",
+    "id": "inferno-applesoft-basic",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "inferno-applesoft-basic": "source"
+        },
+        "caption_block": "p51r02-text"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0010",
+    "id": "inferno-shapes-hex",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "inferno-shapes-hex": "addressed bytes"
+        },
+        "caption_block": "p53r03-text"
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0010",
+    "id": "inferno-obj-hex",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "inferno-obj-hex": "addressed bytes"
+        },
+        "caption_block": "p54r02-text"
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0011",
+    "id": "submarine-spc-basic",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "submarine-spc-basic": "source"
+        }
+      }
+    ],
+    "label": "해저2만리",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0011",
+    "id": "submarine-shapes-hex",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "submarine-shapes-hex": "addressed bytes"
+        },
+        "caption_block": "p58r01-text"
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0011",
+    "id": "submarine-enemy-hex",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "submarine-enemy-hex": "addressed bytes"
+        },
+        "caption_block": "p58r04-text"
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0011",
+    "id": "submarine-background-hex",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "submarine-background-hex": "addressed bytes"
+        },
+        "caption_block": "p59r03-text"
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0015",
+    "id": "math-list-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "math-list-1": "source"
+        },
+        "caption_block": "opening-p80r05-text"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0015",
+    "id": "math-list-2",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "math-list-2": "source"
+        },
+        "caption_block": "opening-p82r13-text"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0015",
+    "id": "math-list-3",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "math-list-3": "source"
+        },
+        "caption_block": "opening-p83r07-text"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0015",
+    "id": "math-list-4",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "math-list-4": "source"
+        },
+        "caption_block": "ending-p84r12-text"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0017",
+    "id": "technique-list-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "technique-list-1": "source"
+        },
+        "caption_block": "p94r02-text"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0017",
+    "id": "technique-list-2",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "technique-list-2": "source"
+        },
+        "caption_block": "p95r01-text"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0017",
+    "id": "technique-list-3",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "technique-list-3": "source"
+        },
+        "caption_block": "p95r04-text"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0017",
+    "id": "technique-list-1-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "technique-list-1-1": "source"
+        },
+        "caption_block": "p96r03-text"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0017",
+    "id": "technique-list-1-2",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "technique-list-1-2": "source"
+        },
+        "caption_block": "p96r05-text"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0019",
+    "id": "fortran-list-one-basic-multiplication",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "fortran-list-one-basic-multiplication": "source"
+        },
+        "caption_block": "p113r07-text"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0019",
+    "id": "fortran-list-three-fortran-multiplication",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "fortran-list-three-fortran-multiplication": "source"
+        },
+        "caption_block": "p114r02-text"
+      }
+    ],
+    "language": "Fortran"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0024",
+    "id": "medical-calculator-basic",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "medical-calculator-basic": "source"
+        },
+        "caption_block": "opening-p138r04-text"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
     "article": "0026",
     "id": "sam",
     "label": "리스트 2. SAM",

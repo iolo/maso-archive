@@ -12346,3 +12346,5 @@ October 1984 article 0027, 마이컴 설계강좌, has an image-only assembler p
 September 1984 articles 0032 and 0033 add three listings from existing figure-panel transcriptions. The 애플 한글 dump retains all 21 ordered region references and both unverified transcription notes from its export recipe. Its BASIC variable example and the six-panel 로미티이 program have separate entries. The offline test verifies the dump's panel and uncertainty-note counts.
 
 September 1984 articles 0028, 0030, 0034, 0040, and 0043 add fifteen entries covering nineteen figure-panel exports. Four assembler printouts share identities with their source forms. The offline test confirms that both exports for article 0034 Listing 3 reference the same seven panels in order. The mini-monitor program spans 24 panels.
+
+September 1984 articles 0006–0011, 0015, 0017, 0019, and 0024 add 23 listings from restored article blocks. In 의용 소방대원 the printed captions establish three identities for the BASIC program, shape data, and object code. The offline test checks all three captions in printed order. September now has 45 associated exports and 95 pending.
