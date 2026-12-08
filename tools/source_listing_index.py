@@ -322,13 +322,15 @@ def build(output):
         if 'supporting_export' in item:
             spec = item['supporting_export']
             key = spec['recipe_id']
+            context = ('context_item', 'caption_item') if 'context_item' in spec else ('context_block', 'caption_block')
+            context_key, caption_key = context
             record = witness(dict(spec, forms={key: 'supporting material'},
-                                  caption_block=spec['context_block']), volume, article, read_record)
+                                  **{caption_key: spec[context_key]}), volume, article, read_record)
             identity = (record['review_record'], article, key)
             if identity in supporting:
                 raise ValueError(f'Duplicate supporting export {identity}')
             supporting[identity] = dict(reason=spec['reason'], package=record['package'],
-                                        regions=record['regions'], context_block=spec['context_block'])
+                                        regions=record['regions'], **{context_key: spec[context_key]})
             continue
         key = '/'.join([volume, article, item['id']])
         if key in seen:
