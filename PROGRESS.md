@@ -12480,3 +12480,5 @@ December 1984 articles 0011, 0017 and 0027 account for 37 more exports. The Appl
 December 1984 articles 0004 and 0035 account for 33 additional exports. The offline test and collection build passed. The volume now has 84 indexed listings and 109 associated exports. Article 0012 accounts for the remaining 65 export candidates.
 
 December 1984 article 0012 reconciles the final 65 export candidates in the volume. The index preserves the separately captioned debugger and editor command examples. TEST1, TEST2 and TEST3 each link their source and assembler report, and the DDT version banner is supporting material. The offline regeneration test, collection build and whitespace check passed.
+
+January 1985 export reconciliation covers 36 exports across 30 listings. The synthesizer assembly source links to the reading items of its 441-row assembler printout. The two SEARCH listings retain their own printed captions, and the hidden-word puzzle entry links the four printed variations to the program. The collection build and offline regeneration test passed with 122 January exports pending.

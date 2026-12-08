@@ -91,6 +91,12 @@ def witness(spec, volume, article, read=read):
                                       recipe_id=key, reading=str(reading_path), items=[caption['id']],
                                       regions=[form['region']]))
                     continue
+                if 'assembly_printout' in form:
+                    printout, = (f for f in forms if f['filename'] == form['assembly_printout'])
+                    forms.append(dict(role=role, filename=filename, recipe_id=key,
+                                      derived_from=printout['recipe_id'], reading=str(reading_path),
+                                      items=printout['items']))
+                    continue
                 if 'corrected_from' in form:
                     original, = (f for f in forms if f['filename'] == form['corrected_from'])
                     correction = form['correction']
