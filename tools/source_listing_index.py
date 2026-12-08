@@ -68,6 +68,54 @@ def witness(spec, volume, article):
                 availability='restored text' if forms else 'image only')
 
 
+def export_candidates():
+    """Enumerate versioned paper export recipes, including the April scan layout."""
+    folder = CATALOG / 'logical-lines'
+    for path in sorted((ROOT / folder).glob('*.json')):
+        recipe = read(path)
+        for article, groups in sorted(recipe['articles'].items()):
+            for group, spec in groups.items():
+                filename = f"{spec.get('basename', group)}.{spec.get('format', 'bas')}"
+                yield dict(volume=recipe['volume'], article=article, medium=recipe.get('source', 'pdf'),
+                           catalog=str(folder / path.name), recipe_id=group, filename=filename)
+
+    path = CATALOG / 'scan-restoration/1984-04/logical-lines.json'
+    recipe = read(path)
+    for article, units in sorted(recipe['articles'].items()):
+        for unit in units:
+            group = unit.get('prose_item', unit['regions'][0])
+            yield dict(volume=recipe['volume'], article=article, medium='scans', catalog=str(path),
+                       recipe_id=group, filename=f"{group}.{unit['format']}")
+
+
+def candidate_inventory(entries):
+    owners = {}
+    for entry in entries:
+        for witness_record in entry['witnesses']:
+            for form in witness_record['forms']:
+                key = (witness_record['review_record'], entry['article'], form['recipe_id'])
+                if key in owners:
+                    raise ValueError(f'Export form has multiple listing owners: {key}')
+                owners[key] = (entry['key'], form['filename'])
+
+    candidates = []
+    files = set()
+    for candidate in sorted(export_candidates(), key=lambda c: (c['volume'], c['article'], c['medium'], c['recipe_id'])):
+        file_key = (candidate['volume'], candidate['article'], candidate['medium'], candidate['filename'])
+        if file_key in files:
+            raise ValueError(f'Duplicate export filename within a witness: {file_key}')
+        files.add(file_key)
+        key = (candidate['catalog'], candidate['article'], candidate['recipe_id'])
+        owner = owners.pop(key, None)
+        if owner and candidate['filename'] != owner[1]:
+            raise ValueError(f'Export filename differs for {key}')
+        candidate['listing_key'] = owner[0] if owner else None
+        candidates.append(candidate)
+    if owners:
+        raise ValueError(f'Listings reference missing export recipes: {sorted(owners)}')
+    return candidates
+
+
 def build(output):
     entries = []
     seen = set()
@@ -81,6 +129,8 @@ def build(output):
         entries.append(dict(item, key=key, language=item.get('language'), machine=item.get('machine'),
                             witnesses=witnesses))
     output.mkdir(parents=True, exist_ok=True)
+    candidates = candidate_inventory(entries)
+    (output / 'export-candidates.json').write_text(json.dumps(candidates, ensure_ascii=False, indent=2) + '\n')
     (output / 'index.json').write_text(json.dumps(entries, ensure_ascii=False, indent=2) + '\n')
     lines = ['# Paper source listings', '', 'Pilot coverage.', '']
     previous = None

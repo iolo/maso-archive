@@ -8268,3 +8268,11 @@ selected archive and catalog JSON files reproduced both outputs byte
 for byte. The pilot checks the April titles and regions, March's two
 witnesses, November's two forms and flowchart, and 39 image-only dump
 panels. Collection candidate enumeration and reconciliation remain open.
+
+Source listing index rollout, collection export baseline. Enumerated
+7,756 export recipes directly from versioned catalogs, including the
+93 April 1984 scan exports. Compared every volume, article, medium and
+filename with the verified paper export inventory. The two sets agree
+exactly. The generator records existing pilot owners and leaves the
+other listing identities pending review. Image-only entries remain in
+the listing index independently of the export baseline.

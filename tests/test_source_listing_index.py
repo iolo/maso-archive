@@ -29,8 +29,12 @@ class SourceListingPilotTests(unittest.TestCase):
             with patch.object(index, 'ROOT', root):
                 index.build(root / 'one')
                 index.build(root / 'nested/two')
-            for filename in ('index.json', 'index.md'):
+            for filename in ('index.json', 'index.md', 'export-candidates.json'):
                 self.assertEqual((root / 'one' / filename).read_bytes(), (root / 'nested/two' / filename).read_bytes())
+            candidates = json.loads((root / 'one/export-candidates.json').read_text())
+            paired = [c for c in candidates if c['listing_key'] == '1984-03/0020/binary-a']
+            self.assertEqual({c['medium'] for c in paired}, {'pdf', 'scans'})
+            self.assertTrue(any(c['listing_key'] is None for c in candidates))
             entries = json.loads((root / 'one/index.json').read_text())
             relax = [e for e in entries if e['witnesses'][0]['article_title'] == '휴식의 시간']
             self.assertEqual([e['label'] for e in relax], ['리스트 1.', '리스트 2.'])
