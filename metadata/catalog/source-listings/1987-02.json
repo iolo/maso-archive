@@ -838,7 +838,10 @@
         "forms": {
           "list1": "source"
         },
-        "caption_item": "list1caption"
+        "caption_item": "list1caption",
+        "related_figures": [
+          "screen1"
+        ]
       }
     ],
     "language": "Forth"
@@ -856,7 +859,10 @@
         "forms": {
           "list2": "source"
         },
-        "caption_item": "list2caption"
+        "caption_item": "list2caption",
+        "related_figures": [
+          "screen2"
+        ]
       }
     ],
     "language": "Forth"
@@ -874,7 +880,10 @@
         "forms": {
           "list3": "source"
         },
-        "caption_item": "list3caption"
+        "caption_item": "list3caption",
+        "related_figures": [
+          "screen3"
+        ]
       }
     ],
     "language": "Forth"
@@ -891,7 +900,10 @@
         "reading_items": true,
         "forms": {
           "factorial": "source"
-        }
+        },
+        "related_figures": [
+          "results"
+        ]
       }
     ],
     "language": "Forth"

@@ -1149,7 +1149,10 @@
         "forms": {
           "EQUIP": "source"
         },
-        "caption_item": "listtitle"
+        "caption_item": "listtitle",
+        "related_figures": [
+          "run"
+        ]
       }
     ],
     "language": "Pascal",
