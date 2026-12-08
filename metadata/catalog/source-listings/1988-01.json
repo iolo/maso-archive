@@ -11,7 +11,10 @@
         "forms": {
           "a-figure1-code": "source"
         },
-        "caption_block": "a-figure1-caption"
+        "caption_block": "a-figure1-caption",
+        "facsimile_panels": [
+          "a-figure1-original"
+        ]
       }
     ],
     "language": "6502 assembly"
@@ -28,7 +31,10 @@
         "forms": {
           "a-figure2-code": "source"
         },
-        "caption_block": "a-figure2-caption"
+        "caption_block": "a-figure2-caption",
+        "facsimile_panels": [
+          "a-figure2-original"
+        ]
       }
     ],
     "language": "6502 assembly"
@@ -45,7 +51,10 @@
         "forms": {
           "a-figure3-code": "source"
         },
-        "caption_block": "a-figure3-caption"
+        "caption_block": "a-figure3-caption",
+        "facsimile_panels": [
+          "a-figure3-original"
+        ]
       }
     ],
     "language": "6502 assembly"
@@ -62,7 +71,10 @@
         "forms": {
           "a-figure4-code": "source"
         },
-        "caption_block": "a-figure4-caption"
+        "caption_block": "a-figure4-caption",
+        "facsimile_panels": [
+          "a-figure4-original"
+        ]
       }
     ],
     "language": "6502 assembly"
@@ -79,7 +91,10 @@
         "forms": {
           "a-figure5-code": "source"
         },
-        "caption_block": "a-figure5-caption"
+        "caption_block": "a-figure5-caption",
+        "facsimile_panels": [
+          "a-figure5-original"
+        ]
       }
     ],
     "language": "6502 assembly"
@@ -96,7 +111,10 @@
         "forms": {
           "a-figure6-code": "source"
         },
-        "caption_block": "a-figure6-caption"
+        "caption_block": "a-figure6-caption",
+        "facsimile_panels": [
+          "a-figure6-original"
+        ]
       }
     ],
     "language": "6502 assembly"
@@ -113,7 +131,10 @@
         "forms": {
           "a-figure7-code": "source"
         },
-        "caption_block": "a-figure7-caption"
+        "caption_block": "a-figure7-caption",
+        "facsimile_panels": [
+          "a-figure7-original"
+        ]
       }
     ],
     "language": "6502 assembly"
@@ -130,7 +151,10 @@
         "forms": {
           "patch-table": "hex dump"
         },
-        "caption_block": "a-figure8-caption"
+        "caption_block": "a-figure8-caption",
+        "facsimile_panels": [
+          "a-figure8-original"
+        ]
       }
     ]
   },
@@ -275,7 +299,10 @@
         "forms": {
           "a-figure2-memory-dump": "hex dump"
         },
-        "caption_block": "a-figure2-caption"
+        "caption_block": "a-figure2-caption",
+        "facsimile_panels": [
+          "a-figure2-original"
+        ]
       }
     ]
   },
@@ -807,7 +834,13 @@
         "forms": {
           "p47-disassembly": "source"
         },
-        "caption_block": "figure1-caption"
+        "caption_block": "figure1-caption",
+        "facsimile_panels": [
+          "figure1-opening",
+          "figure1-opening-right-edge",
+          "figure1-continuation-left",
+          "figure1-continuation-right"
+        ]
       }
     ]
   },
@@ -841,7 +874,10 @@
           "p48-monitor-commands": "monitor commands",
           "p48-memory-dump": "memory dump"
         },
-        "caption_block": "figure3-caption"
+        "caption_block": "figure3-caption",
+        "facsimile_panels": [
+          "figure3-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2221,7 +2257,10 @@
           "figure1-code": "source",
           "figure1-footer": "debugger status"
         },
-        "caption_block": "figure1-caption"
+        "caption_block": "figure1-caption",
+        "facsimile_panels": [
+          "figure1-original"
+        ]
       }
     ]
   },
@@ -2348,7 +2387,10 @@
         "forms": {
           "figure2-menu": "source"
         },
-        "caption_block": "figure2-caption"
+        "caption_block": "figure2-caption",
+        "facsimile_panels": [
+          "figure2-original"
+        ]
       }
     ]
   },
@@ -2578,7 +2620,10 @@
         "forms": {
           "debug-code": "source"
         },
-        "caption_block": "figure1-caption"
+        "caption_block": "figure1-caption",
+        "facsimile_panels": [
+          "debug-panel-original"
+        ]
       }
     ]
   }

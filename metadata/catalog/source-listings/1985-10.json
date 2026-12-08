@@ -108,7 +108,10 @@
           "sector12": "addressed dump",
           "sector13": "following sector in the same table"
         },
-        "caption_block": "s12-caption"
+        "caption_block": "s12-caption",
+        "facsimile_panels": [
+          "s12-annotated"
+        ]
       }
     ],
     "machine": "MSX"
@@ -125,7 +128,10 @@
         "forms": {
           "sector14": "addressed dump"
         },
-        "caption_block": "s14-caption"
+        "caption_block": "s14-caption",
+        "facsimile_panels": [
+          "s14-annotated"
+        ]
       }
     ],
     "machine": "MSX"
@@ -142,7 +148,10 @@
         "forms": {
           "sector32": "addressed dump"
         },
-        "caption_block": "s32-caption"
+        "caption_block": "s32-caption",
+        "facsimile_panels": [
+          "s32-annotated"
+        ]
       }
     ],
     "machine": "MSX"
@@ -230,7 +239,11 @@
         "forms": {
           "read-asm": "disassembly"
         },
-        "caption_block": "read-caption"
+        "caption_block": "read-caption",
+        "facsimile_panels": [
+          "read-annotated-a",
+          "read-annotated-b"
+        ]
       }
     ],
     "machine": "MSX"
@@ -301,7 +314,12 @@
         "forms": {
           "boot2-asm": "disassembly"
         },
-        "caption_block": "boot2-caption"
+        "caption_block": "boot2-caption",
+        "facsimile_panels": [
+          "boot2-annotated-a",
+          "boot2-annotated-b",
+          "boot2-annotated-c"
+        ]
       }
     ],
     "machine": "MSX"
@@ -382,7 +400,13 @@
         "forms": {
           "annotated-assembly": "source"
         },
-        "caption_block": "asm-caption"
+        "caption_block": "asm-caption",
+        "facsimile_panels": [
+          "asm-annotated-a",
+          "asm-annotated-b",
+          "asm-annotated-c",
+          "asm-annotated-d"
+        ]
       }
     ],
     "machine": "MSX"
