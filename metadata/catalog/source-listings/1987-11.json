@@ -1196,11 +1196,15 @@
         "forms": {
           "gd1": "source"
         },
-        "caption_item": "cap5"
+        "caption_item": "cap5",
+        "related_figures": [
+          "demo"
+        ]
       }
     ],
     "printed_filename": "GRAFDEMO.PAS",
-    "language": "Pascal"
+    "language": "Pascal",
+    "witness_note": "Figure 1 (demo) names Listing 4 in its caption. The input instructions identify Listing 5 as the demonstration program, and its GRAFDEMO.PAS source header identifies it as the demonstration. Listing 4 builds BOLD.FON."
   },
   {
     "volume": "1987-11",

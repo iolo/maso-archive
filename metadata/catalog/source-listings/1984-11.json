@@ -413,7 +413,10 @@
           "c-organ-performance-listing": "source",
           "c-organ-performance-listing-printout": "assembler printout"
         },
-        "caption_block": "c-caption-listing-2"
+        "caption_block": "c-caption-listing-2",
+        "related_figures": [
+          "b-detailed-flowchart"
+        ]
       }
     ],
     "language": "Z80 assembly"

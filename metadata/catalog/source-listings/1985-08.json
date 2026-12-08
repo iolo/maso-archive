@@ -122,11 +122,12 @@
         },
         "caption_item": "p67-s-1",
         "related_figures": [
-          "p67-f2"
+          "p67-f1"
         ]
       }
     ],
-    "machine": "MSX"
+    "machine": "MSX",
+    "witness_note": "The source is headed Listing 7. Figure 1 names Listing 6, but its PSG initialization, voice setup and BC loop trace this sound program."
   },
   {
     "volume": "1985-08",
@@ -141,10 +142,14 @@
         "forms": {
           "p69-c1-1": "source"
         },
-        "caption_item": "p69-s-1"
+        "caption_item": "p69-s-1",
+        "related_figures": [
+          "p67-f2"
+        ]
       }
     ],
-    "machine": "MSX"
+    "machine": "MSX",
+    "witness_note": "The source is headed Listing 8. Figure 2 names Listing 7, but its color setup, sprite initialization and movement loop trace this UFO program."
   },
   {
     "volume": "1985-08",
