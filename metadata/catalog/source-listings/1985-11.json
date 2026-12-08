@@ -784,19 +784,27 @@
   {
     "volume": "1985-11",
     "article": "0019",
-    "id": "output3",
+    "id": "handwritten-list1",
     "kind": "program",
     "witnesses": [
       {
         "medium": "pdf",
         "catalog": "1985-11",
         "forms": {
-          "output3": "source"
+          "output3": "LIST output before patch",
+          "output5": "LIST output after patch"
         },
-        "caption_block": "caption3"
+        "caption_block": "caption1",
+        "source_panels": [
+          "handwritten-list1"
+        ],
+        "related_figures": [
+          "memory-diagram"
+        ]
       }
     ],
-    "language": "BASIC"
+    "language": "BASIC",
+    "machine": "SPC-1000"
   },
   {
     "volume": "1985-11",
@@ -810,22 +818,6 @@
         "forms": {
           "assembly": "disassembly"
         }
-      }
-    ]
-  },
-  {
-    "volume": "1985-11",
-    "article": "0019",
-    "id": "output5",
-    "kind": "command example",
-    "witnesses": [
-      {
-        "medium": "pdf",
-        "catalog": "1985-11",
-        "forms": {
-          "output5": "command example"
-        },
-        "caption_block": "caption5"
       }
     ]
   },

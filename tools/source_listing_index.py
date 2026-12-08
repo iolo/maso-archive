@@ -75,6 +75,14 @@ def witness(spec, volume, article, read=read):
         catalog = read(recipe)
         recipes = catalog['articles'][article]
         blocks = {b['id']: b for b in doc['blocks']}
+        if spec.get('source_panels'):
+            figures = {f['id']: f['region_ids'] for f in doc['figures']}
+            for panel in spec['source_panels']:
+                anchors = figures[panel]
+                if not anchors or any(regions[r]['kind'] != 'figure' for r in anchors):
+                    raise ValueError(f'Missing source panel regions for {panel} in {package}')
+                ids.extend(anchors)
+                figure_references.append(dict(figure=panel, role='source listing', regions=anchors))
         if spec.get('reading_items'):
             reading_path = folder / 'reading.json'
             items = {item['id']: item for item in read(reading_path)['items']}
@@ -260,7 +268,7 @@ def witness(spec, volume, article, read=read):
         caption = item['text']
     return dict(caption=caption, caption_block=caption_block, caption_item=caption_item, medium=spec['medium'], article_title=doc['title'], package=str(package), regions=anchors,
                 forms=forms, review_record=str(recipe), related_figures=figures, figure_references=figure_references,
-                availability='restored text' if forms else 'image only')
+                availability='restored text' if forms and not spec.get('source_panels') else 'image only')
 
 
 def export_candidates():
