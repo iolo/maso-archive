@@ -8260,3 +8260,11 @@ boundary evidence. Verified 1,926 internal Keep breaks against the
 printed address ranges and row counts, and the eight-byte address
 progression at all 37 transitions within the two listings. Regenerated
 the inventory and checked all 39 evidence links.
+
+Source listing index pilot, March, April, September and November 1984.
+The generator produces JSON and Markdown indexes for the six printed
+listings in the four planned cases. An isolated build using only the
+selected archive and catalog JSON files reproduced both outputs byte
+for byte. The pilot checks the April titles and regions, March's two
+witnesses, November's two forms and flowchart, and 39 image-only dump
+panels. Collection candidate enumeration and reconciliation remain open.

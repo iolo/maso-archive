@@ -1,0 +1,44 @@
+import json
+import shutil
+import tempfile
+import unittest
+from pathlib import Path
+from unittest.mock import patch
+
+from tools import source_listing_index as index
+
+
+class SourceListingPilotTests(unittest.TestCase):
+    def test_clean_offline_builds_and_reference_lookups(self):
+        with tempfile.TemporaryDirectory() as folder:
+            root = Path(folder)
+            inputs = ['metadata/catalog/source-listings/pilot.json',
+                      'metadata/catalog/scan-restoration/1984-04/logical-lines.json',
+                      'metadata/catalog/logical-lines/evidence/1984-09-sam-reciter-boundaries.json']
+            for catalog in ('1984-03', '1984-03-scans', '1984-09', '1984-11'):
+                inputs.append(f'metadata/catalog/logical-lines/{catalog}.json')
+            for medium, volume, article, file in [
+                ('pdf', '1984-03', '0020', 'article'), ('scans', '1984-03', '0020', 'article'),
+                ('scans', '1984-04', '0015', 'map'), ('pdf', '1984-09', '0026', 'article'),
+                ('scans', '1984-11', '0001', 'article'),
+            ]:
+                inputs.append(f'archive/{medium}/{volume}/restoration/whole-issue/articles/{article}/{file}.json')
+            for file in inputs:
+                (root / file).parent.mkdir(parents=True, exist_ok=True)
+                shutil.copyfile(index.ROOT / file, root / file)
+            with patch.object(index, 'ROOT', root):
+                index.build(root / 'one')
+                index.build(root / 'nested/two')
+            for filename in ('index.json', 'index.md'):
+                self.assertEqual((root / 'one' / filename).read_bytes(), (root / 'nested/two' / filename).read_bytes())
+            entries = json.loads((root / 'one/index.json').read_text())
+            relax = [e for e in entries if e['witnesses'][0]['article_title'] == '휴식의 시간']
+            self.assertEqual([e['label'] for e in relax], ['리스트 1.', '리스트 2.'])
+            self.assertEqual(relax[1]['witnesses'][0]['regions'][0]['region'], 'list2-a')
+            by_file = {f['filename']: e for e in entries for w in e['witnesses'] for f in w['forms']}
+            self.assertEqual(len(by_file['binary-a.pas']['witnesses']), 2)
+            self.assertIs(by_file['b-listing-4.asm'], by_file['b-listing-4-printout.txt'])
+            self.assertEqual(by_file['b-listing-4.asm']['witnesses'][0]['related_figures'], ['b-flow-4'])
+            dumps = [w for e in entries for w in e['witnesses'] if w['availability'] == 'image only']
+            self.assertEqual([len(w['regions']) for w in dumps], [24, 15])
+            self.assertTrue(all(r['address_range'] for w in dumps for r in w['regions']))

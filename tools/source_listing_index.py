@@ -1,0 +1,105 @@
+"""Generate the paper listing index from archived JSON and versioned catalog records."""
+import argparse
+import json
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+CATALOG = Path('metadata/catalog')
+
+
+def read(path):
+    return json.loads((ROOT / path).read_text())
+
+
+def witness(spec, volume, article):
+    folder = Path('archive', spec['medium'], volume, 'restoration/whole-issue/articles', article)
+    package = folder / ('map.json' if 'april_unit' in spec else 'article.json')
+    doc = read(package)
+    if doc['issue_id'] != 'maso-' + volume or not doc['id'].endswith('-' + article):
+        raise ValueError(f'Article ownership differs in {package}')
+    regions = {r['id']: r for r in doc['regions']}
+    page_key = 'pdf_index' if spec['medium'] == 'pdf' else 'source_index'
+    pages = {p[page_key]: p for p in doc['pages']}
+    ids = []
+    forms = []
+    ranges = {}
+    if 'april_unit' in spec:
+        recipe = CATALOG / 'scan-restoration' / volume / 'logical-lines.json'
+        unit, = (u for u in read(recipe)['articles'][article] if u['regions'][0] == spec['april_unit'])
+        ids.extend(unit['regions'])
+        forms.append(dict(role='source', filename=ids[0] + '.' + unit['format'], recipe_id=ids[0]))
+    elif 'panel_prefix' in spec:
+        catalog = read(CATALOG / 'logical-lines' / (volume + '.json'))
+        recipe = CATALOG / 'logical-lines' / catalog['figure_boundary_evidence'][article]
+        evidence = read(recipe)
+        if evidence['article'] != str(package):
+            raise ValueError(f'Panel evidence owner differs in {recipe}')
+        figures = {f['id']: f for f in doc['figures']}
+        for panel in evidence['panels']:
+            if panel['figure'].startswith(spec['panel_prefix']):
+                region = panel['region']
+                if region not in figures[panel['figure']]['region_ids']:
+                    raise ValueError(f'Figure region differs for {region}')
+                ids.append(region)
+                ranges[region] = panel['printed_address_range']
+    else:
+        recipe = CATALOG / 'logical-lines' / (spec['catalog'] + '.json')
+        recipes = read(recipe)['articles'][article]
+        blocks = {b['id']: b for b in doc['blocks']}
+        for key, role in spec['forms'].items():
+            form = recipes[key]
+            for block in form['blocks']:
+                ids.extend(blocks[block]['region_ids'])
+            forms.append(dict(role=role, filename=form.get('basename', key) + '.' + form['format'],
+                              recipe_id=key, blocks=form['blocks']))
+    if not ids:
+        raise ValueError(f'No source regions for {spec} in {package}')
+    anchors = []
+    for region in dict.fromkeys(ids):
+        index = regions[region][page_key]
+        anchors.append(dict(region=region, page_index=index, printed_page=pages[index].get('printed_page')))
+        if region in ranges:
+            anchors[-1]['address_range'] = ranges[region]
+    figures = spec.get('related_figures', [])
+    if set(figures) - {f['id'] for f in doc['figures']}:
+        raise ValueError(f'Missing related figure in {package}')
+    return dict(medium=spec['medium'], article_title=doc['title'], package=str(package), regions=anchors,
+                forms=forms, review_record=str(recipe), related_figures=figures,
+                availability='restored text' if forms else 'image only')
+
+
+def build(output):
+    entries = []
+    seen = set()
+    for item in read(CATALOG / 'source-listings/pilot.json'):
+        volume, article = item['volume'], item['article']
+        key = '/'.join([volume, article, item['id']])
+        if key in seen:
+            raise ValueError(f'Duplicate listing {key}')
+        seen.add(key)
+        witnesses = [witness(s, volume, article) for s in item['witnesses']]
+        entries.append(dict(item, key=key, language=item.get('language'), machine=item.get('machine'),
+                            witnesses=witnesses))
+    output.mkdir(parents=True, exist_ok=True)
+    (output / 'index.json').write_text(json.dumps(entries, ensure_ascii=False, indent=2) + '\n')
+    lines = ['# Paper source listings', '', 'Pilot coverage.', '']
+    previous = None
+    for entry in entries:
+        article = (entry['volume'], entry['article'])
+        if article != previous:
+            lines.extend([f"## {article[0]} · {article[1]} · {entry['witnesses'][0]['article_title']}", ''])
+            previous = article
+        lines.extend([f"### {entry['label']}", ''])
+        for w in entry['witnesses']:
+            names = ', '.join(f"{f['filename']} ({f['role']})" for f in w['forms']) or w['availability']
+            pages = dict.fromkeys(str(r['printed_page']) for r in w['regions'] if r['printed_page'])
+            location = ', '.join(pages) or 'unprinted'
+            lines.append(f"- {w['medium']} · pages {location} · {names} · `{w['package']}`")
+        lines.append('')
+    (output / 'index.md').write_text('\n'.join(lines))
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--output', type=Path, default=ROOT / 'work/source-listing-index')
+    build(parser.parse_args().output)
