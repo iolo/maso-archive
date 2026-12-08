@@ -126,7 +126,8 @@ def witness(spec, volume, article, read=read):
                     record['character_range'] = [start, start + len(excerpt)]
                 forms.append(record)
                 continue
-            panels = form.get('figure_panels', form.get('panels'))
+            panel_form = recipes[form['numbered_panels_from']] if 'numbered_panels_from' in form else form
+            panels = panel_form.get('figure_panels', panel_form.get('panels'))
             if panels is not None:
                 panel_regions = [f"{panel['segment']}-{panel['region']}" if 'segment' in panel
                                  else panel['region'] for panel in panels]

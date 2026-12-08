@@ -135,6 +135,196 @@
   },
   {
     "volume": "1984-10",
+    "article": "0015",
+    "id": "apple-animation-1",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "apple-animation-1": "source"
+        },
+        "caption_block": "cap1"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "Apple II"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0015",
+    "id": "mid-example",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "mid-example": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-10",
+    "article": "0015",
+    "id": "apple-animation-2",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "apple-animation-2": "source"
+        },
+        "caption_block": "cap2"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "Apple II"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0015",
+    "id": "apple-animation-3",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "apple-animation-3": "source"
+        },
+        "caption_block": "cap3"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "Apple II"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0015",
+    "id": "apple-animation-4",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "apple-animation-4": "source"
+        },
+        "caption_block": "cap4"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "Apple II"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0015",
+    "id": "apple-animation-5",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "apple-animation-5": "source"
+        },
+        "caption_block": "cap5"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "Apple II"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0015",
+    "id": "spc-animation-1",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "spc-animation-1": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0015",
+    "id": "spc-animation-2",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "spc-animation-2": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0015",
+    "id": "spc-animation-3",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "spc-animation-3": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0015",
+    "id": "spc-animation-4",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "spc-animation-4": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0015",
+    "id": "spc-animation-5",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "spc-animation-5": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-10",
     "article": "0016",
     "id": "math-list-1",
     "kind": "program",
@@ -189,6 +379,140 @@
   },
   {
     "volume": "1984-10",
+    "article": "0018",
+    "id": "function-key-pattern-1",
+    "kind": "character pattern",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "function-key-pattern-1": "source"
+        },
+        "caption_block": "method-one-caption"
+      }
+    ],
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0018",
+    "id": "function-key-pattern-2",
+    "kind": "character pattern",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "function-key-pattern-2": "source"
+        },
+        "caption_block": "method-two-caption"
+      }
+    ],
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0018",
+    "id": "combined-function-key",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "combined-function-key": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0019",
+    "id": "intrinsic-demonstration",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "intrinsic-demonstration": "source",
+          "intrinsic-output": "sample output"
+        }
+      }
+    ],
+    "language": "Fortran"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0019",
+    "id": "integer-division-example",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "integer-division-example": "source"
+        }
+      }
+    ],
+    "language": "Fortran"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0019",
+    "id": "real-division-example",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "real-division-example": "source"
+        }
+      }
+    ],
+    "language": "Fortran"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0019",
+    "id": "square-root-example",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "square-root-example": "source",
+          "square-root-output": "sample output"
+        }
+      }
+    ],
+    "language": "Fortran"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0019",
+    "id": "transcendence-demonstration",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "transcendence-demonstration": "source",
+          "transcendence-output": "sample output"
+        }
+      }
+    ],
+    "language": "Fortran"
+  },
+  {
+    "volume": "1984-10",
     "article": "0020",
     "id": "unit-conversion",
     "kind": "program",
@@ -203,6 +527,42 @@
     ],
     "language": "BASIC",
     "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0023",
+    "id": "address-book-initialization",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "address-book-initialization": "source"
+        },
+        "caption_block": "listings-initialization-listing-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0023",
+    "id": "address-book-main",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "address-book-main": "source",
+          "line-673-replacement": "replacement line 673",
+          "line-677-replacement": "replacement line 677"
+        },
+        "caption_block": "listings-main-listing-caption"
+      }
+    ],
+    "language": "BASIC"
   },
   {
     "volume": "1984-10",
@@ -338,6 +698,41 @@
   },
   {
     "volume": "1984-10",
+    "article": "0028",
+    "id": "basic-integration",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "basic-integration": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0028",
+    "id": "editor-assembly-report",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "editor-assembly-report": "assembler printout",
+          "editor-source": "assembly source"
+        }
+      }
+    ],
+    "language": "Z80 assembly",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-10",
     "article": "0032",
     "id": "superleague-full",
     "kind": "program",
@@ -386,6 +781,54 @@
     ],
     "language": "BASIC",
     "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0037",
+    "id": "english-education-replacement",
+    "kind": "program correction",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "english-education-replacement": "corrected text"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0037",
+    "id": "meteor-replacement",
+    "kind": "program correction",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "meteor-replacement": "corrected text"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0037",
+    "id": "apple-after",
+    "kind": "program correction",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "apple-after": "corrected bytes",
+          "apple-before": "original bytes as printed in the correction"
+        }
+      }
+    ]
   },
   {
     "volume": "1984-10",
