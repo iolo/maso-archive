@@ -66,7 +66,8 @@ class SourceListingPilotTests(unittest.TestCase):
             for figure in figures:
                 caption = figure.get('caption') or captions.get(figure.get('caption_block_id'), '')
                 mentions_listing = re.search(r"(?:리스트|listing)\s*\d", caption, re.I)
-                if not (numbered.match(caption) or mentions_listing):
+                listing_id = re.search(r'(?:^|[-_])(?:listing|dump|code|loader)(?:[-_0-9]|$)', figure['id'])
+                if not (numbered.match(caption) or mentions_listing or listing_id):
                     continue
                 if not figure['region_ids'] or set(figure['region_ids']) - covered[relative]:
                     unassigned.add((str(relative), figure['id']))
@@ -83,6 +84,22 @@ class SourceListingPilotTests(unittest.TestCase):
         # A prose closing mark and a screen with a disputed printed listing number.
         expected.add(('archive/pdf/1991-09/restoration/whole-issue/articles/0015', 'p286-closing-mark'))
         expected.add(('archive/pdf/1995-03/restoration/whole-issue/articles/0051', 'a-screen4'))
+        # Identifiers can also name compiler prompts, reference tables and illustrations.
+        for medium, volume, article, figures in [
+            ('pdf', '1984-08', '0016', ['opening-fortran-110-listing-file-screen-original-p110r05',
+                                        'opening-fortran-110-opening-code-screen-original-p110r19']),
+            ('pdf', '1992-12', '0034', ['p414-code-table-original']),
+            ('pdf', '1984-09', '0023', ['region-code-table']),
+            ('pdf', '1984-02', '0028', ['segment-01-loader-process']),
+            ('scans', '1984-11', '0018', ['c-listing-paper-illustration']),
+            ('pdf', '1984-12', '0002', ['listing-p32-photo']),
+            ('pdf', '1995-07', '0092', ['code-portrait']),
+            ('pdf', '1984-05', '0025', ['middle-a-figure-11-command-code', 'middle-a-figure-12-status-code']),
+            ('scans', '1987-01', '0003', ['punch-code']),
+            ('scans', '1987-12', '0039', ['code']),
+        ]:
+            package = f'archive/{medium}/{volume}/restoration/whole-issue/articles/{article}'
+            expected.update((package, figure) for figure in figures)
         self.assertEqual(unassigned, expected)
 
     def test_clean_offline_builds_and_reference_lookups(self):
