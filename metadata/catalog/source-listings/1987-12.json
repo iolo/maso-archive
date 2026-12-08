@@ -1,0 +1,661 @@
+[
+  {
+    "volume": "1987-12",
+    "article": "0003",
+    "id": "sa-sijak",
+    "label": "리스트 1 : 시작 차림표 프로그램 (sa-sijak.prg)",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "sa-sijak": "source"
+        }
+      }
+    ],
+    "language": "dBASE"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0003",
+    "id": "sa-ib",
+    "label": "리스트 2 : 급여 입력 및 수정 프로그램 (sa-ib.prg)",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "sa-ib": "source"
+        }
+      }
+    ],
+    "language": "dBASE"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0003",
+    "id": "sa-calc",
+    "label": "리스트 3 : 의료보험 계산 프로그램 (sa-calc.prg)",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "sa-calc": "source"
+        }
+      }
+    ],
+    "language": "dBASE"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0003",
+    "id": "sa-chk",
+    "label": "리스트 4 : 개인별 급여 및 세금액 확인 프로그램 (sa-chk.prg)",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "sa-chk": "source"
+        }
+      }
+    ],
+    "language": "dBASE"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0003",
+    "id": "sa-help",
+    "label": "리스트 5 : 급여관리 도움말 프로그램 (sa-help.prg)",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "sa-help": "source"
+        }
+      }
+    ],
+    "language": "dBASE"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0007",
+    "id": "RUNACAD1",
+    "label": "리스트1 : 배치 화일 RUNACAD1. BAT",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "RUNACAD1": "source"
+        }
+      }
+    ],
+    "language": "DOS batch"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0007",
+    "id": "RUNACAD2",
+    "label": "리스트2 : 배치 화일 RUNACAD2. BAT",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "RUNACAD2": "source"
+        }
+      }
+    ],
+    "language": "DOS batch"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0007",
+    "id": "RUNACAD3",
+    "label": "리스트3 : 배치 화일 RUNACAD3. BAT",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "RUNACAD3": "source"
+        }
+      }
+    ],
+    "language": "DOS batch"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0007",
+    "id": "RUNACAD4",
+    "label": "리스트4 : 배치 화일 RUNACAD4. BAT",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "RUNACAD4": "source"
+        }
+      }
+    ],
+    "language": "DOS batch"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0007",
+    "id": "RUNACAD5",
+    "label": "리스트5 : 배치 화일 RUNACAD5. BAT",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "RUNACAD5": "source"
+        }
+      }
+    ],
+    "language": "DOS batch"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0007",
+    "id": "OLD",
+    "label": "리스트6 : 명령어 스크립트 화일",
+    "kind": "command scripts",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "OLD": "OLD.SCR",
+          "NEW": "NEW.SCR"
+        }
+      }
+    ],
+    "language": "AutoCAD script"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0007",
+    "id": "RUNACAD7",
+    "label": "리스트7 : 배치 화일 RUNACAD7. BAT",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "RUNACAD7": "source"
+        }
+      }
+    ],
+    "language": "DOS batch"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0007",
+    "id": "remarks",
+    "label": "리스트8 : 주석을 담은 배치 화일",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "remarks": "source"
+        }
+      }
+    ],
+    "language": "DOS batch"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0007",
+    "id": "CHOP",
+    "label": "리스트9 : CHOP.LSP 화일",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "CHOP": "source"
+        }
+      }
+    ],
+    "language": "AutoLISP"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0007",
+    "id": "chop-session",
+    "label": "리스트10 : CHOP.LSP의 실행예",
+    "kind": "printed run example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "chop-session": "run transcript"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-12",
+    "article": "0007",
+    "id": "FINDWORD",
+    "label": "리스트11 : IF 함수를 사용한 FINDWORD",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "FINDWORD": "source"
+        }
+      }
+    ],
+    "language": "AutoLISP"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0008",
+    "id": "DAM-PC",
+    "label": "리스트 1-1 : 각도법을 이용한 IBM PC 호환기종용 베이직 프로그램",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "DAM-PC": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0008",
+    "id": "DAM-MSX",
+    "label": "리스트 1-2 : 각도법을 이용한 MSX 베이직 프로그램",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "DAM-MSX": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0008",
+    "id": "DAM-Apple",
+    "label": "리스트 1-3 : 각도법을 이용한 애플 호환기종용 베이직 프로그램",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "DAM-Apple": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0008",
+    "id": "AEM-PC",
+    "label": "리스트 2 : 배열법을 이용한 IBM PC 호환기종용 베이직 프로그램",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "AEM-PC": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0022",
+    "id": "BANNER",
+    "label": "리스트1 : BANNER.PAS",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "BANNER": "source"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0026",
+    "id": "list1",
+    "label": "리스트 1",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "list1": "addressed bytes"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-12",
+    "article": "0026",
+    "id": "list2",
+    "label": "리스트 2",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "list2": "addressed bytes"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-12",
+    "article": "0026",
+    "id": "list3",
+    "label": "리스트 3",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "list3": "addressed bytes"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-12",
+    "article": "0027",
+    "id": "WINDOWTEST",
+    "label": "그림 1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "WINDOWTEST": "source"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0027",
+    "id": "WINDOW",
+    "label": "리스트 1 : 윈도우를 가능하게 하는 프로시듀어들(WINDOW.SYS)",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "WINDOW": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-12",
+    "article": "0027",
+    "id": "MAKEWIND",
+    "label": "리스트 2 : Make Window에서 사용된 기계어 소스(MAKEWIND.PRN)",
+    "kind": "assembler printout",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "MAKEWIND": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-12",
+    "article": "0027",
+    "id": "CALCADDR",
+    "label": "리스트 3 : Calc Addr에서 사용된 기계어 소스(CALCADDR.PRN)",
+    "kind": "assembler printout",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "CALCADDR": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-12",
+    "article": "0027",
+    "id": "SWAPLINE",
+    "label": "리스트 4 : Swap Line에서 사용된 기계어 소스(SWAPLINE.PRN)",
+    "kind": "assembler printout",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "SWAPLINE": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-12",
+    "article": "0028",
+    "id": "CPS2",
+    "label": "CPS2.PAS",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "CPS2": "source"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0028",
+    "id": "DEFINE",
+    "label": "DEFINE.H",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "DEFINE": "source"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0028",
+    "id": "SCREEN",
+    "label": "SCREEN.H",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "SCREEN": "source"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0028",
+    "id": "DISK",
+    "label": "DISK.H",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "DISK": "source"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0028",
+    "id": "INQ",
+    "label": "INQ.H",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "INQ": "source"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0028",
+    "id": "DISP",
+    "label": "DISP.H",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "DISP": "source"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0028",
+    "id": "MAIN",
+    "label": "MAIN.H",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "MAIN": "source"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0028",
+    "id": "SED",
+    "label": "SED.H",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "SED": "source"
+        }
+      }
+    ],
+    "language": "Pascal"
+  }
+]

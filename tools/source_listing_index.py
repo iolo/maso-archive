@@ -92,6 +92,10 @@ def witness(spec, volume, article):
                     ids.extend(items[item_id]['region_ids'])
                 record = dict(role=role, filename=form.get('basename', key) + '.' + form['format'],
                               recipe_id=key, reading=str(reading_path), items=item_ids)
+                if 'item_slices' in form:
+                    record['item_slices'] = form['item_slices']
+                if 'item_rows' in form:
+                    record['item_rows'] = form['item_rows']
                 if 'excerpt' in form:
                     item_id, = item_ids
                     text = items[item_id]['text']

@@ -12392,3 +12392,5 @@ March 1984 article 0019, 자동실행 테이프의 전모, accounts for 26 expor
 March 1984 article 0023, 심층적 회귀분석, accounts for fifty exports. Each paper witness supplies the regression program, seventeen sample screens, and seven BASIC input examples. The screen exports are associated with the program, while each input example has its own entry. The offline test verifies eighteen forms for each program witness.
 
 The March 1984 export review accounts for all 261 recipes. Article 0001 includes both paper witnesses for the Korean-command interpreter, including the table formats, support dump, and demonstration session. Article 0026 associates the GUEST.DBF creation and structure report from the scan. The offline test verifies 175 listing witnesses and zero pending March exports. Figure-only discovery remains open.
+
+December 1987 articles 0003, 0007, 0008, 0022, and 0026–0028 account for 38 export recipes. The index retains row selections where a reading item contains portions of different files. AutoCAD Listing 6 groups OLD.SCR and NEW.SCR under their shared caption. The offline test verifies their separate row intervals within the same reading item.
