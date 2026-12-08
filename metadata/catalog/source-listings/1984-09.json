@@ -336,6 +336,88 @@
   },
   {
     "volume": "1984-09",
+    "article": "0018",
+    "id": "z80-listing-one",
+    "kind": "assembly listing",
+    "language": "Z80 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "z80-listing-one-addressed": "assembler printout",
+          "z80-listing-one-source": "assembly source",
+          "z80-listing-one-hex-dump": "addressed dump"
+        },
+        "caption_block": "opening-p99r05-text",
+        "related_figures": [
+          "opening-z80-listing-one-sample-output"
+        ]
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0018",
+    "id": "z80-listing-two",
+    "kind": "assembly listing",
+    "language": "Z80 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "z80-listing-two-addressed": "assembler printout",
+          "z80-listing-two-source": "assembly source",
+          "z80-listing-two-hex-dump": "addressed dump"
+        },
+        "related_figures": [
+          "middle-z80-list-two-sample-output"
+        ]
+      }
+    ],
+    "label": "리스트 2"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0018",
+    "id": "z80-listing-three",
+    "kind": "assembly listing",
+    "language": "Z80 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "z80-listing-three-addressed": "assembler printout",
+          "z80-listing-three-source": "assembly source",
+          "z80-listing-three-hex-dump": "addressed dump"
+        },
+        "caption_block": "middle-p105r02-text"
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0018",
+    "id": "z80-listing-four",
+    "kind": "assembly listing",
+    "language": "Z80 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "z80-listing-four-addressed": "assembler printout",
+          "z80-listing-four-source": "assembly source",
+          "z80-listing-four-hex-dump": "addressed dump"
+        },
+        "caption_block": "middle-p108r03-text"
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
     "article": "0019",
     "id": "fortran-list-one-basic-multiplication",
     "kind": "program",

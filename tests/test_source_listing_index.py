@@ -21,7 +21,7 @@ class SourceListingPilotTests(unittest.TestCase):
             inputs.extend(f'metadata/catalog/source-listings/{v}.json' for v in ('1984-03', '1984-04', '1984-09', '1984-10', '1984-11', '1991-09'))
             for catalog in ('1984-03', '1984-03-scans', '1984-09', '1984-10', '1984-11', '1991-09'):
                 inputs.append(f'metadata/catalog/logical-lines/{catalog}.json')
-            for article in ('0006', '0007', '0008', '0009', '0010', '0011', '0015', '0017', '0019', '0020', '0024',
+            for article in ('0006', '0007', '0008', '0009', '0010', '0011', '0015', '0017', '0018', '0019', '0020', '0024',
                             '0028', '0030', '0032', '0033', '0034', '0040', '0043'):
                 inputs.append(f'archive/pdf/1984-09/restoration/whole-issue/articles/{article}/article.json')
             for medium, volume, article, file in [
@@ -138,6 +138,12 @@ class SourceListingPilotTests(unittest.TestCase):
                 block, = form['blocks']
                 source = next(b['text'] for b in article_text['blocks'] if b['id'] == block)
                 self.assertEqual(source[slice(*form['character_range'])].strip(), expected)
+            z80 = [e for e in entries if e['volume'] == '1984-09' and e['article'] == '0018']
+            self.assertEqual(len(z80), 4)
+            for listing in z80:
+                printed, source, dump = listing['witnesses'][0]['forms']
+                self.assertEqual(printed['blocks'], source['blocks'])
+                self.assertTrue(set(dump['blocks']).isdisjoint(printed['blocks']))
             inferno = [e for e in entries if e['volume'] == '1984-09' and e['article'] == '0010']
             self.assertEqual([e['label'] for e in inferno],
                              ['리스트 1. NIBBLE INFERNO', '리스트 2. INFERNO SHAPES', '리스트 3. INFERNO OBJ'])
