@@ -660,6 +660,131 @@
   },
   {
     "volume": "1984-03",
+    "article": "0030",
+    "id": "opening-listing-one",
+    "kind": "assembler listing",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "opening-listing-one": "assembler listing"
+        },
+        "caption_block": "opening-listing-one-caption"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "p206-listing1": "assembler listing"
+        },
+        "caption_block": "p206-listing1-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0030",
+    "id": "p207-spc-character-example",
+    "kind": "code example",
+    "language": "Z80 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "p207-spc-character-example": "code example"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "p207-spc-character-example": "code example"
+        }
+      }
+    ],
+    "label": "LD A, 44H"
+  },
+  {
+    "volume": "1984-03",
+    "article": "0030",
+    "id": "ending-listing-two",
+    "kind": "assembler listing",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "ending-listing-two": "assembler listing"
+        },
+        "caption_block": "ending-listing-two-caption"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "p208-listing2": "assembler listing"
+        },
+        "caption_block": "p208-listing2-caption"
+      }
+    ],
+    "witness_note": "The restored assembler columns differ in spacing between the PDF and scan witnesses."
+  },
+  {
+    "volume": "1984-03",
+    "article": "0030",
+    "id": "p209-z80-example",
+    "kind": "code example",
+    "language": "Z80 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "p209-z80-example": "code example"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "p209-z80-example": "code example"
+        }
+      }
+    ],
+    "label": "LD DE, START ADDRESS"
+  },
+  {
+    "volume": "1984-03",
+    "article": "0030",
+    "id": "ending-listing-three",
+    "kind": "assembler listing",
+    "language": "Z80 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "ending-listing-three": "assembler listing"
+        },
+        "caption_block": "ending-listing-three-caption"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "p209-listing3": "assembler listing"
+        },
+        "caption_block": "p209-listing3-caption"
+      }
+    ],
+    "witness_note": "The restored assembler columns differ in spacing between the PDF and scan witnesses."
+  },
+  {
+    "volume": "1984-03",
     "article": "0035",
     "id": "program",
     "label": "한글 워드 프로세서 프로그램",
