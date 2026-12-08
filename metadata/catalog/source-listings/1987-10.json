@@ -2202,6 +2202,26 @@
   {
     "volume": "1987-10",
     "article": "0017",
+    "id": "window-program-outline",
+    "kind": "code example",
+    "language": "Pascal",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "source_panels": [
+          "f2"
+        ],
+        "reading_excerpt": {
+          "item": "f2"
+        },
+        "caption_item": "c2"
+      }
+    ]
+  },
+  {
+    "volume": "1987-10",
+    "article": "0017",
     "id": "svar",
     "kind": "code example",
     "witnesses": [
@@ -4177,25 +4197,5 @@
       }
     ],
     "language": "Pascal"
-  },
-  {
-    "volume": "1987-10",
-    "article": "0017",
-    "id": "window-program-outline",
-    "kind": "code example",
-    "language": "Pascal",
-    "witnesses": [
-      {
-        "medium": "scans",
-        "reading_items": true,
-        "source_panels": [
-          "f2"
-        ],
-        "reading_excerpt": {
-          "item": "f2"
-        },
-        "caption_item": "c2"
-      }
-    ]
   }
 ]

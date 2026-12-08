@@ -1160,6 +1160,48 @@
   {
     "volume": "1987-06",
     "article": "0012",
+    "id": "fig3-apple",
+    "kind": "code example",
+    "label": "애플 소프트 베이직",
+    "language": "Applesoft BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "source_panels": [
+          "fig3"
+        ],
+        "reading_excerpt": {
+          "item": "fig3",
+          "text": "10 B = 1234567.8999999 / 20 PRINT B"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-06",
+    "article": "0012",
+    "id": "fig3-msx",
+    "kind": "code example",
+    "label": "MSX 베이직",
+    "language": "MSX BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "source_panels": [
+          "fig3"
+        ],
+        "reading_excerpt": {
+          "item": "fig3",
+          "text": "10 B = 1234567.8999999# / 20 PRINT B"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-06",
+    "article": "0012",
     "id": "dump",
     "kind": "addressed dump",
     "witnesses": [
