@@ -1,4 +1,6 @@
 import json
+import re
+from collections import defaultdict
 import shutil
 import tempfile
 import unittest
@@ -9,6 +11,49 @@ from tools import source_listing_index as index
 
 
 class SourceListingPilotTests(unittest.TestCase):
+    def assert_numbered_figure_coverage(self, root, entries, candidates):
+        covered = defaultdict(set)
+        related = defaultdict(set)
+        for entry in entries:
+            for witness in entry['witnesses']:
+                folder = Path(witness['package']).parent
+                covered[folder].update(r['region'] for r in witness['regions'])
+                for reference in witness['figure_references']:
+                    covered[folder].update(reference['regions'])
+                related[folder].update(witness['related_figures'])
+        for candidate in candidates:
+            support = candidate.get('supporting_material')
+            if support:
+                covered[Path(support['package']).parent].update(r['region'] for r in support['regions'])
+
+        unassigned = set()
+        numbered = re.compile(r'^\s*[<〈(\[]?\s*(?:리스트|listing|list)\s*\d', re.I)
+        for folder in root.glob('archive/*/*/restoration/whole-issue/articles/[0-9][0-9][0-9][0-9]'):
+            package = folder / 'article.json'
+            if not package.exists():
+                package = folder / 'map.json'
+            if not package.exists():
+                continue
+            doc = json.loads(package.read_text())
+            items = doc.get('blocks', [])
+            reading = folder / 'reading.json'
+            if reading.exists():
+                items = items + json.loads(reading.read_text())['items']
+            captions = {item['id']: item.get('text', '') for item in items}
+            figures = doc['figures'] + [item for item in items if item.get('kind') == 'figure']
+            relative = folder.relative_to(root)
+            for figure in figures:
+                caption = figure.get('caption') or captions.get(figure.get('caption_block_id'), '')
+                if not numbered.match(caption) or figure['id'] in related[relative]:
+                    continue
+                if not figure['region_ids'] or set(figure['region_ids']) - covered[relative]:
+                    unassigned.add((str(relative), figure['id']))
+
+        # The numbered CompuServe menu and forum directory are service references.
+        compuserve = 'archive/pdf/1991-08/restoration/whole-issue/articles/0007'
+        self.assertEqual(unassigned, {(compuserve, figure) for figure in
+                                     ('a-p159-list1-image', 'b-p161-list2-image', 'b-p162-list2-image')})
+
     def test_clean_offline_builds_and_reference_lookups(self):
         with tempfile.TemporaryDirectory() as folder:
             root = Path(folder)
@@ -47,6 +92,7 @@ class SourceListingPilotTests(unittest.TestCase):
             self.assertEqual(len(candidates), 7756)
             self.assertTrue(all(c['pending_exports'] == 0 for c in coverage.values()))
             entries = json.loads((root / 'one/index.json').read_text())
+            self.assert_numbered_figure_coverage(root, entries, candidates)
             previous_page = {}
             for entry in entries:
                 primary = entry['witnesses'][0]
