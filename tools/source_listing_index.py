@@ -530,6 +530,9 @@ def build(output):
             )
             location = ', '.join(pages)
             lines.append(f"- {w['medium']} · {location} · {names} · `{w['package']}`")
+            related = w['related_figures']
+            if related:
+                lines.append('  - Related figures · ' + ', '.join(f'`{figure}`' for figure in related))
             if w['availability'] == 'image only':
                 for region in w['regions']:
                     panel = f"  - `{region['region']}`"

@@ -2,6 +2,78 @@
   {
     "volume": "1987-04",
     "article": "0001",
+    "id": "trace-target",
+    "label": "타겟프로그램",
+    "kind": "code example",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "source_panels": [
+          "fig2"
+        ],
+        "reading_excerpt": {
+          "item": "fig2",
+          "text": "LDA $26 / STA $27"
+        },
+        "related_figures": [
+          "fig3"
+        ]
+      }
+    ]
+  },
+  {
+    "volume": "1987-04",
+    "article": "0001",
+    "id": "initbl-template",
+    "label": "비어 있는 INITBL",
+    "kind": "code example",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "source_panels": [
+          "fig4"
+        ],
+        "reading_excerpt": {
+          "item": "fig4",
+          "rows": [
+            3,
+            7
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-04",
+    "article": "0001",
+    "id": "initbl-beq",
+    "label": "BEQ명령을 읽은 INITBL",
+    "kind": "code example",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "source_panels": [
+          "fig4"
+        ],
+        "reading_excerpt": {
+          "item": "fig4",
+          "rows": [
+            10,
+            13
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-04",
+    "article": "0001",
     "id": "l1",
     "kind": "program",
     "witnesses": [
@@ -53,7 +125,12 @@
           "fig10",
           "fig11",
           "fig15",
-          "fig16"
+          "fig16",
+          "fig12",
+          "fig13",
+          "fig14",
+          "fig17",
+          "decimalscreen"
         ]
       }
     ],
@@ -89,7 +166,10 @@
         "forms": {
           "loader": "source"
         },
-        "caption_item": "bas1"
+        "caption_item": "bas1",
+        "related_figures": [
+          "fig18"
+        ]
       }
     ],
     "language": "BASIC"

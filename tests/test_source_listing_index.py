@@ -310,6 +310,7 @@ class SourceListingPilotTests(unittest.TestCase):
             self.assertIn('  - `p164r05` · row addresses 7160–71C0', human_index)
             self.assertIn('  - `ending-mc200-test-code` · printed rows 4–9', human_index)
             self.assertIn('  - `p252r09`', human_index)
+            self.assertIn('  - Related figures · `b-flow-4`', human_index)
             self.assertIn('scans · scan index 152, page 150 · dog-a-107', human_index)
             self.assertIn('pdf · page 293, PDF index 295 · ', human_index)
             self.assertIn('printed filename `SPECIAL`', human_index)
