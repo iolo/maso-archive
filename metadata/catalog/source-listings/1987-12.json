@@ -48,7 +48,10 @@
         "reading_items": true,
         "forms": {
           "demo": "program"
-        }
+        },
+        "related_figures": [
+          "p039-02"
+        ]
       }
     ],
     "language": "BASIC"
@@ -903,7 +906,8 @@
           "WINDOW": "source"
         }
       }
-    ]
+    ],
+    "printed_filename": "WINDOW.SYS"
   },
   {
     "volume": "1987-12",
@@ -920,7 +924,8 @@
           "MAKEWIND": "source"
         }
       }
-    ]
+    ],
+    "printed_filename": "MAKEWIND.PRN"
   },
   {
     "volume": "1987-12",
@@ -937,7 +942,8 @@
           "CALCADDR": "source"
         }
       }
-    ]
+    ],
+    "printed_filename": "CALCADDR.PRN"
   },
   {
     "volume": "1987-12",
@@ -954,7 +960,8 @@
           "SWAPLINE": "source"
         }
       }
-    ]
+    ],
+    "printed_filename": "SWAPLINE.PRN"
   },
   {
     "volume": "1987-12",
@@ -969,7 +976,11 @@
         "reading_items": true,
         "forms": {
           "CPS2": "source"
-        }
+        },
+        "related_figures": [
+          "p215-04",
+          "p216-02"
+        ]
       }
     ],
     "language": "Pascal"

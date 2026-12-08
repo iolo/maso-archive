@@ -2644,7 +2644,8 @@
         "caption_item": "cap1"
       }
     ],
-    "language": "Pascal"
+    "language": "Pascal",
+    "printed_filename": "ISR.PAS"
   },
   {
     "volume": "1987-06",
@@ -2659,10 +2660,14 @@
         "forms": {
           "RES1": "source"
         },
-        "caption_item": "cap2"
+        "caption_item": "cap2",
+        "related_figures": [
+          "f2"
+        ]
       }
     ],
-    "language": "Pascal"
+    "language": "Pascal",
+    "printed_filename": "RES1.PAS"
   },
   {
     "volume": "1987-06",
@@ -2680,7 +2685,8 @@
         "caption_item": "cap3"
       }
     ],
-    "language": "Pascal"
+    "language": "Pascal",
+    "printed_filename": "UNDO.PAS"
   },
   {
     "volume": "1987-06",

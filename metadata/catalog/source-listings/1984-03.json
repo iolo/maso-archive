@@ -2037,7 +2037,10 @@
         "forms": {
           "ending-adc-equates": "annotated listing",
           "adc-program": "source"
-        }
+        },
+        "facsimile_panels": [
+          "ending-adc-flowchart"
+        ]
       },
       {
         "medium": "scans",

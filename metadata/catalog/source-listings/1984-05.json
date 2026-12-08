@@ -1618,7 +1618,10 @@
         "catalog": "1984-05",
         "forms": {
           "loader-monitor": "monitor commands"
-        }
+        },
+        "facsimile_panels": [
+          "table-2-loader-panel"
+        ]
       }
     ]
   },
