@@ -895,6 +895,60 @@
   },
   {
     "volume": "1984-08",
+    "article": "0013",
+    "id": "english-list1",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "english-list1": "source",
+          "example-300": "example discussed in the article",
+          "example-650": "example discussed in the article"
+        },
+        "caption_block": "middle-english-76-list1-caption-p76r12"
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0013",
+    "id": "english-list2",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "english-list2": "source",
+          "example-197": "example discussed in the article"
+        },
+        "caption_block": "listings-english-81-list2-caption-p81r17"
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0013",
+    "id": "english-list3",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "english-list3": "source"
+        },
+        "caption_block": "listings-english-84-list3-caption-p84r09"
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
     "article": "0015",
     "id": "graphics-circle-program",
     "kind": "program example",
@@ -2301,5 +2355,168 @@
       }
     ],
     "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0043",
+    "id": "test-program-one",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "test-program-one": "source",
+          "hgr-command": "example discussed in the article",
+          "loop-commands": "example discussed in the article"
+        }
+      }
+    ],
+    "label": "프로그램 리스트 1"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0043",
+    "id": "listing-two",
+    "kind": "disassembly",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "listing-two": "disassembly"
+        },
+        "caption_block": "listing-two-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0043",
+    "id": "listing-three",
+    "kind": "disassembly",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "listing-three": "disassembly",
+          "zero-page-example": "example discussed in the article",
+          "zero-page-load": "example discussed in the article"
+        },
+        "caption_block": "listing-three-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0043",
+    "id": "listing-four",
+    "kind": "disassembly",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "listing-four": "disassembly",
+          "index-register-example": "example discussed in the article",
+          "indexed-store-example": "example discussed in the article",
+          "indexed-load-example": "example discussed in the article"
+        },
+        "caption_block": "listing-four-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0043",
+    "id": "listing-five",
+    "kind": "disassembly",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "listing-five": "disassembly",
+          "absolute-load": "example discussed in the article"
+        },
+        "caption_block": "listing-five-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0043",
+    "id": "listing-six",
+    "kind": "disassembly",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "listing-six": "disassembly"
+        },
+        "caption_block": "listing-six-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0043",
+    "id": "listing-seven",
+    "kind": "disassembly",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "listing-seven": "disassembly"
+        },
+        "caption_block": "listing-seven-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0043",
+    "id": "listing-eight",
+    "kind": "disassembly",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "listing-eight": "disassembly",
+          "indirect-x-example": "example discussed in the article"
+        },
+        "caption_block": "listing-eight-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0043",
+    "id": "listing-nine",
+    "kind": "disassembly",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "listing-nine": "disassembly",
+          "indirect-y-example": "example discussed in the article"
+        },
+        "caption_block": "listing-nine-caption"
+      }
+    ]
   }
 ]
