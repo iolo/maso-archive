@@ -23,7 +23,7 @@ class SourceListingPilotTests(unittest.TestCase):
             inputs.extend([november_catalog, 'metadata/catalog/logical-lines/1983-11.json'])
             for article in sorted({e['article'] for e in json.loads((index.ROOT / november_catalog).read_text())}):
                 inputs.append(f'archive/pdf/1983-11/restoration/whole-issue/articles/{article}/article.json')
-            for article in ('0003', '0004', '0006', '0007', '0008', '0009', '0010', '0011', '0012', '0013', '0015', '0018', '0019', '0021', '0025', '0028', '0030', '0032', '0033', '0035', '0036', '0041', '0042'):
+            for article in ('0003', '0004', '0006', '0007', '0008', '0009', '0010', '0011', '0012', '0013', '0015', '0018', '0019', '0021', '0023', '0025', '0028', '0030', '0032', '0033', '0035', '0036', '0041', '0042'):
                 for medium in ('pdf', 'scans'):
                     inputs.append(f'archive/{medium}/1984-03/restoration/whole-issue/articles/{article}/article.json')
             december = json.loads((index.ROOT / 'metadata/catalog/source-listings/1983-12.json').read_text())
@@ -60,7 +60,7 @@ class SourceListingPilotTests(unittest.TestCase):
                 self.assertEqual((root / 'one' / filename).read_bytes(), (root / 'nested/two' / filename).read_bytes())
             candidates = json.loads((root / 'one/export-candidates.json').read_text())
             coverage = json.loads((root / 'one/coverage.json').read_text())
-            self.assertEqual(coverage['1984-03']['paper_witnesses'], 130)
+            self.assertEqual(coverage['1984-03']['paper_witnesses'], 146)
             self.assertEqual(coverage['1984-09']['image_only_listings'], 2)
             for volume, counts in coverage.items():
                 total = sum(c['volume'] == volume for c in candidates)
@@ -119,6 +119,10 @@ class SourceListingPilotTests(unittest.TestCase):
             tape, = [e for e in entries if e['key'] == '1984-03/0019/opening-additional-dump']
             self.assertEqual([w['forms'][1]['recipe_id'] for w in tape['witnesses']],
                              ['opening-screen-code-image', 'opening-screen-code-image-text'])
+            regression, = [e for e in entries if e['key'] == '1984-03/0023/program']
+            for witness in regression['witnesses']:
+                self.assertEqual(len(witness['forms']), 18)
+                self.assertEqual(witness['forms'][0]['role'], 'source')
             conversion, = [e for e in entries if e['key'] == '1984-03/0015/conversion-listing-a']
             for witness in conversion['witnesses']:
                 self.assertEqual([f['recipe_id'] for f in witness['forms']],

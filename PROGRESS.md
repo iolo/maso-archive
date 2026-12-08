@@ -12388,3 +12388,5 @@ March 1984 article 0021, 기계어 강좌, accounts for ten exports across three
 March 1984 article 0015, 베이직 강좌, accounts for thirty exports under eleven entries across both paper witnesses. The conversion program retains its two printed line 110 variants. The password example includes its line 30 extension and the SPC-1000 character example includes its position and display statements. The offline test verifies both conversion-program recipe groups.
 
 March 1984 article 0019, 자동실행 테이프의 전모, accounts for 26 exports under seven entries. Each automatic-loading example retains its keyboard-code and screen-code forms. The main program also identifies its monitor input and sample run. The offline test verifies the screen form's separate figure-panel and text-block recipes across the two witnesses.
+
+March 1984 article 0023, 심층적 회귀분석, accounts for fifty exports. Each paper witness supplies the regression program, seventeen sample screens, and seven BASIC input examples. The screen exports are associated with the program, while each input example has its own entry. The offline test verifies eighteen forms for each program witness.

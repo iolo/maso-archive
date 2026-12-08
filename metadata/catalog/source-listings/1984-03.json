@@ -1213,6 +1213,232 @@
   },
   {
     "volume": "1984-03",
+    "article": "0023",
+    "id": "opening-basic-data",
+    "label": "9000 DATA 16,3,0,2,1,1",
+    "kind": "input data example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "opening-basic-data": "BASIC DATA statements"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "a-basic-data": "BASIC DATA statements"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0023",
+    "id": "regression-input-example",
+    "label": "9000 DATA 16,3,0,2,0,0",
+    "kind": "input data example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "regression-input-example": "BASIC DATA statements"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "regression-input-example": "BASIC DATA statements"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0023",
+    "id": "alternate-input-example",
+    "label": "9000 DATA 16,3,0,1,0,0",
+    "kind": "input data example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "alternate-input-example": "BASIC DATA statements"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "alternate-input-example": "BASIC DATA statements"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0023",
+    "id": "examples-insurance-basic-data",
+    "label": "보험회사 문제",
+    "kind": "input data example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "examples-insurance-basic-data": "BASIC DATA statements"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "b-insurance-basic-data": "BASIC DATA statements"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0023",
+    "id": "listing-opening-tire-data",
+    "label": "타이어회사 문제",
+    "kind": "input data example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "listing-opening-tire-data": "BASIC DATA statements"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "c-tire-data": "BASIC DATA statements"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0023",
+    "id": "tire-data-key",
+    "label": "9010 DATA D(1,1), D(2,1)",
+    "kind": "input data example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "tire-data-key": "BASIC DATA statements"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "tire-data-key": "BASIC DATA statements"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0023",
+    "id": "listing-opening-equations-data",
+    "label": "연립방정식의 풀이",
+    "kind": "input data example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "listing-opening-equations-data": "BASIC DATA statements"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "c-equations-data": "BASIC DATA statements"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0023",
+    "id": "program",
+    "label": "MULTIPLE REGRESSION",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "program": "source",
+          "opening-screen-input": "sample screen: input",
+          "opening-screen-variables": "sample screen: variables",
+          "opening-screen-matrix": "sample screen: matrix",
+          "opening-screen-data-prompt": "sample screen: data-prompt",
+          "opening-screen-counts": "sample screen: counts",
+          "opening-screen-original": "sample screen: original",
+          "opening-screen-index": "sample screen: index",
+          "examples-screen-summary": "sample screen: summary",
+          "examples-screen-menu": "sample screen: menu",
+          "examples-screen-original": "sample screen: original",
+          "examples-screen-fitted": "sample screen: fitted",
+          "examples-screen-anova": "sample screen: anova",
+          "examples-screen-correlation": "sample screen: correlation",
+          "examples-screen-prediction-input": "sample screen: prediction-input",
+          "examples-screen-prediction": "sample screen: prediction",
+          "examples-screen-xx": "sample screen: xx",
+          "examples-screen-t": "sample screen: t"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "program": "source",
+          "a-screen-input": "sample screen: input",
+          "a-screen-variables": "sample screen: variables",
+          "a-screen-matrix": "sample screen: matrix",
+          "a-screen-data-prompt": "sample screen: data-prompt",
+          "a-screen-counts": "sample screen: counts",
+          "a-screen-original": "sample screen: original",
+          "a-screen-index": "sample screen: index",
+          "b-screen-summary": "sample screen: summary",
+          "b-screen-menu": "sample screen: menu",
+          "b-screen-original": "sample screen: original",
+          "b-screen-fitted": "sample screen: fitted",
+          "b-screen-anova": "sample screen: anova",
+          "b-screen-correlation": "sample screen: correlation",
+          "b-screen-prediction-input": "sample screen: prediction-input",
+          "b-screen-prediction": "sample screen: prediction",
+          "b-screen-xx": "sample screen: xx",
+          "b-screen-t": "sample screen: t"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
     "article": "0025",
     "id": "program",
     "label": "서북 편란법",
