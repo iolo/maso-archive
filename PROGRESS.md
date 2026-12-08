@@ -12378,3 +12378,5 @@ March 1984 articles 0003 and 0004 add nine listings across eighteen paper witnes
 March 1984 articles 0018, 0041, and 0042 add eight paired entries. Figures 14 and 15 have separate printed captions for assembly source and assembler output. The errata and Q&A entries retain each witness's recipe identifiers, including the two distinct placeholders in corrected line 870. The offline test verifies the erratum lookup across both recipe names.
 
 March 1984 article 0030, 기계어 테크닉, has three numbered listings and two shorter assembly examples on pages 206–209. All five entries retain separate PDF and scan recipes. The short examples are prose excerpts in the PDF and standalone blocks in the scan. The offline build verifies their interleaved printed order.
+
+March 1984 articles 0032 and 0033 account for fifteen exports across two program entries. SHAPE MANIPULATE retains its optional error handler and four sample-session excerpts in each witness. The ADC routine links the annotated PDF listing and source export with the scan instruction listing. The offline build verifies the two PDF forms and one scan form for the ADC routine.

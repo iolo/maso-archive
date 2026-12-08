@@ -785,6 +785,67 @@
   },
   {
     "volume": "1984-03",
+    "article": "0032",
+    "id": "program",
+    "label": "SHAPE MANIPULATE",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "program": "source",
+          "patch": "optional error handler",
+          "p227-session-title": "sample session: title",
+          "p227-session-initialize": "sample session: initialize",
+          "p227-session-create": "sample session: create",
+          "p227-session-load-review": "sample session: load-review"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "program": "source",
+          "patch": "optional error handler",
+          "b-p227-session-title": "sample session: title",
+          "b-p227-session-initialize": "sample session: initialize",
+          "b-p227-session-create": "sample session: create",
+          "b-p227-session-load-review": "sample session: load-review"
+        }
+      }
+    ],
+    "witness_note": "The PDF keeps four session excerpts in prose blocks. The scan has separate blocks for the same session."
+  },
+  {
+    "volume": "1984-03",
+    "article": "0033",
+    "id": "adc-program",
+    "label": "ADC",
+    "kind": "program",
+    "language": "8080 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "ending-adc-equates": "annotated listing",
+          "adc-program": "source"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "ending-adc-equates": "instruction listing"
+        }
+      }
+    ],
+    "witness_note": "The PDF listing includes Korean instruction comments and clock counts. The scan export preserves the equates and instructions with blank separators."
+  },
+  {
+    "volume": "1984-03",
     "article": "0035",
     "id": "program",
     "label": "한글 워드 프로세서 프로그램",
