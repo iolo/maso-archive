@@ -1024,6 +1024,154 @@
   },
   {
     "volume": "1985-05",
+    "article": "0025",
+    "id": "apple-demo-1",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-05",
+        "reading_items": true,
+        "caption_item": "apple-label-1",
+        "forms": {
+          "apple-demo-1": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-05",
+    "article": "0025",
+    "id": "spc-demo-1",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-05",
+        "reading_items": true,
+        "caption_item": "spc-label-1",
+        "forms": {
+          "spc-demo-1": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-05",
+    "article": "0025",
+    "id": "init",
+    "kind": "disassembly",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-05",
+        "reading_items": true,
+        "caption_item": "init-label-1",
+        "forms": {
+          "command-disassembly": "section of shared disassembly"
+        },
+        "export_sections": {
+          "command-disassembly": [
+            "init-1"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-05",
+    "article": "0025",
+    "id": "poke",
+    "kind": "disassembly",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-05",
+        "reading_items": true,
+        "caption_item": "poke-label-1",
+        "forms": {
+          "command-disassembly": "section of shared disassembly"
+        },
+        "export_sections": {
+          "command-disassembly": [
+            "poke-1"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-05",
+    "article": "0025",
+    "id": "print",
+    "kind": "disassembly",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-05",
+        "reading_items": true,
+        "caption_item": "print-label-1",
+        "forms": {
+          "command-disassembly": "section of shared disassembly"
+        },
+        "export_sections": {
+          "command-disassembly": [
+            "print-1"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-05",
+    "article": "0025",
+    "id": "list",
+    "kind": "disassembly",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-05",
+        "reading_items": true,
+        "caption_item": "list-label-1",
+        "forms": {
+          "command-disassembly": "section of shared disassembly"
+        },
+        "export_sections": {
+          "command-disassembly": [
+            "list-a-1",
+            "list-b-1",
+            "list-c-1"
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-05",
+    "article": "0025",
+    "id": "test-1",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-05",
+        "reading_items": true,
+        "caption_item": "test-label-1",
+        "forms": {
+          "test-1": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-05",
     "article": "0026",
     "id": "original-kdt",
     "kind": "addressed dump",

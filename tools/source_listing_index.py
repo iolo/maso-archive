@@ -108,10 +108,21 @@ def witness(spec, volume, article, read=read):
                                       reading=str(path), items=[corrected_item['id']]))
                     continue
                 item_ids = form['items'] if 'items' in form else [form['block']]
+                shared_items = spec.get('export_sections', {}).get(key)
+                if shared_items is not None:
+                    if not shared_items or any(item not in item_ids for item in shared_items):
+                        raise ValueError(f'Invalid shared export section for {key}')
+                    section_start = item_ids.index(shared_items[0])
+                    if item_ids[section_start:section_start + len(shared_items)] != shared_items:
+                        raise ValueError(f'Noncontiguous shared export section for {key}')
+                    export_items = item_ids
+                    item_ids = shared_items
                 for item_id in item_ids:
                     ids.extend(items[item_id]['region_ids'])
                 record = dict(role=role, filename=filename,
                               recipe_id=key, reading=str(reading_path), items=item_ids)
+                if shared_items is not None:
+                    record['export_items'] = export_items
                 if 'prose_rows' in form:
                     item_id, = item_ids
                     first, last = form['prose_rows']
@@ -234,9 +245,7 @@ def candidate_inventory(entries, supporting):
         for witness_record in entry['witnesses']:
             for form in witness_record['forms']:
                 key = (witness_record['review_record'], entry['article'], form['recipe_id'])
-                if key in owners:
-                    raise ValueError(f'Export form has multiple listing owners: {key}')
-                owners[key] = (entry['key'], form['filename'])
+                owners.setdefault(key, []).append((entry['key'], form))
 
     candidates = []
     files = set()
@@ -247,9 +256,16 @@ def candidate_inventory(entries, supporting):
         files.add(file_key)
         key = (candidate['catalog'], candidate['article'], candidate['recipe_id'])
         owner = owners.pop(key, None)
-        if owner and candidate['filename'] != owner[1]:
+        if owner and any(candidate['filename'] != form['filename'] for _, form in owner):
             raise ValueError(f'Export filename differs for {key}')
-        candidate['listing_key'] = owner[0] if owner else None
+        candidate['listing_key'] = owner[0][0] if owner and len(owner) == 1 else None
+        if owner and (len(owner) > 1 or 'export_items' in owner[0][1]):
+            expected = owner[0][1].get('export_items')
+            if not expected or any(form.get('export_items') != expected for _, form in owner):
+                raise ValueError(f'Missing shared export sections for {key}')
+            if [item for _, form in owner for item in form['items']] != expected:
+                raise ValueError(f'Shared export sections differ from recipe order for {key}')
+            candidate['listing_keys'] = [listing for listing, _ in owner]
         if key in supporting:
             if owner:
                 raise ValueError(f'Supporting export also has a listing owner: {key}')
@@ -305,7 +321,7 @@ def volume_coverage(entries, candidates):
     for candidate in candidates:
         row = rows[candidate['volume']]
         row['export_candidates'] += 1
-        field = 'pending_exports' if candidate['listing_key'] is None else 'associated_exports'
+        field = 'pending_exports' if not (candidate['listing_key'] or candidate.get('listing_keys')) else 'associated_exports'
         if 'supporting_material' in candidate:
             field = 'supporting_exports'
         row[field] += 1
