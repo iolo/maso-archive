@@ -1,6 +1,330 @@
 [
   {
     "volume": "1984-02",
+    "article": "0001",
+    "id": "segment-01-expansion-command",
+    "kind": "BASIC example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "segment-01-expansion-command": "source example"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0001",
+    "id": "segment-01-rom-on-command",
+    "kind": "BASIC example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "segment-01-rom-on-command": "source example"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0001",
+    "id": "segment-01-rom-off-command",
+    "kind": "BASIC example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "segment-01-rom-off-command": "source example"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0001",
+    "id": "segment-02-heart-example",
+    "kind": "BASIC example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "segment-02-heart-example": "source example"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0001",
+    "id": "segment-02-storage-example",
+    "kind": "BASIC example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "segment-02-storage-example": "source example"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0001",
+    "id": "segment-02-integer-one",
+    "kind": "BASIC example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "segment-02-integer-one": "source example"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0001",
+    "id": "segment-02-integer-1024",
+    "kind": "BASIC example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "segment-02-integer-1024": "source example"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0001",
+    "id": "segment-02-double-example",
+    "kind": "BASIC example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "segment-02-double-example": "source example"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0001",
+    "id": "segment-02-hex-example",
+    "kind": "BASIC example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "segment-02-hex-example": "source example"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0001",
+    "id": "segment-02-octal-example",
+    "kind": "BASIC example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "segment-02-octal-example": "source example"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0001",
+    "id": "segment-02-goto-before",
+    "kind": "BASIC example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "segment-02-goto-before": "source example",
+          "segment-02-goto-after": "same statement after execution"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0001",
+    "id": "segment-02-free-example",
+    "kind": "BASIC example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "segment-02-free-example": "source example"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0001",
+    "id": "segment-02-variable-one",
+    "kind": "BASIC example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "segment-02-variable-one": "source example"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0001",
+    "id": "segment-02-string-example",
+    "kind": "BASIC example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "segment-02-string-example": "source example"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0001",
+    "id": "segment-02-input-example",
+    "kind": "BASIC example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "segment-02-input-example": "source example"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0001",
+    "id": "segment-03-data-save-command",
+    "kind": "BASIC example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "segment-03-data-save-command": "source example"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0001",
+    "id": "segment-03-data-load-command",
+    "kind": "BASIC example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "segment-03-data-load-command": "source example"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0001",
+    "id": "segment-03-machine-save-syntax",
+    "kind": "monitor command",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "segment-03-machine-save-syntax": "monitor syntax",
+          "segment-03-machine-save-example": "worked save command"
+        }
+      }
+    ],
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0001",
+    "id": "segment-03-machine-load-syntax",
+    "kind": "monitor command",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "segment-03-machine-load-syntax": "monitor syntax",
+          "segment-03-machine-load-printed-example": "worked load example as printed"
+        }
+      }
+    ],
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-02",
     "article": "0003",
     "id": "program",
     "kind": "program",
@@ -168,6 +492,202 @@
       }
     ],
     "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0015",
+    "id": "renumber-original",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "renumber-original": "original program",
+          "renumber-partial-command": "partial renumber command",
+          "renumber-partial-result": "partial renumber result",
+          "renumber-all-result": "full renumber session"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0015",
+    "id": "length-result",
+    "kind": "command session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "length-result": "length command and output"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-02",
+    "article": "0015",
+    "id": "compress-session",
+    "kind": "command session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "compress-session": "compression example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-02",
+    "article": "0015",
+    "id": "show-original",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "show-original": "original program",
+          "show-result": "display with hidden characters revealed"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0015",
+    "id": "auto-command",
+    "kind": "command session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "auto-command": "command",
+          "auto-prompts": "generated line number prompts"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-02",
+    "article": "0015",
+    "id": "xref-original",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "xref-original": "original program",
+          "xref-original-result": "variable references",
+          "xref-change": "edited line",
+          "xref-change-result": "updated variable references"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0015",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-02",
+      "recipe_id": "apa-menu",
+      "context_block": "renumber-parameters",
+      "reason": "Startup screen listing the available APA commands."
+    }
+  },
+  {
+    "volume": "1984-02",
+    "article": "0016",
+    "id": "demo-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "demo-program": "example program",
+          "declaration-example": "declaration inserted in the example",
+          "replace-command": "editor command replacing the example variable"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-02",
+      "recipe_id": "edit-prompt",
+      "context_block": "basic-editing-intro",
+      "reason": "Main editor prompt."
+    }
+  },
+  {
+    "volume": "1984-02",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-02",
+      "recipe_id": "insert-prompt",
+      "context_block": "insert-intro",
+      "reason": "Prompt displayed on entering insertion mode."
+    }
+  },
+  {
+    "volume": "1984-02",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-02",
+      "recipe_id": "find-prompt",
+      "context_block": "find-intro",
+      "reason": "Search prompt displayed by the editor."
+    }
+  },
+  {
+    "volume": "1984-02",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-02",
+      "recipe_id": "adjust-prompt",
+      "context_block": "adjust-intro",
+      "reason": "Alignment prompt displayed by the editor."
+    }
+  },
+  {
+    "volume": "1984-02",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-02",
+      "recipe_id": "quit-prompt",
+      "context_block": "quit-intro",
+      "reason": "Exit menu displayed by the editor."
+    }
+  },
+  {
+    "volume": "1984-02",
+    "article": "0016",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-02",
+      "recipe_id": "text-file-layout",
+      "context_block": "file-types",
+      "reason": "Diagram of the stored text page format."
+    }
   },
   {
     "volume": "1984-02",
