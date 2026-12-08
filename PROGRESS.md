@@ -12472,3 +12472,5 @@ November 1984 articles 0015, 0018, 0027, 0031 and 0037 add 45 exports. The MAX-P
 November 1984 articles 0023 and 0024 account for 39 exports. The index distinguishes the VisiCalc commands and BASIC text-file examples from the thirteen worksheet tables and two sample address-record displays. The offline test and collection build passed with 44 November exports pending.
 
 November 1984 export reconciliation covers all 184 candidates. The pilot article now includes its unnumbered graphics examples in printed order alongside Listings 1–8. The music article pairs the assembler printouts with their source exports. The offline test and collection build passed with 159 associated exports, 25 supporting exports and 120 listing entries. The attribution of the MAX-PRINT panel remains open.
+
+December 1984 reconciliation accounts for 39 exports across 36 listings. The Monte Carlo example includes its printed run, and the 64-column assembler printout and source-only export share one entry. The three separately captioned relocator dumps retain their printed order. The offline test and collection build passed with 135 December exports pending.

@@ -1,0 +1,604 @@
+[
+  {
+    "volume": "1984-12",
+    "article": "0002",
+    "id": "motor-test",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "motor-test": "source"
+        },
+        "caption_block": "software-motor-caption"
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0002",
+    "id": "program-hex",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "program-hex": "addressed dump"
+        },
+        "caption_block": "listing-p32-heading"
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0003",
+    "id": "robot-monitor",
+    "kind": "assembler printout",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "robot-monitor": "assembler printout"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0006",
+    "id": "christmas-card-basic",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "christmas-card-basic": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0007",
+    "id": "diamond-field-basic",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "diamond-field-basic": "source",
+          "round-direct-mode": "round selection command"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0008",
+    "id": "spin-ball-basic",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "spin-ball-basic": "source"
+        },
+        "caption_block": "opening-p79-basic-heading"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "트라이젬 및 애플 컴패티블"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0008",
+    "id": "spin-obj",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "spin-obj": "addressed dump"
+        },
+        "caption_block": "opening-p79-obj-heading"
+      }
+    ],
+    "machine": "트라이젬 및 애플 컴패티블"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0008",
+    "id": "shape1-obj",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "shape1-obj": "addressed dump"
+        },
+        "caption_block": "opening-p81-shape1-heading"
+      }
+    ],
+    "machine": "트라이젬 및 애플 컴패티블"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0008",
+    "id": "spin-shapes",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "spin-shapes": "addressed dump"
+        },
+        "caption_block": "opening-p82-shapes-heading"
+      }
+    ],
+    "machine": "트라이젬 및 애플 컴패티블"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0009",
+    "id": "speedway-run",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "speedway-run": "source"
+        },
+        "caption_block": "opening-p89-basic-caption"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "트라이젬 및 애플 컴패티블"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0009",
+    "id": "crowded-speedway",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "crowded-speedway": "addressed dump"
+        },
+        "caption_block": "opening-p90-hex-caption"
+      }
+    ],
+    "machine": "트라이젬 및 애플 컴패티블"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0013",
+    "id": "drawing-sequence",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "drawing-sequence": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0013",
+    "id": "data-layout",
+    "kind": "data format",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "data-layout": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0013",
+    "id": "data-example",
+    "kind": "example data",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "data-example": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0013",
+    "id": "perspective-applesoft",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "perspective-applesoft": "source"
+        },
+        "caption_block": "p141-heading"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0013",
+    "id": "perspective-gbasic",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "perspective-gbasic": "source"
+        },
+        "caption_block": "p144-gb-heading"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0014",
+    "id": "msx-loader-program",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "msx-loader-program": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0015",
+    "id": "monte-carlo",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "monte-carlo": "source",
+          "monte-carlo-output": "sample output"
+        },
+        "caption_block": "p154-listing-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0018",
+    "id": "round-examples",
+    "kind": "formula example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "round-examples": "source"
+        }
+      }
+    ],
+    "language": "VisiCalc"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0020",
+    "id": "p184-fig5-code",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "p184-fig5-code": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0020",
+    "id": "crtc-initialization",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "crtc-initialization": "source"
+        },
+        "caption_block": "p188-fig8-code-heading"
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0020",
+    "id": "patch-table",
+    "kind": "patch table",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "patch-table": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-12",
+    "article": "0020",
+    "id": "tiny-basic",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "tiny-basic": "source"
+        }
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0021",
+    "id": "listing-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "listing-1": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0021",
+    "id": "listing-2",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "listing-2": "source"
+        },
+        "caption_block": "p209-list2-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0021",
+    "id": "listing-3",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "listing-3": "source"
+        },
+        "caption_block": "p209-list3-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0021",
+    "id": "listing-4",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "listing-4": "source"
+        },
+        "caption_block": "p210-list4-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0024",
+    "id": "character-table",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "character-table": "source"
+        },
+        "caption_block": "p215-test1-caption"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0024",
+    "id": "display-and-music",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "display-and-music": "source"
+        },
+        "caption_block": "p215-test2-caption"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0024",
+    "id": "column64-assembly-list1",
+    "kind": "assembler printout",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "column64-assembly-list1": "assembler printout",
+          "column64-assembly-list1-source": "assembly source"
+        },
+        "caption_block": "p216-list1-caption"
+      }
+    ],
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0024",
+    "id": "column64-font-data-list2",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "column64-font-data-list2": "addressed dump"
+        },
+        "caption_block": "p217-list2-caption"
+      }
+    ],
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0025",
+    "id": "black-white-complete-listing",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "black-white-complete-listing": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0028",
+    "id": "relocator-main-hex",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "relocator-main-hex": "addressed dump"
+        },
+        "caption_block": "p233-list1-caption"
+      }
+    ],
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0028",
+    "id": "relocator-data2-hex",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "relocator-data2-hex": "addressed dump"
+        },
+        "caption_block": "p233-list2-caption"
+      }
+    ],
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0028",
+    "id": "relocator-data3-hex",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "relocator-data3-hex": "addressed dump"
+        },
+        "caption_block": "p233-list3-caption"
+      }
+    ],
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-12",
+    "article": "0029",
+    "id": "biorhythm-complete-BASIC",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-12",
+        "forms": {
+          "biorhythm-complete-BASIC": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  }
+]
