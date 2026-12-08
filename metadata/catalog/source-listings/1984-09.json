@@ -346,7 +346,10 @@
         "forms": {
           "typing-basic": "source"
         },
-        "caption_block": "p75r01-text"
+        "caption_block": "p75r01-text",
+        "related_figures": [
+          "typing-basic-program-flowchart"
+        ]
       }
     ],
     "language": "BASIC"
@@ -364,7 +367,10 @@
           "tak-assembly-report": "assembler printout",
           "tak-source": "assembly source"
         },
-        "caption_block": "p76r02-text"
+        "caption_block": "p76r02-text",
+        "related_figures": [
+          "typing-list-two-flowchart"
+        ]
       }
     ],
     "language": "assembly"
@@ -617,7 +623,11 @@
         "forms": {
           "fortran-list-one-basic-multiplication": "source"
         },
-        "caption_block": "p113r07-text"
+        "caption_block": "p113r07-text",
+        "related_figures": [
+          "fortran-basic-output-opening",
+          "fortran-basic-output-ending"
+        ]
       }
     ],
     "language": "BASIC"
@@ -634,7 +644,11 @@
         "forms": {
           "fortran-list-three-fortran-multiplication": "source"
         },
-        "caption_block": "p114r02-text"
+        "caption_block": "p114r02-text",
+        "related_figures": [
+          "fortran-output-opening",
+          "fortran-output-ending"
+        ]
       }
     ],
     "language": "Fortran"
