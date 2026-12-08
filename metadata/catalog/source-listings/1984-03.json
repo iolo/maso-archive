@@ -688,6 +688,83 @@
   },
   {
     "volume": "1984-03",
+    "article": "0021",
+    "id": "syntax-instruction",
+    "label": "TITLE : LD BC, 103EH",
+    "kind": "assembly syntax example",
+    "language": "Z80 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "syntax-instruction": "instruction",
+          "syntax-comment": "comment"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "syntax-instruction": "instruction",
+          "syntax-comment": "comment"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0021",
+    "id": "source-example",
+    "label": "ORG 8000H",
+    "kind": "assembler listing",
+    "language": "Z80 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "source-example": "assembler printout",
+          "machine-byte-dump": "addressed dump"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "source-example": "assembler printout",
+          "machine-byte-dump": "addressed dump"
+        }
+      }
+    ],
+    "witness_note": "The DEC A row is labeled 0011 in the PDF transcription and 8011 in the scan transcription."
+  },
+  {
+    "volume": "1984-03",
+    "article": "0021",
+    "id": "basic-loader",
+    "label": "CALL &H 8000",
+    "kind": "BASIC example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "basic-loader": "caller"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "basic-loader": "caller"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
     "article": "0025",
     "id": "program",
     "label": "서북 편란법",
