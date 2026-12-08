@@ -1,0 +1,2367 @@
+[
+  {
+    "volume": "1987-09",
+    "article": "0002",
+    "id": "loader",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "loader": "source"
+        },
+        "caption_item": "listhead"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0002",
+    "id": "tests",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "tests": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0002",
+    "id": "pointer-example",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "pointer-example": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0002",
+    "id": "E746",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "E746": "source"
+        }
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0002",
+    "id": "POKE",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "POKE": "source"
+        }
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0003",
+    "id": "listone",
+    "kind": "assembly listing",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "listone": "source"
+        }
+      }
+    ],
+    "label": "리스트 1 : 400BH 루틴과 542FH, 521CH 루틴의 내용"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0003",
+    "id": "listtwo",
+    "kind": "assembly listing",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "listtwo": "source"
+        }
+      }
+    ],
+    "label": "리스트 2 : 정수형 복귀정의 루틴의 내용"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0003",
+    "id": "listthree",
+    "kind": "assembly listing",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "listthree": "source"
+        }
+      }
+    ],
+    "label": "리스트 3 : 명령어들을 처리하는 루틴들의 내용"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0003",
+    "id": "FRMQNT",
+    "kind": "assembly listing",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "FRMQNT": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0003",
+    "id": "subrom-call",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "subrom-call": "source"
+        }
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0003",
+    "id": "subrom-jump",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "subrom-jump": "source"
+        }
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0005",
+    "id": "badstack",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "badstack": "source"
+        }
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0005",
+    "id": "badbranch",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "badbranch": "source"
+        }
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0005",
+    "id": "goodbranch",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "goodbranch": "source"
+        }
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0005",
+    "id": "badloop",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "badloop": "source"
+        }
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0005",
+    "id": "goodloop",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "goodloop": "source"
+        }
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0006",
+    "id": "list1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "list1": "source"
+        },
+        "caption_item": "cap1"
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0006",
+    "id": "phone-header",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "phone-header": "source"
+        },
+        "caption_item": "cap2"
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0006",
+    "id": "phone",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "phone": "source"
+        },
+        "caption_item": "cap3"
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0006",
+    "id": "average-structure",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "average-structure": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0006",
+    "id": "average-array-declaration",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "average-array-declaration": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0006",
+    "id": "average-array-definition",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "average-array-definition": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0006",
+    "id": "phone-structure",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "phone-structure": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0006",
+    "id": "linked-node",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "linked-node": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0006",
+    "id": "linked-phone-structure",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "linked-phone-structure": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0006",
+    "id": "symbol-fields",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "symbol-fields": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0006",
+    "id": "symbol-union",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "symbol-union": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0006",
+    "id": "symbol-integer-assignment",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "symbol-integer-assignment": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0006",
+    "id": "tagged-symbol",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "tagged-symbol": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0006",
+    "id": "tagged-integer-assignment",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "tagged-integer-assignment": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0006",
+    "id": "symbol-character-assignment",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "symbol-character-assignment": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0006",
+    "id": "print-tagged-symbol",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "print-tagged-symbol": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0006",
+    "id": "pointer-address",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "pointer-address": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0006",
+    "id": "tree-node",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "tree-node": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0008",
+    "id": "calls",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "calls": "source"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0008",
+    "id": "pascal",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "pascal": "source"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0008",
+    "id": "panel1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "panel1": "source"
+        },
+        "caption_item": "cap"
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0008",
+    "id": "return-address-example",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "return-address-example": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0009",
+    "id": "fortran",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "fortran": "source"
+        },
+        "caption_item": "flabel"
+      }
+    ],
+    "language": "Fortran"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0009",
+    "id": "basic",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "basic": "source"
+        },
+        "caption_item": "blabel"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0011",
+    "id": "insert",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "insert": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0011",
+    "id": "change",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "change": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0011",
+    "id": "extra",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "extra": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0012",
+    "id": "panel1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "panel1": "source"
+        },
+        "caption_item": "cap"
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0013",
+    "id": "input1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "input1": "source"
+        },
+        "caption_item": "cap1"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0013",
+    "id": "dict1",
+    "kind": "data file",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "dict1": "source"
+        },
+        "caption_item": "cap2"
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0013",
+    "id": "dump3",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "dump3": "hex dump"
+        },
+        "caption_item": "cap3"
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0013",
+    "id": "dump4",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "dump4": "hex dump"
+        },
+        "caption_item": "cap4"
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0013",
+    "id": "bas5",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "bas5": "source"
+        },
+        "caption_item": "cap5"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0013",
+    "id": "bas6",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "bas6": "source"
+        },
+        "caption_item": "cap6"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0013",
+    "id": "bas7",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "bas7": "source"
+        },
+        "caption_item": "cap7"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0013",
+    "id": "src8a",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "src8a": "source"
+        },
+        "caption_item": "cap8"
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0013",
+    "id": "src9a",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "src9a": "source"
+        },
+        "caption_item": "cap9"
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0013",
+    "id": "bas10",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "bas10": "source"
+        },
+        "caption_item": "cap10"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0013",
+    "id": "bas11",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "bas11": "source"
+        },
+        "caption_item": "cap11"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0014",
+    "id": "key1",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "key1": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0014",
+    "id": "key2",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "key2": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0014",
+    "id": "key3",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "key3": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0014",
+    "id": "conversion",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "conversion": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0014",
+    "id": "dostest",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "dostest": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0014",
+    "id": "listing1",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "listing1": "source"
+        }
+      }
+    ],
+    "label": "리스트 1 : 멋한글에서 데이빗도스의 내용을 임시로 바꾸는 사항"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0014",
+    "id": "listing2",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "listing2": "source"
+        }
+      }
+    ],
+    "label": "리스트 2 : 데이빗도스에서 시도한 수정사항 (실패했다.)"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0016",
+    "id": "tp",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "tp": "source"
+        },
+        "caption_item": "amendtp"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0016",
+    "id": "m80",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "m80": "source"
+        },
+        "caption_item": "amendm"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0017",
+    "id": "listing",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "listing": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0018",
+    "id": "sample",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "sample": "source"
+        },
+        "caption_item": "samplecaption"
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0018",
+    "id": "l2",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "l2": "hex dump"
+        },
+        "caption_item": "l2caption"
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0018",
+    "id": "l3",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "l3": "hex dump"
+        },
+        "caption_item": "l3caption"
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0018",
+    "id": "l4",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "l4": "hex dump"
+        },
+        "caption_item": "l4caption"
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0018",
+    "id": "l5",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "l5": "hex dump"
+        },
+        "caption_item": "l5caption"
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0018",
+    "id": "l6",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "l6": "source"
+        },
+        "caption_item": "l6caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0022",
+    "id": "sum",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "sum": "source"
+        }
+      }
+    ],
+    "language": "Forth"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0022",
+    "id": "square",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "square": "source"
+        }
+      }
+    ],
+    "language": "Logo"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0022",
+    "id": "square-ko",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "square-ko": "source"
+        }
+      }
+    ],
+    "language": "Logo"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0022",
+    "id": "forth-square",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "forth-square": "source"
+        }
+      }
+    ],
+    "language": "Forth"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0022",
+    "id": "forth-square-ko",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "forth-square-ko": "source"
+        }
+      }
+    ],
+    "language": "Forth"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0022",
+    "id": "six-times",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "six-times": "source"
+        }
+      }
+    ],
+    "language": "Forth"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0022",
+    "id": "catalog",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "catalog": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0023",
+    "id": "dos",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "dos": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0023",
+    "id": "display",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "display": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0023",
+    "id": "goex",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "goex": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0023",
+    "id": "setex",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "setex": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0023",
+    "id": "stopex",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "stopex": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0023",
+    "id": "traceex",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "traceex": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0023",
+    "id": "unitex",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "unitex": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0023",
+    "id": "varex",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "varex": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0023",
+    "id": "logex",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "logex": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0023",
+    "id": "readex",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "readex": "source"
+        }
+      }
+    ],
+    "language": "Fortran"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0023",
+    "id": "demo",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "demo": "source",
+          "demo-compiler": "compiler transcript",
+          "demo-debugger": "debugger transcript"
+        }
+      }
+    ],
+    "language": "Fortran",
+    "label": "리스트 1 : 디버거 사용예"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0023",
+    "id": "output",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "output": "source",
+          "output-examples": "example output"
+        }
+      }
+    ],
+    "language": "Fortran"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0023",
+    "id": "guessform",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "guessform": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0023",
+    "id": "guessex",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "guessex": "source"
+        }
+      }
+    ],
+    "language": "Fortran"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0023",
+    "id": "selectex",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "selectex": "source"
+        }
+      }
+    ],
+    "language": "Fortran"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0023",
+    "id": "atendex",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "atendex": "source"
+        }
+      }
+    ],
+    "language": "Fortran"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0023",
+    "id": "remoteex",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "remoteex": "source"
+        }
+      }
+    ],
+    "language": "Fortran"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0023",
+    "id": "doex",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "doex": "source"
+        }
+      }
+    ],
+    "language": "Fortran"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0023",
+    "id": "loopex",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "loopex": "source"
+        }
+      }
+    ],
+    "language": "Fortran"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0025",
+    "id": "list1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "list1": "source"
+        },
+        "caption_item": "cap1"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0025",
+    "id": "list2a",
+    "kind": "disassembly",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "list2a": "source"
+        },
+        "caption_item": "cap2a"
+      }
+    ],
+    "language": "6502 assembly"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0025",
+    "id": "list2b",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "list2b": "source"
+        },
+        "caption_item": "cap2b"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0025",
+    "id": "list3",
+    "kind": "assembly listing",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "list3": "source"
+        },
+        "caption_item": "cap3"
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0025",
+    "id": "panel4a",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "panel4a": "source"
+        },
+        "caption_item": "cap4"
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0025",
+    "id": "panel5",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "panel5": "source"
+        },
+        "caption_item": "cap5"
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0025",
+    "id": "panel6a",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "panel6a": "source"
+        },
+        "caption_item": "cap6"
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0025",
+    "id": "panel7",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "panel7": "source"
+        },
+        "caption_item": "cap7"
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0025",
+    "id": "panel8a",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "panel8a": "source"
+        },
+        "caption_item": "cap8"
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0025",
+    "id": "panel9a",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "panel9a": "source"
+        },
+        "caption_item": "cap9"
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0026",
+    "id": "list1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "list1": "source"
+        },
+        "caption_item": "cap1"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0026",
+    "id": "list2",
+    "kind": "disassembly",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "list2": "source"
+        },
+        "caption_item": "cap2"
+      }
+    ],
+    "language": "6502 assembly"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0026",
+    "id": "list3",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "list3": "source"
+        },
+        "caption_item": "cap3"
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0026",
+    "id": "list4",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "list4": "source"
+        },
+        "caption_item": "cap4"
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0026",
+    "id": "list5",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "list5": "source"
+        },
+        "caption_item": "cap5"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0026",
+    "id": "list6",
+    "kind": "disassembly",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "list6": "source"
+        },
+        "caption_item": "cap6"
+      }
+    ],
+    "language": "6502 assembly"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0026",
+    "id": "list7",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "list7": "source"
+        },
+        "caption_item": "cap7"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0026",
+    "id": "list8",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "list8": "source"
+        },
+        "caption_item": "cap8"
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0027",
+    "id": "KJS",
+    "kind": "AutoCAD script",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "KJS": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0027",
+    "id": "listing",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "listing": "source"
+        },
+        "caption_item": "cap"
+      }
+    ],
+    "language": "AutoLISP"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0027",
+    "id": "launch",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "launch": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0027",
+    "id": "heap-stack",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "heap-stack": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0027",
+    "id": "conditional-grid",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "conditional-grid": "source"
+        }
+      }
+    ],
+    "language": "AutoLISP"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0027",
+    "id": "line-example",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "line-example": "source"
+        }
+      }
+    ],
+    "language": "AutoLISP"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0027",
+    "id": "midpoint",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "midpoint": "source"
+        }
+      }
+    ],
+    "language": "AutoLISP"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0027",
+    "id": "conditional",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "conditional": "source"
+        }
+      }
+    ],
+    "language": "AutoLISP"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0027",
+    "id": "conditional-value",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "conditional-value": "source"
+        }
+      }
+    ],
+    "language": "AutoLISP"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0028",
+    "id": "home-new",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "home-new": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0040",
+    "id": "list4",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "list4": "hex dump"
+        },
+        "caption_item": "caption"
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0043",
+    "id": "lfcode",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "lfcode": "source"
+        },
+        "caption_item": "caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0043",
+    "id": "cprog",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "cprog": "source"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1987-09",
+    "article": "0046",
+    "id": "dbiii",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "dbiii": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0046",
+    "id": "clipper-session",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "clipper-session": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0046",
+    "id": "config",
+    "kind": "configuration file",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "config": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0046",
+    "id": "clipper",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "clipper": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0046",
+    "id": "runtest",
+    "kind": "batch file",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "runtest": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0046",
+    "id": "debug",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "debug": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0046",
+    "id": "notibm",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "notibm": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0046",
+    "id": "fox",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "fox": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0046",
+    "id": "dbf",
+    "kind": "database schema",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "dbf": "source"
+        },
+        "caption_item": "dbfcap"
+      }
+    ]
+  },
+  {
+    "volume": "1987-09",
+    "article": "0046",
+    "id": "prg",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-09",
+        "reading_items": true,
+        "forms": {
+          "prg": "source"
+        },
+        "caption_item": "prgcap"
+      }
+    ],
+    "language": "dBASE"
+  }
+]
