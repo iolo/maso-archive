@@ -936,6 +936,1192 @@
   },
   {
     "volume": "1984-05",
+    "article": "0033",
+    "id": "elementary-q9-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "elementary-q9-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "elementary-q12-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "elementary-q12-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "elementary-q15-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "elementary-q15-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "elementary-q18-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "elementary-q18-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "elementary-q21-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "elementary-q21-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "elementary-q24-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "elementary-q24-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "elementary-q27-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "elementary-q27-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "elementary-q30-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "elementary-q30-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "elementary-q33-choice-1",
+    "kind": "answer choice",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "elementary-q33-choice-1": "printed answer choice"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "elementary-q33-choice-2",
+    "kind": "answer choice",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "elementary-q33-choice-2": "printed answer choice"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "elementary-q33-choice-3",
+    "kind": "answer choice",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "elementary-q33-choice-3": "printed answer choice"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "elementary-q33-choice-4",
+    "kind": "answer choice",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "elementary-q33-choice-4": "printed answer choice"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "elementary-q36-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "elementary-q36-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "elementary-q37-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "elementary-q37-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "elementary-q39-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "elementary-q39-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "middle-q3-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "middle-q3-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "middle-q6-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "middle-q6-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "middle-q9-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "middle-q9-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "middle-q12-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "middle-q12-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "middle-q16-first-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "middle-q16-first-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "middle-q18-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "middle-q18-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "middle-q20-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "middle-q20-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "middle-q21-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "middle-q21-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "middle-q26-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "middle-q26-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "middle-q27-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "middle-q27-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "middle-q29-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "middle-q29-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "middle-q30-program1",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "middle-q30-program1": "question example"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "label": "프로그램 1"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "middle-q30-program2",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "middle-q30-program2": "question example"
+        },
+        "caption_block": "middle-middle-q30-program2-title"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "middle-q33-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "middle-q33-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "middle-q34-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "middle-q34-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "middle-q36-q37-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "middle-q36-q37-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "middle-q39-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "middle-q39-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "middle-q40-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "middle-q40-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "high-q3-choice-1",
+    "kind": "answer choice",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "high-q3-choice-1": "printed answer choice"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "high-q3-choice-2",
+    "kind": "answer choice",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "high-q3-choice-2": "printed answer choice"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "high-q3-choice-3",
+    "kind": "answer choice",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "high-q3-choice-3": "printed answer choice"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "high-q3-choice-4",
+    "kind": "answer choice",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "high-q3-choice-4": "printed answer choice"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "high-q6-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "high-q6-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "high-q9-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "high-q9-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "high-q12-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "high-q12-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "high-q15-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "high-q15-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "high-q16-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "high-q16-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "high-q19-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "high-q19-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "high-q22-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "high-q22-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "high-q25-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "high-q25-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "high-q28-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "high-q28-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "high-q29-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "high-q29-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "high-q31-choice-1",
+    "kind": "answer choice",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "high-q31-choice-1": "printed answer choice"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "high-q31-choice-2",
+    "kind": "answer choice",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "high-q31-choice-2": "printed answer choice"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "high-q31-choice-3",
+    "kind": "answer choice",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "high-q31-choice-3": "printed answer choice"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "high-q31-choice-4",
+    "kind": "answer choice",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "high-q31-choice-4": "printed answer choice"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "high-q32-permutation-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "high-q32-permutation-program": "question example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "high-q36-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "high-q36-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "high-q39-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "high-q39-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "high-q40-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "high-q40-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "adult-q5-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "adult-q5-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "adult-q8-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "adult-q8-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "adult-q10-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "adult-q10-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "adult-q12-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "adult-q12-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "adult-q13-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "adult-q13-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "adult-q15-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "adult-q15-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "adult-q19-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "adult-q19-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "adult-q20-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "adult-q20-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "adult-q21-stack-pseudocode",
+    "kind": "pseudocode",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "adult-q21-stack-pseudocode": "question example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "adult-q29-choice-1",
+    "kind": "answer choice",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "adult-q29-choice-1": "printed answer choice"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "adult-q29-choice-2",
+    "kind": "answer choice",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "adult-q29-choice-2": "printed answer choice"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "adult-q29-choice-3",
+    "kind": "answer choice",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "adult-q29-choice-3": "printed answer choice"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "adult-q29-choice-4",
+    "kind": "answer choice",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "adult-q29-choice-4": "printed answer choice"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "adult-q31-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "adult-q31-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "adult-q32-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "adult-q32-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "adult-q33-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "adult-q33-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "adult-q35-recursion-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "adult-q35-recursion-program": "question example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "adult-q37-program1",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "adult-q37-program1": "question example"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "label": "프로그램(1)"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0033",
+    "id": "adult-q37-program2",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "adult-q37-program2": "question example"
+        },
+        "caption_block": "ending-adult-q37-program2-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-05",
     "article": "0039",
     "id": "echo-music-patch",
     "kind": "program amendment",
