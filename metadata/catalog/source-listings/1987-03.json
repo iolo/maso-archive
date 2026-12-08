@@ -2,6 +2,25 @@
   {
     "volume": "1987-03",
     "article": "0004",
+    "id": "ram-loader",
+    "kind": "program",
+    "language": "MSX BASIC",
+    "machine": "IQ-1000",
+    "witness_note": "The caption records the DEFUSR call. The complete line, including the REM payload in the MSX character set, survives in the screen panel. Listing 1 gives the machine bytes.",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "source_panels": [
+          "ram-screen"
+        ],
+        "caption_item": "ram-title"
+      }
+    ]
+  },
+  {
+    "volume": "1987-03",
+    "article": "0004",
     "id": "ram-dump",
     "kind": "addressed dump",
     "witnesses": [

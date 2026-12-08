@@ -194,7 +194,10 @@
         "forms": {
           "src": "source"
         },
-        "caption_item": "program"
+        "caption_item": "program",
+        "related_figures": [
+          "fig4"
+        ]
       }
     ],
     "language": "BASIC"
@@ -412,7 +415,10 @@
         "forms": {
           "listing": "source"
         },
-        "caption_item": "listing-title"
+        "caption_item": "listing-title",
+        "related_figures": [
+          "flow"
+        ]
       }
     ]
   },
@@ -990,7 +996,10 @@
         "forms": {
           "demo-a": "source"
         },
-        "caption_item": "demo-title"
+        "caption_item": "demo-title",
+        "related_figures": [
+          "figout"
+        ]
       }
     ],
     "language": "BASIC"

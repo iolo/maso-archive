@@ -1079,7 +1079,10 @@
         "forms": {
           "small-key": "source"
         },
-        "caption_item": "cap1"
+        "caption_item": "cap1",
+        "related_figures": [
+          "table1"
+        ]
       }
     ],
     "language": "assembly"
@@ -1097,7 +1100,10 @@
         "forms": {
           "dump": "hex dump"
         },
-        "caption_item": "cap2"
+        "caption_item": "cap2",
+        "related_figures": [
+          "table1"
+        ]
       }
     ]
   },

@@ -2344,11 +2344,15 @@
         "reading_items": true,
         "forms": {
           "prcd1": "source"
-        }
+        },
+        "related_figures": [
+          "overlay"
+        ]
       }
     ],
     "language": "BASIC",
-    "label": "PROCEDURE1"
+    "label": "PROCEDURE1",
+    "printed_filename": "PRCD1"
   },
   {
     "volume": "1987-01",
@@ -2362,11 +2366,15 @@
         "reading_items": true,
         "forms": {
           "prcd2": "source"
-        }
+        },
+        "related_figures": [
+          "overlay"
+        ]
       }
     ],
     "language": "BASIC",
-    "label": "PROCEDURE2"
+    "label": "PROCEDURE2",
+    "printed_filename": "PRCD2"
   },
   {
     "volume": "1987-01",
@@ -2380,11 +2388,15 @@
         "reading_items": true,
         "forms": {
           "prcd3": "source"
-        }
+        },
+        "related_figures": [
+          "overlay"
+        ]
       }
     ],
     "language": "BASIC",
-    "label": "PROCEDURE3"
+    "label": "PROCEDURE3",
+    "printed_filename": "PRCD3"
   },
   {
     "volume": "1987-01",
@@ -2398,11 +2410,15 @@
         "reading_items": true,
         "forms": {
           "main": "source"
-        }
+        },
+        "related_figures": [
+          "overlay"
+        ]
       }
     ],
     "language": "BASIC",
-    "label": "MAIN"
+    "label": "MAIN",
+    "printed_filename": "MAIN"
   },
   {
     "volume": "1987-01",

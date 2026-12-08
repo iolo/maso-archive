@@ -65,7 +65,8 @@ class SourceListingPilotTests(unittest.TestCase):
                     self.assertEqual(regions[figure_id]['kind'], 'figure')
             for figure in figures:
                 caption = figure.get('caption') or captions.get(figure.get('caption_block_id'), '')
-                if not numbered.match(caption):
+                mentions_listing = re.search(r"(?:리스트|listing)\s*\d", caption, re.I)
+                if not (numbered.match(caption) or mentions_listing):
                     continue
                 if not figure['region_ids'] or set(figure['region_ids']) - covered[relative]:
                     unassigned.add((str(relative), figure['id']))
@@ -79,6 +80,9 @@ class SourceListingPilotTests(unittest.TestCase):
         expected.update((life, figure) for figure in ('blinker', 'block', 'sequence'))
         # Example of illustrating a manuscript in the contributor instructions.
         expected.add(('archive/pdf/1988-01/restoration/whole-issue/articles/0037', 'example-panel-original'))
+        # A prose closing mark and a screen with a disputed printed listing number.
+        expected.add(('archive/pdf/1991-09/restoration/whole-issue/articles/0015', 'p286-closing-mark'))
+        expected.add(('archive/pdf/1995-03/restoration/whole-issue/articles/0051', 'a-screen4'))
         self.assertEqual(unassigned, expected)
 
     def test_clean_offline_builds_and_reference_lookups(self):
@@ -205,7 +209,8 @@ class SourceListingPilotTests(unittest.TestCase):
             self.assertEqual(sine['witnesses'][0]['forms'][0]['prose_rows'], [11, 14])
             polynomial, = [e for e in entries if e['key'] == '1987-11/0003/src']
             self.assertEqual(polynomial['witnesses'][0]['figure_references'],
-                             [dict(figure='exec', role='output', regions=['exec'])])
+                             [dict(figure='exec', role='output', regions=['exec']),
+                              dict(figure='fig4', role='related figure', regions=['fig4'])])
             self.assertEqual(coverage['1987-11']['pending_exports'], 0)
             convert, = [e for e in entries if e['key'] == '1987-11/0036/c1']
             corrected = convert['witnesses'][0]['forms'][1]
