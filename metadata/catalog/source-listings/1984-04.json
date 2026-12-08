@@ -1,6 +1,20 @@
 [
   {
     "volume": "1984-04",
+    "article": "0001",
+    "id": "p21-left-4",
+    "label": "10 SCREEN1,1,4",
+    "kind": "graphics example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "p21-left"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
     "article": "0003",
     "id": "listing-a",
     "kind": "program",
@@ -617,6 +631,48 @@
   },
   {
     "volume": "1984-04",
+    "article": "0027",
+    "id": "asm-example",
+    "label": "모듈 1",
+    "kind": "assembly example",
+    "language": "assembly",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "asm-example"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0029",
+    "id": "commands",
+    "label": "pr test",
+    "kind": "command examples",
+    "language": "Unix shell",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "commands"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0031",
+    "id": "basic-a",
+    "label": "PROGRAM TO SORT VISICALC FILE ROWS",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "basic-a"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
     "article": "0033",
     "id": "cash-a1",
     "kind": "program",
@@ -766,6 +822,62 @@
       {
         "medium": "scans",
         "april_unit": "timer"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0039",
+    "id": "listing1",
+    "label": "6502 MUSIC",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "listing1"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0040",
+    "id": "listing1",
+    "label": "두더지",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "listing1"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0041",
+    "id": "listing1",
+    "label": "비행선",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "listing1"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0048",
+    "id": "vector",
+    "label": "10 POKE 1013,76",
+    "kind": "code example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "vector"
       }
     ]
   }

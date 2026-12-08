@@ -26,7 +26,7 @@ class SourceListingPilotTests(unittest.TestCase):
                 inputs.append(f'archive/{medium}/{volume}/restoration/whole-issue/articles/{article}/{file}.json')
             for article in ('0007', '0008', '0010', '0011', '0012', '0014', '0017', '0019', '0021', '0024', '0026'):
                 inputs.append(f'archive/pdf/1991-09/restoration/whole-issue/articles/{article}/article.json')
-            for article in ('0003', '0004', '0005', '0006', '0007', '0009', '0010', '0011',
+            for article in ('0001', '0027', '0029', '0031', '0039', '0040', '0041', '0048', '0003', '0004', '0005', '0006', '0007', '0009', '0010', '0011',
                             '0012', '0013', '0014', '0016', '0020', '0025', '0036', '0037'):
                 inputs.append(f'archive/scans/1984-04/restoration/whole-issue/articles/{article}/map.json')
             for article in ('0023', '0024', '0026', '0033'):
@@ -54,6 +54,9 @@ class SourceListingPilotTests(unittest.TestCase):
             self.assertEqual({c['medium'] for c in paired}, {'pdf', 'scans'})
             self.assertTrue(any(c['listing_key'] is None for c in candidates))
             entries = json.loads((root / 'one/index.json').read_text())
+            embedded, = [e for e in entries if e['key'] == '1984-04/0001/p21-left-4']
+            form, = embedded['witnesses'][0]['forms']
+            self.assertEqual((form['prose_item'], form['filename']), ('p21-left-4', 'p21-left-4.bas'))
             solar, = [e for e in entries if e['key'] == '1984-04/0003/listing-a']
             self.assertEqual((solar['label'], solar['machine']), ('태양계', 'FC-100'))
             self.assertEqual([r['region'] for r in solar['witnesses'][0]['regions']],
