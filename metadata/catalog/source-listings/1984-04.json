@@ -205,6 +205,81 @@
   },
   {
     "volume": "1984-04",
+    "article": "0020",
+    "id": "speaker-example",
+    "label": "10 S=−16336",
+    "kind": "code example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "speaker-example"
+      }
+    ],
+    "machine": "애플 컴패티블"
+  },
+  {
+    "volume": "1984-04",
+    "article": "0020",
+    "id": "inverse-example",
+    "label": "10 INVERSE",
+    "kind": "code example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "inverse-example"
+      }
+    ],
+    "machine": "애플 컴패티블"
+  },
+  {
+    "volume": "1984-04",
+    "article": "0020",
+    "id": "string-example",
+    "label": "10 A$=“ABCDEFGHIJ”",
+    "kind": "code example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "string-example"
+      }
+    ],
+    "machine": "애플 컴패티블"
+  },
+  {
+    "volume": "1984-04",
+    "article": "0020",
+    "id": "fn-example",
+    "label": "10 DEF FN F(X)=3X²+2X+1",
+    "kind": "code example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "fn-example"
+      }
+    ],
+    "machine": "애플 컴패티블"
+  },
+  {
+    "volume": "1984-04",
+    "article": "0020",
+    "id": "listing-left",
+    "label": "키보드 타자 연습",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "listing-left"
+      }
+    ],
+    "machine": "애플 컴패티블"
+  },
+  {
+    "volume": "1984-04",
     "article": "0023",
     "id": "list1",
     "kind": "program",
@@ -441,6 +516,62 @@
   },
   {
     "volume": "1984-04",
+    "article": "0025",
+    "id": "stack-prog",
+    "label": "STK",
+    "kind": "program",
+    "language": "Pascal",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "stack-prog"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0025",
+    "id": "postfix-a",
+    "label": "POSTFIX",
+    "kind": "procedure",
+    "language": "PL/I",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "postfix-a"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0025",
+    "id": "q-prog",
+    "label": "USEQ",
+    "kind": "program",
+    "language": "Pascal",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "q-prog"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0025",
+    "id": "cq-prog",
+    "label": "USECQ",
+    "kind": "program",
+    "language": "Pascal",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "cq-prog"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
     "article": "0026",
     "id": "pet-a",
     "kind": "program",
@@ -509,6 +640,132 @@
         "medium": "scans",
         "april_unit": "month-a",
         "caption_item": "month-head-1"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0036",
+    "id": "basic",
+    "label": "10 CLEAR 12",
+    "kind": "code example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "basic"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0036",
+    "id": "algorithm",
+    "label": "리스트1",
+    "kind": "algorithm",
+    "language": "PL/I-like pseudocode",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "algorithm"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0036",
+    "id": "concat",
+    "label": "T1$=A$+B$",
+    "kind": "code example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "concat"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0036",
+    "id": "slices",
+    "label": "Z$=STRING$(25,0)",
+    "kind": "code example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "slices"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0037",
+    "id": "switch",
+    "label": "10 PRINT \"SW=OFF\"",
+    "kind": "code example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "switch"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0037",
+    "id": "paddle",
+    "label": "10 X = PDL (0)",
+    "kind": "code example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "paddle"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0037",
+    "id": "on",
+    "label": "PRINT PEEK ( - 16295)",
+    "kind": "direct command",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "on"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0037",
+    "id": "off",
+    "label": "PRINT PEEK ( - 16296)",
+    "kind": "direct command",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "off"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0037",
+    "id": "timer",
+    "label": "10 FOR I = 1 TO 60 ……60초를 위한 반복",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "timer"
       }
     ]
   }

@@ -27,7 +27,7 @@ class SourceListingPilotTests(unittest.TestCase):
             for article in ('0007', '0008', '0010', '0011', '0012', '0014', '0017', '0019', '0021', '0024', '0026'):
                 inputs.append(f'archive/pdf/1991-09/restoration/whole-issue/articles/{article}/article.json')
             for article in ('0003', '0004', '0005', '0006', '0007', '0009', '0010', '0011',
-                            '0012', '0013', '0014', '0016'):
+                            '0012', '0013', '0014', '0016', '0020', '0025', '0036', '0037'):
                 inputs.append(f'archive/scans/1984-04/restoration/whole-issue/articles/{article}/map.json')
             for article in ('0023', '0024', '0026', '0033'):
                 for filename in ('map', 'reading'):
@@ -58,6 +58,10 @@ class SourceListingPilotTests(unittest.TestCase):
             self.assertEqual((solar['label'], solar['machine']), ('태양계', 'FC-100'))
             self.assertEqual([r['region'] for r in solar['witnesses'][0]['regions']],
                              ['listing-a', 'listing-b', 'listing-c', 'listing-d'])
+            structures = [e for e in entries if e['volume'] == '1984-04' and e['article'] == '0025']
+            self.assertEqual([e['label'] for e in structures], ['STK', 'POSTFIX', 'USEQ', 'USECQ'])
+            self.assertEqual([r['region'] for r in structures[0]['witnesses'][0]['regions']],
+                             ['stack-prog', 'push', 'pop'])
             techniques = [e for e in entries if e['volume'] == '1984-04' and e['article'] == '0023']
             self.assertEqual([e['label'] for e in techniques],
                              [f'그림 {i}' for i in range(1, 11)] + ['(애플용)', '(FC-100, SPC-1000용)'])
