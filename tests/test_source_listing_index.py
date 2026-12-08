@@ -29,7 +29,7 @@ class SourceListingPilotTests(unittest.TestCase):
             for article in ('0003', '0004', '0005', '0006', '0007', '0009', '0010', '0011',
                             '0012', '0013', '0014', '0016'):
                 inputs.append(f'archive/scans/1984-04/restoration/whole-issue/articles/{article}/map.json')
-            for article in ('0024', '0026', '0033'):
+            for article in ('0023', '0024', '0026', '0033'):
                 for filename in ('map', 'reading'):
                     inputs.append(f'archive/scans/1984-04/restoration/whole-issue/articles/{article}/{filename}.json')
             for file in inputs:
@@ -58,6 +58,9 @@ class SourceListingPilotTests(unittest.TestCase):
             self.assertEqual((solar['label'], solar['machine']), ('태양계', 'FC-100'))
             self.assertEqual([r['region'] for r in solar['witnesses'][0]['regions']],
                              ['listing-a', 'listing-b', 'listing-c', 'listing-d'])
+            techniques = [e for e in entries if e['volume'] == '1984-04' and e['article'] == '0023']
+            self.assertEqual([e['label'] for e in techniques],
+                             [f'그림 {i}' for i in range(1, 11)] + ['(애플용)', '(FC-100, SPC-1000용)'])
             relax = [e for e in entries if e['witnesses'][0]['article_title'] == '휴식의 시간']
             self.assertEqual([e['label'] for e in relax], ['리스트 1.', '리스트 2.'])
             self.assertEqual(relax[1]['witnesses'][0]['regions'][0]['region'], 'list2-a')

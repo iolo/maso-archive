@@ -205,6 +205,186 @@
   },
   {
     "volume": "1984-04",
+    "article": "0023",
+    "id": "list1",
+    "kind": "program",
+    "language": "BASIC",
+    "machine": "Apple II",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "list1",
+        "caption_item": "caption1-1"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0023",
+    "id": "list2",
+    "kind": "program",
+    "language": "BASIC",
+    "machine": "Apple II",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "list2",
+        "caption_item": "caption2-1"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0023",
+    "id": "list3",
+    "kind": "program",
+    "language": "BASIC",
+    "machine": "Apple II",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "list3",
+        "caption_item": "caption3-1"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0023",
+    "id": "list4",
+    "kind": "program",
+    "language": "BASIC",
+    "machine": "Apple II",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "list4",
+        "caption_item": "caption4-1"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0023",
+    "id": "list5",
+    "kind": "program",
+    "language": "BASIC",
+    "machine": "Apple II",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "list5",
+        "caption_item": "caption5-1"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0023",
+    "id": "list6",
+    "kind": "program",
+    "language": "BASIC",
+    "machine": "FC-100, SPC-1000",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "list6",
+        "caption_item": "caption6-1"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0023",
+    "id": "list7",
+    "kind": "program",
+    "language": "BASIC",
+    "machine": "FC-100, SPC-1000",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "list7",
+        "caption_item": "caption7-1"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0023",
+    "id": "list8",
+    "kind": "program",
+    "language": "BASIC",
+    "machine": "FC-100, SPC-1000",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "list8",
+        "caption_item": "caption8-1"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0023",
+    "id": "list9",
+    "kind": "program",
+    "language": "BASIC",
+    "machine": "FC-100, SPC-1000",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "list9",
+        "caption_item": "caption9-1"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0023",
+    "id": "list10",
+    "kind": "program",
+    "language": "BASIC",
+    "machine": "FC-100, SPC-1000",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "list10",
+        "caption_item": "caption10-1"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0023",
+    "id": "apple-code",
+    "kind": "initialization example",
+    "language": "BASIC",
+    "machine": "Apple II",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "apple-code",
+        "caption_item": "apple-1"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0023",
+    "id": "other-code",
+    "kind": "initialization example",
+    "language": "BASIC",
+    "machine": "FC-100, SPC-1000",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "other-code",
+        "caption_item": "others-1"
+      }
+    ]
+  },
+  {
+    "volume": "1984-04",
     "article": "0024",
     "id": "list1a",
     "kind": "program",
