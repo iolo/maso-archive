@@ -460,9 +460,13 @@ def build(output):
             names = ', '.join(f"{f['filename']} ({f['role']})" for f in w['forms'])
             if w['availability'] == 'image only':
                 names = ' · '.join(filter(None, ['image-only source', names]))
-            pages = dict.fromkeys(str(r['printed_page']) for r in w['regions'] if r['printed_page'])
-            location = ', '.join(pages) or 'unprinted'
-            lines.append(f"- {w['medium']} · pages {location} · {names} · `{w['package']}`")
+            index_label = 'scan index' if w['medium'] == 'scans' else 'PDF index'
+            pages = dict.fromkeys(
+                f"page {r['printed_page']}" if r['printed_page'] is not None
+                else f"{index_label} {r['page_index']}" for r in w['regions']
+            )
+            location = ', '.join(pages)
+            lines.append(f"- {w['medium']} · {location} · {names} · `{w['package']}`")
         lines.append('')
     (output / 'index.md').write_text('\n'.join(lines))
 

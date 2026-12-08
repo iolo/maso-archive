@@ -4,6 +4,12 @@
 
 The completed logical-line pass supplies reviewed listing boundaries, export recipes, and source references. Its 7,756 paper exports across 1,024 article witnesses and 43 dated volumes provide a baseline for checking coverage. The number of distinct printed listings will emerge from the index review. CD restorations remain verification material. [Logical-line restoration plan and completion record](PLAN-CODE-LINE-WRAPPING.md)
 
+## Build and read the index
+
+From the repository root, run `python3 tools/source_listing_index.py`. Open `work/source-listing-index/index.md` to browse by volume and article or search for a caption or filename. A page number refers to a recorded printed folio. Where that folio is unknown, the index gives the scan or PDF index used in the cited article package.
+
+The same directory contains `index.json` with the listing and witness records, `coverage.json` with volume counts and open identity questions, and `export-candidates.json` with the disposition of each paper export. Run `python3 -m unittest discover -s tests -p test_source_listing_index.py` to check offline regeneration.
+
 ## 1. Establish listing identity
 
 Use one entry per printed listing within its owning article. Use the volume and article identifiers already established by the restoration. Reuse a durable listing identifier when available. When one is needed, assign it in the owning article's metadata so a filename change or a newly discovered listing does not change an existing entry's identity.
