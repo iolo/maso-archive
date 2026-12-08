@@ -1,0 +1,214 @@
+[
+  {
+    "volume": "1984-05",
+    "article": "0002",
+    "id": "factorial-example",
+    "kind": "program example",
+    "language": "Lisp",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "factorial-example": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-05",
+    "article": "0004",
+    "id": "serpent-basic",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "serpent-basic": "source"
+        }
+      }
+    ],
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0005",
+    "id": "truth-basic",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "truth-basic": "source"
+        }
+      }
+    ],
+    "machine": "FC-30"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0006",
+    "id": "tic-basic",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "tic-basic": "source"
+        }
+      }
+    ],
+    "machine": "스포트라이트Ⅱ"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0007",
+    "id": "lunar-basic",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "lunar-basic": "source"
+        }
+      }
+    ],
+    "machine": "트라이젬"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0008",
+    "id": "meteor",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "meteor": "source"
+        }
+      }
+    ],
+    "machine": "HYCOM-800"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0010",
+    "id": "biorhythm",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "biorhythm": "source"
+        }
+      }
+    ],
+    "machine": "스포트라이트Ⅱ"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0011",
+    "id": "wedding",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "wedding": "source"
+        }
+      }
+    ],
+    "machine": "FC-150"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0012",
+    "id": "fishing",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "fishing": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-05",
+    "article": "0013",
+    "id": "aircombat",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "aircombat": "source"
+        }
+      }
+    ],
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-05",
+    "article": "0021",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-05",
+      "recipe_id": "table-3-physical-instructions",
+      "reason": "Table 3 displays the VisiCalc game instructions for the player.",
+      "context_block": "opening-table-3-caption"
+    }
+  },
+  {
+    "volume": "1984-05",
+    "article": "0023",
+    "id": "accounting-program",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "accounting-program": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-05",
+    "article": "0039",
+    "id": "echo-music-patch",
+    "kind": "program amendment",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-05",
+        "forms": {
+          "echo-music-patch": "source"
+        },
+        "caption_block": "headline216"
+      }
+    ]
+  }
+]

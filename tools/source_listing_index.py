@@ -79,13 +79,14 @@ def witness(spec, volume, article):
             items = {item['id']: item for item in read(reading_path)['items']}
         for key, role in spec['forms'].items():
             form = recipes[key]
+            filename = form.get('basename', key) + '.' + form.get('format', 'bas')
             if spec.get('reading_items'):
                 if form.get('from_figure_caption'):
                     captions = [item for item in items.values() if item['kind'] == 'caption'
                                 and form['region'] in item['region_ids']]
                     caption, = captions
                     ids.append(form['region'])
-                    forms.append(dict(role=role, filename=form.get('basename', key) + '.' + form['format'],
+                    forms.append(dict(role=role, filename=filename,
                                       recipe_id=key, reading=str(reading_path), items=[caption['id']],
                                       regions=[form['region']]))
                     continue
@@ -95,14 +96,14 @@ def witness(spec, volume, article):
                     path = Path('archive', spec['medium'], correction['volume'],
                                 'restoration/whole-issue/articles', correction['article'], 'reading.json')
                     corrected_item, = (i for i in read(path)['items'] if i['id'] == correction['item'])
-                    forms.append(dict(role=role, filename=form.get('basename', key) + '.' + form['format'],
+                    forms.append(dict(role=role, filename=filename,
                                       recipe_id=key, corrected_from=original['recipe_id'],
                                       reading=str(path), items=[corrected_item['id']]))
                     continue
                 item_ids = form['items'] if 'items' in form else [form['block']]
                 for item_id in item_ids:
                     ids.extend(items[item_id]['region_ids'])
-                record = dict(role=role, filename=form.get('basename', key) + '.' + form['format'],
+                record = dict(role=role, filename=filename,
                               recipe_id=key, reading=str(reading_path), items=item_ids)
                 if 'prose_rows' in form:
                     item_id, = item_ids
@@ -130,7 +131,7 @@ def witness(spec, volume, article):
                 if set(panel_regions) - figure_regions:
                     raise ValueError(f'Unmapped figure panel in {recipe}: {key}')
                 ids.extend(panel_regions)
-                forms.append(dict(role=role, filename=form.get('basename', key) + '.' + form['format'],
+                forms.append(dict(role=role, filename=filename,
                                   recipe_id=key, regions=panel_regions, notes=form.get('notes', [])))
                 continue
             block_ids = form.get('blocks')
@@ -142,7 +143,7 @@ def witness(spec, volume, article):
                 block_ids = source_group['block_ids']
             for block in block_ids:
                 ids.extend(blocks[block]['region_ids'])
-            record = dict(role=role, filename=form.get('basename', key) + '.' + form['format'],
+            record = dict(role=role, filename=filename,
                           recipe_id=key, blocks=block_ids)
             if 'rows' in form and 'block' in form:
                 first, last = form['rows']
