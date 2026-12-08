@@ -90,8 +90,16 @@ def witness(spec, volume, article):
                 block_ids = source_group['block_ids']
             for block in block_ids:
                 ids.extend(blocks[block]['region_ids'])
-            forms.append(dict(role=role, filename=form.get('basename', key) + '.' + form['format'],
-                              recipe_id=key, blocks=block_ids))
+            record = dict(role=role, filename=form.get('basename', key) + '.' + form['format'],
+                          recipe_id=key, blocks=block_ids)
+            if 'excerpt' in form and len(block_ids) == 1:
+                source = blocks[block_ids[0]]['text']
+                excerpt = form['excerpt']
+                if not excerpt or source.count(excerpt) != 1:
+                    raise ValueError(f'Ambiguous excerpt for {key} in {package}')
+                start = source.index(excerpt)
+                record['character_range'] = [start, start + len(excerpt)]
+            forms.append(record)
     if not ids:
         raise ValueError(f'No source regions for {spec} in {package}')
     anchors = []

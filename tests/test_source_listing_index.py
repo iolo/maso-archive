@@ -21,7 +21,7 @@ class SourceListingPilotTests(unittest.TestCase):
             inputs.extend(f'metadata/catalog/source-listings/{v}.json' for v in ('1984-03', '1984-04', '1984-09', '1984-10', '1984-11', '1991-09'))
             for catalog in ('1984-03', '1984-03-scans', '1984-09', '1984-10', '1984-11', '1991-09'):
                 inputs.append(f'metadata/catalog/logical-lines/{catalog}.json')
-            for article in ('0006', '0007', '0008', '0009', '0010', '0011', '0015', '0017', '0019', '0024',
+            for article in ('0006', '0007', '0008', '0009', '0010', '0011', '0015', '0017', '0019', '0020', '0024',
                             '0028', '0030', '0032', '0033', '0034', '0040', '0043'):
                 inputs.append(f'archive/pdf/1984-09/restoration/whole-issue/articles/{article}/article.json')
             for medium, volume, article, file in [
@@ -131,6 +131,13 @@ class SourceListingPilotTests(unittest.TestCase):
             self.assertEqual(series[2]['kind'], 'project file')
             self.assertEqual(series[17]['printed_filename'], 'JAMING.C')
             self.assertEqual(series[17]['witnesses'][0]['forms'][0]['filename'], 'e-listing18.c')
+            chain, = [e for e in entries if e['key'] == '1984-09/0020/chain']
+            reference = chain['witnesses'][0]
+            article_text = json.loads((root / reference['package']).read_text())
+            for form, expected in zip(reference['forms'], ['100 CHAIN "PROG2"', '100 RUN PROG 2'], strict=True):
+                block, = form['blocks']
+                source = next(b['text'] for b in article_text['blocks'] if b['id'] == block)
+                self.assertEqual(source[slice(*form['character_range'])].strip(), expected)
             inferno = [e for e in entries if e['volume'] == '1984-09' and e['article'] == '0010']
             self.assertEqual([e['label'] for e in inferno],
                              ['리스트 1. NIBBLE INFERNO', '리스트 2. INFERNO SHAPES', '리스트 3. INFERNO OBJ'])

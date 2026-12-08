@@ -370,6 +370,841 @@
   },
   {
     "volume": "1984-09",
+    "article": "0020",
+    "id": "beep",
+    "label": "BEEP 100, 250",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "beep": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "chain",
+    "label": "100 CHAIN \"PROG2\"",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "chain": "source",
+          "applesoft-run": "equivalent Applesoft statement"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "chain-at",
+    "label": "100 CHAIN \"PROG 2\", 200",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "chain-at": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "chain-delete",
+    "label": "100 CHAIN \"PROG2\", DELETE 1000-1050",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "chain-delete": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "chain-merge",
+    "label": "100 CHAIN MERGE \"PROG2\"",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "chain-merge": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "common",
+    "label": "100 COMMON A, B, C, D( ), G$",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "common": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "chain-all",
+    "label": "100 CHAIN \"PROG3\", ALL",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "chain-all": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "defdbl",
+    "label": "10 DEFDBL L-P",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "defdbl": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "defstr",
+    "label": "10 DEFSTR A",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "defstr": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "defint",
+    "label": "10 DEFINT I-M, W-Z",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "defint": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "def-usr",
+    "label": "200 DEF USR0=24000",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "def-usr": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "error",
+    "label": "10 S=10",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "error": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "on-error",
+    "label": "110 ON ERROR GOTO 400",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "on-error": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "field",
+    "label": "10 OPEN \"R\", #1, \"PHONELST\", 35",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "field": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "overlapping-fields",
+    "label": "10 OPEN \"R\", #1, \"PHONELST\", 35",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "overlapping-fields": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "get",
+    "label": "10 OPEN \"R\", #1, \"VENDOR\", 85",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "get": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "lset-rset",
+    "label": "10 OPEN \"R\", #1, \"FILE\", 32",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "lset-rset": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "write-test-file",
+    "label": "10 OPEN#1, \"O\", \"TEST\"",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "write-test-file": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "read-test-field",
+    "label": "10 OPEN#1, \"I\", \"TEST\"",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "read-test-field": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "read-test-line",
+    "label": "10 OPEN #1, \"I\", \"TEST\"",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "read-test-line": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "write-example",
+    "label": "예) 10 A$=\"MICRO\":B$=\"SOFTWARE\"",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "write-example": "source",
+          "write-session": "run transcript"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "name",
+    "label": "NAME \"ACCTS\" AS \"LEDGER\"",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "name": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "option-base",
+    "label": "10 OPTION BASE 1",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "option-base": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "randomize",
+    "label": "10 RANDOMIZE",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "randomize": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "swap",
+    "label": "10 A$=\"ONE\":B$=\"TWO\"",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "swap": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "system-session",
+    "label": "SYSTEM",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "system-session": "interactive example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "while-example",
+    "label": "10 WHITE N>10",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "while-example": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "for-example",
+    "label": "10FOR N=0 TO 9",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "for-example": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "mks",
+    "label": "90 AMT=1001",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "mks": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "cvs",
+    "label": "70 FIELD #1, 4 ASN$, 12 AS B$",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "cvs": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "numeric-conversions",
+    "label": "10 PRINT CINT(45.67)",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "numeric-conversions": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "oct-hex",
+    "label": "10 PRINT OCT$(24)",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "oct-hex": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "inkey-fragment",
+    "label": "10 A$=INKEY$",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "inkey-fragment": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "input-string",
+    "label": "10 X$=INPUT$(5)",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "input-string": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "instr",
+    "label": "10 X$=\"ABCDER\"",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "instr": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "space",
+    "label": "10 FOR I=1 TO 5",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "space": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "string",
+    "label": "10 PRINT STRING$(10, 45)",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "string": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "lpos",
+    "label": "100 IF LPOS(X)>60 THEN LPRINT CHR$(13)",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "lpos": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "loc",
+    "label": "200 IF LOC(1)>50 THEN STOP",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "loc": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "varptr",
+    "label": "100 X=USR(VARPTR(Y))",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "varptr": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "scrn",
+    "label": "10 GR",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "scrn": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "erl",
+    "label": "10 A=1",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "erl": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "button",
+    "label": "10 IF BUTTON(0) THEN PRINT \"BOOM\"",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "button": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "pdl",
+    "label": "10 PRINT PDL(0):GOTO10",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "pdl": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "eof",
+    "label": "10 OPEN \"I\", 1, \"DATA\"",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "eof": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "fix-session",
+    "label": "PRINT FIX(58.75), FIX(-58.75)",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "fix-session": "interactive example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "fre-session",
+    "label": "PRINT FRE(0)",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "fre-session": "interactive example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "sgn-session",
+    "label": "PRINT 100, 0, -200",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "sgn-session": "interactive example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0020",
+    "id": "usr",
+    "label": "40 B=T*SIN(Y)",
+    "kind": "command example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "usr": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
     "article": "0024",
     "id": "medical-calculator-basic",
     "kind": "program",
