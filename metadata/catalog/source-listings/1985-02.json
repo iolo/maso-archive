@@ -1,0 +1,520 @@
+[
+  {
+    "volume": "1985-02",
+    "article": "0020",
+    "id": "gr-digits",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-02",
+        "forms": {
+          "gr-digits": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "Apple compatible"
+  },
+  {
+    "volume": "1985-02",
+    "article": "0021",
+    "id": "panorama-ii",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-02",
+        "forms": {
+          "panorama-ii": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1985-02",
+    "article": "0022",
+    "id": "follower",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-02",
+        "forms": {
+          "follower": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1985-02",
+    "article": "0023",
+    "id": "base-conversion",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-02",
+        "forms": {
+          "base-conversion": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "Apple compatible"
+  },
+  {
+    "volume": "1985-02",
+    "article": "0029",
+    "id": "mini-monitor",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-02",
+        "forms": {
+          "mini-monitor": "source"
+        },
+        "caption_block": "listing-caption"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-02",
+    "article": "0041",
+    "id": "printer-master-printout",
+    "kind": "assembler printout",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-02",
+        "forms": {
+          "printer-master-printout": "assembler printout",
+          "printer-master-source": "assembly source",
+          "start-command": "invocation"
+        }
+      }
+    ],
+    "language": "Z80 assembly",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1985-02",
+    "article": "0048",
+    "id": "adc-routines",
+    "kind": "assembly routine",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-02",
+        "forms": {
+          "adc-routines": "source"
+        },
+        "caption_block": "list1-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1985-02",
+    "article": "0048",
+    "id": "list2-basic",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-02",
+        "forms": {
+          "list2-basic": "source",
+          "list2-output": "run transcript"
+        },
+        "caption_block": "list2-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-02",
+    "article": "0048",
+    "id": "list3-basic",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-02",
+        "forms": {
+          "list3-basic": "source",
+          "list3-output": "run transcript"
+        },
+        "caption_block": "list3-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-02",
+    "article": "0049",
+    "id": "example-left",
+    "kind": "assembler printout",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-02",
+        "forms": {
+          "example-left": "assembler printout"
+        }
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1985-02",
+    "article": "0049",
+    "id": "example-right",
+    "kind": "assembler printout",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-02",
+        "forms": {
+          "example-right": "assembler printout"
+        }
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1985-02",
+    "article": "0050",
+    "id": "list1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-02",
+        "forms": {
+          "list1": "source"
+        },
+        "caption_block": "list1-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-02",
+    "article": "0050",
+    "id": "list2",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-02",
+        "forms": {
+          "list2": "source"
+        },
+        "caption_block": "list2-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-02",
+    "article": "0050",
+    "id": "list3",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-02",
+        "forms": {
+          "list3": "source"
+        },
+        "caption_block": "list3-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-02",
+    "article": "0050",
+    "id": "list4",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-02",
+        "forms": {
+          "list4": "source"
+        },
+        "caption_block": "list4-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-02",
+    "article": "0050",
+    "id": "list5a",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-02",
+        "forms": {
+          "list5a": "source"
+        },
+        "caption_block": "list5a-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-02",
+    "article": "0050",
+    "id": "list5b",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-02",
+        "forms": {
+          "list5b": "source"
+        },
+        "caption_block": "list5b-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-02",
+    "article": "0050",
+    "id": "list6",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-02",
+        "forms": {
+          "list6": "source"
+        },
+        "caption_block": "list6-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-02",
+    "article": "0050",
+    "id": "list7",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-02",
+        "forms": {
+          "list7": "source"
+        },
+        "caption_block": "list7-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-02",
+    "article": "0050",
+    "id": "list8",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-02",
+        "forms": {
+          "list8": "source"
+        },
+        "caption_block": "list8-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-02",
+    "article": "0050",
+    "id": "list9",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-02",
+        "forms": {
+          "list9": "source"
+        },
+        "caption_block": "list9-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-02",
+    "article": "0050",
+    "id": "list10",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-02",
+        "forms": {
+          "list10": "source"
+        },
+        "caption_block": "list10-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-02",
+    "article": "0050",
+    "id": "list11",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-02",
+        "forms": {
+          "list11": "source",
+          "list11-output": "run transcript"
+        },
+        "caption_block": "list11-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-02",
+    "article": "0052",
+    "id": "list1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-02",
+        "forms": {
+          "list1": "source",
+          "save-basic": "save command"
+        },
+        "caption_block": "list1-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-02",
+    "article": "0052",
+    "id": "list2",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-02",
+        "forms": {
+          "list2": "addressed dump",
+          "monitor-entry": "monitor entry example",
+          "save-binary": "binary save command"
+        },
+        "caption_block": "list2-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1985-02",
+    "article": "0053",
+    "id": "list1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-02",
+        "forms": {
+          "list1": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "Apple compatible"
+  },
+  {
+    "volume": "1985-02",
+    "article": "0054",
+    "id": "list1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-02",
+        "forms": {
+          "list1": "source",
+          "command-clear": "memory setup",
+          "command-save": "save command",
+          "command-run": "load and run commands"
+        },
+        "caption_block": "list1-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-02",
+    "article": "0054",
+    "id": "list2",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-02",
+        "forms": {
+          "list2": "addressed dump",
+          "command-savem": "binary save command"
+        },
+        "caption_block": "list2-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1985-02",
+    "article": "0055",
+    "id": "list1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-02",
+        "forms": {
+          "list1": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-02",
+    "article": "0056",
+    "id": "list1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-02",
+        "forms": {
+          "list1": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  }
+]
