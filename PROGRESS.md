@@ -12580,3 +12580,7 @@ December 1984 articles 0015, 0021, 0024, 0027 and 0028 gained 34 panel reference
 August 1991 article 0007 uses numbered listing captions for the CompuServe menu on pages 159–161 and the forum directory on pages 161–162. All five panels are service reference material. The printed labels alone do not establish a source listing.
 
 Caption and continuation review linked 257 printed panels to 122 existing listings across January 1988, August and September 1991, March 1993, and March and July 1995. For 169 panels the archived caption matched the listing's cited caption block within its article. The other 88 carry the same article-local listing number in the archive's panel identifiers. For example, the March 1993 article 0015 listing begins on page 226 and continues through both columns on page 236. Existing panel associations were retained.
+
+September 1991 article 0018 now links all 21 printed MAYONET files to their 24 frames in article order. Lists 1, 10 and 12 each continue in a second frame. List 18 (JAMING.C) already had its frame reference in the logical-line catalog. The index uses that existing reference once. An article-level comparison verified the complete ordered sequence.
+
+A collection-wide check also found three redundant panel links in September 1991 article 0015. The index now uses the existing logical-line figure references for those three entries.

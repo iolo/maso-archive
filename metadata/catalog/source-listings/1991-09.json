@@ -1414,9 +1414,6 @@
         "caption_block": "p283-listing1-caption",
         "related_figures": [
           "p283-listing1-image"
-        ],
-        "facsimile_panels": [
-          "p283-listing1-image"
         ]
       }
     ]
@@ -1436,9 +1433,6 @@
         "caption_block": "p283-listing2-caption",
         "related_figures": [
           "p283-listing2-image"
-        ],
-        "facsimile_panels": [
-          "p283-listing2-image"
         ]
       }
     ]
@@ -1457,9 +1451,6 @@
         },
         "caption_block": "p283-listing3-caption",
         "related_figures": [
-          "p283-listing3-image"
-        ],
-        "facsimile_panels": [
           "p283-listing3-image"
         ]
       }
@@ -1730,6 +1721,71 @@
         "PRJ": [
           "project file",
           null
+        ]
+      },
+      "facsimile_panels": {
+        "MAYONET4.C": [
+          "c-p331-listing1-frame",
+          "d-p332-listing1-frame"
+        ],
+        "MAYONET4.H": [
+          "d-p332-listing2-frame"
+        ],
+        "MAYONET4.PRJ": [
+          "d-p333-listing3-frame"
+        ],
+        "TITLE.C": [
+          "d-p333-listing4-frame"
+        ],
+        "INIT.C": [
+          "d-p333-listing5-frame"
+        ],
+        "RECEIVE.C": [
+          "d-p333-listing6-frame"
+        ],
+        "ACKNOWLEDGE.C": [
+          "d-p334-listing7-frame"
+        ],
+        "DISPLAY.C": [
+          "d-p334-listing8-frame"
+        ],
+        "DISKSAVE.C": [
+          "d-p334-listing9-frame"
+        ],
+        "CHKHEADER.C": [
+          "d-p334-listing10-frame",
+          "d-p335-listing10-frame"
+        ],
+        "CHKBLOCK.C": [
+          "d-p335-listing11-frame"
+        ],
+        "COMMAND.C": [
+          "d-p335-listing12-frame",
+          "d-p336-listing12-frame"
+        ],
+        "TYPEIN.C": [
+          "d-p336-listing13-frame"
+        ],
+        "MSEND.C": [
+          "d-p337-listing14-frame"
+        ],
+        "SEND.C": [
+          "d-p337-listing15-frame"
+        ],
+        "SENSE.C": [
+          "e-p338-listing16-frame"
+        ],
+        "HEADER.C": [
+          "e-p338-listing17-frame"
+        ],
+        "CHKACK.C": [
+          "e-p339-listing19-frame"
+        ],
+        "DATAIN.C": [
+          "e-p339-listing20-frame"
+        ],
+        "DATAOUT.C": [
+          "e-p339-listing21-frame"
         ]
       }
     }

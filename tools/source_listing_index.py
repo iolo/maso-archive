@@ -344,6 +344,8 @@ def listing_definitions(read=read):
                 kind, language = series['forms_by_extension'][filename.rsplit('.', 1)[1]]
                 spec = dict(medium=series['medium'], catalog=series['catalog'], forms={group: kind},
                             caption_block=block['id'])
+                if panels := series.get('facsimile_panels', {}).get(filename):
+                    spec['facsimile_panels'] = panels
                 yield dict(volume=volume, article=article, id=group, kind=kind, language=language,
                            printed_filename=filename, witnesses=[spec])
             if numbers != list(range(series['first'], series['last'] + 1)):
