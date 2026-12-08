@@ -2,6 +2,31 @@
   {
     "volume": "1984-03",
     "article": "0020",
+    "id": "test-a",
+    "kind": "program",
+    "language": "Pascal",
+    "identity_basis": "The complete restored code block matches in both witnesses at the same position within the article.",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "test-a": "source"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "test-a": "source"
+        }
+      }
+    ],
+    "label": "TEST"
+  },
+  {
+    "volume": "1984-03",
+    "article": "0020",
     "id": "binary-a",
     "label": "BINSRCH",
     "kind": "program",
@@ -23,5 +48,107 @@
         }
       }
     ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0020",
+    "id": "factorial",
+    "kind": "procedure",
+    "language": "Pascal",
+    "identity_basis": "The complete restored code block matches in both witnesses at the same position within the article.",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "factorial": "source"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "factorial": "source"
+        }
+      }
+    ],
+    "label": "FACT"
+  },
+  {
+    "volume": "1984-03",
+    "article": "0020",
+    "id": "direct",
+    "kind": "pseudocode",
+    "language": null,
+    "identity_basis": "The complete restored code block matches in both witnesses at the same position within the article.",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "direct": "source"
+        },
+        "caption_block": "direct-heading"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "direct": "source"
+        },
+        "caption_block": "direct-heading"
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0020",
+    "id": "indirect",
+    "kind": "pseudocode",
+    "language": null,
+    "identity_basis": "The complete restored code block matches in both witnesses at the same position within the article.",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "indirect": "source"
+        },
+        "caption_block": "indirect-heading"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "indirect": "source"
+        },
+        "caption_block": "indirect-heading"
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0020",
+    "id": "polynomial-a",
+    "kind": "procedure",
+    "language": "PL/I",
+    "identity_basis": "The complete restored code block matches in both witnesses at the same position within the article.",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "polynomial-a": "source"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "polynomial-a": "source"
+        }
+      }
+    ],
+    "label": "POLINOMIAL ADDITION"
   }
 ]

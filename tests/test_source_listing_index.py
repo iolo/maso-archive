@@ -44,6 +44,17 @@ class SourceListingPilotTests(unittest.TestCase):
             self.assertEqual([e['label'] for e in relax], ['리스트 1.', '리스트 2.'])
             self.assertEqual(relax[1]['witnesses'][0]['regions'][0]['region'], 'list2-a')
             by_file = {f['filename']: e for e in entries for w in e['witnesses'] for f in w['forms']}
+            march = [e for e in entries if e['volume'] == '1984-03']
+            self.assertEqual([e['id'] for e in march],
+                             ['test-a', 'binary-a', 'factorial', 'direct', 'indirect', 'polynomial-a'])
+            for entry in march:
+                self.assertEqual([w['medium'] for w in entry['witnesses']], ['pdf', 'scans'])
+                blocks = []
+                for w in entry['witnesses']:
+                    doc = json.loads((root / w['package']).read_text())
+                    block_id, = w['forms'][0]['blocks']
+                    blocks.append(next(b['text'] for b in doc['blocks'] if b['id'] == block_id))
+                self.assertEqual(*blocks)
             self.assertEqual(len(by_file['binary-a.pas']['witnesses']), 2)
             self.assertIs(by_file['b-listing-4.asm'], by_file['b-listing-4-printout.txt'])
             self.assertEqual(by_file['b-listing-4.asm']['witnesses'][0]['related_figures'], ['b-flow-4'])

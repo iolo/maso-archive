@@ -8292,3 +8292,10 @@ shared version for SPC-1000 and FC-100. The cash ledger and monthly
 report in 0033 have distinct headings and ordered panel sequences.
 The isolated index build reproduced both indexes and the candidate
 inventory and verified the three platform labels and panel counts.
+
+March 1984 article 0020, 자료 구조. Indexed all six code examples in
+printed order across the scan and PDF witnesses. The twelve source
+forms resolve to six entries. The direct and indirect recursion sketches
+use their printed Korean headings, and the PL/I example retains the
+spelling POLINOMIAL ADDITION. The isolated build test follows each
+witness to its own archived block and compares the complete source text.
