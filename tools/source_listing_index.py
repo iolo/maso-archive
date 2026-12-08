@@ -78,11 +78,20 @@ def witness(spec, volume, article):
         for key, role in spec['forms'].items():
             form = recipes[key]
             if spec.get('reading_items'):
-                item_ids = form['items']
+                item_ids = form['items'] if 'items' in form else [form['block']]
                 for item_id in item_ids:
                     ids.extend(items[item_id]['region_ids'])
-                forms.append(dict(role=role, filename=form.get('basename', key) + '.' + form['format'],
-                                  recipe_id=key, reading=str(reading_path), items=item_ids))
+                record = dict(role=role, filename=form.get('basename', key) + '.' + form['format'],
+                              recipe_id=key, reading=str(reading_path), items=item_ids)
+                if 'excerpt' in form:
+                    item_id, = item_ids
+                    text = items[item_id]['text']
+                    excerpt = form['excerpt']
+                    if not excerpt or text.count(excerpt) != 1:
+                        raise ValueError(f'Ambiguous reading excerpt for {key} in {reading_path}')
+                    start = text.index(excerpt)
+                    record['character_range'] = [start, start + len(excerpt)]
+                forms.append(record)
                 continue
             if 'figure_panels' in form:
                 panel_regions = [panel['region'] for panel in form['figure_panels']]

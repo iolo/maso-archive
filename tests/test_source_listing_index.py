@@ -21,9 +21,9 @@ class SourceListingPilotTests(unittest.TestCase):
             inputs.extend(f'metadata/catalog/source-listings/{v}.json' for v in ('1984-03', '1984-04', '1984-09', '1984-10', '1984-11', '1991-09'))
             december = json.loads((index.ROOT / 'metadata/catalog/source-listings/1983-12.json').read_text())
             inputs.extend(['metadata/catalog/source-listings/1983-12.json', 'metadata/catalog/logical-lines/1983-12.json'])
-            for article in december:
+            for article in sorted({entry['article'] for entry in december}):
                 for filename in ('reading', 'map'):
-                    inputs.append(f"archive/scans/1983-12/restoration/whole-issue/articles/{article['article']}/{filename}.json")
+                    inputs.append(f"archive/scans/1983-12/restoration/whole-issue/articles/{article}/{filename}.json")
             for catalog in ('1984-03', '1984-03-scans', '1984-09', '1984-10', '1984-11', '1991-09'):
                 inputs.append(f'metadata/catalog/logical-lines/{catalog}.json')
             for article in ('0006', '0007', '0008', '0009', '0010', '0011', '0013', '0014', '0015', '0017', '0018', '0019', '0020', '0024',
@@ -72,6 +72,8 @@ class SourceListingPilotTests(unittest.TestCase):
             embedded, = [e for e in entries if e['key'] == '1984-04/0001/p21-left-4']
             form, = embedded['witnesses'][0]['forms']
             self.assertEqual((form['prose_item'], form['filename']), ('p21-left-4', 'p21-left-4.bas'))
+            rabbit = [e for e in entries if e['volume'] == '1983-12' and e['article'] == '0015']
+            self.assertEqual([e['label'].split('.')[0] for e in rabbit], [f'리스트 {i}' for i in range(1, 5)])
             life, = [e for e in entries if e['key'] == '1983-12/0009/program']
             form, = life['witnesses'][0]['forms']
             self.assertEqual(form['items'], ['input-49', 'array-51', 'display-start-53', 'display-cont-54', 'evolve-56'])

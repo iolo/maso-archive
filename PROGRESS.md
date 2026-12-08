@@ -12356,3 +12356,5 @@ September 1984 article 0018, 기계어 강좌, has four numbered Z80 listings. E
 The September 1984 export review now accounts for all 140 recipes. The final 32 include three row-range BASIC examples in article 0013 and the two export forms of TAJA.OBJ in article 0014. Each row-range entry preserves its block and inclusive row numbers. The offline test reproduced the indexes and verified zero pending September exports. Figure-only discovery remains open.
 
 The December 1983 single-program recipe review linked 21 BASIC exports. Each entry points to its article map and the ordered item identifiers in reading.json. The offline test traces 라이프 게임 through five reading items, from input-49 to evolve-56. Multi-recipe articles and additional image-only candidates remain for review.
+
+December 1983 articles 0014, 0015, 0035, 0038, 0040, and 0053 add nineteen entries covering twenty exports. The three 황금풍뎅이의 비밀 versions retain their printed platform headings. The parking-management program links its optional receipts-total modification. The offline test verifies the four numbered captions in article 0015, including the Tootle disassembly and Tune dump.
