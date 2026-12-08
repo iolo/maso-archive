@@ -12554,3 +12554,5 @@ October 1987 export reconciliation covers all 258 recipes across 242 entries. Th
 January 1988 export reconciliation covers all 206 recipes across 150 entries. The command reference pairs 28 syntax entries with their usage examples, including both examples for Sleep. HASH.PAS and its separately captioned formatter output HASH.FMT have distinct entries. The latter links its cross-reference and totals. The collection build and offline regeneration test passed.
 
 August 1991 export reconciliation covers all 116 recipes across 107 entries. The B+ tree article links the printed InsKey and DelKey listings to their respective declarations. The extended memory article retains separate entries for HITEST.ASM, the C header, HITEST.C and the makefile. The collection build and offline regeneration test passed.
+
+December 1992 export reconciliation covers all 237 recipes across 221 entries. Article 0015 pairs the header and implementation for each of clrctrl, sspace and sobject under the corresponding printed caption. The AUTOPATH article keeps the hex and ASCII columns of Figure 4 together. The collection build and offline regeneration test passed.
