@@ -309,6 +309,84 @@
   },
   {
     "volume": "1984-03",
+    "article": "0009",
+    "id": "opening-and-example",
+    "label": "IF A=B AND C>D THEN 100",
+    "kind": "conditional example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "opening-and-example": "AND example"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "opening-and-example": "AND example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0009",
+    "id": "opening-or-example",
+    "label": "IF A=1 OR B=1 THEN 100",
+    "kind": "conditional example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "opening-or-example": "OR example"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "opening-or-example": "OR example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0009",
+    "id": "ending-main-listing-a",
+    "label": "사냥게임",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "ending-main-listing-a": "program source",
+          "opening-draw-example": "initial screen excerpt",
+          "opening-and-source-example": "line 1200 excerpt",
+          "annotated-program-excerpts": "examples from the program explanation"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "ending-main-listing-a": "program source",
+          "opening-draw-example": "initial screen excerpt",
+          "opening-and-source-example": "line 1200 excerpt",
+          "annotated-program-excerpts": "examples from the program explanation"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
     "article": "0010",
     "id": "program",
     "label": "영어 단어 퍼즐 게임",

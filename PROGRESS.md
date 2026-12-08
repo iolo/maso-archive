@@ -12380,3 +12380,5 @@ March 1984 articles 0018, 0041, and 0042 add eight paired entries. Figures 14 an
 March 1984 article 0030, 기계어 테크닉, has three numbered listings and two shorter assembly examples on pages 206–209. All five entries retain separate PDF and scan recipes. The short examples are prose excerpts in the PDF and standalone blocks in the scan. The offline build verifies their interleaved printed order.
 
 March 1984 articles 0032 and 0033 account for fifteen exports across two program entries. SHAPE MANIPULATE retains its optional error handler and four sample-session excerpts in each witness. The ADC routine links the annotated PDF listing and source export with the scan instruction listing. The offline build verifies the two PDF forms and one scan form for the ADC routine.
+
+March 1984 article 0009, 사냥게임, accounts for twelve exports in two paper witnesses. The game source, initial screen example, line 1200 example, and annotated program excerpts share a listing identity. The two general conditional examples have independent entries. The offline test verifies all four game form identifiers for each witness.
