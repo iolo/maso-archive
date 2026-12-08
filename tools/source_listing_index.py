@@ -121,10 +121,13 @@ def witness(spec, volume, article, read=read):
                     correction = form['correction']
                     path = Path('archive', spec['medium'], correction['volume'],
                                 'restoration/whole-issue/articles', correction['article'], 'reading.json')
-                    corrected_item, = (i for i in read(path)['items'] if i['id'] == correction['item'])
+                    correction_ids = correction['items'] if 'items' in correction else [correction['item']]
+                    available_ids = {item['id'] for item in read(path)['items']}
+                    if not correction_ids or set(correction_ids) - available_ids:
+                        raise ValueError(f'Missing correction item for {key} in {path}')
                     forms.append(dict(role=role, filename=filename,
                                       recipe_id=key, corrected_from=original['recipe_id'],
-                                      reading=str(path), items=[corrected_item['id']]))
+                                      reading=str(path), items=correction_ids))
                     continue
                 if 'copy_con' in form:
                     session_key = Path(form['session']).stem
