@@ -36,7 +36,7 @@ class SourceListingPilotTests(unittest.TestCase):
                 for filename in ('map', 'reading'):
                     inputs.append(f'archive/scans/1987-11/restoration/whole-issue/articles/{article}/{filename}.json')
             inputs.extend(['metadata/catalog/source-listings/1985-09.json', 'metadata/catalog/logical-lines/1985-09.json'])
-            for article in ('0001', '0002', '0007', '0010', '0011', '0013', '0016', '0019', '0020', '0024', '0038', '0040', '0042', '0043'):
+            for article in ('0001', '0002', '0006', '0007', '0010', '0011', '0013', '0016', '0019', '0020', '0024', '0038', '0040', '0042', '0043'):
                 for filename in ('map', 'reading'):
                     inputs.append(f'archive/scans/1985-09/restoration/whole-issue/articles/{article}/{filename}.json')
             december = json.loads((index.ROOT / 'metadata/catalog/source-listings/1983-12.json').read_text())
@@ -121,6 +121,9 @@ class SourceListingPilotTests(unittest.TestCase):
             self.assertEqual(corrected['corrected_from'], 'c1')
             self.assertTrue(corrected['reading'].endswith('1987-12/restoration/whole-issue/articles/0017/reading.json'))
             msx = [e for e in entries if e['volume'] == '1985-09' and e['article'] == '0001']
+            numerical = [e for e in entries if e['volume'] == '1985-09' and e['article'] == '0006']
+            self.assertEqual([e['id'] for e in numerical if e['label'] == '리스트 5'],
+                             ['basic5-1', 'basic7a-1'])
             life_versions = [e for e in entries if e['volume'] == '1985-09' and e['article'] == '0040']
             self.assertEqual([e['label'].split()[1] for e in life_versions], ['1', '1-1', '2', '2-1', '2-2', '3'])
             joystick = [e for e in entries if e['volume'] == '1985-09' and e['article'] == '0019']

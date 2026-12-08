@@ -394,6 +394,153 @@
   },
   {
     "volume": "1985-09",
+    "article": "0006",
+    "id": "basic1a-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "basic1a-1": "program",
+          "gauss-output-1": "sample output"
+        },
+        "caption_item": "list1-1"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0006",
+    "id": "fort2a-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "fort2a-1": "program"
+        },
+        "caption_item": "list2-1"
+      }
+    ],
+    "language": "Fortran"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0006",
+    "id": "basic3a-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "basic3a-1": "program"
+        },
+        "caption_item": "list3-1"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0006",
+    "id": "fort4a-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "fort4a-1": "program"
+        },
+        "caption_item": "list4-1"
+      }
+    ],
+    "language": "Fortran"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0006",
+    "id": "basic5-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "basic5-1": "program",
+          "inverse-output-1": "sample output"
+        },
+        "caption_item": "list5a-1"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0006",
+    "id": "fort6-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "fort6-1": "program"
+        }
+      }
+    ],
+    "language": "Fortran",
+    "label": "리스트 6"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0006",
+    "id": "basic7a-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "basic7a-1": "program",
+          "iteration-output-1": "sample output"
+        },
+        "caption_item": "list5b-1"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0006",
+    "id": "fort8a-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "fort8a-1": "program"
+        },
+        "caption_item": "list6b-1"
+      }
+    ],
+    "language": "Fortran"
+  },
+  {
+    "volume": "1985-09",
     "article": "0007",
     "id": "prog-1",
     "kind": "program",
