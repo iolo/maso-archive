@@ -19,6 +19,10 @@ class SourceListingPilotTests(unittest.TestCase):
             for filename in ('article', 'corrections'):
                 inputs.append(f'archive/pdf/1984-10/restoration/whole-issue/articles/0027/{filename}.json')
             inputs.extend(f'metadata/catalog/source-listings/{v}.json' for v in ('1984-03', '1984-04', '1984-09', '1984-10', '1984-11', '1991-09'))
+            february_catalog = 'metadata/catalog/source-listings/1984-02.json'
+            inputs.extend([february_catalog, 'metadata/catalog/logical-lines/1984-02.json'])
+            for article in sorted({e['article'] for e in json.loads((index.ROOT / february_catalog).read_text())}):
+                inputs.append(f'archive/pdf/1984-02/restoration/whole-issue/articles/{article}/article.json')
             november_catalog = 'metadata/catalog/source-listings/1983-11.json'
             inputs.extend([november_catalog, 'metadata/catalog/logical-lines/1983-11.json'])
             for article in sorted({e['article'] for e in json.loads((index.ROOT / november_catalog).read_text())}):

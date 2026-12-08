@@ -1,0 +1,272 @@
+[
+  {
+    "volume": "1984-02",
+    "article": "0003",
+    "id": "program",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "program": "source"
+        }
+      }
+    ],
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0004",
+    "id": "flip-it",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "flip-it": "source"
+        }
+      }
+    ],
+    "machine": "트라이젬"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0005",
+    "id": "program",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "program": "source"
+        }
+      }
+    ],
+    "machine": "HYCOM-800"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0006",
+    "id": "microtext",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "microtext": "source"
+        }
+      }
+    ],
+    "machine": "애플 컴패티블"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0007",
+    "id": "program",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "program": "source"
+        }
+      }
+    ],
+    "machine": "HYCOM-800"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0008",
+    "id": "program",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "program": "source"
+        }
+      }
+    ],
+    "machine": "FC-30"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0009",
+    "id": "program",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "program": "source"
+        }
+      }
+    ],
+    "machine": "애플 컴패티블"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0010",
+    "id": "listing-p59",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "listing-p59": "source"
+        }
+      }
+    ],
+    "machine": "FC-30"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0011",
+    "id": "program",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "program": "source"
+        }
+      }
+    ],
+    "machine": "애플 컴패티블"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0013",
+    "id": "program",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "program": "source"
+        }
+      }
+    ],
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0019",
+    "id": "graphs",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "graphs": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-02",
+    "article": "0022",
+    "id": "accounting",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "accounting": "source"
+        }
+      }
+    ],
+    "machine": "CBM/PET/KIMS"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0029",
+    "id": "program",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "program": "source"
+        }
+      }
+    ],
+    "machine": "PC-8001"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0031",
+    "id": "part1-jump-example",
+    "kind": "assembly example",
+    "language": "Z80 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "part1-jump-example": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-02",
+    "article": "0034",
+    "id": "snaky",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "snaky": "source"
+        }
+      }
+    ],
+    "machine": "애플 컴패터블"
+  },
+  {
+    "volume": "1984-02",
+    "article": "0035",
+    "id": "monster",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-02",
+        "forms": {
+          "monster": "source"
+        }
+      }
+    ],
+    "machine": "SPC-1000"
+  }
+]
