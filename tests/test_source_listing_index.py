@@ -39,7 +39,7 @@ class SourceListingPilotTests(unittest.TestCase):
                 covered[Path(support['package']).parent].update(r['region'] for r in support['regions'])
 
         unassigned = set()
-        numbered = re.compile(r'^\s*[<〈《【(\[]?\s*(?:프로그램\s*리스트|소스\s*리스트|리스트|리스팅|listing|list|예제|예시|example)\s*[.:#-]?\s*\d', re.I)
+        numbered = re.compile(r'^\s*[<〈《【(\[]?\s*(?:프로그램\s*리스트|소스\s*리스트|리스트|리스팅|listing|list|예제|예시|example|프로그램|program|루틴|routine|덤프|dump|코드|code)\s*[.:#-]?\s*\d', re.I)
         for folder in root.glob('archive/*/*/restoration/whole-issue/articles/[0-9][0-9][0-9][0-9]'):
             package = folder / 'article.json'
             if not package.exists():

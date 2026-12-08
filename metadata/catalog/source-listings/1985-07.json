@@ -1555,7 +1555,8 @@
         },
         "caption_item": "caption-1",
         "related_figures": [
-          "diagram"
+          "diagram",
+          "circles"
         ]
       }
     ],
@@ -2390,7 +2391,10 @@
         "forms": {
           "dump-220-0-1": "addressed dump"
         },
-        "caption_item": "code-title-1"
+        "caption_item": "code-title-1",
+        "related_figures": [
+          "addresses"
+        ]
       }
     ]
   },

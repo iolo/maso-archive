@@ -120,7 +120,10 @@
         "forms": {
           "p67-c1-1": "source"
         },
-        "caption_item": "p67-s-1"
+        "caption_item": "p67-s-1",
+        "related_figures": [
+          "p67-f2"
+        ]
       }
     ],
     "machine": "MSX"

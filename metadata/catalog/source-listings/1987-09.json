@@ -1776,7 +1776,10 @@
         "forms": {
           "panel5": "source"
         },
-        "caption_item": "cap5"
+        "caption_item": "cap5",
+        "related_figures": [
+          "f2"
+        ]
       }
     ],
     "language": "Pascal",
@@ -1795,7 +1798,10 @@
         "forms": {
           "panel6a": "source"
         },
-        "caption_item": "cap6"
+        "caption_item": "cap6",
+        "related_figures": [
+          "f3"
+        ]
       }
     ],
     "language": "Pascal",
@@ -1814,7 +1820,10 @@
         "forms": {
           "panel7": "source"
         },
-        "caption_item": "cap7"
+        "caption_item": "cap7",
+        "related_figures": [
+          "f4"
+        ]
       }
     ],
     "language": "Pascal",
@@ -1833,7 +1842,10 @@
         "forms": {
           "panel8a": "source"
         },
-        "caption_item": "cap8"
+        "caption_item": "cap8",
+        "related_figures": [
+          "f5"
+        ]
       }
     ],
     "language": "Pascal",
@@ -1852,7 +1864,11 @@
         "forms": {
           "panel9a": "source"
         },
-        "caption_item": "cap9"
+        "caption_item": "cap9",
+        "related_figures": [
+          "f6",
+          "f7"
+        ]
       }
     ],
     "language": "Pascal",

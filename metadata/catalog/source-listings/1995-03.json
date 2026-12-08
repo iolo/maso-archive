@@ -2646,7 +2646,10 @@
         "forms": {
           "a-list3": "source"
         },
-        "caption_block": "a-list3-caption"
+        "caption_block": "a-list3-caption",
+        "related_figures": [
+          "a-screen3"
+        ]
       }
     ],
     "language": "HTML"

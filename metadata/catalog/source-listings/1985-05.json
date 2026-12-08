@@ -1217,7 +1217,10 @@
         "forms": {
           "list1": "source"
         },
-        "caption_item": "list1-label-1"
+        "caption_item": "list1-label-1",
+        "related_figures": [
+          "f5"
+        ]
       }
     ],
     "language": "BASIC"

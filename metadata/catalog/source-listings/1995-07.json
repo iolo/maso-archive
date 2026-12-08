@@ -2248,7 +2248,10 @@
         "forms": {
           "a-listing1": "source"
         },
-        "caption_block": "a-listing1-caption"
+        "caption_block": "a-listing1-caption",
+        "related_figures": [
+          "a-figure1"
+        ]
       }
     ],
     "language": "PostScript"

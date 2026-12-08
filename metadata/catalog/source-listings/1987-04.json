@@ -1593,7 +1593,10 @@
           "l1": "source",
           "input": "replacement input statement"
         },
-        "caption_item": "cap1"
+        "caption_item": "cap1",
+        "related_figures": [
+          "screen"
+        ]
       }
     ],
     "language": "BASIC"

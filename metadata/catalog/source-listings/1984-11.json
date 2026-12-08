@@ -1771,7 +1771,10 @@
         "forms": {
           "clock-z80-printout": "assembler printout",
           "clock-z80": "assembly source"
-        }
+        },
+        "related_figures": [
+          "interrupt-flow"
+        ]
       }
     ],
     "language": "Z80 assembly",
@@ -1790,7 +1793,10 @@
           "auto-execution": "source",
           "monitor-patch": "bytes entered after running Listing 2"
         },
-        "caption_block": "p217-caption-2"
+        "caption_block": "p217-caption-2",
+        "related_figures": [
+          "monitor-entry"
+        ]
       }
     ],
     "language": "BASIC",

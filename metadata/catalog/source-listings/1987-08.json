@@ -358,7 +358,10 @@
         "forms": {
           "asm": "source"
         },
-        "caption_item": "asm-label"
+        "caption_item": "asm-label",
+        "related_figures": [
+          "flowchart"
+        ]
       }
     ],
     "language": "assembly"
