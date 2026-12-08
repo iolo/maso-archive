@@ -12400,3 +12400,5 @@ The December 1987 export review accounts for all 78 recipes. The final forty inc
 November 1987 articles 0002, 0003, 0005, 0025, 0030, 0032, and 0035 account for thirty exports. The C tutorial identifies PHONE.H and PHONE.C as programs 4-1 and 4-2, each with its own caption. The HTRANS.C entry links the sample conversion session. The offline build checks the two phone filenames in printed order.
 
 The archive index now resolves cataloged figure relationships by export filename or restored block. November 1987 article 0003 links its BASIC polynomial program to the annotated sample-run region exec, with the catalog's output role. The offline build verifies that the region resolves in the scan map. The figure remains supporting material for the existing entry.
+
+The November 1987 export review accounts for all 82 recipes. For article 0036 the corrected CONVERT.PRO export points to the original recipe and the December 1987 replacement item. The offline build verifies the cross-volume reference and zero pending November exports. Figure-only discovery remains open.

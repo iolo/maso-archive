@@ -32,7 +32,7 @@ class SourceListingPilotTests(unittest.TestCase):
                 for filename in ('map', 'reading'):
                     inputs.append(f'archive/scans/1987-12/restoration/whole-issue/articles/{article}/{filename}.json')
             inputs.extend(['metadata/catalog/source-listings/1987-11.json', 'metadata/catalog/logical-lines/1987-11.json'])
-            for article in ('0002', '0003', '0005', '0025', '0030', '0032', '0035'):
+            for article in ('0002', '0003', '0004', '0005', '0019', '0023', '0024', '0025', '0027', '0029', '0030', '0031', '0032', '0035', '0036'):
                 for filename in ('map', 'reading'):
                     inputs.append(f'archive/scans/1987-11/restoration/whole-issue/articles/{article}/{filename}.json')
             december = json.loads((index.ROOT / 'metadata/catalog/source-listings/1983-12.json').read_text())
@@ -111,6 +111,11 @@ class SourceListingPilotTests(unittest.TestCase):
             polynomial, = [e for e in entries if e['key'] == '1987-11/0003/src']
             self.assertEqual(polynomial['witnesses'][0]['figure_references'],
                              [dict(figure='exec', role='output', regions=['exec'])])
+            self.assertEqual(coverage['1987-11']['pending_exports'], 0)
+            convert, = [e for e in entries if e['key'] == '1987-11/0036/c1']
+            corrected = convert['witnesses'][0]['forms'][1]
+            self.assertEqual(corrected['corrected_from'], 'c1')
+            self.assertTrue(corrected['reading'].endswith('1987-12/restoration/whole-issue/articles/0017/reading.json'))
             phone = [e for e in entries if e['volume'] == '1987-11' and e['article'] == '0002' and 'printed_filename' in e]
             self.assertEqual([e['printed_filename'] for e in phone], ['PHONE.H', 'PHONE.C'])
             scripts, = [e for e in entries if e['key'] == '1987-12/0007/OLD']

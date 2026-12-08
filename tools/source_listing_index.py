@@ -89,6 +89,16 @@ def witness(spec, volume, article):
                                       recipe_id=key, reading=str(reading_path), items=[caption['id']],
                                       regions=[form['region']]))
                     continue
+                if 'corrected_from' in form:
+                    original, = (f for f in forms if f['filename'] == form['corrected_from'])
+                    correction = form['correction']
+                    path = Path('archive', spec['medium'], correction['volume'],
+                                'restoration/whole-issue/articles', correction['article'], 'reading.json')
+                    corrected_item, = (i for i in read(path)['items'] if i['id'] == correction['item'])
+                    forms.append(dict(role=role, filename=form.get('basename', key) + '.' + form['format'],
+                                      recipe_id=key, corrected_from=original['recipe_id'],
+                                      reading=str(path), items=[corrected_item['id']]))
+                    continue
                 item_ids = form['items'] if 'items' in form else [form['block']]
                 for item_id in item_ids:
                     ids.extend(items[item_id]['region_ids'])
