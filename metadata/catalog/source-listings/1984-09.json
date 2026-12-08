@@ -24,5 +24,55 @@
         "panel_prefix": "pia-reciter-hex-"
       }
     ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0032",
+    "id": "hangul-variables",
+    "label": "리스트 1. 한글 변수의 사용 예",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "hangul-variables": "code example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-09",
+    "article": "0032",
+    "id": "apple-hangul",
+    "label": "리스트 2. 애플 한글 프로그램",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "apple-hangul": "addressed dump"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0033",
+    "id": "romitio",
+    "label": "로미티이",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-09",
+        "forms": {
+          "romitio": "program"
+        }
+      }
+    ],
+    "language": "BASIC"
   }
 ]

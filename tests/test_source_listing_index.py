@@ -21,6 +21,8 @@ class SourceListingPilotTests(unittest.TestCase):
             inputs.extend(f'metadata/catalog/source-listings/{v}.json' for v in ('1984-03', '1984-04', '1984-09', '1984-10', '1984-11', '1991-09'))
             for catalog in ('1984-03', '1984-03-scans', '1984-09', '1984-10', '1984-11', '1991-09'):
                 inputs.append(f'metadata/catalog/logical-lines/{catalog}.json')
+            for article in ('0032', '0033'):
+                inputs.append(f'archive/pdf/1984-09/restoration/whole-issue/articles/{article}/article.json')
             for medium, volume, article, file in [
                 ('pdf', '1984-03', '0020', 'article'), ('scans', '1984-03', '0020', 'article'),
                 ('scans', '1984-04', '0015', 'map'), ('pdf', '1984-09', '0026', 'article'),
@@ -128,6 +130,10 @@ class SourceListingPilotTests(unittest.TestCase):
             self.assertEqual(series[2]['kind'], 'project file')
             self.assertEqual(series[17]['printed_filename'], 'JAMING.C')
             self.assertEqual(series[17]['witnesses'][0]['forms'][0]['filename'], 'e-listing18.c')
+            hangul, = [e for e in entries if e['key'] == '1984-09/0032/apple-hangul']
+            form, = hangul['witnesses'][0]['forms']
+            self.assertEqual(len(form['regions']), 21)
+            self.assertEqual(sum(note.startswith('Unverified') for note in form['notes']), 2)
             memory, = [e for e in entries if e['key'] == '1984-10/0027/memory-test-1']
             panels = memory['witnesses'][0]
             self.assertEqual(panels['availability'], 'image only')

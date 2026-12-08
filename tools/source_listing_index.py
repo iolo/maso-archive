@@ -74,6 +74,15 @@ def witness(spec, volume, article):
         blocks = {b['id']: b for b in doc['blocks']}
         for key, role in spec['forms'].items():
             form = recipes[key]
+            if 'figure_panels' in form:
+                panel_regions = [panel['region'] for panel in form['figure_panels']]
+                figure_regions = {r for figure in doc['figures'] for r in figure['region_ids']}
+                if set(panel_regions) - figure_regions:
+                    raise ValueError(f'Unmapped figure panel in {recipe}: {key}')
+                ids.extend(panel_regions)
+                forms.append(dict(role=role, filename=form.get('basename', key) + '.' + form['format'],
+                                  recipe_id=key, regions=panel_regions, notes=form.get('notes', [])))
+                continue
             block_ids = form.get('blocks')
             if block_ids is None:
                 groups = read(folder / 'corrections.json')['listing_groups']
