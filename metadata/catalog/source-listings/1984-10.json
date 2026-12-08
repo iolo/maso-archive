@@ -1,6 +1,327 @@
 [
   {
     "volume": "1984-10",
+    "article": "0002",
+    "id": "brun-example",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "brun-example": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-10",
+    "article": "0006",
+    "id": "condor",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "condor": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0007",
+    "id": "sports",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "sports": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0008",
+    "id": "invader-84",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "invader-84": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0009",
+    "id": "flower-garden",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "flower-garden": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0010",
+    "id": "turtle-hunt",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "turtle-hunt": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0011",
+    "id": "u-boat",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "u-boat": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "트라이젬 / 애플 컴패티블"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0012",
+    "id": "devastator",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "devastator": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "트라이젬 / 애플컴패티블"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0016",
+    "id": "math-list-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "math-list-1": "source"
+        },
+        "caption_block": "list1-caption"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX/FC-100"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0016",
+    "id": "math-list-2",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "math-list-2": "source"
+        },
+        "caption_block": "list2-caption"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX/FC-100"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0016",
+    "id": "math-list-3",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "math-list-3": "source"
+        },
+        "caption_block": "list3-caption"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX/FC-100"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0020",
+    "id": "unit-conversion",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "unit-conversion": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0024",
+    "id": "menu-program",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "menu-program": "source"
+        },
+        "caption_block": "opening-menu-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0024",
+    "id": "standard-price-program",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "standard-price-program": "source"
+        },
+        "caption_block": "opening-standard-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0024",
+    "id": "disease-differences",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "disease-differences": "source"
+        },
+        "caption_block": "ending-disease-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0024",
+    "id": "union-differences",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "union-differences": "source"
+        },
+        "caption_block": "ending-union-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0025",
+    "id": "selection-sort",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "selection-sort": "source"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0025",
+    "id": "bubble-sort",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "bubble-sort": "source"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0025",
+    "id": "quick-sort",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "quick-sort": "source"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1984-10",
     "article": "0027",
     "id": "memory-test-1",
     "kind": "assembler printout",
@@ -14,5 +335,124 @@
         ]
       }
     ]
+  },
+  {
+    "volume": "1984-10",
+    "article": "0032",
+    "id": "superleague-full",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "superleague-full": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0033",
+    "id": "go-replay-full",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "go-replay-full": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0034",
+    "id": "pyramid-full",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "pyramid-full": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0040",
+    "id": "qa-list1-apple-memory",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "qa-list1-apple-memory": "source"
+        },
+        "caption_block": "caption1"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0040",
+    "id": "qa-list2-spc-screen",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "qa-list2-spc-screen": "source"
+        },
+        "caption_block": "caption2"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0040",
+    "id": "qa-list3-fc-screen",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "qa-list3-fc-screen": "source"
+        },
+        "caption_block": "caption3"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0040",
+    "id": "qa-list4-fc-circle",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "qa-list4-fc-circle": "source"
+        },
+        "caption_block": "caption4"
+      }
+    ],
+    "language": "BASIC"
   }
 ]

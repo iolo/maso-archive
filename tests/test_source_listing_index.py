@@ -25,6 +25,9 @@ class SourceListingPilotTests(unittest.TestCase):
                 for article in sorted({e['article'] for e in json.loads((index.ROOT / catalog).read_text())}):
                     package = f'archive/pdf/{volume}/restoration/whole-issue/articles/{article}'
                     inputs.extend([package + '/article.json', package + '/corrections.json'])
+            october = json.loads((index.ROOT / 'metadata/catalog/source-listings/1984-10.json').read_text())
+            for article in sorted({e['article'] for e in october}):
+                inputs.append(f'archive/pdf/1984-10/restoration/whole-issue/articles/{article}/article.json')
             february_catalog = 'metadata/catalog/source-listings/1984-02.json'
             inputs.extend([february_catalog, 'metadata/catalog/logical-lines/1984-02.json'])
             for article in sorted({e['article'] for e in json.loads((index.ROOT / february_catalog).read_text())}):

@@ -126,8 +126,10 @@ def witness(spec, volume, article, read=read):
                     record['character_range'] = [start, start + len(excerpt)]
                 forms.append(record)
                 continue
-            if 'figure_panels' in form:
-                panel_regions = [panel['region'] for panel in form['figure_panels']]
+            panels = form.get('figure_panels', form.get('panels'))
+            if panels is not None:
+                panel_regions = [f"{panel['segment']}-{panel['region']}" if 'segment' in panel
+                                 else panel['region'] for panel in panels]
                 figure_regions = {r for figure in doc['figures'] for r in figure['region_ids']}
                 if set(panel_regions) - figure_regions:
                     raise ValueError(f'Unmapped figure panel in {recipe}: {key}')
