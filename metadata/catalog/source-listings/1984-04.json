@@ -219,6 +219,95 @@
   },
   {
     "volume": "1984-04",
+    "article": "0019",
+    "id": "fig2",
+    "kind": "assembly example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "fig2",
+        "caption_item": "caption2-1"
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1984-04",
+    "article": "0019",
+    "id": "listing1",
+    "kind": "assembler listing",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "listing1",
+        "additional_forms": {
+          "fig1": "machine code excerpt"
+        },
+        "caption_item": "list1-caption-1"
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1984-04",
+    "article": "0019",
+    "id": "listing2",
+    "kind": "assembler listing",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "listing2",
+        "caption_item": "list2-caption-1"
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1984-04",
+    "article": "0019",
+    "id": "listing3",
+    "kind": "assembler listing",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "listing3",
+        "caption_item": "list3-caption-1"
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1984-04",
+    "article": "0019",
+    "id": "listing4",
+    "kind": "assembler listing",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "listing4",
+        "caption_item": "list4-caption-1"
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1984-04",
+    "article": "0019",
+    "id": "ascii-low",
+    "kind": "character code table",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "ascii-low",
+        "additional_forms": {
+          "ascii-high": "table continuation"
+        }
+      }
+    ],
+    "label": "ASCII CODE"
+  },
+  {
+    "volume": "1984-04",
     "article": "0020",
     "id": "speaker-example",
     "label": "10 S=−16336",
@@ -291,6 +380,52 @@
       }
     ],
     "machine": "애플 컴패티블"
+  },
+  {
+    "volume": "1984-04",
+    "article": "0021",
+    "id": "descending-list",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "descending-list"
+      }
+    ],
+    "label": "TWO DIMENSION SORTING PROGRAM",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-04",
+    "article": "0021",
+    "id": "ascending-list",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "ascending-list"
+      }
+    ],
+    "label": "ONE DIMENSION SORTING PROGRAM",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-04",
+    "article": "0021",
+    "id": "program",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "program",
+        "additional_forms": {
+          "input": "interactive run",
+          "output": "printed results"
+        }
+      }
+    ],
+    "label": "SUNG-JUK PROGRAM(T)",
+    "language": "BASIC"
   },
   {
     "volume": "1984-04",
@@ -656,6 +791,23 @@
         "april_unit": "commands"
       }
     ]
+  },
+  {
+    "volume": "1984-04",
+    "article": "0030",
+    "id": "listing-162",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "april_unit": "listing-162",
+        "additional_forms": {
+          "menu": "displayed menu"
+        }
+      }
+    ],
+    "label": "데이터베이스 프로그램",
+    "language": "BASIC"
   },
   {
     "volume": "1984-04",

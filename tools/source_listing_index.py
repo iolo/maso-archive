@@ -26,13 +26,17 @@ def witness(spec, volume, article):
     ranges = {}
     if 'april_unit' in spec:
         recipe = CATALOG / 'scan-restoration' / volume / 'logical-lines.json'
-        unit, = (u for u in read(recipe)['articles'][article] if u['regions'][0] == spec['april_unit'])
-        ids.extend(unit['regions'])
-        group = unit.get('prose_item', ids[0])
-        form = dict(role='source', filename=group + '.' + unit['format'], recipe_id=group)
-        if 'prose_item' in unit:
-            form['prose_item'] = unit['prose_item']
-        forms.append(form)
+        units = read(recipe)['articles'][article]
+        roles = {spec['april_unit']: 'source', **spec.get('additional_forms', {})}
+        for region, role in roles.items():
+            unit, = (u for u in units if u['regions'][0] == region)
+            ids.extend(unit['regions'])
+            group = unit.get('prose_item', region)
+            form = dict(role=role, filename=group + '.' + unit['format'], recipe_id=group,
+                        regions=unit['regions'])
+            if 'prose_item' in unit:
+                form['prose_item'] = unit['prose_item']
+            forms.append(form)
     elif 'panel_prefix' in spec:
         catalog = read(CATALOG / 'logical-lines' / (volume + '.json'))
         recipe = CATALOG / 'logical-lines' / catalog['figure_boundary_evidence'][article]
