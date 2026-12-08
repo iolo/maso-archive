@@ -333,7 +333,10 @@
         "forms": {
           "rel-source": "source"
         },
-        "caption_item": "rel-source-label"
+        "caption_item": "rel-source-label",
+        "related_figures": [
+          "rel-diagram"
+        ]
       }
     ],
     "language": "assembly"
@@ -524,7 +527,10 @@
         "forms": {
           "fn-source": "source"
         },
-        "caption_item": "fn-caption"
+        "caption_item": "fn-caption",
+        "related_figures": [
+          "fn-figure"
+        ]
       }
     ],
     "language": "assembly"

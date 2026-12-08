@@ -102,6 +102,12 @@ class SourceListingPilotTests(unittest.TestCase):
             cpp_pair, = [e for e in entries if 'clrctrl.hpp' in e['printed_filenames']]
             self.assertEqual(cpp_pair['printed_filenames'], ['clrctrl.hpp', 'clrctrl.cpp'])
             self.assertEqual(cpp_pair['key'], '1992-12/0015/clrctrl-header')
+            paired_shift, = [e for e in entries if e['key'] == '1987-02/0005/eg2-b']
+            reference = paired_shift['witnesses'][0]['archived_text']
+            reading = json.loads((root / reference['reading']).read_text())
+            panel, = [i for i in reading['items'] if i['id'] == reference['item']]
+            self.assertEqual([panel['caption'][a:b] for a, b in reference['character_ranges']],
+                             ['CLC', 'ROL $380', 'ROL $381'])
             previous_page = {}
             for entry in entries:
                 primary = entry['witnesses'][0]

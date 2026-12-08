@@ -2,6 +2,23 @@
   {
     "volume": "1987-07",
     "article": "0002",
+    "id": "f3",
+    "label": "그림 3: 파스칼 프로그램의 계층적 구조",
+    "kind": "program example",
+    "language": "Pascal",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "reading_excerpt": {
+          "item": "f3"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-07",
+    "article": "0002",
     "id": "sketch",
     "kind": "code example",
     "witnesses": [

@@ -47,14 +47,30 @@ def witness(spec, volume, article, read=read):
         excerpt = spec['reading_excerpt']
         item = items[excerpt['item']]
         caption_text = item['caption']
-        text = excerpt.get('text', caption_text)
-        if not text or caption_text.count(text) != 1:
-            raise ValueError(f'Ambiguous figure caption excerpt in {reading_path}: {excerpt}')
-        start = caption_text.index(text)
+        archived_text = dict(reading=str(reading_path), item=item['id'], field='caption')
+        if 'column' in excerpt:
+            first, end = excerpt['column']
+            if not 0 <= first < end:
+                raise ValueError(f'Invalid caption column in {reading_path}: {excerpt}')
+            lines = caption_text.splitlines(keepends=True)
+            offset = len(lines[0])  # The first row labels the alternatives.
+            spans = []
+            for line in lines[1:]:
+                cell = line[first:end].rstrip()
+                if cell:
+                    spans.append([offset + first, offset + first + len(cell)])
+                offset += len(line)
+            if not spans:
+                raise ValueError(f'Empty caption column in {reading_path}: {excerpt}')
+            archived_text['character_ranges'] = spans
+        else:
+            text = excerpt.get('text', caption_text)
+            if not text or caption_text.count(text) != 1:
+                raise ValueError(f'Ambiguous figure caption excerpt in {reading_path}: {excerpt}')
+            start = caption_text.index(text)
+            archived_text['character_range'] = [start, start + len(text)]
         ids.extend(item['region_ids'])
         recipe = reading_path
-        archived_text = dict(reading=str(reading_path), item=item['id'], field='caption',
-                             character_range=[start, start + len(text)])
     elif 'april_unit' in spec:
         recipe = CATALOG / 'scan-restoration' / volume / 'logical-lines.json'
         units = read(recipe)['articles'][article]

@@ -2,6 +2,40 @@
   {
     "volume": "1987-02",
     "article": "0001",
+    "id": "fig9",
+    "label": "그림 9 : 내부 인터럽트",
+    "kind": "assembly example",
+    "language": "assembly",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "reading_excerpt": {
+          "item": "fig9"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-02",
+    "article": "0001",
+    "id": "fig12",
+    "label": "그림 12 : 램상주 프로그램의 기본형식",
+    "kind": "program template",
+    "language": "assembly",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "reading_excerpt": {
+          "item": "fig12"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-02",
+    "article": "0001",
     "id": "newclock",
     "kind": "assembler listing",
     "witnesses": [
@@ -105,6 +139,107 @@
       }
     ],
     "language": "Z80 assembly"
+  },
+  {
+    "volume": "1987-02",
+    "article": "0005",
+    "id": "modes",
+    "label": "ASL",
+    "kind": "instruction encodings",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "reading_excerpt": {
+          "item": "modes"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-02",
+    "article": "0005",
+    "id": "eg-a",
+    "label": "Ⓐ",
+    "kind": "instruction sequence",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "reading_excerpt": {
+          "item": "eg",
+          "column": [
+            0,
+            11
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-02",
+    "article": "0005",
+    "id": "eg-b",
+    "label": "Ⓑ",
+    "kind": "instruction sequence",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "reading_excerpt": {
+          "item": "eg",
+          "column": [
+            11,
+            20
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-02",
+    "article": "0005",
+    "id": "eg2-a",
+    "label": "Ⓐ",
+    "kind": "instruction sequence",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "reading_excerpt": {
+          "item": "eg2",
+          "column": [
+            0,
+            12
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-02",
+    "article": "0005",
+    "id": "eg2-b",
+    "label": "Ⓑ",
+    "kind": "instruction sequence",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "reading_excerpt": {
+          "item": "eg2",
+          "column": [
+            12,
+            20
+          ]
+        }
+      }
+    ]
   },
   {
     "volume": "1987-02",
