@@ -1,3 +1,4 @@
+import hashlib
 import json
 import re
 from collections import defaultdict
@@ -8,6 +9,14 @@ from pathlib import Path
 from unittest.mock import patch
 
 from tools import source_listing_index as index
+
+
+def input_digests(root):
+    return {
+        path.relative_to(root): hashlib.sha256(path.read_bytes()).digest()
+        for tree in ('archive', 'metadata')
+        for path in (root / tree).rglob('*') if path.is_file()
+    }
 
 
 class SourceListingPilotTests(unittest.TestCase):
@@ -87,9 +96,11 @@ class SourceListingPilotTests(unittest.TestCase):
                     target = root / source.relative_to(index.ROOT)
                     target.parent.mkdir(parents=True, exist_ok=True)
                     shutil.copyfile(source, target)
+            original_inputs = input_digests(root)
             with patch.object(index, 'ROOT', root):
-                index.build(root / 'one')
-                index.build(root / 'nested/two')
+                for destination in ('one', 'nested/two'):
+                    index.build(root / destination)
+                    self.assertEqual(original_inputs, input_digests(root), destination)
             for filename in ('index.json', 'index.md', 'coverage.json', 'export-candidates.json'):
                 self.assertEqual((root / 'one' / filename).read_bytes(), (root / 'nested/two' / filename).read_bytes())
             candidates = json.loads((root / 'one/export-candidates.json').read_text())
