@@ -12460,3 +12460,5 @@ August 1984 export reconciliation covers all 299 candidates. The Fortran WORKS e
 October 1984 now has 26 associated exports and one separately indexed image-only memory-test listing. The generator resolves ordered panel regions in the whole article package, including segment-qualified identifiers for multi-part programs. All indexed panel references validated in the offline test and collection build. There are 95 October exports pending.
 
 October 1984 articles 0015, 0018, 0019, 0023, 0028 and 0037 account for 33 additional exports. The Fortran demonstrations link to their printed output. The SPC-1000 editor printout and source-only export share the panel sequence identified by the source recipe. The offline test and collection build passed with 59 October exports associated and 62 pending.
+
+October 1984 articles 0003, 0004 and 0014 account for 28 more exports. The introductory 6502 example links its monitor byte entry, disassembly and annotated assembly. The Z80 instruction tables sorted by mnemonic and opcode have supporting records. The offline test and collection build passed with 34 October exports pending.

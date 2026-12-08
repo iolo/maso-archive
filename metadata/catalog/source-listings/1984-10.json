@@ -16,6 +16,188 @@
   },
   {
     "volume": "1984-10",
+    "article": "0003",
+    "id": "foundations-monitor-input",
+    "kind": "program example",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "foundations-monitor-input": "monitor byte entry",
+          "foundations-disassembly": "monitor disassembly",
+          "foundations-assembly": "annotated assembly source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-10",
+    "article": "0003",
+    "id": "foundations-basic",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "foundations-basic": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-10",
+    "article": "0003",
+    "id": "foundations-branch-example",
+    "kind": "program example",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "foundations-branch-example": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-10",
+    "article": "0003",
+    "id": "foundations-jump-example",
+    "kind": "program example",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "foundations-jump-example": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-10",
+    "article": "0004",
+    "id": "game-monitor-example",
+    "kind": "program example",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "game-monitor-example": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-10",
+    "article": "0004",
+    "id": "game-basic-example",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "game-basic-example": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-10",
+    "article": "0004",
+    "id": "game-lines",
+    "kind": "program example",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "game-lines": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-10",
+    "article": "0004",
+    "id": "game-shift-example",
+    "kind": "program example",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "game-shift-example": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-10",
+    "article": "0004",
+    "id": "game-parity-example",
+    "kind": "program example",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "game-parity-example": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-10",
+    "article": "0004",
+    "id": "game-string-example",
+    "kind": "program example",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "game-string-example": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-10",
+    "article": "0004",
+    "id": "breakout",
+    "kind": "program",
+    "language": "6502 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "breakout": "source",
+          "game-update-example": "routine discussed in the game walkthrough",
+          "game-score": "routine discussed in the game walkthrough",
+          "game-button-example": "routine discussed in the game walkthrough",
+          "game-print-example": "routine discussed in the game walkthrough"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-10",
     "article": "0006",
     "id": "condor",
     "kind": "program",
@@ -132,6 +314,160 @@
     ],
     "language": "BASIC",
     "machine": "트라이젬 / 애플컴패티블"
+  },
+  {
+    "volume": "1984-10",
+    "article": "0014",
+    "id": "bit-forms",
+    "kind": "program example",
+    "language": "Z80 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "bit-forms": "source",
+          "bit-examples": "worked instruction examples"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-10",
+    "article": "0014",
+    "id": "daa-example",
+    "kind": "program example",
+    "language": "Z80 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "daa-example": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-10",
+    "article": "0014",
+    "id": "cpi-example",
+    "kind": "program example",
+    "language": "Z80 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "cpi-example": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-10",
+    "article": "0014",
+    "id": "cpd-example",
+    "kind": "program example",
+    "language": "Z80 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "cpd-example": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-10",
+    "article": "0014",
+    "id": "in-example",
+    "kind": "program example",
+    "language": "Z80 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "in-example": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-10",
+    "article": "0014",
+    "id": "list1",
+    "kind": "program",
+    "language": "Z80 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "list1": "source"
+        },
+        "caption_block": "opening-list1-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-10",
+    "article": "0014",
+    "id": "list2",
+    "kind": "program",
+    "language": "Z80 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "list2": "source"
+        },
+        "caption_block": "opening-list2-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-10",
+    "article": "0014",
+    "id": "list3",
+    "kind": "program",
+    "language": "Z80 assembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-10",
+        "forms": {
+          "list3": "source"
+        },
+        "caption_block": "middle-list3-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-10",
+    "article": "0014",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-10",
+      "recipe_id": "alphabetical-instruction-set",
+      "context_block": "middle-alphabet-caption",
+      "reason": "Z80 instruction reference arranged by mnemonic."
+    }
+  },
+  {
+    "volume": "1984-10",
+    "article": "0014",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-10",
+      "recipe_id": "machine-code-order",
+      "context_block": "ending-machine-caption",
+      "reason": "Z80 instruction reference arranged by opcode."
+    }
   },
   {
     "volume": "1984-10",
