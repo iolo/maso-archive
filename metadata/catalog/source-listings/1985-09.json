@@ -918,6 +918,39 @@
   },
   {
     "volume": "1985-09",
+    "article": "0012",
+    "id": "pattern-command-forms",
+    "kind": "editor commands",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "pattern-command-forms": "command syntax",
+          "pattern-replace-session": "worked replacement session"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0012",
+    "id": "inserted-facts",
+    "kind": "example data",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "inserted-facts": "facts displayed after file insertion"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
     "article": "0013",
     "id": "p137-c1-1",
     "kind": "assembler printout",
@@ -1390,6 +1423,156 @@
       }
     ],
     "language": "BASIC"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0026",
+    "id": "ale-line-1",
+    "kind": "program correction",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "ale-line-1": "replacement BASIC line"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0026",
+    "id": "monitor-loader-1",
+    "kind": "program correction",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "monitor-loader-1": "revised BASIC loader"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0026",
+    "id": "machine-1",
+    "kind": "program correction",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "machine-1": "relocated disassembly"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0026",
+    "id": "left-row-1",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "left-row-1": "reprinted left-column row"
+        },
+        "caption_item": "left-label-1"
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0026",
+    "id": "right-row-1",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "right-row-1": "reprinted right-column row"
+        },
+        "caption_item": "right-label-1"
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0026",
+    "id": "console-1",
+    "kind": "console session",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "console-1": "reprinted session"
+        },
+        "caption_item": "console-label-1"
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0026",
+    "id": "dump-1",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "dump-1": "memory states",
+          "damaged-listing": "LIST output after memory change"
+        },
+        "caption_item": "dump-label-1"
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0026",
+    "id": "pointers-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "pointers-1": "reprinted BASIC program"
+        },
+        "caption_item": "pointers-label-1"
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0026",
+    "id": "typing-line-1",
+    "kind": "program correction",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "typing-line-1": "replacement BASIC fragment"
+        }
+      }
+    ]
   },
   {
     "volume": "1985-09",
