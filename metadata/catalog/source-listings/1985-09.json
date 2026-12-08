@@ -13,7 +13,8 @@
         "catalog": "1985-09",
         "reading_items": true,
         "forms": {
-          "list01-a-1": "source"
+          "list01-a-1": "source",
+          "fig08-code": "Figure 8 explanatory excerpt"
         }
       }
     ]
@@ -33,6 +34,173 @@
         "reading_items": true,
         "forms": {
           "list02-a-1": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0001",
+    "id": "fig09",
+    "label": "그림 9",
+    "kind": "addressed dump",
+    "machine": "MSX",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "fig09": "addressed bytes",
+          "fig09-c-code": "disassembly at 8010",
+          "fig09-d-code": "disassembly at 8020"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0001",
+    "id": "fig11-a-code",
+    "label": "그림 11 CALL문을 만났을 때의 처리과정",
+    "kind": "disassembly",
+    "machine": "MSX",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "fig11-a-code": "first panel",
+          "fig11-b-code": "continuation"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0001",
+    "id": "fig12-code",
+    "label": "그림 12",
+    "kind": "disassembly",
+    "machine": "MSX",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "fig12-code": "instruction listing"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0001",
+    "id": "fig13-code",
+    "label": "그림 13",
+    "kind": "disassembly",
+    "machine": "MSX",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "fig13-code": "instruction listing"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0001",
+    "id": "fig14-code",
+    "label": "그림 14",
+    "kind": "disassembly",
+    "machine": "MSX",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "fig14-code": "instruction listing"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0001",
+    "id": "fig15-code",
+    "label": "그림 15",
+    "kind": "disassembly",
+    "machine": "MSX",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "fig15-code": "instruction listing"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0001",
+    "id": "loader-1",
+    "label": "그림 16",
+    "kind": "loader routine",
+    "machine": "MSX",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "loader-1": "addressed bytes",
+          "fig16-code": "disassembly at 8FE0"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0001",
+    "id": "fig17",
+    "label": "그림 17",
+    "kind": "addressed dump",
+    "machine": "MSX",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "fig17": "addressed bytes"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0001",
+    "id": "fig18-a-code",
+    "label": "그림 18",
+    "kind": "disassembly",
+    "machine": "MSX",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "fig18-a-code": "first panel",
+          "fig18-b-code": "continuation"
         }
       }
     ]
@@ -166,6 +334,42 @@
         "reading_items": true,
         "forms": {
           "list08-1": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0001",
+    "id": "fig19",
+    "label": "그림 19",
+    "kind": "addressed dump",
+    "machine": "MSX",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "fig19": "addressed bytes"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0001",
+    "id": "asm-a-1",
+    "label": "CALSLT:EQU 001CH",
+    "kind": "assembler listing",
+    "machine": "MSX",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "asm-a-1": "assembler printout"
         }
       }
     ]

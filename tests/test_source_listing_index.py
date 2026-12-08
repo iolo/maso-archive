@@ -120,6 +120,9 @@ class SourceListingPilotTests(unittest.TestCase):
             self.assertEqual(corrected['corrected_from'], 'c1')
             self.assertTrue(corrected['reading'].endswith('1987-12/restoration/whole-issue/articles/0017/reading.json'))
             msx = [e for e in entries if e['volume'] == '1985-09' and e['article'] == '0001']
+            rom_dump, = [e for e in msx if e['id'] == 'fig09']
+            self.assertEqual(rom_dump['witnesses'][0]['forms'][0]['items'], ['fig09-a-code', 'fig09-b-code'])
+            self.assertEqual(sum(len(e['witnesses'][0]['forms']) for e in msx), 26)
             outputs = [(e['label'], f['figure']) for e in msx for f in e['witnesses'][0]['figure_references']]
             self.assertEqual(outputs, [(f'리스트 {i}', f'list{i:02}-output') for i in range(4, 9)])
             phone = [e for e in entries if e['volume'] == '1987-11' and e['article'] == '0002' and 'printed_filename' in e]

@@ -12404,3 +12404,5 @@ The archive index now resolves cataloged figure relationships by export filename
 The November 1987 export review accounts for all 82 recipes. For article 0036 the corrected CONVERT.PRO export points to the original recipe and the December 1987 replacement item. The offline build verifies the cross-volume reference and zero pending November exports. Figure-only discovery remains open.
 
 September 1985 article 0001, 특집 : MSX의 모든 것, adds eight numbered listings and the CALL LCOPY example. The catalog associates each of Listings 4–8 with its own printed results. The offline build checks all five output figure IDs against the numbered entries. The remaining article recipes include figure-based code and dumps.
+
+September 1985 article 0001 now accounts for all 26 exports. Figure 8 explains Listing 1, Figure 9 includes a two-panel dump and two disassembled excerpts, and Figure 16 describes the loader bytes starting at 8FE0H. The offline build verifies the ordered Figure 9 dump panels and the article's export count. The volume has 88 pending exports.
