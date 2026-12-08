@@ -530,9 +530,15 @@ def build(output):
             )
             location = ', '.join(pages)
             lines.append(f"- {w['medium']} · {location} · {names} · `{w['package']}`")
-            related = w['related_figures']
-            if related:
-                lines.append('  - Related figures · ' + ', '.join(f'`{figure}`' for figure in related))
+            figures_by_role = defaultdict(list)
+            for ref in w['figure_references']:
+                if (w['availability'] == 'image only' and ref['role'] == 'source listing'
+                        and ref['regions'] == [ref['figure']]):
+                    continue  # The detailed panel rows below already give this identifier.
+                figures_by_role[ref['role']].append(ref['figure'])
+            for role, figures in figures_by_role.items():
+                label = 'Related figures' if role == 'related figure' else role.capitalize()
+                lines.append(f'  - {label} · ' + ', '.join(f'`{figure}`' for figure in figures))
             if w['availability'] == 'image only':
                 for region in w['regions']:
                     panel = f"  - `{region['region']}`"
