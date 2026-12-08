@@ -3102,5 +3102,21 @@
       }
     ],
     "language": "C"
+  },
+  {
+    "volume": "1993-03",
+    "article": "0044",
+    "id": "p124-review01-code-original",
+    "kind": "program example",
+    "language": "C++",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "source_panels": [
+          "p124-review01-code-original"
+        ],
+        "caption_block": "p124-review01-code-caption"
+      }
+    ]
   }
 ]

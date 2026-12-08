@@ -27,6 +27,14 @@ def witness(spec, volume, article, read=read):
     ranges = {}
     numbered_rows = {}
     figure_references = []
+    if spec.get('source_panels'):
+        figures = {f['id']: f['region_ids'] for f in doc['figures']}
+        for panel in spec['source_panels']:
+            anchors = figures[panel]
+            if not anchors or any(regions[r]['kind'] != 'figure' for r in anchors):
+                raise ValueError(f'Missing source panel regions for {panel} in {package}')
+            ids.extend(anchors)
+            figure_references.append(dict(figure=panel, role='source listing', regions=anchors))
     if 'april_unit' in spec:
         recipe = CATALOG / 'scan-restoration' / volume / 'logical-lines.json'
         units = read(recipe)['articles'][article]
@@ -56,6 +64,8 @@ def witness(spec, volume, article, read=read):
             numbered_rows[region] = [panel['first_label'], panel['last_label']]
         if ids != caption_regions:
             raise ValueError(f'Panel sequence differs from the caption record in {recipe}')
+    elif spec.get('source_panels') and not spec.get('forms'):
+        recipe = package
     elif 'panel_prefix' in spec:
         catalog = read(CATALOG / 'logical-lines' / (volume + '.json'))
         recipe = CATALOG / 'logical-lines' / catalog['figure_boundary_evidence'][article]
@@ -75,14 +85,6 @@ def witness(spec, volume, article, read=read):
         catalog = read(recipe)
         recipes = catalog['articles'][article]
         blocks = {b['id']: b for b in doc['blocks']}
-        if spec.get('source_panels'):
-            figures = {f['id']: f['region_ids'] for f in doc['figures']}
-            for panel in spec['source_panels']:
-                anchors = figures[panel]
-                if not anchors or any(regions[r]['kind'] != 'figure' for r in anchors):
-                    raise ValueError(f'Missing source panel regions for {panel} in {package}')
-                ids.extend(anchors)
-                figure_references.append(dict(figure=panel, role='source listing', regions=anchors))
         if spec.get('reading_items'):
             reading_path = folder / 'reading.json'
             items = {item['id']: item for item in read(reading_path)['items']}

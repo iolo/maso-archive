@@ -2093,6 +2093,54 @@
   },
   {
     "volume": "1984-09",
+    "article": "0041",
+    "id": "debug-space-monster-code",
+    "kind": "correction",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "source_panels": [
+          "debug-space-monster-code"
+        ],
+        "caption_block": "debug-p252r04"
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0041",
+    "id": "debug-cashbook-code",
+    "kind": "correction",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "source_panels": [
+          "debug-cashbook-code"
+        ],
+        "caption_block": "debug-p252r07"
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
+    "article": "0041",
+    "id": "debug-moon-landing-code",
+    "kind": "correction",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "source_panels": [
+          "debug-moon-landing-code"
+        ],
+        "caption_block": "debug-p252r13"
+      }
+    ]
+  },
+  {
+    "volume": "1984-09",
     "article": "0043",
     "id": "keyboard-test",
     "label": "Test Program 1",

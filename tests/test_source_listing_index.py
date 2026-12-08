@@ -32,7 +32,7 @@ class SourceListingPilotTests(unittest.TestCase):
             candidates = json.loads((root / 'one/export-candidates.json').read_text())
             coverage = json.loads((root / 'one/coverage.json').read_text())
             self.assertEqual(coverage['1984-03']['paper_witnesses'], 175)
-            self.assertEqual(coverage['1984-09']['image_only_listings'], 2)
+            self.assertEqual(coverage['1984-09']['image_only_listings'], 5)
             for volume, counts in coverage.items():
                 total = sum(c['volume'] == volume for c in candidates)
                 self.assertEqual(total, counts['associated_exports'] + counts['supporting_exports'] + counts['pending_exports'])

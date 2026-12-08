@@ -3004,7 +3004,10 @@
         "catalog": "1984-05",
         "forms": {
           "adult-q29-choice-1": "printed answer choice"
-        }
+        },
+        "facsimile_panels": [
+          "later-adult-q29-program-alternatives-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -3020,7 +3023,10 @@
         "catalog": "1984-05",
         "forms": {
           "adult-q29-choice-2": "printed answer choice"
-        }
+        },
+        "facsimile_panels": [
+          "later-adult-q29-program-alternatives-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -3036,7 +3042,10 @@
         "catalog": "1984-05",
         "forms": {
           "adult-q29-choice-3": "printed answer choice"
-        }
+        },
+        "facsimile_panels": [
+          "later-adult-q29-program-alternatives-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -3052,7 +3061,10 @@
         "catalog": "1984-05",
         "forms": {
           "adult-q29-choice-4": "printed answer choice"
-        }
+        },
+        "facsimile_panels": [
+          "later-adult-q29-program-alternatives-scan"
+        ]
       }
     ],
     "language": "BASIC"

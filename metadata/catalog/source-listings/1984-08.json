@@ -96,7 +96,11 @@
         "catalog": "1984-08",
         "forms": {
           "msx-lander": "source"
-        }
+        },
+        "facsimile_panels": [
+          "lander-p43-graphic-definition-source",
+          "lander-p45-graphic-title-source"
+        ]
       }
     ],
     "language": "BASIC",
