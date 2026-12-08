@@ -92,6 +92,12 @@ def witness(spec, volume, article):
                     ids.extend(items[item_id]['region_ids'])
                 record = dict(role=role, filename=form.get('basename', key) + '.' + form['format'],
                               recipe_id=key, reading=str(reading_path), items=item_ids)
+                if 'prose_rows' in form:
+                    item_id, = item_ids
+                    first, last = form['prose_rows']
+                    if not 1 <= first <= last <= len(items[item_id]['text'].splitlines()):
+                        raise ValueError(f'Invalid prose row range for {key} in {reading_path}')
+                    record['prose_rows'] = [first, last]
                 if 'item_slices' in form:
                     record['item_slices'] = form['item_slices']
                 if 'item_rows' in form:

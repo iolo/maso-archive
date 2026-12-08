@@ -1,6 +1,78 @@
 [
   {
     "volume": "1987-12",
+    "article": "0001",
+    "id": "sum",
+    "label": "10 sum = 0 : i = 1",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "sum": "code example"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0001",
+    "id": "SIM",
+    "label": "리스트 1 : SIM.PAS",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "SIM": "program"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0002",
+    "id": "demo",
+    "label": "리스트 1:데모 프로그램",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "demo": "program"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0002",
+    "id": "addition",
+    "label": "리스트 2:리스트 1에 첨가된 루틴",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "addition": "program"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-12",
     "article": "0003",
     "id": "sa-sijak",
     "label": "리스트 1 : 시작 차림표 프로그램 (sa-sijak.prg)",
@@ -88,6 +160,180 @@
       }
     ],
     "language": "dBASE"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0005",
+    "id": "p061-03",
+    "label": "그림 1 : 샘플 데이터 (jrtest.dbf)",
+    "kind": "sample data",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "p061-03": "sample data"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-12",
+    "article": "0005",
+    "id": "p061-04",
+    "label": "그림 2 : ?, disp, list 명령 테스트",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "p061-04": "command example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-12",
+    "article": "0005",
+    "id": "p062-01",
+    "label": "그림 3 : 인덱스 화일을 겹쳐서 사용하기",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "p062-01": "command example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-12",
+    "article": "0005",
+    "id": "p062-02",
+    "label": "그림 4 : 100바이트가 넘는 항목의 인덱스 만들기",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "p062-02": "command example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-12",
+    "article": "0006",
+    "id": "example1",
+    "label": "writeln(−7 mod 10)",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "example1": "code example"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0006",
+    "id": "example2",
+    "label": "writeln(−13 mod −4)",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "example2": "code example"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0006",
+    "id": "routine",
+    "label": "0745 PUSH DE     ;피젯수 부호저장",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "routine": "code example"
+        }
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0006",
+    "id": "compact",
+    "label": "0745 PUSH DE",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "compact": "code example"
+        }
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0006",
+    "id": "old",
+    "label": "CD 0F 07 EB CB 7A C8 18 35",
+    "kind": "machine bytes",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "old": "machine bytes"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-12",
+    "article": "0006",
+    "id": "new",
+    "label": "D5 CD 0F 07 EB F1 B7 18 EA",
+    "kind": "machine bytes",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "new": "machine bytes"
+        }
+      }
+    ]
   },
   {
     "volume": "1987-12",
@@ -361,6 +607,150 @@
   },
   {
     "volume": "1987-12",
+    "article": "0017",
+    "id": "replacement",
+    "label": "retract(d(_, _)),",
+    "kind": "program correction",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "replacement": "program correction"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0021",
+    "id": "sine-function",
+    "label": "function g(x:read):read;",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "sine-function": "code example"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0021",
+    "id": "damped-cosine-expression",
+    "label": "g:=exp(-0.2＊x)＊cos(x)",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "damped-cosine-expression": "code example"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0021",
+    "id": "plot-procedure-heading",
+    "label": "Procedure PLOT (function F(x:read):",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "plot-procedure-heading": "code example"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0021",
+    "id": "DEMO1",
+    "label": "리스트 1: 예제 프로그램 1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "DEMO1": "program"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0021",
+    "id": "DEMO2",
+    "label": "리스트 2: 예제 프로그램 2",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "DEMO2": "program"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0021",
+    "id": "DEMO3",
+    "label": "리스트 3: 해결된 프로그램",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "DEMO3": "program"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0021",
+    "id": "FUNC",
+    "label": "리스트 4: FUNC.SET",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "FUNC": "program"
+        }
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-12",
     "article": "0022",
     "id": "BANNER",
     "label": "리스트1 : BANNER.PAS",
@@ -376,6 +766,58 @@
       }
     ],
     "language": "Pascal"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0024",
+    "id": "table",
+    "label": "리스트1 : 수정된 HTRANS.TBL",
+    "kind": "code table",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "table": "code table"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-12",
+    "article": "0024",
+    "id": "HTRANS",
+    "label": "리스트2 : 수정된 HTRANS.C",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "HTRANS": "program"
+        }
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0025",
+    "id": "p201-06",
+    "label": "리스트 1 : 스크린8 하드카피 프로그램",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "p201-06": "addressed dump"
+        }
+      }
+    ]
   },
   {
     "volume": "1987-12",
@@ -657,5 +1099,268 @@
       }
     ],
     "language": "Pascal"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0038",
+    "id": "golden-box-page-selection",
+    "label": "LD A, 10100000B (=A0H)",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "golden-box-page-selection": "code example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-12",
+    "article": "0038",
+    "id": "golden-box-four-zones",
+    "label": "LD A,10100000B - 8K단위 페이지 선택신호",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "golden-box-four-zones": "code example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-12",
+    "article": "0038",
+    "id": "golden-box-write-mode",
+    "label": "LD A, 10010000B (=90H)",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "golden-box-write-mode": "code example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-12",
+    "article": "0038",
+    "id": "basic-slot-example",
+    "label": "OUT &HF, &B10100000〈RETURN〉",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "basic-slot-example": "code example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-12",
+    "article": "0038",
+    "id": "odi-ram-four-zones",
+    "label": "LD A, 1",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "odi-ram-four-zones": "code example"
+        }
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0038",
+    "id": "write-page-five",
+    "label": "LD A,5 -페이지 번호",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "write-page-five": "code example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-12",
+    "article": "0038",
+    "id": "LDIRRC",
+    "label": "리스트 3 : RCBIOS의 LDIRRC 테스트 프로그램",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "LDIRRC": "program"
+        }
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0038",
+    "id": "screen-home-character",
+    "label": "LD HL, 1*256+1",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "screen-home-character": "code example"
+        }
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0038",
+    "id": "print-indented-string",
+    "label": "LD HL, 4*256+1",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "print-indented-string": "code example"
+        }
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0038",
+    "id": "INPTEST",
+    "label": "리스트 4 : INPTEST.SRC",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "INPTEST": "program"
+        }
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0038",
+    "id": "RCOTEST",
+    "label": "리스트 5 : RCOTEST.MAC",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "RCOTEST": "program"
+        }
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0038",
+    "id": "QUICKKEY",
+    "label": "리스트 6 : QUICKKEY.MAC",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "QUICKKEY": "program"
+        }
+      }
+    ],
+    "language": "assembly"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0038",
+    "id": "RCOS-dump",
+    "label": "리스트 1 : RCOS.BIN",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "RCOS-dump": "addressed dump"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-12",
+    "article": "0038",
+    "id": "RCOS",
+    "label": "리스트 2 : RCOS.BAS",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "RCOS": "program"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-12",
+    "article": "0038",
+    "id": "RAMDISK-dump",
+    "label": "리스트 7 : RAMDISK.BIN",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-12",
+        "reading_items": true,
+        "forms": {
+          "RAMDISK-dump": "addressed dump"
+        }
+      }
+    ]
   }
 ]

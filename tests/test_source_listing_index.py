@@ -28,7 +28,7 @@ class SourceListingPilotTests(unittest.TestCase):
                     inputs.append(f'archive/{medium}/1984-03/restoration/whole-issue/articles/{article}/article.json')
             inputs.append('archive/scans/1984-03/restoration/whole-issue/articles/0026/article.json')
             inputs.extend(['metadata/catalog/source-listings/1987-12.json', 'metadata/catalog/logical-lines/1987-12.json'])
-            for article in ('0003', '0007', '0008', '0022', '0026', '0027', '0028'):
+            for article in ('0001', '0002', '0003', '0005', '0006', '0007', '0008', '0017', '0021', '0022', '0024', '0025', '0026', '0027', '0028', '0038'):
                 for filename in ('map', 'reading'):
                     inputs.append(f'archive/scans/1987-12/restoration/whole-issue/articles/{article}/{filename}.json')
             december = json.loads((index.ROOT / 'metadata/catalog/source-listings/1983-12.json').read_text())
@@ -100,6 +100,10 @@ class SourceListingPilotTests(unittest.TestCase):
             submarine, = [e for e in entries if e['key'] == '1983-11/0017/submarine']
             self.assertEqual(submarine['label'], '잠수함 게임')
             self.assertEqual(len(submarine['witnesses'][0]['forms'][0]['blocks']), 17)
+            self.assertEqual(coverage['1987-12']['associated_exports'], 78)
+            self.assertEqual(coverage['1987-12']['pending_exports'], 0)
+            sine, = [e for e in entries if e['key'] == '1987-12/0021/sine-function']
+            self.assertEqual(sine['witnesses'][0]['forms'][0]['prose_rows'], [11, 14])
             scripts, = [e for e in entries if e['key'] == '1987-12/0007/OLD']
             old, new = scripts['witnesses'][0]['forms']
             self.assertEqual(old['items'], new['items'])
