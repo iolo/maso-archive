@@ -811,6 +811,179 @@
   },
   {
     "volume": "1984-03",
+    "article": "0019",
+    "id": "opening-save-example",
+    "kind": "monitor command",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "opening-save-example": "save command"
+        },
+        "caption_block": "opening-save-heading"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "opening-save-example": "save command"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0019",
+    "id": "opening-load-examples",
+    "kind": "monitor command examples",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "opening-load-examples": "load commands"
+        },
+        "caption_block": "opening-load-heading"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "opening-load-examples": "load commands"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0019",
+    "id": "opening-main-dump",
+    "kind": "machine code program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "opening-main-dump": "addressed bytes",
+          "opening-main-input": "monitor input",
+          "opening-main-run-output": "sample run"
+        },
+        "caption_block": "opening-main-heading"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "opening-main-dump": "addressed bytes",
+          "opening-main-input": "monitor input",
+          "opening-main-run-output": "sample run"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0019",
+    "id": "opening-additional-dump",
+    "kind": "automatic loading example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "opening-additional-dump": "keyboard code",
+          "opening-screen-code-image": "screen code"
+        },
+        "caption_block": "opening-additional-heading"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "opening-additional-dump": "keyboard code",
+          "opening-screen-code-image-text": "screen code"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0019",
+    "id": "opening-game-keyboard-dump-image",
+    "kind": "automatic loading example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "opening-game-keyboard-dump-image": "keyboard code",
+          "opening-game-screen-dump-image": "screen code"
+        },
+        "caption_block": "opening-game-heading"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "opening-game-keyboard-dump-image-text": "keyboard code",
+          "opening-game-screen-dump-image-text": "screen code"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0019",
+    "id": "ending-snack-keyboard-dump",
+    "kind": "automatic loading example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "ending-snack-keyboard-dump": "keyboard code",
+          "ending-snack-screen-dump": "screen code"
+        },
+        "caption_block": "ending-snack-heading"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "ending-snack-keyboard-dump": "keyboard code",
+          "ending-snack-screen-dump-text": "screen code"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0019",
+    "id": "ending-make-keyboard-dump",
+    "kind": "automatic loading example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "ending-make-keyboard-dump": "keyboard code",
+          "ending-make-screen-dump": "screen code"
+        },
+        "caption_block": "ending-make-heading"
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "ending-make-keyboard-dump-text": "keyboard code",
+          "ending-make-screen-dump-text": "screen code"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
     "article": "0020",
     "id": "test-a",
     "kind": "program",
