@@ -2334,7 +2334,10 @@
           "z80-spc-list1-source": "assembly source",
           "z80-spc-list1-hex-dump": "printed addressed dump"
         },
-        "caption_block": "opening-z80-119-list1-caption-p119r17"
+        "caption_block": "opening-z80-119-list1-caption-p119r17",
+        "facsimile_panels": [
+          "opening-z80-119-list1-original-p119r18"
+        ]
       }
     ]
   },
@@ -2385,7 +2388,10 @@
           "z80-spc-list2-source": "assembly source",
           "z80-spc-list2-hex-dump": "printed addressed dump"
         },
-        "caption_block": "opening-z80-120-list2-caption-p120r02"
+        "caption_block": "opening-z80-120-list2-caption-p120r02",
+        "facsimile_panels": [
+          "opening-z80-120-list2-original-p120r03"
+        ]
       }
     ]
   },
@@ -2404,7 +2410,11 @@
           "z80-spc-list3-source": "assembly source",
           "z80-spc-list3-hex-dump": "printed addressed dump"
         },
-        "caption_block": "opening-z80-120-list3-caption-p120r08"
+        "caption_block": "opening-z80-120-list3-caption-p120r08",
+        "facsimile_panels": [
+          "opening-z80-120-list3-opening-original-p120r09",
+          "opening-z80-121-list3-ending-original-p121r02"
+        ]
       }
     ]
   },
@@ -2514,7 +2524,11 @@
           "z80-spc-list4-source": "assembly source",
           "z80-sorting-output": "sample sorting output"
         },
-        "caption_block": "ending-z80-125-list4-caption-p125r03"
+        "caption_block": "ending-z80-125-list4-caption-p125r03",
+        "facsimile_panels": [
+          "ending-z80-125-spc-list4-left-original-p125r04",
+          "ending-z80-125-spc-list4-right-original-p125r20"
+        ]
       }
     ]
   },
@@ -2831,7 +2845,13 @@
         "forms": {
           "medical-list1": "source"
         },
-        "caption_block": "opening-medical-insurance-174-listing1-label-p174r07"
+        "caption_block": "opening-medical-insurance-174-listing1-label-p174r07",
+        "facsimile_panels": [
+          "opening-medical-insurance-174-listing1-first-page-p174r08",
+          "opening-medical-insurance-175-listing1-continuation-page-p175r02",
+          "opening-medical-insurance-176-listing1-continuation-page-p176r01",
+          "opening-medical-insurance-177-listing1-continuation-page-p177r01"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2848,7 +2868,11 @@
         "forms": {
           "medical-list2": "source"
         },
-        "caption_block": "ending-medical-insurance-178-listing2-label-p178r05"
+        "caption_block": "ending-medical-insurance-178-listing2-label-p178r05",
+        "facsimile_panels": [
+          "ending-medical-insurance-178-listing2-first-page-p178r06",
+          "ending-medical-insurance-179-listing2-ending-page-p179r02"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2865,7 +2889,10 @@
         "forms": {
           "medical-list3": "source"
         },
-        "caption_block": "ending-medical-insurance-179-listing3-label-p179r06"
+        "caption_block": "ending-medical-insurance-179-listing3-label-p179r06",
+        "facsimile_panels": [
+          "ending-medical-insurance-179-listing3-complete-p179r07"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2882,7 +2909,10 @@
         "forms": {
           "medical-list4": "source"
         },
-        "caption_block": "ending-medical-insurance-180-listing4-label-p180r06"
+        "caption_block": "ending-medical-insurance-180-listing4-label-p180r06",
+        "facsimile_panels": [
+          "ending-medical-insurance-180-listing4-complete-p180r07"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2950,7 +2980,10 @@
         "forms": {
           "spc-port-input": "source"
         },
-        "caption_block": "ending-spc-206-list1-caption-p206r09"
+        "caption_block": "ending-spc-206-list1-caption-p206r09",
+        "facsimile_panels": [
+          "ending-spc-206-list1-panel-image-p206r07"
+        ]
       }
     ],
     "language": "BASIC",
@@ -2968,7 +3001,10 @@
         "forms": {
           "spc-LED-blink": "source"
         },
-        "caption_block": "ending-spc-206-list2-caption-p206r21"
+        "caption_block": "ending-spc-206-list2-caption-p206r21",
+        "facsimile_panels": [
+          "ending-spc-206-list2-panel-image-p206r19"
+        ]
       }
     ],
     "language": "BASIC",
@@ -3071,7 +3107,10 @@
         "catalog": "1984-08",
         "forms": {
           "character-pattern-dump-list1": "addressed dump"
-        }
+        },
+        "facsimile_panels": [
+          "ending-micro-233-listing1-character-dump-image-p233r02"
+        ]
       }
     ]
   },
@@ -3087,7 +3126,10 @@
         "forms": {
           "CRTC-initialization-list2": "source",
           "CRTC-initialization-list2-source": "assembly source"
-        }
+        },
+        "facsimile_panels": [
+          "ending-micro-234-listing2-CRTC-initialization-image-p234r02"
+        ]
       }
     ],
     "language": "Z80 assembly"
@@ -3120,7 +3162,11 @@
         "forms": {
           "recalc-password-list1": "source"
         },
-        "caption_block": "opening-recalc-241-listing1-caption-p241r02"
+        "caption_block": "opening-recalc-241-listing1-caption-p241r02",
+        "facsimile_panels": [
+          "opening-recalc-241-password-left-image-p241r03",
+          "opening-recalc-241-password-right-image-p241r09"
+        ]
       }
     ],
     "language": "BASIC",
@@ -3138,7 +3184,18 @@
         "forms": {
           "recalc-main-list2": "source"
         },
-        "caption_block": "opening-recalc-241-listing2-caption-p241r14"
+        "caption_block": "opening-recalc-241-listing2-caption-p241r14",
+        "facsimile_panels": [
+          "opening-recalc-241-main-opening-image-p241r15",
+          "opening-recalc-242-main-left-image-p242r02",
+          "opening-recalc-242-main-right-image-p242r08",
+          "opening-recalc-243-main-left-image-p243r02",
+          "opening-recalc-243-main-right-image-p243r08",
+          "opening-recalc-244-main-left-image-p244r02",
+          "opening-recalc-244-main-right-image-p244r06",
+          "ending-recalc-245-main-ending-left-image-p245r02",
+          "ending-recalc-245-main-ending-right-image-p245r08"
+        ]
       }
     ],
     "language": "BASIC",
