@@ -1,6 +1,145 @@
 [
   {
     "volume": "1991-09",
+    "article": "0007",
+    "id": "p229-eps-listing",
+    "kind": "document",
+    "language": "PostScript",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "p229-eps-listing": "source"
+        },
+        "caption_block": "p229-listing-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1991-09",
+    "article": "0010",
+    "id": "ehan",
+    "kind": "program",
+    "language": "C",
+    "printed_filename": "EHAN.C",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "ehan": "source"
+        },
+        "caption_block": "a-p245-listing-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1991-09",
+    "article": "0010",
+    "id": "ehan2",
+    "kind": "program",
+    "language": "C",
+    "printed_filename": "EHAN2.C",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "ehan2": "source"
+        },
+        "caption_block": "b-p382-ehan2-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1991-09",
+    "article": "0010",
+    "id": "combine",
+    "kind": "program",
+    "language": "C",
+    "printed_filename": "COMBINE.C",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "combine": "source"
+        },
+        "caption_block": "b-p384-combine-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1991-09",
+    "article": "0010",
+    "id": "key",
+    "kind": "program",
+    "language": "C",
+    "printed_filename": "KEY.C",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "key": "source"
+        },
+        "caption_block": "b-p384-key-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1991-09",
+    "article": "0014",
+    "id": "a-windows-example",
+    "kind": "program",
+    "language": "C",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "a-windows-example": "source"
+        },
+        "caption_block": "a-p274-listing1-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1991-09",
+    "article": "0014",
+    "id": "b-p280-def",
+    "kind": "module definition",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "b-p280-def": "source"
+        },
+        "caption_block": "b-p280-listing2-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1991-09",
+    "article": "0014",
+    "id": "b-p280-make",
+    "kind": "makefile",
+    "language": "NMAKE",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "b-p280-make": "source"
+        },
+        "caption_block": "b-p280-listing3-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1991-09",
     "article": "0015",
     "id": "p283-schema1",
     "kind": "database structure",
@@ -156,6 +295,60 @@
   },
   {
     "volume": "1991-09",
+    "article": "0017",
+    "id": "menusys-program",
+    "kind": "program",
+    "language": "Clipper",
+    "printed_filename": "MENUSYS.PRG",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "menusys-program": "source"
+        },
+        "caption_block": "p293-listing1-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1991-09",
+    "article": "0017",
+    "id": "menusys-header",
+    "kind": "header",
+    "language": "Clipper",
+    "printed_filename": "MENUSYS.H",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "menusys-header": "source"
+        },
+        "caption_block": "p295-listing2-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1991-09",
+    "article": "0017",
+    "id": "dbase-program",
+    "kind": "program",
+    "language": "Clipper",
+    "printed_filename": "DBASE.PRG",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "dbase-program": "source"
+        },
+        "caption_block": "p295-listing3-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1991-09",
     "article": "0018",
     "id": "b-p322-interactive-command",
     "label": "A> mayonet4 ⏎",
@@ -210,5 +403,23 @@
         ]
       }
     }
+  },
+  {
+    "volume": "1991-09",
+    "article": "0024",
+    "id": "p381-listing",
+    "kind": "program",
+    "language": "C",
+    "printed_filename": "USECOM.C",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "p381-listing": "source"
+        },
+        "caption_block": "p381-listing-caption"
+      }
+    ]
   }
 ]

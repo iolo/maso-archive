@@ -12318,3 +12318,5 @@ No inferred CD3 association, reader rebuild or deployment.
 ### Source listing index coverage pass
 
 The archive-only build accounted for 7,756 export candidates across 43 dated volumes. The reviewed catalog contains 59 printed listings and 65 paper witnesses, including two image-only listings. It associates 71 exports with listings. The other 7,685 exports await disposition. Run `python3 tools/source_listing_index.py` to regenerate the volume breakdown in `work/source-listing-index/coverage.json`. The offline pilot test reproduced the coverage report byte for byte.
+
+The September 1991 caption review added 12 listings across articles 0007, 0010, 0014, 0017, and 0024. The four C files of 한글 내장 통신 에뮬레이터의 제작(마지막회) retain their printed filenames and order across the continuation pages. The Windows and Clipper articles have additional uncaptioned examples awaiting disposition. The offline pilot test checked the four emulator labels and reproduced both builds.

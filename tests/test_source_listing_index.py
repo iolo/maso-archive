@@ -24,6 +24,8 @@ class SourceListingPilotTests(unittest.TestCase):
                 ('scans', '1984-11', '0001', 'article'), ('pdf', '1991-09', '0018', 'article'), ('pdf', '1991-09', '0015', 'article'),
             ]:
                 inputs.append(f'archive/{medium}/{volume}/restoration/whole-issue/articles/{article}/{file}.json')
+            for article in ('0007', '0010', '0014', '0017', '0024'):
+                inputs.append(f'archive/pdf/1991-09/restoration/whole-issue/articles/{article}/article.json')
             for article in ('0024', '0026', '0033'):
                 for filename in ('map', 'reading'):
                     inputs.append(f'archive/scans/1984-04/restoration/whole-issue/articles/{article}/{filename}.json')
@@ -70,6 +72,11 @@ class SourceListingPilotTests(unittest.TestCase):
             platform_versions = [e for e in entries if e['volume'] == '1984-04' and e['article'] == '0026']
             self.assertEqual([e['label'] for e in platform_versions], ['PET', 'SPC-1000, FC-100', '애플'])
             self.assertEqual([len(e['witnesses'][0]['regions']) for e in platform_versions], [3, 2, 2])
+            emulator = [e for e in entries if e['volume'] == '1991-09' and e['article'] == '0010']
+            self.assertEqual([e['printed_filename'] for e in emulator],
+                             ['EHAN.C', 'EHAN2.C', 'COMBINE.C', 'KEY.C'])
+            for number, entry in enumerate(emulator, 1):
+                self.assertEqual(entry['label'], f"〈리스트 {number}〉 {entry['printed_filename']}")
             database = [e for e in entries if e['volume'] == '1991-09' and e['article'] == '0015']
             self.assertEqual(len(database), 9)
             self.assertEqual(database[-1]['printed_filename'], 'MULTI.UDF')
