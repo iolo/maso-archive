@@ -1822,7 +1822,11 @@
           "fortran-triangle-area-assignment": "source excerpt",
           "fortran-triangle-assignment-example": "source excerpt",
           "fortran-triangle-program-start": "source excerpt"
-        }
+        },
+        "facsimile_panels": [
+          "opening-fortran-109-complete-program-screen-original-p109r14",
+          "opening-fortran-110-compiler-listing-original-p110r09"
+        ]
       }
     ],
     "label": "works"
@@ -2549,7 +2553,11 @@
           "z80-cpm-support-dump-09": "printed dump at 0200H",
           "z80-cpm-support-dump-11": "printed dump at 0300H"
         },
-        "caption_block": "ending-z80-126-list5-caption-p126r03"
+        "caption_block": "ending-z80-126-list5-caption-p126r03",
+        "facsimile_panels": [
+          "ending-z80-126-cpm-support-left-original-p126r04",
+          "ending-z80-126-cpm-examples-right-original-p126r21"
+        ]
       }
     ]
   },
@@ -2567,7 +2575,10 @@
           "z80-cpm-list1-assembly": "assembly printout",
           "z80-cpm-list1-source": "assembly source",
           "z80-cpm-list1-hex-dump": "printed addressed dump"
-        }
+        },
+        "facsimile_panels": [
+          "ending-z80-126-cpm-examples-right-original-p126r21"
+        ]
       }
     ]
   },
@@ -2585,7 +2596,10 @@
           "z80-cpm-list2-assembly": "assembly printout",
           "z80-cpm-list2-source": "assembly source",
           "z80-cpm-list2-hex-dump": "printed addressed dump"
-        }
+        },
+        "facsimile_panels": [
+          "ending-z80-126-cpm-examples-right-original-p126r21"
+        ]
       }
     ]
   },
@@ -2603,7 +2617,11 @@
           "z80-cpm-list3-assembly": "assembly printout",
           "z80-cpm-list3-source": "assembly source",
           "z80-cpm-list3-hex-dump": "printed addressed dump"
-        }
+        },
+        "facsimile_panels": [
+          "ending-z80-126-cpm-examples-right-original-p126r21",
+          "ending-z80-127-cpm-final-left-original-p127r02"
+        ]
       }
     ]
   },
@@ -2621,7 +2639,11 @@
           "z80-cpm-list4-assembly": "assembly printout",
           "z80-cpm-list4-source": "assembly source",
           "z80-cpm-list4-hex-dump": "printed addressed dump"
-        }
+        },
+        "facsimile_panels": [
+          "ending-z80-127-cpm-final-left-original-p127r02",
+          "ending-z80-127-cpm-final-right-original-p127r21"
+        ]
       }
     ]
   },

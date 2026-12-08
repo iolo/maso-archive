@@ -195,7 +195,10 @@
         "forms": {
           "middle-p56-list1": "assembler printout"
         },
-        "caption_block": "middle-p56-list1-caption"
+        "caption_block": "middle-p56-list1-caption",
+        "facsimile_panels": [
+          "middle-p56-list1-image"
+        ]
       }
     ],
     "language": "6502 assembly",
@@ -213,7 +216,10 @@
         "forms": {
           "middle-p56-list2": "assembler printout"
         },
-        "caption_block": "middle-p56-list2-caption"
+        "caption_block": "middle-p56-list2-caption",
+        "facsimile_panels": [
+          "middle-p56-list2-image"
+        ]
       }
     ],
     "language": "6502 assembly",
@@ -280,7 +286,14 @@
           "ending-list3-assembly": "assembler printout",
           "ending-p62-basic": "BASIC driver printed under Listing 3"
         },
-        "caption_block": "ending-p62-list-caption"
+        "caption_block": "ending-p62-list-caption",
+        "facsimile_panels": [
+          "ending-p62-basic-image",
+          "ending-p62-left-panel",
+          "ending-p62-right-panel",
+          "ending-p63-left-panel",
+          "ending-p63-right-panel"
+        ]
       }
     ],
     "language": "6502 assembly",
@@ -332,7 +345,10 @@
         "forms": {
           "spin-ball-basic": "source"
         },
-        "caption_block": "opening-p79-basic-heading"
+        "caption_block": "opening-p79-basic-heading",
+        "facsimile_panels": [
+          "opening-p79-basic-panel"
+        ]
       }
     ],
     "language": "BASIC",
@@ -350,7 +366,12 @@
         "forms": {
           "spin-obj": "addressed dump"
         },
-        "caption_block": "opening-p79-obj-heading"
+        "caption_block": "opening-p79-obj-heading",
+        "facsimile_panels": [
+          "opening-p79-obj-panel",
+          "opening-p80-obj-panel",
+          "opening-p81-obj-panel"
+        ]
       }
     ],
     "machine": "트라이젬 및 애플 컴패티블"
@@ -367,7 +388,11 @@
         "forms": {
           "shape1-obj": "addressed dump"
         },
-        "caption_block": "opening-p81-shape1-heading"
+        "caption_block": "opening-p81-shape1-heading",
+        "facsimile_panels": [
+          "opening-p81-shape1-panel",
+          "opening-p82-shape1-panel"
+        ]
       }
     ],
     "machine": "트라이젬 및 애플 컴패티블"
@@ -384,7 +409,15 @@
         "forms": {
           "spin-shapes": "addressed dump"
         },
-        "caption_block": "opening-p82-shapes-heading"
+        "caption_block": "opening-p82-shapes-heading",
+        "facsimile_panels": [
+          "opening-p82-shapes-panel",
+          "opening-p83-shapes-panel",
+          "ending-p84-shapes-panel",
+          "ending-p85-shapes-panel",
+          "ending-p86-shapes-panel",
+          "ending-p87-shapes-panel"
+        ]
       }
     ],
     "machine": "트라이젬 및 애플 컴패티블"
@@ -401,7 +434,10 @@
         "forms": {
           "speedway-run": "source"
         },
-        "caption_block": "opening-p89-basic-caption"
+        "caption_block": "opening-p89-basic-caption",
+        "facsimile_panels": [
+          "opening-p89-basic-panel"
+        ]
       }
     ],
     "language": "BASIC",
@@ -419,7 +455,33 @@
         "forms": {
           "crowded-speedway": "addressed dump"
         },
-        "caption_block": "opening-p90-hex-caption"
+        "caption_block": "opening-p90-hex-caption",
+        "facsimile_panels": [
+          "opening-p90-hex-left-panel",
+          "opening-p90-hex-middle-panel",
+          "opening-p90-hex-right-panel",
+          "opening-p91-hex-left-panel",
+          "opening-p91-hex-middle-panel",
+          "opening-p91-hex-right-panel",
+          "opening-p92-hex-left-panel",
+          "opening-p92-hex-middle-panel",
+          "opening-p92-hex-right-panel",
+          "opening-p93-hex-left-panel",
+          "opening-p93-hex-middle-panel",
+          "opening-p93-hex-right-panel",
+          "ending-p94-hex-left-panel",
+          "ending-p94-hex-middle-panel",
+          "ending-p94-hex-right-panel",
+          "ending-p95-hex-left-panel",
+          "ending-p95-hex-middle-panel",
+          "ending-p95-hex-right-panel",
+          "ending-p96-hex-left-panel",
+          "ending-p96-hex-middle-panel",
+          "ending-p96-hex-right-panel",
+          "ending-p97-hex-left-panel",
+          "ending-p97-hex-middle-panel",
+          "ending-p97-hex-right-panel"
+        ]
       }
     ],
     "machine": "트라이젬 및 애플 컴패티블"
@@ -437,7 +499,10 @@
         "forms": {
           "basic-speed-list1": "source"
         },
-        "caption_block": "opening-p103-list1-caption"
+        "caption_block": "opening-p103-list1-caption",
+        "facsimile_panels": [
+          "opening-p103-list1-image"
+        ]
       }
     ]
   },
@@ -454,7 +519,10 @@
         "forms": {
           "basic-speed-list2": "source"
         },
-        "caption_block": "opening-p103-list2-caption"
+        "caption_block": "opening-p103-list2-caption",
+        "facsimile_panels": [
+          "opening-p103-list2-image"
+        ]
       }
     ]
   },
@@ -471,7 +539,10 @@
         "forms": {
           "basic-speed-list3": "source"
         },
-        "caption_block": "opening-p104-list3-caption"
+        "caption_block": "opening-p104-list3-caption",
+        "facsimile_panels": [
+          "opening-p104-list3-image"
+        ]
       }
     ]
   },
@@ -488,7 +559,10 @@
         "forms": {
           "basic-speed-list4": "source"
         },
-        "caption_block": "opening-p104-list4-caption"
+        "caption_block": "opening-p104-list4-caption",
+        "facsimile_panels": [
+          "opening-p104-list4-image"
+        ]
       }
     ]
   },
@@ -697,7 +771,10 @@
         "forms": {
           "basic-speed-list5": "source"
         },
-        "caption_block": "ending-p108-list5-caption"
+        "caption_block": "ending-p108-list5-caption",
+        "facsimile_panels": [
+          "ending-p108-list5-image"
+        ]
       }
     ]
   },
@@ -714,7 +791,11 @@
         "forms": {
           "basic-speed-list6": "source"
         },
-        "caption_block": "ending-p108-list6-caption"
+        "caption_block": "ending-p108-list6-caption",
+        "facsimile_panels": [
+          "ending-p108-list6-image",
+          "ending-p109-list6-image"
+        ]
       }
     ]
   },
