@@ -80,6 +80,9 @@ class SourceListingPilotTests(unittest.TestCase):
             self.assertEqual(coverage['1983-12']['pending_exports'], 0)
             screen, = [e for e in entries if e['key'] == '1983-12/0049/screen-session']
             self.assertEqual([f['items'] for f in screen['witnesses'][0]['forms']], [['screen-116']] * 3)
+            library = [e for e in entries if e['volume'] == '1983-11' and e['article'] == '0021']
+            self.assertEqual([e['label'].split('.')[0] for e in library], [f'리스트 {i}' for i in range(1, 8)])
+            self.assertEqual(len(library[-1]['witnesses'][0]['forms']), 10)
             submarine, = [e for e in entries if e['key'] == '1983-11/0017/submarine']
             self.assertEqual(submarine['label'], '잠수함 게임')
             self.assertEqual(len(submarine['witnesses'][0]['forms'][0]['blocks']), 17)

@@ -18,6 +18,25 @@
   },
   {
     "volume": "1983-11",
+    "article": "0013",
+    "id": "matchsticks",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "matchsticks": "source",
+          "variant-125-130": "modification example",
+          "variant-330": "modification example"
+        }
+      }
+    ],
+    "label": "성냥개비 게임"
+  },
+  {
+    "volume": "1983-11",
     "article": "0014",
     "id": "program",
     "kind": "program",
@@ -49,6 +68,91 @@
       }
     ],
     "label": "REVERSE"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0016",
+    "id": "r15-text",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "r15-text": "source"
+        },
+        "caption_block": "r14-text"
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0016",
+    "id": "r17-text",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "r17-text": "source"
+        },
+        "caption_block": "r16-text"
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0016",
+    "id": "r19-text",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "r19-text": "source"
+        },
+        "caption_block": "r18-text"
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0016",
+    "id": "r21-text",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "r21-text": "source"
+        },
+        "caption_block": "r20-text"
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0016",
+    "id": "r23-text",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "r23-text": "source"
+        },
+        "caption_block": "r22-text"
+      }
+    ]
   },
   {
     "volume": "1983-11",
@@ -120,6 +224,134 @@
   },
   {
     "volume": "1983-11",
+    "article": "0021",
+    "id": "catalog-master",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "catalog-master": "source"
+        },
+        "caption_block": "segment-02-r24-text"
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0021",
+    "id": "catalog-enter",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "catalog-enter": "source"
+        },
+        "caption_block": "segment-02-r27-text"
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0021",
+    "id": "catalog-search",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "catalog-search": "source"
+        },
+        "caption_block": "segment-02-r35-text"
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0021",
+    "id": "catalog-list",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "catalog-list": "source"
+        },
+        "caption_block": "segment-03-r10-text"
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0021",
+    "id": "catalog-borrow",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "catalog-borrow": "source"
+        },
+        "caption_block": "segment-03-r13-text"
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0021",
+    "id": "catalog-bookshelf",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "catalog-bookshelf": "source"
+        },
+        "caption_block": "segment-03-r17-text"
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0021",
+    "id": "sc-seq-list",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "sc-seq-list-0": "sequence 0",
+          "sc-seq-list-1": "sequence 1",
+          "sc-seq-list-2": "sequence 2",
+          "sc-seq-list-3": "sequence 3",
+          "sc-seq-list-4": "sequence 4",
+          "sc-seq-list-5": "sequence 5",
+          "sc-seq-list-6": "sequence 6",
+          "sc-seq-list-7": "sequence 7",
+          "sc-seq-list-8": "sequence 8",
+          "sc-seq-list-9": "sequence 9"
+        },
+        "caption_block": "segment-04-r05-text"
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
     "article": "0022",
     "id": "program",
     "kind": "program",
@@ -137,6 +369,24 @@
   },
   {
     "volume": "1983-11",
+    "article": "0024",
+    "id": "program",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "program": "source",
+          "inline-example": "modification example"
+        }
+      }
+    ],
+    "label": "기능이 강화된 성적관리프로그램 MARK"
+  },
+  {
+    "volume": "1983-11",
     "article": "0025",
     "id": "program",
     "kind": "program",
@@ -151,6 +401,43 @@
       }
     ],
     "label": "유효숫자를 18로"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0026",
+    "id": "program",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "program": "source",
+          "inline-compact": "modification example",
+          "inline-expanded": "modification example"
+        },
+        "caption_block": "r21-text"
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0028",
+    "id": "program",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "program": "source",
+          "r11-text": "modification example"
+        }
+      }
+    ],
+    "label": "영어학습용 프로그래밍"
   },
   {
     "volume": "1983-11",
@@ -185,5 +472,59 @@
       }
     ],
     "label": "메일링 프로그램"
+  },
+  {
+    "volume": "1983-11",
+    "article": "0037",
+    "id": "program-1",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "program-1": "source",
+          "program-1-output": "sample output"
+        },
+        "caption_block": "program-1-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0037",
+    "id": "program-2",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "program-2": "source",
+          "program-2-output": "sample output"
+        },
+        "caption_block": "program-2-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0037",
+    "id": "program-3",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "program-3": "source",
+          "program-3-output": "sample output"
+        },
+        "caption_block": "program-3-caption"
+      }
+    ]
   }
 ]
