@@ -553,6 +553,286 @@
   },
   {
     "volume": "1985-09",
+    "article": "0020",
+    "id": "calendar-code-a-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "calendar-code-a-1": "program"
+        }
+      }
+    ],
+    "label": "20 REM **CALENDAR**",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0020",
+    "id": "lottery-code-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "lottery-code-1": "program"
+        }
+      }
+    ],
+    "label": "10 DIM AP(20)",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0020",
+    "id": "multiply-code-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "multiply-code-1": "program"
+        }
+      }
+    ],
+    "label": "10 DIM K(6)",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0020",
+    "id": "countries-code-a-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "countries-code-a-1": "program"
+        }
+      }
+    ],
+    "label": "10 REM  TEST 4",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0020",
+    "id": "editor-code-a-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "editor-code-a-1": "program"
+        }
+      }
+    ],
+    "label": "10 DIM A$(900):N = 1:M = 0",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0020",
+    "id": "words-apple-a-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "words-apple-a-1": "program"
+        },
+        "caption_item": "words-apple-label-1"
+      }
+    ],
+    "machine": "애플",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0020",
+    "id": "words-msx-a-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "words-msx-a-1": "program"
+        },
+        "caption_item": "words-msx-label-1"
+      }
+    ],
+    "machine": "MSX",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0020",
+    "id": "equation-apple-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "equation-apple-1": "program"
+        },
+        "caption_item": "equation-apple-label-1"
+      }
+    ],
+    "machine": "애플",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0020",
+    "id": "equation-msx-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "equation-msx-1": "program"
+        },
+        "caption_item": "equation-msx-label-1"
+      }
+    ],
+    "machine": "MSX",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0020",
+    "id": "sales-apple-a-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "sales-apple-a-1": "program"
+        },
+        "caption_item": "sales-apple-label-1"
+      }
+    ],
+    "machine": "애플",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0020",
+    "id": "sales-msx-a-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "sales-msx-a-1": "program"
+        },
+        "caption_item": "sales-msx-label-1"
+      }
+    ],
+    "machine": "MSX",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0020",
+    "id": "residents-apple-a-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "residents-apple-a-1": "program"
+        },
+        "caption_item": "residents-apple-label-1"
+      }
+    ],
+    "machine": "애플",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0020",
+    "id": "residents-msx-a-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "residents-msx-a-1": "program"
+        },
+        "caption_item": "residents-msx-label-1"
+      }
+    ],
+    "machine": "MSX",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0020",
+    "id": "lift-apple-a-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "lift-apple-a-1": "program"
+        },
+        "caption_item": "lift-apple-label-1"
+      }
+    ],
+    "machine": "애플",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0020",
+    "id": "lift-msx-a-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "lift-msx-a-1": "program"
+        },
+        "caption_item": "lift-msx-label-1"
+      }
+    ],
+    "machine": "MSX",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-09",
     "article": "0024",
     "id": "bell-1",
     "kind": "assembler printout",
@@ -669,6 +949,112 @@
           "main-a-1": "program"
         },
         "caption_item": "main-label-1"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0040",
+    "id": "basic1-a-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "basic1-a-1": "program"
+        },
+        "caption_item": "list1-1"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0040",
+    "id": "dump1-a-1",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "dump1-a-1": "addressed dump"
+        },
+        "caption_item": "dump1-title-1"
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0040",
+    "id": "basic2-a-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "basic2-a-1": "program"
+        },
+        "caption_item": "list2-1"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0040",
+    "id": "dump2-a-1",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "dump2-a-1": "addressed dump"
+        },
+        "caption_item": "dump2-title-1"
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0040",
+    "id": "asm-a-1",
+    "kind": "assembler listing",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "asm-a-1": "assembler listing"
+        },
+        "caption_item": "asm-title-1"
+      }
+    ],
+    "language": "6502 assembly"
+  },
+  {
+    "volume": "1985-09",
+    "article": "0040",
+    "id": "alg-a-1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "alg-a-1": "program"
+        },
+        "caption_item": "alg-title-1"
       }
     ],
     "language": "BASIC"
