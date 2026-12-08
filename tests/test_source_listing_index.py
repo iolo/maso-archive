@@ -141,6 +141,9 @@ class SourceListingPilotTests(unittest.TestCase):
             self.assertEqual(len(candidates), 7756)
             self.assertTrue(all(c['pending_exports'] == 0 for c in coverage.values()))
             self.assert_numbered_figure_coverage(root, entries, candidates)
+            february_listing, = [e for e in entries if e['key'] == '1985-02/0055/list1']
+            self.assertEqual([r['figure'] for r in february_listing['witnesses'][0]['figure_references']],
+                             [f'list-{letter}-original' for letter in 'abcdefghi'])
             cpp_pair, = [e for e in entries if 'clrctrl.hpp' in e['printed_filenames']]
             self.assertEqual(cpp_pair['printed_filenames'], ['clrctrl.hpp', 'clrctrl.cpp'])
             self.assertEqual(cpp_pair['key'], '1992-12/0015/clrctrl-header')

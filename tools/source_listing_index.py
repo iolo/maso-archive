@@ -316,6 +316,25 @@ def witness(spec, volume, article, read=read):
         if not related_regions:
             raise ValueError(f'Missing related figure regions for {figure} in {package}')
         figure_references.append(dict(figure=figure, role='related figure', regions=related_regions))
+    # Some packages preserve the printed crop beside its transcribed code region.
+    recorded_figures.update(figures)
+    for anchor in anchors:
+        source = regions[anchor['region']]
+        panel = source['id'] + '-original'
+        if source['kind'] != 'code' or panel in recorded_figures or figure_regions.get(panel) != [panel]:
+            continue
+        crop = regions[panel]
+        if crop['kind'] != 'figure' or crop[page_key] != source[page_key]:
+            continue
+        if not crop.get('bbox') or not source.get('bbox'):
+            continue
+        left, top, right, bottom = crop['bbox']
+        x1, y1, x2, y2 = source['bbox']
+        width = max(0, min(right, x2) - max(left, x1))
+        height = max(0, min(bottom, y2) - max(top, y1))
+        # Allow small crop offsets while rejecting unrelated same-page panels.
+        if x1 < x2 and y1 < y2 and width * height >= 0.9 * (x2 - x1) * (y2 - y1):
+            figure_references.append(dict(figure=panel, role='printed listing panel', regions=[panel]))
     for reference in figure_references:
         for region in reference['regions']:
             if region not in regions or regions[region].get(page_key) not in pages:
