@@ -1768,7 +1768,11 @@
           "examples-screen-prediction": "sample screen: prediction",
           "examples-screen-xx": "sample screen: xx",
           "examples-screen-t": "sample screen: t"
-        }
+        },
+        "related_figures": [
+          "listing-opening-flowchart-a",
+          "listing-opening-flowchart-b"
+        ]
       },
       {
         "medium": "scans",
@@ -1792,7 +1796,11 @@
           "b-screen-prediction": "sample screen: prediction",
           "b-screen-xx": "sample screen: xx",
           "b-screen-t": "sample screen: t"
-        }
+        },
+        "related_figures": [
+          "c-flowchart-a",
+          "c-flowchart-b"
+        ]
       }
     ]
   },
@@ -1809,14 +1817,28 @@
         "catalog": "1984-03",
         "forms": {
           "program": "source"
-        }
+        },
+        "related_figures": [
+          "opening-screen-2-1",
+          "opening-screen-3-1",
+          "opening-screen-3-2",
+          "opening-flowchart",
+          "opening-listing-grid"
+        ]
       },
       {
         "medium": "scans",
         "catalog": "1984-03-scans",
         "forms": {
           "program": "source"
-        }
+        },
+        "related_figures": [
+          "a-figure-p166-screen-2-1",
+          "a-figure-p166-screen-3-1",
+          "a-figure-p166-screen-3-2",
+          "a-northwest-flowchart",
+          "a-figure-p170-listing-grid"
+        ]
       }
     ],
     "witness_note": "The delimiters between E and F in line 11460 differ."

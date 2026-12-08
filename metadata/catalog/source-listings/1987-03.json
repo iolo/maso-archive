@@ -110,6 +110,32 @@
   {
     "volume": "1987-03",
     "article": "0004",
+    "id": "hang-loader",
+    "kind": "program",
+    "machine": "IQ-1000",
+    "language": "MSX BASIC",
+    "witness_note": "Partial transcription. The caption substitutes [MSX character string] for the quoted glyphs. The screen panel preserves them, and Listing 1 records the 120 bytes at 801C–8093.",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "source_panels": [
+          "hang-loader"
+        ],
+        "caption_item": "hang-title",
+        "reading_excerpt": {
+          "item": "hang-loader",
+          "rows": [
+            1,
+            1
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-03",
+    "article": "0004",
     "id": "hang-demo",
     "kind": "program",
     "witnesses": [
@@ -120,7 +146,10 @@
         "forms": {
           "hang-demo": "source"
         },
-        "caption_item": "hang-demo-label"
+        "caption_item": "hang-demo-label",
+        "related_figures": [
+          "hang-print"
+        ]
       }
     ],
     "language": "BASIC"
