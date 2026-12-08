@@ -982,7 +982,8 @@
         "related_figures": [
           "hex",
           "com",
-          "hello"
+          "hello",
+          "edits"
         ]
       }
     ],
@@ -1000,7 +1001,10 @@
         "reading_items": true,
         "forms": {
           "concat1": "source"
-        }
+        },
+        "related_figures": [
+          "link"
+        ]
       }
     ],
     "language": "assembly"
@@ -1017,7 +1021,10 @@
         "reading_items": true,
         "forms": {
           "concat2": "source"
-        }
+        },
+        "related_figures": [
+          "link"
+        ]
       }
     ],
     "language": "assembly"

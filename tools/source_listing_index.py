@@ -46,13 +46,14 @@ def witness(spec, volume, article, read=read):
     if 'reading_excerpt' in spec:
         excerpt = spec['reading_excerpt']
         item = items[excerpt['item']]
-        caption_text = item['caption']
-        archived_text = dict(reading=str(reading_path), item=item['id'], field='caption')
+        field = excerpt.get('field', 'caption')
+        source_text = item[field]
+        archived_text = dict(reading=str(reading_path), item=item['id'], field=field)
         if 'column' in excerpt:
             first, end = excerpt['column']
             if not 0 <= first < end:
                 raise ValueError(f'Invalid caption column in {reading_path}: {excerpt}')
-            lines = caption_text.splitlines(keepends=True)
+            lines = source_text.splitlines(keepends=True)
             offset = len(lines[0])  # The first row labels the alternatives.
             spans = []
             for line in lines[1:]:
@@ -63,11 +64,19 @@ def witness(spec, volume, article, read=read):
             if not spans:
                 raise ValueError(f'Empty caption column in {reading_path}: {excerpt}')
             archived_text['character_ranges'] = spans
+        elif 'rows' in excerpt:
+            first, last = excerpt['rows']
+            lines = source_text.splitlines(keepends=True)
+            if not 1 <= first <= last <= len(lines):
+                raise ValueError(f'Invalid reading excerpt rows in {reading_path}: {excerpt}')
+            start = sum(map(len, lines[:first - 1]))
+            text = ''.join(lines[first - 1:last]).rstrip('\r\n')
+            archived_text['character_range'] = [start, start + len(text)]
         else:
-            text = excerpt.get('text', caption_text)
-            if not text or caption_text.count(text) != 1:
+            text = excerpt.get('text', source_text)
+            if not text or source_text.count(text) != 1:
                 raise ValueError(f'Ambiguous figure caption excerpt in {reading_path}: {excerpt}')
-            start = caption_text.index(text)
+            start = source_text.index(text)
             archived_text['character_range'] = [start, start + len(text)]
         ids.extend(item['region_ids'])
         recipe = reading_path

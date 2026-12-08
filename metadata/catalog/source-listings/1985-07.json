@@ -493,7 +493,8 @@
         },
         "related_figures": [
           "pointers",
-          "f6c2"
+          "f6c2",
+          "reset"
         ]
       }
     ],
@@ -1475,6 +1476,56 @@
   {
     "volume": "1985-07",
     "article": "0017",
+    "id": "before-print",
+    "label": "그림 1 화면 프린트의 일반적인 예",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "reading_excerpt": {
+          "item": "before-labels",
+          "field": "text",
+          "rows": [
+            2,
+            7
+          ]
+        },
+        "facsimile_panels": [
+          "before"
+        ]
+      }
+    ]
+  },
+  {
+    "volume": "1985-07",
+    "article": "0017",
+    "id": "after-print",
+    "label": "그림 2 화면 프린트가 개선된 예",
+    "kind": "program example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "reading_excerpt": {
+          "item": "after-labels",
+          "field": "text",
+          "rows": [
+            2,
+            8
+          ]
+        },
+        "facsimile_panels": [
+          "after"
+        ]
+      }
+    ]
+  },
+  {
+    "volume": "1985-07",
+    "article": "0017",
     "id": "listing-1",
     "kind": "disassembly",
     "witnesses": [
@@ -1502,7 +1553,10 @@
         "forms": {
           "listing-a-1": "source"
         },
-        "caption_item": "caption-1"
+        "caption_item": "caption-1",
+        "related_figures": [
+          "diagram"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2175,7 +2229,10 @@
         "reading_items": true,
         "forms": {
           "asm1-1": "source"
-        }
+        },
+        "related_figures": [
+          "flow1"
+        ]
       }
     ]
   },
