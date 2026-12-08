@@ -859,7 +859,10 @@
         "forms": {
           "assembly-1": "disassembly"
         },
-        "caption_item": "listing-one-1"
+        "caption_item": "listing-one-1",
+        "related_figures": [
+          "flow"
+        ]
       }
     ]
   },

@@ -2333,7 +2333,10 @@
         "forms": {
           "b-listing1": "source"
         },
-        "caption_block": "b-listing-caption"
+        "caption_block": "b-listing-caption",
+        "related_figures": [
+          "a-screen1"
+        ]
       }
     ],
     "language": "C",

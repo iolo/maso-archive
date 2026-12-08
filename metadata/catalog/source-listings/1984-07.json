@@ -1454,7 +1454,10 @@
         "catalog": "1984-07",
         "forms": {
           "pli-getnode": "source"
-        }
+        },
+        "facsimile_panels": [
+          "data-p174-pool-routines-image"
+        ]
       }
     ],
     "language": "PL/I",
@@ -1471,7 +1474,10 @@
         "catalog": "1984-07",
         "forms": {
           "pli-ret": "source"
-        }
+        },
+        "facsimile_panels": [
+          "data-p174-pool-routines-image"
+        ]
       }
     ],
     "language": "PL/I",
@@ -1504,7 +1510,14 @@
         "forms": {
           "key-input-subroutine": "source"
         },
-        "caption_block": "hardware-opening-hardware-p199-figure9-caption"
+        "caption_block": "hardware-opening-hardware-p199-figure9-caption",
+        "facsimile_panels": [
+          "hardware-opening-hardware-p199-figure9"
+        ],
+        "related_figures": [
+          "hardware-opening-hardware-p199-figure7",
+          "hardware-opening-hardware-p199-figure8"
+        ]
       }
     ],
     "language": "Z80 assembly"
