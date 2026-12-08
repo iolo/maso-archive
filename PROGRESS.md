@@ -12438,3 +12438,5 @@ May 1984 export reconciliation covers all 196 candidates across 183 listings and
 June 1984 articles 0005, 0006, 0008, 0028, 0033 and 0034 account for five BASIC programs and one supporting table of step-switch display readings. The generator now reuses up to sixteen parsed records within each build. The two-build offline test passed in 1.43 seconds and the collection build reported 146 June exports pending.
 
 Twelve more June 1984 articles account for 48 exports across 33 new entries. In article 0029 each of the four numbered examples and the relocator program links its assembly printout and source-only export. The English and Korean BASIC programs in article 0011 retain their respective headings and listing commands. The offline test and collection build passed with 98 June exports pending.
+
+June 1984 articles 0010, 0012, 0017, 0018, 0019, 0020 and 0032 add 48 entries accounting for 60 exports. The Logo tutorial associates the POLYSPI procedure with its invocation and expanded commands. The graphics tutorial retains the eight printed list captions. The offline test and collection build passed with 38 exports pending for June.
