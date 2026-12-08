@@ -25,6 +25,7 @@ def witness(spec, volume, article):
     forms = []
     ranges = {}
     numbered_rows = {}
+    figure_references = []
     if 'april_unit' in spec:
         recipe = CATALOG / 'scan-restoration' / volume / 'logical-lines.json'
         units = read(recipe)['articles'][article]
@@ -70,7 +71,8 @@ def witness(spec, volume, article):
                 ranges[region] = panel['printed_address_range']
     else:
         recipe = CATALOG / 'logical-lines' / (spec['catalog'] + '.json')
-        recipes = read(recipe)['articles'][article]
+        catalog = read(recipe)
+        recipes = catalog['articles'][article]
         blocks = {b['id']: b for b in doc['blocks']}
         if spec.get('reading_items'):
             reading_path = folder / 'reading.json'
@@ -145,6 +147,18 @@ def witness(spec, volume, article):
                 start = source.index(excerpt)
                 record['character_range'] = [start, start + len(excerpt)]
             forms.append(record)
+        filenames = {form['filename'] for form in forms}
+        block_ids = {block for form in forms for block in form.get('blocks', [])}
+        figure_regions = {f['id']: f['region_ids'] for f in doc['figures']}
+        for figure, ref in catalog.get('figure_listing_references', {}).get(article, {}).items():
+            if filenames.isdisjoint(ref.get('files', [])) and block_ids.isdisjoint(ref.get('blocks', [])):
+                continue
+            anchors = figure_regions.get(figure)
+            if anchors is None and figure in regions and regions[figure]['kind'] == 'figure':
+                anchors = [figure]
+            if not anchors or set(anchors) - regions.keys():
+                raise ValueError(f'Missing regions for referenced figure {figure} in {package}')
+            figure_references.append(dict(figure=figure, role=ref['role'], regions=anchors))
     if not ids:
         raise ValueError(f'No source regions for {spec} in {package}')
     anchors = []
@@ -169,7 +183,7 @@ def witness(spec, volume, article):
         item, = (i for i in reading['items'] if i['id'] == caption_item)
         caption = item['text']
     return dict(caption=caption, caption_block=caption_block, caption_item=caption_item, medium=spec['medium'], article_title=doc['title'], package=str(package), regions=anchors,
-                forms=forms, review_record=str(recipe), related_figures=figures,
+                forms=forms, review_record=str(recipe), related_figures=figures, figure_references=figure_references,
                 availability='restored text' if forms else 'image only')
 
 

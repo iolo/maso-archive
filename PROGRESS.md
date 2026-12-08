@@ -12398,3 +12398,5 @@ December 1987 articles 0003, 0007, 0008, 0022, and 0026–0028 account for 38 ex
 The December 1987 export review accounts for all 78 recipes. The final forty include seven numbered listings and eight inline examples in the MSX RAM-card article. Exports from prose retain their inclusive reading-item row ranges. The offline build verifies zero pending December exports and locates the Pascal sine function in rows 11–14 of its restored item. Figure-only discovery remains open.
 
 November 1987 articles 0002, 0003, 0005, 0025, 0030, 0032, and 0035 account for thirty exports. The C tutorial identifies PHONE.H and PHONE.C as programs 4-1 and 4-2, each with its own caption. The HTRANS.C entry links the sample conversion session. The offline build checks the two phone filenames in printed order.
+
+The archive index now resolves cataloged figure relationships by export filename or restored block. November 1987 article 0003 links its BASIC polynomial program to the annotated sample-run region exec, with the catalog's output role. The offline build verifies that the region resolves in the scan map. The figure remains supporting material for the existing entry.

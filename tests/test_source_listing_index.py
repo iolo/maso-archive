@@ -108,6 +108,9 @@ class SourceListingPilotTests(unittest.TestCase):
             self.assertEqual(coverage['1987-12']['pending_exports'], 0)
             sine, = [e for e in entries if e['key'] == '1987-12/0021/sine-function']
             self.assertEqual(sine['witnesses'][0]['forms'][0]['prose_rows'], [11, 14])
+            polynomial, = [e for e in entries if e['key'] == '1987-11/0003/src']
+            self.assertEqual(polynomial['witnesses'][0]['figure_references'],
+                             [dict(figure='exec', role='output', regions=['exec'])])
             phone = [e for e in entries if e['volume'] == '1987-11' and e['article'] == '0002' and 'printed_filename' in e]
             self.assertEqual([e['printed_filename'] for e in phone], ['PHONE.H', 'PHONE.C'])
             scripts, = [e for e in entries if e['key'] == '1987-12/0007/OLD']
