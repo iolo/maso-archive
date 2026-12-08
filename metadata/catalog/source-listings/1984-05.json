@@ -1261,7 +1261,10 @@
         "forms": {
           "listing-1-bios-jump-table": "source"
         },
-        "caption_block": "opening-listing-1-caption"
+        "caption_block": "opening-listing-1-caption",
+        "facsimile_panels": [
+          "opening-listing-1-panel"
+        ]
       }
     ],
     "language": "assembly"
@@ -1278,7 +1281,10 @@
         "forms": {
           "listing-2-module-entry-points": "source"
         },
-        "caption_block": "opening-listing-2-caption"
+        "caption_block": "opening-listing-2-caption",
+        "facsimile_panels": [
+          "opening-listing-2-panel"
+        ]
       }
     ],
     "language": "assembly"
@@ -1295,7 +1301,10 @@
         "forms": {
           "listing-3-example-program": "source"
         },
-        "caption_block": "opening-listing-3-caption"
+        "caption_block": "opening-listing-3-caption",
+        "facsimile_panels": [
+          "opening-listing-3-panel"
+        ]
       }
     ],
     "language": "assembly"
@@ -1312,7 +1321,10 @@
         "forms": {
           "listing-4-pc8001-initialize": "source"
         },
-        "caption_block": "middle-a-listing-4-caption"
+        "caption_block": "middle-a-listing-4-caption",
+        "facsimile_panels": [
+          "middle-a-listing-4-panel"
+        ]
       }
     ],
     "language": "assembly"
@@ -1329,7 +1341,10 @@
         "forms": {
           "listing-5-pc8001-input": "source"
         },
-        "caption_block": "middle-a-listing-5-caption"
+        "caption_block": "middle-a-listing-5-caption",
+        "facsimile_panels": [
+          "middle-a-listing-5-panel"
+        ]
       }
     ],
     "language": "assembly"
@@ -1346,7 +1361,10 @@
         "forms": {
           "listing-6-pc8001-output": "source"
         },
-        "caption_block": "middle-a-listing-6-caption"
+        "caption_block": "middle-a-listing-6-caption",
+        "facsimile_panels": [
+          "middle-a-listing-6-panel"
+        ]
       }
     ],
     "language": "assembly"
@@ -1363,7 +1381,10 @@
         "forms": {
           "listing-7-apple2-initialize": "source"
         },
-        "caption_block": "middle-b-listing-7-caption"
+        "caption_block": "middle-b-listing-7-caption",
+        "facsimile_panels": [
+          "middle-b-listing-7-panel"
+        ]
       }
     ],
     "language": "assembly"
@@ -1380,7 +1401,10 @@
         "forms": {
           "listing-8-apple2-input": "source"
         },
-        "caption_block": "middle-b-listing-8-caption"
+        "caption_block": "middle-b-listing-8-caption",
+        "facsimile_panels": [
+          "middle-b-listing-8-panel"
+        ]
       }
     ],
     "language": "assembly"
@@ -1397,7 +1421,10 @@
         "forms": {
           "listing-9-apple2-output": "source"
         },
-        "caption_block": "middle-b-listing-9-caption"
+        "caption_block": "middle-b-listing-9-caption",
+        "facsimile_panels": [
+          "middle-b-listing-9-panel"
+        ]
       }
     ],
     "language": "assembly"
@@ -1414,7 +1441,10 @@
         "forms": {
           "listing-10-mighty-initialize": "source"
         },
-        "caption_block": "middle-b-listing-10-caption"
+        "caption_block": "middle-b-listing-10-caption",
+        "facsimile_panels": [
+          "middle-b-listing-10-panel"
+        ]
       }
     ],
     "language": "assembly"
@@ -1431,7 +1461,10 @@
         "forms": {
           "listing-11-mighty-input": "source"
         },
-        "caption_block": "middle-b-listing-11-caption"
+        "caption_block": "middle-b-listing-11-caption",
+        "facsimile_panels": [
+          "middle-b-listing-11-panel"
+        ]
       }
     ],
     "language": "assembly"
@@ -1448,7 +1481,10 @@
         "forms": {
           "listing-12-mighty-output": "source"
         },
-        "caption_block": "middle-b-listing-12-caption"
+        "caption_block": "middle-b-listing-12-caption",
+        "facsimile_panels": [
+          "middle-b-listing-12-panel"
+        ]
       }
     ],
     "language": "assembly"
@@ -1466,7 +1502,10 @@
           "copy-sub": "source",
           "copy-sub-editor-screen": "editor and verification session"
         },
-        "caption_block": "continuation-figure-19-caption"
+        "caption_block": "continuation-figure-19-caption",
+        "facsimile_panels": [
+          "continuation-figure-19-copy-sub-screen"
+        ]
       }
     ],
     "language": "CP/M SUBMIT",
@@ -1484,7 +1523,12 @@
         "forms": {
           "listing-13-transmit": "source"
         },
-        "caption_block": "continuation-listing-13-caption"
+        "caption_block": "continuation-listing-13-caption",
+        "facsimile_panels": [
+          "continuation-listing-13-panel-page176",
+          "continuation-listing-13-panel-page177",
+          "continuation-listing-13-panel-page178"
+        ]
       }
     ],
     "language": "assembly"
@@ -1501,7 +1545,12 @@
         "forms": {
           "listing-14-receive": "source"
         },
-        "caption_block": "ending-listing-14-caption"
+        "caption_block": "ending-listing-14-caption",
+        "facsimile_panels": [
+          "continuation-listing-14-panel-page178",
+          "continuation-listing-14-panel-page179",
+          "ending-listing-14-panel-page180"
+        ]
       }
     ],
     "language": "assembly"
@@ -1518,7 +1567,9 @@
         "forms": {
           "light-pen-test": "source"
         },
-        "caption_block": "listing-1-caption"
+        "facsimile_panels": [
+          "test-program-panel"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1534,7 +1585,11 @@
         "catalog": "1984-05",
         "forms": {
           "light-pen-application": "source"
-        }
+        },
+        "caption_block": "listing-1-caption",
+        "facsimile_panels": [
+          "listing-1-panel"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2931,7 +2986,10 @@
         "forms": {
           "qa-list1": "addressed dump"
         },
-        "caption_block": "list1-caption"
+        "caption_block": "list1-caption",
+        "facsimile_panels": [
+          "list1-scan"
+        ]
       }
     ]
   },
@@ -2947,7 +3005,10 @@
         "forms": {
           "qa-figure1-hex": "addressed dump"
         },
-        "caption_block": "figure1-caption"
+        "caption_block": "figure1-caption",
+        "facsimile_panels": [
+          "figure1-hex-scan"
+        ]
       }
     ]
   },
@@ -2963,7 +3024,10 @@
         "forms": {
           "qa-list2": "source"
         },
-        "caption_block": "list2-caption"
+        "caption_block": "list2-caption",
+        "facsimile_panels": [
+          "list2-scan"
+        ]
       }
     ],
     "language": "assembly"
@@ -2980,7 +3044,10 @@
         "forms": {
           "qa-list3": "source"
         },
-        "caption_block": "list3-caption"
+        "caption_block": "list3-caption",
+        "facsimile_panels": [
+          "list3-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2998,7 +3065,11 @@
           "qa-list4-hex": "addressed dump",
           "qa-list4-asm": "monitor disassembly"
         },
-        "caption_block": "list4-caption"
+        "caption_block": "list4-caption",
+        "facsimile_panels": [
+          "list4-hex-scan",
+          "list4-asm-scan"
+        ]
       }
     ]
   },
@@ -3014,7 +3085,10 @@
         "forms": {
           "qa-list5": "source"
         },
-        "caption_block": "list5-caption"
+        "caption_block": "list5-caption",
+        "facsimile_panels": [
+          "list5-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -3031,7 +3105,11 @@
         "forms": {
           "qa-list6": "source"
         },
-        "caption_block": "list6-caption"
+        "caption_block": "list6-caption",
+        "facsimile_panels": [
+          "list6-left-scan",
+          "list6-right-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -3048,7 +3126,10 @@
         "forms": {
           "qa-list7": "source"
         },
-        "caption_block": "list7-caption"
+        "caption_block": "list7-caption",
+        "facsimile_panels": [
+          "list7-scan"
+        ]
       }
     ],
     "language": "BASIC"

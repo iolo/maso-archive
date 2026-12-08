@@ -228,6 +228,13 @@ def witness(spec, volume, article, read=read):
             if not anchors or set(anchors) - regions.keys():
                 raise ValueError(f'Missing regions for referenced figure {figure} in {package}')
             figure_references.append(dict(figure=figure, role=ref['role'], regions=anchors))
+    if spec.get('facsimile_panels'):
+        panels = {figure['id']: figure['region_ids'] for figure in doc['figures']}
+        for panel in spec['facsimile_panels']:
+            panel_regions = panels[panel]
+            if not panel_regions or set(panel_regions) - regions.keys():
+                raise ValueError(f'Missing panel regions for {panel} in {package}')
+            figure_references.append(dict(figure=panel, role='printed listing panel', regions=panel_regions))
     if not ids:
         raise ValueError(f'No source regions for {spec} in {package}')
     anchors = []
