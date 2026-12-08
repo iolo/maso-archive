@@ -2246,7 +2246,10 @@
         "forms": {
           "memory-before": "addressed dump"
         },
-        "caption_block": "figure12-caption"
+        "caption_block": "figure12-caption",
+        "facsimile_panels": [
+          "memory-before-original"
+        ]
       }
     ],
     "machine": "MSX"
@@ -2263,7 +2266,10 @@
         "forms": {
           "memory-after": "addressed dump"
         },
-        "caption_block": "figure13-caption"
+        "caption_block": "figure13-caption",
+        "facsimile_panels": [
+          "memory-after-original"
+        ]
       }
     ],
     "machine": "MSX"
@@ -2344,7 +2350,10 @@
         "forms": {
           "reset-assembly": "disassembly"
         },
-        "caption_block": "list21-asm-caption"
+        "caption_block": "list21-asm-caption",
+        "facsimile_panels": [
+          "reset-assembly-original"
+        ]
       }
     ],
     "machine": "MSX"
@@ -2534,7 +2543,10 @@
         "forms": {
           "dispatcher-fixed": "disassembly"
         },
-        "caption_block": "list26-caption"
+        "caption_block": "list26-caption",
+        "facsimile_panels": [
+          "dispatcher-fixed-original"
+        ]
       }
     ],
     "machine": "MSX"

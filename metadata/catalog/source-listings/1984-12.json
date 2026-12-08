@@ -1788,7 +1788,10 @@
           "monte-carlo": "source",
           "monte-carlo-output": "sample output"
         },
-        "caption_block": "p154-listing-caption"
+        "caption_block": "p154-listing-caption",
+        "facsimile_panels": [
+          "p154-listing-image"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1938,7 +1941,11 @@
         "catalog": "1984-12",
         "forms": {
           "listing-1": "source"
-        }
+        },
+        "facsimile_panels": [
+          "p208-list1-left-image",
+          "p208-list1-right-image"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1955,7 +1962,10 @@
         "forms": {
           "listing-2": "source"
         },
-        "caption_block": "p209-list2-caption"
+        "caption_block": "p209-list2-caption",
+        "facsimile_panels": [
+          "p209-list2-image"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1972,7 +1982,11 @@
         "forms": {
           "listing-3": "source"
         },
-        "caption_block": "p209-list3-caption"
+        "caption_block": "p209-list3-caption",
+        "facsimile_panels": [
+          "p209-list3-start-image",
+          "p210-list3-rest-image"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1989,7 +2003,11 @@
         "forms": {
           "listing-4": "source"
         },
-        "caption_block": "p210-list4-caption"
+        "caption_block": "p210-list4-caption",
+        "facsimile_panels": [
+          "p210-list4-start-image",
+          "p211-list4-rest-image"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2006,7 +2024,11 @@
         "forms": {
           "character-table": "source"
         },
-        "caption_block": "p215-test1-caption"
+        "caption_block": "p215-test1-caption",
+        "facsimile_panels": [
+          "p215-test1-left-image",
+          "p215-test1-right-image"
+        ]
       }
     ],
     "language": "BASIC",
@@ -2024,7 +2046,12 @@
         "forms": {
           "display-and-music": "source"
         },
-        "caption_block": "p215-test2-caption"
+        "caption_block": "p215-test2-caption",
+        "facsimile_panels": [
+          "p215-test2-start-image",
+          "p215-test2-right-image",
+          "p216-test2-rest-image"
+        ]
       }
     ],
     "language": "BASIC",
@@ -2043,7 +2070,13 @@
           "column64-assembly-list1": "assembler printout",
           "column64-assembly-list1-source": "assembly source"
         },
-        "caption_block": "p216-list1-caption"
+        "caption_block": "p216-list1-caption",
+        "facsimile_panels": [
+          "p216-asm-left-image",
+          "p216-asm-right-image",
+          "p217-asm-left-image",
+          "p217-asm-right-image"
+        ]
       }
     ],
     "machine": "SPC-1000"
@@ -2060,7 +2093,15 @@
         "forms": {
           "column64-font-data-list2": "addressed dump"
         },
-        "caption_block": "p217-list2-caption"
+        "caption_block": "p217-list2-caption",
+        "facsimile_panels": [
+          "p217-data-left-image",
+          "p217-data-middle-image",
+          "p217-data-right-image",
+          "p218-data-left-image",
+          "p218-data-middle-image",
+          "p218-data-right-image"
+        ]
       }
     ],
     "machine": "SPC-1000"
@@ -2111,7 +2152,10 @@
         "catalog": "1984-12",
         "forms": {
           "p227-counter-code": "source"
-        }
+        },
+        "facsimile_panels": [
+          "p227-counter-image"
+        ]
       }
     ]
   },
@@ -2127,7 +2171,10 @@
         "catalog": "1984-12",
         "forms": {
           "p227-install-code": "source"
-        }
+        },
+        "facsimile_panels": [
+          "p227-install-image"
+        ]
       }
     ]
   },
@@ -2143,7 +2190,10 @@
         "catalog": "1984-12",
         "forms": {
           "p228-home-code": "source"
-        }
+        },
+        "facsimile_panels": [
+          "p228-home-image"
+        ]
       }
     ]
   },
@@ -2177,7 +2227,12 @@
         "forms": {
           "spc-clock-assembly-list1": "source"
         },
-        "caption_block": "p230-list1-caption"
+        "caption_block": "p230-list1-caption",
+        "facsimile_panels": [
+          "p230-assembly-left-image",
+          "p230-assembly-right-image",
+          "p231-assembly-rest-image"
+        ]
       }
     ]
   },
@@ -2195,7 +2250,10 @@
           "spc-clock-basic-list2": "source",
           "p226-poke-fields": "POKE statements discussed in the text"
         },
-        "caption_block": "p231-list2-caption"
+        "caption_block": "p231-list2-caption",
+        "facsimile_panels": [
+          "p231-basic-list2-image"
+        ]
       }
     ]
   },
@@ -2211,7 +2269,11 @@
         "forms": {
           "relocator-main-hex": "addressed dump"
         },
-        "caption_block": "p233-list1-caption"
+        "caption_block": "p233-list1-caption",
+        "facsimile_panels": [
+          "p233-list1-left-image",
+          "p233-list1-rest-image"
+        ]
       }
     ],
     "machine": "FC-100"
@@ -2228,7 +2290,10 @@
         "forms": {
           "relocator-data2-hex": "addressed dump"
         },
-        "caption_block": "p233-list2-caption"
+        "caption_block": "p233-list2-caption",
+        "facsimile_panels": [
+          "p233-list2-data-image"
+        ]
       }
     ],
     "machine": "FC-100"
@@ -2245,7 +2310,10 @@
         "forms": {
           "relocator-data3-hex": "addressed dump"
         },
-        "caption_block": "p233-list3-caption"
+        "caption_block": "p233-list3-caption",
+        "facsimile_panels": [
+          "p233-list3-data-image"
+        ]
       }
     ],
     "machine": "FC-100"

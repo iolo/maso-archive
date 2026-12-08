@@ -146,7 +146,47 @@
         "forms": {
           "list1": "source"
         },
-        "caption_block": "a-list1-caption"
+        "caption_block": "a-list1-caption",
+        "facsimile_panels": [
+          "a-list1-left-original",
+          "a-list1-right-original",
+          "b-list1-184-left-original",
+          "b-list1-184-right-original",
+          "b-list1-185-left-original",
+          "b-list1-185-right-original",
+          "b-list1-186-left-original",
+          "b-list1-186-right-original",
+          "b-list1-187-left-original",
+          "b-list1-187-right-original",
+          "b-list1-188-left-original",
+          "b-list1-188-right-original",
+          "b-list1-189-left-original",
+          "b-list1-189-right-original",
+          "c-list1-190-left-original",
+          "c-list1-190-right-original",
+          "c-list1-191-left-original",
+          "c-list1-191-right-original",
+          "c-list1-192-left-original",
+          "c-list1-192-right-original",
+          "c-list1-193-left-original",
+          "c-list1-193-right-original",
+          "c-list1-194-left-original",
+          "c-list1-194-right-original",
+          "c-list1-195-left-original",
+          "c-list1-195-right-original",
+          "d-list1-196-left-original",
+          "d-list1-196-right-original",
+          "d-list1-197-left-original",
+          "d-list1-197-right-original",
+          "d-list1-198-left-original",
+          "d-list1-198-right-original",
+          "d-list1-199-left-original",
+          "d-list1-199-right-original",
+          "d-list1-200-left-original",
+          "d-list1-200-right-original",
+          "d-list1-201-left-original",
+          "d-list1-201-right-original"
+        ]
       }
     ],
     "language": "assembly"
@@ -163,7 +203,20 @@
         "forms": {
           "list2": "hex dump"
         },
-        "caption_block": "e-list2-caption202"
+        "caption_block": "e-list2-caption202",
+        "facsimile_panels": [
+          "e-list2-202-left-original",
+          "e-list2-202-middle-original",
+          "e-list2-202-right-original",
+          "e-list2-203-left-original",
+          "e-list2-203-middle-original",
+          "e-list2-203-right-original",
+          "e-list2-204-left-original",
+          "e-list2-204-middle-original",
+          "e-list2-204-right-original",
+          "e-list2-205-left-original",
+          "e-list2-205-middle-original"
+        ]
       }
     ]
   },
@@ -179,7 +232,10 @@
         "forms": {
           "list3": "source"
         },
-        "caption_block": "e-list3-caption205"
+        "caption_block": "e-list3-caption205",
+        "facsimile_panels": [
+          "e-list3-basic205-original"
+        ]
       }
     ],
     "language": "BASIC"

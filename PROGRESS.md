@@ -12574,3 +12574,7 @@ The August 1984 panel review linked 29 printed panels to 14 existing listings in
 August 1984 article 0018 now links the CP/M support routine and Lists 1–4 to their shared printed panels on pages 126–127. The archived banners and instruction blocks identify where each example starts and continues. In article 0016, the complete source on page 109 and the numbered compiler printout on page 110 belong to the existing WORKS program entry.
 
 December 1984 articles 0004, 0008, 0009 and 0011 now link the numbered listings to their printed panels, including the BASIC driver accompanying SPECIAL, the SPIN object dumps and the 24 panels of the CROWDED SPEEDWAY dump on pages 90–97. Figure review continues in the remaining articles.
+
+December 1984 articles 0015, 0021, 0024, 0027 and 0028 gained 34 panel references across 17 entries. October 1985 article 0016 gained references for two assembly listings and both memory dumps. January 1988 article 0002 links the Hangul editor's 38 assembly panels, 11 object dump panels and one BASIC panel to the three entries named in their respective printed captions.
+
+August 1991 article 0007 uses numbered listing captions for the CompuServe menu on pages 159–161 and the forum directory on pages 161–162. All five panels are service reference material. The printed labels alone do not establish a source listing.
