@@ -490,6 +490,156 @@
   },
   {
     "volume": "1984-06",
+    "article": "0016",
+    "id": "indirect-inline1",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-06",
+        "forms": {
+          "indirect-inline1": "source"
+        }
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1984-06",
+    "article": "0016",
+    "id": "indirect-inline2",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-06",
+        "forms": {
+          "indirect-inline2": "source"
+        }
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1984-06",
+    "article": "0016",
+    "id": "exchange-inline1",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-06",
+        "forms": {
+          "exchange-inline1": "source"
+        }
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1984-06",
+    "article": "0016",
+    "id": "exchange-inline2",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-06",
+        "forms": {
+          "exchange-inline2": "source"
+        }
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1984-06",
+    "article": "0016",
+    "id": "exchange-inline3",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-06",
+        "forms": {
+          "exchange-inline3": "source"
+        }
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1984-06",
+    "article": "0016",
+    "id": "stack-inline1",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-06",
+        "forms": {
+          "stack-inline1": "source"
+        }
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1984-06",
+    "article": "0016",
+    "id": "stack-inline2",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-06",
+        "forms": {
+          "stack-inline2": "source"
+        }
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1984-06",
+    "article": "0016",
+    "id": "listing1-main",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-06",
+        "forms": {
+          "listing1-main": "source",
+          "listing-inline1": "instruction introduced before Listing 1",
+          "listing-inline2": "instruction discussed after the register exchange"
+        },
+        "caption_block": "listing1-caption"
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1984-06",
+    "article": "0016",
+    "id": "listing2-main1",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-06",
+        "forms": {
+          "listing2-main1": "source",
+          "listing2-inline1": "subtraction instruction discussed in prose",
+          "listing2-inline2": "register exchange discussed in prose"
+        },
+        "caption_block": "listing2-caption"
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1984-06",
     "article": "0017",
     "id": "square-code",
     "kind": "program example",
@@ -1395,6 +1545,42 @@
   },
   {
     "volume": "1984-06",
+    "article": "0031",
+    "id": "hex-routine",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-06",
+        "forms": {
+          "hex-routine": "addressed dump"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-06",
+    "article": "0031",
+    "id": "graphic-editor-basic",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-06",
+        "forms": {
+          "graphic-editor-basic": "source",
+          "example130": "discussion of line 130",
+          "example2030": "discussion of line 2030",
+          "example2090": "discussion of line 2090",
+          "example3010": "discussion of line 3010",
+          "example3020": "discussion of line 3020"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-06",
     "article": "0032",
     "id": "hangul-sort-basic",
     "kind": "program example",
@@ -1444,5 +1630,251 @@
         }
       }
     ]
+  },
+  {
+    "volume": "1984-06",
+    "article": "0042",
+    "id": "serpent-y-formula",
+    "kind": "program amendment",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-06",
+        "forms": {
+          "serpent-y-formula": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-06",
+    "article": "0042",
+    "id": "serpent-condition",
+    "kind": "program amendment",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-06",
+        "forms": {
+          "serpent-condition": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-06",
+    "article": "0042",
+    "id": "serpent-direction",
+    "kind": "program amendment",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-06",
+        "forms": {
+          "serpent-direction": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-06",
+    "article": "0042",
+    "id": "apple-lowercase",
+    "kind": "program amendment",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-06",
+        "forms": {
+          "apple-lowercase": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-06",
+    "article": "0043",
+    "id": "first-listing",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-06",
+        "forms": {
+          "first-listing": "source"
+        },
+        "caption_block": "first-listing-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-06",
+    "article": "0043",
+    "id": "hex-monitor",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-06",
+        "forms": {
+          "hex-monitor": "addressed dump"
+        },
+        "caption_block": "hex-caption"
+      }
+    ]
+  },
+  {
+    "volume": "1984-06",
+    "article": "0043",
+    "id": "save-syntax",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-06",
+        "forms": {
+          "save-syntax": "source",
+          "save-example": "example command"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-06",
+    "article": "0043",
+    "id": "merge-syntax",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-06",
+        "forms": {
+          "merge-syntax": "source",
+          "merge-example": "example command"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-06",
+    "article": "0043",
+    "id": "list5550-question",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-06",
+        "forms": {
+          "list5550-question": "source",
+          "list5550-answer": "command repeated in the answer"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-06",
+    "article": "0043",
+    "id": "def-usr-syntax",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-06",
+        "forms": {
+          "def-usr-syntax": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-06",
+    "article": "0043",
+    "id": "usr-call-syntax",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-06",
+        "forms": {
+          "usr-call-syntax": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-06",
+    "article": "0043",
+    "id": "asm-call1",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-06",
+        "forms": {
+          "asm-call1": "source"
+        }
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1984-06",
+    "article": "0043",
+    "id": "asm-call2",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-06",
+        "forms": {
+          "asm-call2": "source"
+        }
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1984-06",
+    "article": "0043",
+    "id": "usr-listing",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-06",
+        "forms": {
+          "usr-listing": "source"
+        },
+        "caption_block": "usr-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-06",
+    "article": "0043",
+    "id": "exp-log-listing",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-06",
+        "forms": {
+          "exp-log-listing": "source"
+        },
+        "caption_block": "exp-log-caption"
+      }
+    ],
+    "language": "BASIC"
   }
 ]
