@@ -1301,6 +1301,1407 @@
   },
   {
     "volume": "1985-10",
+    "article": "0014",
+    "id": "like-baseball",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "like-baseball": "source"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "king-korea",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "king-korea": "source"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "likes-facts",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "likes-facts": "source",
+          "query-younghee": "query",
+          "query-mija": "query",
+          "variable-session": "variable query session",
+          "anonymous-query": "anonymous variable query",
+          "and-query": "conjunction query",
+          "cycle-query": "query and response"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "rule-head-body",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "rule-head-body": "source",
+          "rule-query": "query"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "female-rule",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "female-rule": "source",
+          "female-facts": "example facts",
+          "female-result": "query result"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "ans-facts",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "ans-facts": "source",
+          "ans-query": "query",
+          "ans-result": "result",
+          "ans-more": "continuation prompt"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "backtrack-facts",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "backtrack-facts": "command example"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "example1-rule",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "example1-rule": "source"
+        },
+        "caption_block": "example1-caption"
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "reign-example",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "reign-example": "source"
+        },
+        "caption_block": "example2-caption"
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "book-term",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "book-term": "source",
+          "book-queries": "example queries"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "list-examples",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "list-examples": "command example"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "member-rules",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "member-rules": "source",
+          "member-query": "query",
+          "member-result": "result"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "go-rules",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "go-rules": "source"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "door-facts",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "door-facts": "source"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "go-rules-improved",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "go-rules-improved": "source",
+          "go-query": "query"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "cut-facts",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "cut-facts": "source",
+          "cut-result": "query and result"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "cut-example",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "cut-example": "command example"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "not-rules",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "not-rules": "source"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "derivative-rules",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "derivative-rules": "source",
+          "derivative-query": "query",
+          "derivative-result": "result"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "grammar-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "grammar-program": "source",
+          "sentence-tests": "test queries",
+          "grammar-rules": "grammar specification"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "output-session",
+    "kind": "Prolog session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "output-session": "Prolog session"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "input-session",
+    "kind": "Prolog session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "input-session": "Prolog session"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "put-session",
+    "kind": "Prolog session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "put-session": "Prolog session"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "get-session",
+    "kind": "Prolog session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "get-session": "Prolog session"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "file-output-example",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "file-output-example": "command example"
+        },
+        "caption_block": "file-output-caption"
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "file-input-example",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "file-input-example": "command example"
+        },
+        "caption_block": "file-input-caption"
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "consult-examples",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "consult-examples": "command example"
+        },
+        "caption_block": "consult-example-caption"
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "listing-move-session",
+    "kind": "Prolog session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "listing-move-session": "Prolog session"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "clause-session",
+    "kind": "Prolog session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "clause-session": "Prolog session"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "human-session",
+    "kind": "Prolog session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "human-session": "Prolog session"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "functor-session",
+    "kind": "Prolog session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "functor-session": "Prolog session"
+        },
+        "caption_block": "functor-example-caption"
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "arg-session",
+    "kind": "Prolog session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "arg-session": "Prolog session"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "univ-session",
+    "kind": "Prolog session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "univ-session": "Prolog session"
+        },
+        "caption_block": "univ-example-caption"
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "name-session",
+    "kind": "Prolog session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "name-session": "Prolog session"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "repeat-rules",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "repeat-rules": "source",
+          "repeat-example": "usage example"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "trace-session",
+    "kind": "Prolog session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "trace-session": "Prolog session"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "factorial-first",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "factorial-first": "source"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "if-code",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "if-code": "source"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "hanoi-session",
+    "kind": "Prolog session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "hanoi-session": "Prolog session"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "syllogism-session",
+    "kind": "Prolog session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "syllogism-session": "Prolog session"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "money-session",
+    "kind": "Prolog session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "money-session": "Prolog session"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "copy-program",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "copy-program": "source"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "startup-session",
+    "kind": "Prolog session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "startup-session": "Prolog session"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "error-session",
+    "kind": "Prolog session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "error-session": "Prolog session"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "editor-session",
+    "kind": "Prolog session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "editor-session": "Prolog session"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0014",
+    "id": "interrupt-session",
+    "kind": "Prolog session",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "interrupt-session": "Prolog session"
+        }
+      }
+    ],
+    "language": "Prolog"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "ram-copy-listing",
+    "kind": "disassembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "ram-copy-listing": "disassembly"
+        },
+        "caption_block": "list11-caption"
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "command-editor",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "command-editor": "source"
+        },
+        "caption_block": "list12-caption"
+      }
+    ],
+    "machine": "MSX",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "error-editor",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "error-editor": "source"
+        },
+        "caption_block": "list13-caption"
+      }
+    ],
+    "machine": "MSX",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "pattern-slot-command",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "pattern-slot-command": "command example"
+        }
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "pattern-screen-command",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "pattern-screen-command": "command example"
+        }
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "pattern-vram",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "pattern-vram": "source"
+        },
+        "caption_block": "list14-caption"
+      }
+    ],
+    "machine": "MSX",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "pattern-ram",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "pattern-ram": "source"
+        },
+        "caption_block": "list15-caption"
+      }
+    ],
+    "machine": "MSX",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "pattern-reset-command",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "pattern-reset-command": "command example"
+        }
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "relocation-pokes",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "relocation-pokes": "command example"
+        }
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "relocation-basic",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "relocation-basic": "source"
+        }
+      }
+    ],
+    "machine": "MSX",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "memory-before",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "memory-before": "addressed dump"
+        },
+        "caption_block": "figure12-caption"
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "memory-after",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "memory-after": "addressed dump"
+        },
+        "caption_block": "figure13-caption"
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "relocation-tape-pokes",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "relocation-tape-pokes": "command example"
+        }
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "jump-table-pokes",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "jump-table-pokes": "command example"
+        }
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "command-change-first",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "command-change-first": "command example"
+        }
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "command-change-second",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "command-change-second": "command example"
+        }
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "reset-assembly",
+    "kind": "disassembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "reset-assembly": "disassembly"
+        },
+        "caption_block": "list21-asm-caption"
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "circle-basic",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "circle-basic": "source",
+          "circle-end-command": "additional BASIC line"
+        },
+        "caption_block": "list21-basic-caption"
+      }
+    ],
+    "machine": "MSX",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "cmd-error-command",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "cmd-error-command": "command example"
+        }
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "cmd-characters-assembly",
+    "kind": "disassembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "cmd-characters-assembly": "disassembly",
+          "cmd-hook-pokes": "hook setup",
+          "cmd-hook-command": "invocation"
+        },
+        "caption_block": "list22-caption"
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "cmd-fixed-assembly",
+    "kind": "disassembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "cmd-fixed-assembly": "disassembly"
+        },
+        "caption_block": "list23-caption"
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "cmda-command1",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "cmda-command1": "command example"
+        }
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "cmda-command2",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "cmda-command2": "command example"
+        }
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "cmda-peek",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "cmda-peek": "command example"
+        }
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "cmdb-command",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "cmdb-command": "command example"
+        }
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "print-a-assembly",
+    "kind": "disassembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "print-a-assembly": "disassembly",
+          "print-b-assembly": "second routine printing B"
+        },
+        "caption_block": "list24-caption"
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "dispatcher-first",
+    "kind": "disassembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "dispatcher-first": "disassembly",
+          "dispatcher-hook-pokes": "hook setup",
+          "dispatcher-command-a": "invocation",
+          "dispatcher-command-again": "repeated invocation"
+        },
+        "caption_block": "list25-caption"
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "dispatcher-fixed",
+    "kind": "disassembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "dispatcher-fixed": "disassembly"
+        },
+        "caption_block": "list26-caption"
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "register-save-assembly",
+    "kind": "disassembly",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "register-save-assembly": "disassembly"
+        },
+        "caption_block": "list27-caption"
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "base-command",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "base-command": "command example"
+        }
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "csry-command",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "csry-command": "command example"
+        }
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "function-key-off",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "function-key-off": "command example"
+        }
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "function-key-peek",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "function-key-peek": "command example"
+        }
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "function-key-on",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "function-key-on": "command example"
+        }
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "function-key-poke0",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "function-key-poke0": "command example"
+        }
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "function-key-poke1",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "function-key-poke1": "command example"
+        }
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "fnkstr-command",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "fnkstr-command": "command example"
+        }
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-10",
+    "article": "0016",
+    "id": "csrsw-command",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1985-10",
+        "forms": {
+          "csrsw-command": "command example"
+        }
+      }
+    ],
+    "machine": "MSX"
+  },
+  {
+    "volume": "1985-10",
     "article": "0018",
     "id": "clear-example",
     "kind": "command example",
