@@ -670,7 +670,8 @@
         ]
       }
     ],
-    "language": "C"
+    "language": "C",
+    "printed_filename": "CODE.C"
   },
   {
     "volume": "1991-08",
@@ -1661,7 +1662,8 @@
         ]
       }
     ],
-    "language": "assembly"
+    "language": "assembly",
+    "printed_filename": "HITEST.ASM"
   },
   {
     "volume": "1991-08",
@@ -1702,7 +1704,8 @@
         ]
       }
     ],
-    "language": "C"
+    "language": "C",
+    "printed_filename": "HITEST.C"
   },
   {
     "volume": "1991-08",
@@ -1802,6 +1805,7 @@
         ]
       }
     ],
-    "language": "C"
+    "language": "C",
+    "printed_filename": "hs.C"
   }
 ]

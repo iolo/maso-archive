@@ -74,7 +74,8 @@
         "caption_block": "listing-caption"
       }
     ],
-    "language": "assembly"
+    "language": "assembly",
+    "printed_filename": "PSWDCHCK.ASM"
   },
   {
     "volume": "1995-03",
@@ -157,7 +158,8 @@
         "caption_block": "soundex-main-caption"
       }
     ],
-    "language": "C"
+    "language": "C",
+    "printed_filename": "Soundex.c"
   },
   {
     "volume": "1995-03",
@@ -660,7 +662,8 @@
         },
         "caption_block": "a-listing1-caption"
       }
-    ]
+    ],
+    "printed_filename": "CURVE.H"
   },
   {
     "volume": "1995-03",
@@ -677,7 +680,8 @@
         "caption_block": "b-listing2-caption"
       }
     ],
-    "language": "C++"
+    "language": "C++",
+    "printed_filename": "CURVE.CPP"
   },
   {
     "volume": "1995-03",
@@ -887,7 +891,8 @@
         "caption_block": "b-listing3-caption"
       }
     ],
-    "language": "C++"
+    "language": "C++",
+    "printed_filename": "bmbwfrm.cpp"
   },
   {
     "volume": "1995-03",
@@ -1452,7 +1457,8 @@
         ]
       }
     ],
-    "language": "assembly"
+    "language": "assembly",
+    "printed_filename": "PROTECT.ASM"
   },
   {
     "volume": "1995-03",
@@ -2330,7 +2336,8 @@
         "caption_block": "b-listing-caption"
       }
     ],
-    "language": "C"
+    "language": "C",
+    "printed_filename": "output1.c"
   },
   {
     "volume": "1995-03",

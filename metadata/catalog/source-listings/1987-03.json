@@ -4662,7 +4662,8 @@
         "caption_item": "l5title"
       }
     ],
-    "language": "Pascal"
+    "language": "Pascal",
+    "printed_filename": "UCSD.PAS"
   },
   {
     "volume": "1987-03",
@@ -4765,7 +4766,8 @@
         "caption_item": "cap1"
       }
     ],
-    "language": "Pascal"
+    "language": "Pascal",
+    "printed_filename": "TBDOS.PAS"
   },
   {
     "volume": "1987-03",
@@ -4784,6 +4786,7 @@
         "caption_item": "cap2"
       }
     ],
-    "language": "Pascal"
+    "language": "Pascal",
+    "printed_filename": "MTSE.PAS"
   }
 ]

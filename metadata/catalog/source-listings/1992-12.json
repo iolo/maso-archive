@@ -719,7 +719,8 @@
         "caption_block": "a-p227-list1-caption"
       }
     ],
-    "language": "C"
+    "language": "C",
+    "printed_filename": "3dlib.c"
   },
   {
     "volume": "1992-12",
@@ -736,7 +737,8 @@
         "caption_block": "b-p230-list5-caption"
       }
     ],
-    "language": "C"
+    "language": "C",
+    "printed_filename": "list03.c"
   },
   {
     "volume": "1992-12",
@@ -753,7 +755,8 @@
         "caption_block": "b-p229-list2-caption"
       }
     ],
-    "language": "C"
+    "language": "C",
+    "printed_filename": "3dlib.h"
   },
   {
     "volume": "1992-12",
@@ -770,7 +773,8 @@
         "caption_block": "b-p229-list3-caption"
       }
     ],
-    "language": "C"
+    "language": "C",
+    "printed_filename": "list01.c"
   },
   {
     "volume": "1992-12",
@@ -787,7 +791,8 @@
         "caption_block": "b-p229-list4-caption"
       }
     ],
-    "language": "C"
+    "language": "C",
+    "printed_filename": "list02.c"
   },
   {
     "volume": "1992-12",
@@ -1511,7 +1516,11 @@
         "caption_block": "b-p249-list1-caption"
       }
     ],
-    "language": "C++"
+    "language": "C++",
+    "printed_filenames": [
+      "clrctrl.hpp",
+      "clrctrl.cpp"
+    ]
   },
   {
     "volume": "1992-12",
@@ -1529,7 +1538,11 @@
         "caption_block": "b-p250-list2-caption"
       }
     ],
-    "language": "C++"
+    "language": "C++",
+    "printed_filenames": [
+      "sspace.hpp",
+      "sspace.cpp"
+    ]
   },
   {
     "volume": "1992-12",
@@ -1547,7 +1560,11 @@
         "caption_block": "b-p251-list3-caption"
       }
     ],
-    "language": "C++"
+    "language": "C++",
+    "printed_filenames": [
+      "sobject.hpp",
+      "sobject.cpp"
+    ]
   },
   {
     "volume": "1992-12",
@@ -1564,7 +1581,8 @@
         "caption_block": "b-p252-list4-caption"
       }
     ],
-    "language": "C++"
+    "language": "C++",
+    "printed_filename": "test3.cpp"
   },
   {
     "volume": "1992-12",
@@ -3082,7 +3100,8 @@
         ]
       }
     ],
-    "language": "C"
+    "language": "C",
+    "printed_filename": "AUTOPATH.C"
   },
   {
     "volume": "1992-12",
@@ -3105,7 +3124,8 @@
         ]
       }
     ],
-    "language": "C"
+    "language": "C",
+    "printed_filename": "DIR.C"
   },
   {
     "volume": "1992-12",
@@ -3127,7 +3147,8 @@
         ]
       }
     ],
-    "language": "C"
+    "language": "C",
+    "printed_filename": "FILE.C"
   },
   {
     "volume": "1992-12",
@@ -3148,7 +3169,8 @@
         ]
       }
     ],
-    "language": "C"
+    "language": "C",
+    "printed_filename": "DEFINE.H"
   },
   {
     "volume": "1992-12",
@@ -3381,7 +3403,8 @@
         "caption_block": "c-p391-listing1-caption"
       }
     ],
-    "language": "C"
+    "language": "C",
+    "printed_filename": "MY-DIZ.H"
   },
   {
     "volume": "1992-12",
@@ -3398,7 +3421,8 @@
         "caption_block": "c-p391-listing2-caption"
       }
     ],
-    "language": "C"
+    "language": "C",
+    "printed_filename": "MY-DIZ.C"
   },
   {
     "volume": "1992-12",
@@ -3435,7 +3459,8 @@
         ]
       }
     ],
-    "language": "BASIC"
+    "language": "BASIC",
+    "printed_filename": "GLOBAL.BAS"
   },
   {
     "volume": "1992-12",

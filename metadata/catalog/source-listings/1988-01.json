@@ -213,7 +213,8 @@
         ]
       }
     ],
-    "language": "assembly"
+    "language": "assembly",
+    "printed_filename": "LIST1.ASM"
   },
   {
     "volume": "1988-01",
@@ -1126,7 +1127,8 @@
         ]
       }
     ],
-    "language": "BASIC"
+    "language": "BASIC",
+    "printed_filename": "INSTALL.BAS"
   },
   {
     "volume": "1988-01",
@@ -1147,7 +1149,8 @@
         ]
       }
     ],
-    "language": "BASIC"
+    "language": "BASIC",
+    "printed_filename": "REMOVE.BAS"
   },
   {
     "volume": "1988-01",
@@ -1167,7 +1170,8 @@
         ]
       }
     ],
-    "language": "BASIC"
+    "language": "BASIC",
+    "printed_filename": "PCMAP.BAS"
   },
   {
     "volume": "1988-01",
@@ -1188,7 +1192,8 @@
         ]
       }
     ],
-    "language": "assembly"
+    "language": "assembly",
+    "printed_filename": "INSTALL.ASM"
   },
   {
     "volume": "1988-01",
@@ -1210,7 +1215,8 @@
         ]
       }
     ],
-    "language": "assembly"
+    "language": "assembly",
+    "printed_filename": "REMOVE.ASM"
   },
   {
     "volume": "1988-01",
@@ -1233,7 +1239,8 @@
         ]
       }
     ],
-    "language": "assembly"
+    "language": "assembly",
+    "printed_filename": "PCMAP.ASM"
   },
   {
     "volume": "1988-01",
@@ -1307,7 +1314,8 @@
         ]
       }
     ],
-    "language": "assembly"
+    "language": "assembly",
+    "printed_filename": "MAGICKEY.ASM"
   },
   {
     "volume": "1988-01",
@@ -1328,7 +1336,8 @@
         ]
       }
     ],
-    "language": "BASIC"
+    "language": "BASIC",
+    "printed_filename": "MAGICKEY.BAS"
   },
   {
     "volume": "1988-01",
@@ -2458,7 +2467,8 @@
         ]
       }
     ],
-    "language": "Pascal"
+    "language": "Pascal",
+    "printed_filename": "HASH.PAS"
   },
   {
     "volume": "1988-01",
@@ -2556,7 +2566,8 @@
         "caption_block": "a-listing1-caption"
       }
     ],
-    "language": "C"
+    "language": "C",
+    "printed_filename": "GRAPH.H"
   },
   {
     "volume": "1988-01",
@@ -2573,7 +2584,8 @@
         "caption_block": "a-listing2-caption"
       }
     ],
-    "language": "C"
+    "language": "C",
+    "printed_filename": "GRAPHIC.H"
   },
   {
     "volume": "1988-01",
@@ -2591,7 +2603,8 @@
         "caption_block": "b-listing3-caption"
       }
     ],
-    "language": "C"
+    "language": "C",
+    "printed_filename": "DEMO.C"
   },
   {
     "volume": "1988-01",

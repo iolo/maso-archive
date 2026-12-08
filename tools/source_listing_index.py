@@ -414,7 +414,10 @@ def build(output):
             raise ValueError(f'Duplicate listing {key}')
         seen.add(key)
         witnesses = [witness(s, volume, article, read_record) for s in item['witnesses']]
-        by_article[volume, article].append(dict(item, label=item.get('label') or witnesses[0]['caption'], key=key, language=item.get('language'), machine=item.get('machine'),
+        filenames = item.get('printed_filenames', [])
+        if 'printed_filename' in item:
+            filenames = [item['printed_filename']]
+        by_article[volume, article].append(dict(item, printed_filenames=filenames, label=item.get('label') or witnesses[0]['caption'], key=key, language=item.get('language'), machine=item.get('machine'),
                             witnesses=witnesses))
     entries = []
     for _, listings in sorted(by_article.items()):
@@ -445,8 +448,9 @@ def build(output):
         for field in ('language', 'machine'):
             if entry.get(field):
                 details.append(entry[field])
-        if entry.get('printed_filename') and entry['printed_filename'] not in heading:
-            details.append(f"printed filename `{entry['printed_filename']}`")
+        for filename in entry['printed_filenames']:
+            if filename not in heading:
+                details.append(f"printed filename `{filename}`")
         lines.extend([' · '.join(details), ''])
         if entry.get('witness_note'):
             lines.extend([entry['witness_note'], ''])

@@ -1032,7 +1032,8 @@
         "caption_item": "cap1"
       }
     ],
-    "language": "BASIC"
+    "language": "BASIC",
+    "printed_filename": "PLAY.BAS"
   },
   {
     "volume": "1987-07",
@@ -1103,7 +1104,8 @@
         "caption_item": "cap"
       }
     ],
-    "language": "BASIC"
+    "language": "BASIC",
+    "printed_filename": "AFTER.BAS"
   },
   {
     "volume": "1987-07",
@@ -1644,7 +1646,8 @@
         },
         "caption_item": "reviewcap"
       }
-    ]
+    ],
+    "printed_filename": "Review.bat"
   },
   {
     "volume": "1987-07",
@@ -1661,7 +1664,8 @@
         },
         "caption_item": "scancap"
       }
-    ]
+    ],
+    "printed_filename": "Scan.bat"
   },
   {
     "volume": "1987-07",
@@ -1678,7 +1682,8 @@
         },
         "caption_item": "countcap"
       }
-    ]
+    ],
+    "printed_filename": "Count.bat"
   },
   {
     "volume": "1987-07",
@@ -1695,7 +1700,8 @@
         },
         "caption_item": "allcap"
       }
-    ]
+    ],
+    "printed_filename": "Scanall.bat"
   },
   {
     "volume": "1987-07",
@@ -2078,7 +2084,8 @@
         "caption_item": "matcap"
       }
     ],
-    "language": "Pascal"
+    "language": "Pascal",
+    "printed_filename": "MAT.PAS"
   },
   {
     "volume": "1987-07",
@@ -2096,7 +2103,8 @@
         "caption_item": "g2dcap"
       }
     ],
-    "language": "Pascal"
+    "language": "Pascal",
+    "printed_filename": "G2D.PAS"
   },
   {
     "volume": "1987-07",

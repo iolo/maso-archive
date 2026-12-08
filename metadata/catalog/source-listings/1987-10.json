@@ -1371,7 +1371,8 @@
         "caption_item": "cap5"
       }
     ],
-    "language": "BASIC"
+    "language": "BASIC",
+    "printed_filename": "LOCK.BAS"
   },
   {
     "volume": "1987-10",
@@ -1407,7 +1408,8 @@
         "caption_item": "cap7"
       }
     ],
-    "language": "Pascal"
+    "language": "Pascal",
+    "printed_filename": "LOCK.PAS"
   },
   {
     "volume": "1987-10",
@@ -2336,7 +2338,8 @@
         "caption_item": "basic"
       }
     ],
-    "language": "BASIC"
+    "language": "BASIC",
+    "printed_filename": "SPOOLER.BAS"
   },
   {
     "volume": "1987-10",
@@ -2601,7 +2604,8 @@
         "caption_item": "cap1"
       }
     ],
-    "language": "C"
+    "language": "C",
+    "printed_filename": "MENU.H"
   },
   {
     "volume": "1987-10",
@@ -2619,7 +2623,8 @@
         "caption_item": "cap2"
       }
     ],
-    "language": "C"
+    "language": "C",
+    "printed_filename": "SCREEN.C"
   },
   {
     "volume": "1987-10",
@@ -2637,7 +2642,8 @@
         "caption_item": "cap3"
       }
     ],
-    "language": "C"
+    "language": "C",
+    "printed_filename": "WINDOW.C"
   },
   {
     "volume": "1987-10",
@@ -2655,7 +2661,8 @@
         "caption_item": "cap4"
       }
     ],
-    "language": "C"
+    "language": "C",
+    "printed_filename": "MENU.C"
   },
   {
     "volume": "1987-10",
@@ -2673,7 +2680,8 @@
         "caption_item": "cap5"
       }
     ],
-    "language": "C"
+    "language": "C",
+    "printed_filename": "DEMO.C"
   },
   {
     "volume": "1987-10",
@@ -3994,7 +4002,8 @@
         "caption_item": "cap215"
       }
     ],
-    "language": "Pascal"
+    "language": "Pascal",
+    "printed_filename": "IODEMO.PAS"
   },
   {
     "volume": "1987-10",
@@ -4030,7 +4039,8 @@
         "caption_item": "cap3"
       }
     ],
-    "language": "Pascal"
+    "language": "Pascal",
+    "printed_filename": "DB2TP.PAS"
   },
   {
     "volume": "1987-10",
