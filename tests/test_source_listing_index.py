@@ -31,6 +31,10 @@ class SourceListingPilotTests(unittest.TestCase):
             for article in ('0001', '0002', '0003', '0005', '0006', '0007', '0008', '0017', '0021', '0022', '0024', '0025', '0026', '0027', '0028', '0038'):
                 for filename in ('map', 'reading'):
                     inputs.append(f'archive/scans/1987-12/restoration/whole-issue/articles/{article}/{filename}.json')
+            inputs.extend(['metadata/catalog/source-listings/1987-11.json', 'metadata/catalog/logical-lines/1987-11.json'])
+            for article in ('0002', '0003', '0005', '0025', '0030', '0032', '0035'):
+                for filename in ('map', 'reading'):
+                    inputs.append(f'archive/scans/1987-11/restoration/whole-issue/articles/{article}/{filename}.json')
             december = json.loads((index.ROOT / 'metadata/catalog/source-listings/1983-12.json').read_text())
             inputs.extend(['metadata/catalog/source-listings/1983-12.json', 'metadata/catalog/logical-lines/1983-12.json'])
             for article in sorted({entry['article'] for entry in december}):
@@ -104,6 +108,8 @@ class SourceListingPilotTests(unittest.TestCase):
             self.assertEqual(coverage['1987-12']['pending_exports'], 0)
             sine, = [e for e in entries if e['key'] == '1987-12/0021/sine-function']
             self.assertEqual(sine['witnesses'][0]['forms'][0]['prose_rows'], [11, 14])
+            phone = [e for e in entries if e['volume'] == '1987-11' and e['article'] == '0002' and 'printed_filename' in e]
+            self.assertEqual([e['printed_filename'] for e in phone], ['PHONE.H', 'PHONE.C'])
             scripts, = [e for e in entries if e['key'] == '1987-12/0007/OLD']
             old, new = scripts['witnesses'][0]['forms']
             self.assertEqual(old['items'], new['items'])

@@ -12396,3 +12396,5 @@ The March 1984 export review accounts for all 261 recipes. Article 0001 includes
 December 1987 articles 0003, 0007, 0008, 0022, and 0026–0028 account for 38 export recipes. The index retains row selections where a reading item contains portions of different files. AutoCAD Listing 6 groups OLD.SCR and NEW.SCR under their shared caption. The offline test verifies their separate row intervals within the same reading item.
 
 The December 1987 export review accounts for all 78 recipes. The final forty include seven numbered listings and eight inline examples in the MSX RAM-card article. Exports from prose retain their inclusive reading-item row ranges. The offline build verifies zero pending December exports and locates the Pascal sine function in rows 11–14 of its restored item. Figure-only discovery remains open.
+
+November 1987 articles 0002, 0003, 0005, 0025, 0030, 0032, and 0035 account for thirty exports. The C tutorial identifies PHONE.H and PHONE.C as programs 4-1 and 4-2, each with its own caption. The HTRANS.C entry links the sample conversion session. The offline build checks the two phone filenames in printed order.

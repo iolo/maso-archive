@@ -1,0 +1,542 @@
+[
+  {
+    "volume": "1987-11",
+    "article": "0002",
+    "id": "itoa",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-11",
+        "reading_items": true,
+        "forms": {
+          "itoa": "source"
+        }
+      }
+    ],
+    "label": "char digit[8];",
+    "language": "C"
+  },
+  {
+    "volume": "1987-11",
+    "article": "0002",
+    "id": "struct1",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-11",
+        "reading_items": true,
+        "forms": {
+          "struct1": "source"
+        }
+      }
+    ],
+    "label": "#define FILE struct _iobuf",
+    "language": "C"
+  },
+  {
+    "volume": "1987-11",
+    "article": "0002",
+    "id": "file-pointer",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-11",
+        "reading_items": true,
+        "forms": {
+          "file-pointer": "source"
+        }
+      }
+    ],
+    "label": "이 정의에 따르면 _iobuf라는 명칭의 스트럭쳐가 정의되었고 struct _iobuf라는 타입 명칭은 FILE이라는 심볼 상수로 치환되어 FILE이 struct _iobuf의 타입 명칭이 된다. 그리고 이런 FILE 스트럭쳐 타입의 배열 _iob[ ]가 선언되었다.",
+    "language": "C"
+  },
+  {
+    "volume": "1987-11",
+    "article": "0002",
+    "id": "openeg",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-11",
+        "reading_items": true,
+        "forms": {
+          "openeg": "source"
+        }
+      }
+    ],
+    "label": "#include <stdio.h>",
+    "language": "C"
+  },
+  {
+    "volume": "1987-11",
+    "article": "0002",
+    "id": "cp1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-11",
+        "reading_items": true,
+        "forms": {
+          "cp1": "source"
+        },
+        "caption_item": "label1"
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1987-11",
+    "article": "0002",
+    "id": "cp2",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-11",
+        "reading_items": true,
+        "forms": {
+          "cp2": "source"
+        },
+        "caption_item": "label2"
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1987-11",
+    "article": "0002",
+    "id": "createx",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-11",
+        "reading_items": true,
+        "forms": {
+          "createx": "source"
+        }
+      }
+    ],
+    "label": "#include <sys\\stat.h>",
+    "language": "C"
+  },
+  {
+    "volume": "1987-11",
+    "article": "0002",
+    "id": "len",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-11",
+        "reading_items": true,
+        "forms": {
+          "len": "source"
+        },
+        "caption_item": "label3"
+      }
+    ],
+    "language": "C"
+  },
+  {
+    "volume": "1987-11",
+    "article": "0002",
+    "id": "hdr",
+    "kind": "header",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-11",
+        "reading_items": true,
+        "forms": {
+          "hdr": "source"
+        },
+        "caption_item": "cap4a"
+      }
+    ],
+    "printed_filename": "PHONE.H",
+    "language": "C"
+  },
+  {
+    "volume": "1987-11",
+    "article": "0002",
+    "id": "book1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-11",
+        "reading_items": true,
+        "forms": {
+          "book1": "source"
+        },
+        "caption_item": "cap4b"
+      }
+    ],
+    "printed_filename": "PHONE.C",
+    "language": "C"
+  },
+  {
+    "volume": "1987-11",
+    "article": "0003",
+    "id": "src",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-11",
+        "reading_items": true,
+        "forms": {
+          "src": "source"
+        },
+        "caption_item": "program"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-11",
+    "article": "0005",
+    "id": "pas",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-11",
+        "reading_items": true,
+        "forms": {
+          "pas": "source"
+        },
+        "caption_item": "list1"
+      }
+    ],
+    "printed_filename": "MAND. PAS",
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-11",
+    "article": "0005",
+    "id": "loader",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-11",
+        "reading_items": true,
+        "forms": {
+          "loader": "source"
+        },
+        "caption_item": "list2"
+      }
+    ],
+    "printed_filename": "MAND－B. BAS",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-11",
+    "article": "0005",
+    "id": "show",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-11",
+        "reading_items": true,
+        "forms": {
+          "show": "source"
+        },
+        "caption_item": "list3"
+      }
+    ],
+    "printed_filename": "GRPSHOW. BAS",
+    "language": "BASIC"
+  },
+  {
+    "volume": "1987-11",
+    "article": "0025",
+    "id": "real",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-11",
+        "reading_items": true,
+        "forms": {
+          "real": "source"
+        },
+        "caption_item": "one-label"
+      }
+    ],
+    "printed_filename": "PW_REAL.INC",
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-11",
+    "article": "0025",
+    "id": "int",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-11",
+        "reading_items": true,
+        "forms": {
+          "int": "source"
+        },
+        "caption_item": "two-label"
+      }
+    ],
+    "printed_filename": "PW_INT.INC",
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-11",
+    "article": "0025",
+    "id": "demo",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-11",
+        "reading_items": true,
+        "forms": {
+          "demo": "source"
+        },
+        "caption_item": "three-label"
+      }
+    ],
+    "printed_filename": "PW_TEST.PAS",
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-11",
+    "article": "0030",
+    "id": "example",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-11",
+        "reading_items": true,
+        "forms": {
+          "example": "source"
+        },
+        "caption_item": "example-h"
+      }
+    ],
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-11",
+    "article": "0030",
+    "id": "l1a",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-11",
+        "reading_items": true,
+        "forms": {
+          "l1a": "source"
+        },
+        "caption_item": "l1-h"
+      }
+    ],
+    "printed_filename": "SMTGRP·PAS",
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-11",
+    "article": "0030",
+    "id": "l2a",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-11",
+        "reading_items": true,
+        "forms": {
+          "l2a": "source"
+        },
+        "caption_item": "l2-h"
+      }
+    ],
+    "printed_filename": "CIRCLE. PAS",
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-11",
+    "article": "0032",
+    "id": "test",
+    "kind": "code example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-11",
+        "reading_items": true,
+        "forms": {
+          "test": "source"
+        }
+      }
+    ],
+    "label": "Program Test;",
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-11",
+    "article": "0032",
+    "id": "io1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-11",
+        "reading_items": true,
+        "forms": {
+          "io1": "source"
+        },
+        "caption_item": "cap1"
+      }
+    ],
+    "printed_filename": "TURBOIO.TSS",
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-11",
+    "article": "0032",
+    "id": "gr1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-11",
+        "reading_items": true,
+        "forms": {
+          "gr1": "source"
+        },
+        "caption_item": "cap2"
+      }
+    ],
+    "printed_filename": "GRAPHIC.TSS",
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-11",
+    "article": "0032",
+    "id": "pa1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-11",
+        "reading_items": true,
+        "forms": {
+          "pa1": "source"
+        },
+        "caption_item": "cap3"
+      }
+    ],
+    "printed_filename": "PATTEDIT.PAS",
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-11",
+    "article": "0032",
+    "id": "mf1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-11",
+        "reading_items": true,
+        "forms": {
+          "mf1": "source"
+        },
+        "caption_item": "cap4"
+      }
+    ],
+    "printed_filename": "MAKEFONT.PAS",
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-11",
+    "article": "0032",
+    "id": "gd1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-11",
+        "reading_items": true,
+        "forms": {
+          "gd1": "source"
+        },
+        "caption_item": "cap5"
+      }
+    ],
+    "printed_filename": "GRAFDEMO.PAS",
+    "language": "Pascal"
+  },
+  {
+    "volume": "1987-11",
+    "article": "0035",
+    "id": "MIGHTY",
+    "kind": "header",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-11",
+        "reading_items": true,
+        "forms": {
+          "MIGHTY": "source"
+        },
+        "caption_item": "cap1"
+      }
+    ],
+    "printed_filename": "MIGHTY.H",
+    "language": "C"
+  },
+  {
+    "volume": "1987-11",
+    "article": "0035",
+    "id": "HTRANS-table",
+    "kind": "code table",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-11",
+        "reading_items": true,
+        "forms": {
+          "HTRANS-table": "source"
+        },
+        "caption_item": "cap2"
+      }
+    ],
+    "printed_filename": "HTRANS.TBL"
+  },
+  {
+    "volume": "1987-11",
+    "article": "0035",
+    "id": "HTRANS",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1987-11",
+        "reading_items": true,
+        "forms": {
+          "HTRANS": "source",
+          "session": "sample conversion session"
+        },
+        "caption_item": "cap3"
+      }
+    ],
+    "printed_filename": "HTRANS.C",
+    "language": "C"
+  }
+]
