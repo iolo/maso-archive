@@ -452,6 +452,142 @@
   },
   {
     "volume": "1984-11",
+    "article": "0015",
+    "id": "statement-form",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "statement-form": "source"
+        }
+      }
+    ],
+    "language": "Fortran"
+  },
+  {
+    "volume": "1984-11",
+    "article": "0015",
+    "id": "statement-example-1",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "statement-example-1": "source"
+        }
+      }
+    ],
+    "language": "Fortran"
+  },
+  {
+    "volume": "1984-11",
+    "article": "0015",
+    "id": "statement-example-2",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "statement-example-2": "source"
+        }
+      }
+    ],
+    "language": "Fortran"
+  },
+  {
+    "volume": "1984-11",
+    "article": "0015",
+    "id": "function-form",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "function-form": "source"
+        }
+      }
+    ],
+    "language": "Fortran"
+  },
+  {
+    "volume": "1984-11",
+    "article": "0015",
+    "id": "function-example",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "function-example": "source",
+          "p119-function-relation": "argument correspondence"
+        }
+      }
+    ],
+    "language": "Fortran"
+  },
+  {
+    "volume": "1984-11",
+    "article": "0015",
+    "id": "subroutine-form",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "subroutine-form": "source"
+        }
+      }
+    ],
+    "language": "Fortran"
+  },
+  {
+    "volume": "1984-11",
+    "article": "0015",
+    "id": "subroutine-example",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "subroutine-example": "source",
+          "p120-sub-relation": "argument correspondence"
+        }
+      }
+    ],
+    "language": "Fortran"
+  },
+  {
+    "volume": "1984-11",
+    "article": "0015",
+    "id": "sinco",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "sinco": "source",
+          "compiler-printout": "compiler printout",
+          "p120-symbols-main": "compiler symbol table",
+          "p121-symbols-write": "compiler symbol table",
+          "p121-symbols-rad": "compiler symbol table",
+          "p121-diagnostic": "compiler diagnostics",
+          "p121-numeric-output": "sample output"
+        }
+      }
+    ],
+    "language": "Fortran"
+  },
+  {
+    "volume": "1984-11",
     "article": "0016",
     "id": "code-1",
     "kind": "program",
@@ -551,6 +687,38 @@
       }
     ],
     "language": "BASIC"
+  },
+  {
+    "volume": "1984-11",
+    "article": "0018",
+    "id": "make-liszt",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "make-liszt": "source"
+        },
+        "caption_block": "a-header1"
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0018",
+    "id": "liszter",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "liszter": "source"
+        },
+        "caption_block": "a-header2"
+      }
+    ]
   },
   {
     "volume": "1984-11",
@@ -716,6 +884,75 @@
   },
   {
     "volume": "1984-11",
+    "article": "0027",
+    "id": "max-print-z80",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "max-print-z80": "source",
+          "max-print-z80-source": "assembly source"
+        },
+        "caption_block": "caption-1"
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1984-11",
+    "article": "0027",
+    "id": "example-1",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "example-1": "source"
+        },
+        "caption_block": "caption-2"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-11",
+    "article": "0027",
+    "id": "unassigned-basic-panel",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "unassigned-basic-panel": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "witness_note": "The numbered rows 250–300 are preserved as a separate panel. Its assignment to either captioned BASIC example remains uncertain."
+  },
+  {
+    "volume": "1984-11",
+    "article": "0027",
+    "id": "example-2",
+    "kind": "program example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "example-2": "source"
+        },
+        "caption_block": "caption-3"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-11",
     "article": "0030",
     "id": "clock-z80-printout",
     "kind": "program",
@@ -771,6 +1008,164 @@
   },
   {
     "volume": "1984-11",
+    "article": "0031",
+    "id": "monitor-input-example",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "monitor-input-example": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0031",
+    "id": "tape-save",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "tape-save": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0031",
+    "id": "tape-load",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "tape-load": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0031",
+    "id": "monitor-run",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "monitor-run": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0031",
+    "id": "disk-save",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "disk-save": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0031",
+    "id": "disk-run",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "disk-run": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-11",
+    "article": "0031",
+    "id": "sound-1",
+    "kind": "disassembly",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "sound-1": "disassembly"
+        },
+        "caption_block": "p221-caption-1"
+      }
+    ],
+    "language": "6502 assembly"
+  },
+  {
+    "volume": "1984-11",
+    "article": "0031",
+    "id": "sound-2",
+    "kind": "disassembly",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "sound-2": "disassembly"
+        },
+        "caption_block": "p221-caption-2"
+      }
+    ],
+    "language": "6502 assembly"
+  },
+  {
+    "volume": "1984-11",
+    "article": "0031",
+    "id": "sound-3",
+    "kind": "disassembly",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "sound-3": "disassembly"
+        },
+        "caption_block": "p221-caption-3"
+      }
+    ],
+    "language": "6502 assembly"
+  },
+  {
+    "volume": "1984-11",
+    "article": "0031",
+    "id": "sound-4",
+    "kind": "disassembly",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "sound-4": "disassembly"
+        },
+        "caption_block": "p221-caption-4"
+      }
+    ],
+    "language": "6502 assembly"
+  },
+  {
+    "volume": "1984-11",
     "article": "0036",
     "id": "hangul-sort",
     "kind": "program",
@@ -814,6 +1209,108 @@
           "graphics-example": "source"
         },
         "caption_block": "graphics-example-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-11",
+    "article": "0037",
+    "id": "invader1940-old",
+    "kind": "program correction",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "invader1940-old": "previous printing",
+          "invader1940-replacement": "printed correction"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-11",
+    "article": "0037",
+    "id": "invader2130-old",
+    "kind": "program correction",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "invader2130-old": "previous printing",
+          "invader2130-replacement": "printed correction"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-11",
+    "article": "0037",
+    "id": "invader2830-old",
+    "kind": "program correction",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "invader2830-old": "previous printing",
+          "invader2830-replacement": "printed correction"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-11",
+    "article": "0037",
+    "id": "invader2870-old",
+    "kind": "program correction",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "invader2870-old": "previous printing",
+          "invader2870-replacement": "printed correction"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-11",
+    "article": "0037",
+    "id": "invader3120-old",
+    "kind": "program correction",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "invader3120-old": "previous printing",
+          "invader3120-replacement": "printed correction"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-11",
+    "article": "0037",
+    "id": "uboat1180-old",
+    "kind": "program correction",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1984-11",
+        "forms": {
+          "uboat1180-old": "previous printing",
+          "uboat1180-replacement": "printed correction"
+        }
       }
     ],
     "language": "BASIC"
