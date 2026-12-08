@@ -2,6 +2,7 @@
 import argparse
 import json
 import re
+from functools import lru_cache
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -12,7 +13,7 @@ def read(path):
     return json.loads((ROOT / path).read_text())
 
 
-def witness(spec, volume, article):
+def witness(spec, volume, article, read=read):
     folder = Path('archive', spec['medium'], volume, 'restoration/whole-issue/articles', article)
     package = folder / ('map.json' if 'april_unit' in spec or spec.get('reading_items') else 'article.json')
     doc = read(package)
@@ -252,7 +253,7 @@ def candidate_inventory(entries, supporting):
     return candidates
 
 
-def listing_definitions():
+def listing_definitions(read=read):
     for path in sorted((ROOT / CATALOG / 'source-listings').glob('*.json')):
         for item in read(path):
             series = item.get('captioned_file_series')
@@ -303,16 +304,17 @@ def volume_coverage(entries, candidates):
 
 
 def build(output):
+    read_record = lru_cache(maxsize=16)(read)
     entries = []
     seen = set()
     supporting = {}
-    for item in listing_definitions():
+    for item in listing_definitions(read_record):
         volume, article = item['volume'], item['article']
         if 'supporting_export' in item:
             spec = item['supporting_export']
             key = spec['recipe_id']
             record = witness(dict(spec, forms={key: 'supporting material'},
-                                  caption_block=spec['context_block']), volume, article)
+                                  caption_block=spec['context_block']), volume, article, read_record)
             identity = (record['review_record'], article, key)
             if identity in supporting:
                 raise ValueError(f'Duplicate supporting export {identity}')
@@ -323,7 +325,7 @@ def build(output):
         if key in seen:
             raise ValueError(f'Duplicate listing {key}')
         seen.add(key)
-        witnesses = [witness(s, volume, article) for s in item['witnesses']]
+        witnesses = [witness(s, volume, article, read_record) for s in item['witnesses']]
         entries.append(dict(item, label=item.get('label') or witnesses[0]['caption'], key=key, language=item.get('language'), machine=item.get('machine'),
                             witnesses=witnesses))
     output.mkdir(parents=True, exist_ok=True)

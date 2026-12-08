@@ -1,0 +1,98 @@
+[
+  {
+    "volume": "1984-06",
+    "article": "0005",
+    "id": "clock-main",
+    "kind": "program",
+    "language": "BASIC",
+    "machine": "FC-100",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-06",
+        "forms": {
+          "clock-main": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-06",
+    "article": "0006",
+    "id": "maze-main",
+    "kind": "program",
+    "language": "BASIC",
+    "machine": "트라이젬",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-06",
+        "forms": {
+          "maze-main": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-06",
+    "article": "0008",
+    "id": "orchard-main",
+    "kind": "program",
+    "language": "BASIC",
+    "machine": "HYCOM-800",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-06",
+        "forms": {
+          "orchard-main": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-06",
+    "article": "0028",
+    "supporting_export": {
+      "medium": "pdf",
+      "catalog": "1984-06",
+      "recipe_id": "step-switch-display",
+      "context_block": "step-test-table",
+      "reason": "Address and data display readings during the step-switch test."
+    }
+  },
+  {
+    "volume": "1984-06",
+    "article": "0033",
+    "id": "puzzle-basic",
+    "kind": "program",
+    "language": "BASIC",
+    "machine": "SPC-1000",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-06",
+        "forms": {
+          "puzzle-basic": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-06",
+    "article": "0034",
+    "id": "clover-diamond-basic",
+    "kind": "program",
+    "language": "BASIC",
+    "machine": "애플 컴패티블",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-06",
+        "forms": {
+          "clover-diamond-basic": "source"
+        }
+      }
+    ]
+  }
+]
