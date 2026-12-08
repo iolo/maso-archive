@@ -12464,3 +12464,5 @@ October 1984 articles 0015, 0018, 0019, 0023, 0028 and 0037 account for 33 addit
 October 1984 articles 0003, 0004 and 0014 account for 28 more exports. The introductory 6502 example links its monitor byte entry, disassembly and annotated assembly. The Z80 instruction tables sorted by mnemonic and opcode have supporting records. The offline test and collection build passed with 34 October exports pending.
 
 October 1984 export reconciliation accounts for all 121 candidates. Article 0017 links the BASIC test program to its compiler listing and translated HOME calls. In article 0029, Figures 9 through 11 document P4's execution and its memory before and after the run. The offline test and collection build passed with 115 associated exports, six supporting exports and one additional image-only listing among the 88 entries.
+
+November 1984 review accounts for 41 more exports across seventeen articles. The 아기펭귄 article keeps all three numbered listings, and the SPC-CLOCK assembler printout and source export share an entry. The ISAM diagram has a supporting record. The offline test and collection build passed with 128 November exports pending.

@@ -25,6 +25,10 @@ class SourceListingPilotTests(unittest.TestCase):
                 for article in sorted({e['article'] for e in json.loads((index.ROOT / catalog).read_text())}):
                     package = f'archive/pdf/{volume}/restoration/whole-issue/articles/{article}'
                     inputs.extend([package + '/article.json', package + '/corrections.json'])
+            november = json.loads((index.ROOT / 'metadata/catalog/source-listings/1984-11.json').read_text())
+            for article in sorted({e['article'] for e in november}):
+                package = f'archive/scans/1984-11/restoration/whole-issue/articles/{article}'
+                inputs.extend([package + '/article.json', package + '/corrections.json'])
             october = json.loads((index.ROOT / 'metadata/catalog/source-listings/1984-10.json').read_text())
             for article in sorted({e['article'] for e in october}):
                 inputs.append(f'archive/pdf/1984-10/restoration/whole-issue/articles/{article}/article.json')
@@ -226,7 +230,7 @@ class SourceListingPilotTests(unittest.TestCase):
             self.assertEqual(len(by_file['binary-a.pas']['witnesses']), 2)
             self.assertIs(by_file['b-listing-4.asm'], by_file['b-listing-4-printout.txt'])
             self.assertEqual(by_file['b-listing-4.asm']['witnesses'][0]['related_figures'], ['b-flow-4'])
-            november = [e for e in entries if e['volume'] == '1984-11']
+            november = [e for e in entries if e['volume'] == '1984-11' and e['article'] == '0001']
             self.assertEqual([e['label'].split()[1].rstrip('.') for e in november], list('12345678'))
             self.assertEqual(sum(len(e['witnesses'][0]['forms']) for e in november), 15)
             platform_versions = [e for e in entries if e['volume'] == '1984-04' and e['article'] == '0026']
