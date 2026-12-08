@@ -11022,3 +11022,10 @@ All five menu and forum-directory figures now identify their restored
 article block and both column regions on the same printed page. Verified
 the menu transition from item 6 (Travel Potpourri) to item 7 (Forums)
 and the directory's 101 tab-separated rows with its final empty cell.
+
+September 1991 source listing index, article 0018. Indexed the two
+MAYONET4 command examples on pages 322–323 and all 21 numbered files
+on pages 331–339. The printed captions supply the original filenames.
+Listing 3 is the project file MAYONET4.PRJ, and Listing 18 is JAMING.C.
+All 23 export recipes have a listing owner. The isolated build checks
+the printed sequence and reproduces the machine and human indexes.

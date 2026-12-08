@@ -15,13 +15,13 @@ class SourceListingPilotTests(unittest.TestCase):
             inputs = ['archive/scans/1984-11/restoration/whole-issue/articles/0001/corrections.json',
                       'metadata/catalog/scan-restoration/1984-04/logical-lines.json',
                       'metadata/catalog/logical-lines/evidence/1984-09-sam-reciter-boundaries.json']
-            inputs.extend(f'metadata/catalog/source-listings/{v}.json' for v in ('1984-03', '1984-04', '1984-09', '1984-11'))
-            for catalog in ('1984-03', '1984-03-scans', '1984-09', '1984-11'):
+            inputs.extend(f'metadata/catalog/source-listings/{v}.json' for v in ('1984-03', '1984-04', '1984-09', '1984-11', '1991-09'))
+            for catalog in ('1984-03', '1984-03-scans', '1984-09', '1984-11', '1991-09'):
                 inputs.append(f'metadata/catalog/logical-lines/{catalog}.json')
             for medium, volume, article, file in [
                 ('pdf', '1984-03', '0020', 'article'), ('scans', '1984-03', '0020', 'article'),
                 ('scans', '1984-04', '0015', 'map'), ('pdf', '1984-09', '0026', 'article'),
-                ('scans', '1984-11', '0001', 'article'),
+                ('scans', '1984-11', '0001', 'article'), ('pdf', '1991-09', '0018', 'article'),
             ]:
                 inputs.append(f'archive/{medium}/{volume}/restoration/whole-issue/articles/{article}/{file}.json')
             for article in ('0024', '0026', '0033'):
@@ -64,6 +64,14 @@ class SourceListingPilotTests(unittest.TestCase):
             platform_versions = [e for e in entries if e['volume'] == '1984-04' and e['article'] == '0026']
             self.assertEqual([e['label'] for e in platform_versions], ['PET', 'SPC-1000, FC-100', '애플'])
             self.assertEqual([len(e['witnesses'][0]['regions']) for e in platform_versions], [3, 2, 2])
+            mayonet = [e for e in entries if e['volume'] == '1991-09']
+            self.assertEqual([e['kind'] for e in mayonet[:2]], ['command example'] * 2)
+            series = mayonet[2:]
+            self.assertEqual(len(series), 21)
+            self.assertEqual(series[2]['printed_filename'], 'MAYONET4.PRJ')
+            self.assertEqual(series[2]['kind'], 'project file')
+            self.assertEqual(series[17]['printed_filename'], 'JAMING.C')
+            self.assertEqual(series[17]['witnesses'][0]['forms'][0]['filename'], 'e-listing18.c')
             dumps = [w for e in entries for w in e['witnesses'] if w['availability'] == 'image only']
             self.assertEqual([len(w['regions']) for w in dumps], [24, 15])
             self.assertTrue(all(r['address_range'] for w in dumps for r in w['regions']))

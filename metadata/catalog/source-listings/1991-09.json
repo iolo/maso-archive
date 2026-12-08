@@ -1,0 +1,59 @@
+[
+  {
+    "volume": "1991-09",
+    "article": "0018",
+    "id": "b-p322-interactive-command",
+    "label": "A> mayonet4 ⏎",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "b-p322-interactive-command": "command example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1991-09",
+    "article": "0018",
+    "id": "b-p323-command-example",
+    "label": "A> mayonet4 talk ab HELLO ⏎",
+    "kind": "command example",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1991-09",
+        "forms": {
+          "b-p323-command-example": "command example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1991-09",
+    "article": "0018",
+    "captioned_file_series": {
+      "medium": "pdf",
+      "catalog": "1991-09",
+      "first": 1,
+      "last": 21,
+      "caption_pattern": "〈리스트 (\\d+)〉 ([A-Z0-9]+\\.(?:C|H|PRJ))",
+      "forms_by_extension": {
+        "C": [
+          "source file",
+          "C"
+        ],
+        "H": [
+          "header",
+          "C"
+        ],
+        "PRJ": [
+          "project file",
+          null
+        ]
+      }
+    }
+  }
+]

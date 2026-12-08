@@ -1,6 +1,7 @@
 """Generate the paper listing index from archived JSON and versioned catalog records."""
 import argparse
 import json
+import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -131,11 +132,38 @@ def candidate_inventory(entries):
     return candidates
 
 
+def listing_definitions():
+    for path in sorted((ROOT / CATALOG / 'source-listings').glob('*.json')):
+        for item in read(path):
+            series = item.get('captioned_file_series')
+            if series is None:
+                yield item
+                continue
+            volume, article = item['volume'], item['article']
+            folder = Path('archive', series['medium'], volume, 'restoration/whole-issue/articles', article)
+            doc = read(folder / 'article.json')
+            numbers = []
+            recipes = read(CATALOG / 'logical-lines' / (series['catalog'] + '.json'))['articles'][article]
+            for block in doc['blocks']:
+                match = re.fullmatch(series['caption_pattern'], block.get('text', ''))
+                if not match:
+                    continue
+                number, filename = match.groups()
+                numbers.append(int(number))
+                group, = (key for key in recipes if key.endswith('-listing' + number))
+                kind, language = series['forms_by_extension'][filename.rsplit('.', 1)[1]]
+                spec = dict(medium=series['medium'], catalog=series['catalog'], forms={group: kind},
+                            caption_block=block['id'])
+                yield dict(volume=volume, article=article, id=group, kind=kind, language=language,
+                           printed_filename=filename, witnesses=[spec])
+            if numbers != list(range(series['first'], series['last'] + 1)):
+                raise ValueError(f'Printed listing sequence differs in {folder}')
+
+
 def build(output):
     entries = []
     seen = set()
-    catalogs = sorted((ROOT / CATALOG / 'source-listings').glob('*.json'))
-    for item in (row for path in catalogs for row in read(path)):
+    for item in listing_definitions():
         volume, article = item['volume'], item['article']
         key = '/'.join([volume, article, item['id']])
         if key in seen:
