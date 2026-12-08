@@ -486,6 +486,281 @@
   },
   {
     "volume": "1984-03",
+    "article": "0015",
+    "id": "conversion-listing-a",
+    "label": "HEX TO DEC / DEC TO HEX",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "conversion-listing-a": "source",
+          "hex-input": "line 110 input example",
+          "hex-prompt": "alternative line 110 prompt"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "conversion-listing-a": "source",
+          "hex-input": "line 110 input example",
+          "hex-prompt": "alternative line 110 prompt"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0015",
+    "id": "ascii-bracket",
+    "label": "10 PRINT CHR$(91)",
+    "kind": "code example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "ascii-bracket": "source"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "ascii-bracket": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0015",
+    "id": "quote-error",
+    "label": "10 PRINT \"\"ASCII\"\"",
+    "kind": "code example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "quote-error": "syntax error example"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "quote-error": "syntax error example"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0015",
+    "id": "quote-character",
+    "label": "CHR$(34)",
+    "kind": "code example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "quote-character": "source"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "quote-character": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0015",
+    "id": "ascii-range",
+    "label": "10 FOR I=0 TO 255",
+    "kind": "code example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "ascii-range": "source"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "ascii-range": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0015",
+    "id": "password",
+    "label": "INPUT YOUR PASSWORD",
+    "kind": "code example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "password": "input example",
+          "space-count": "additional line 30"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "password": "input example",
+          "space-count": "additional line 30"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0015",
+    "id": "card-suits",
+    "label": "PRINT CHR$(&H90)",
+    "kind": "code example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "card-suits": "source"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "card-suits": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0015",
+    "id": "calendar",
+    "label": "PRINT CHR$(&HA0)",
+    "kind": "code example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "calendar": "source"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "calendar": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0015",
+    "id": "spc-define-glyph",
+    "label": "DEF CHR$(&HD0)",
+    "kind": "code example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "spc-define-glyph": "glyph definition",
+          "spc-position": "position and display"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "spc-define-glyph": "glyph definition",
+          "spc-position": "position and display"
+        }
+      }
+    ],
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-03",
+    "article": "0015",
+    "id": "apple-glyph",
+    "label": "10 HOME:HGR",
+    "kind": "code example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "apple-glyph": "source"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "apple-glyph": "source"
+        }
+      }
+    ],
+    "machine": "Apple II"
+  },
+  {
+    "volume": "1984-03",
+    "article": "0015",
+    "id": "fc-glyph",
+    "label": "10 CLS:SCREEN 3,2,2",
+    "kind": "code example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "fc-glyph": "source"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "fc-glyph": "source"
+        }
+      }
+    ],
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-03",
     "article": "0018",
     "id": "ending-source-program",
     "witnesses": [
