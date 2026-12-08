@@ -1,0 +1,173 @@
+[
+  {
+    "volume": "1985-09",
+    "article": "0001",
+    "id": "list01-a-1",
+    "label": "리스트 1",
+    "kind": "program",
+    "machine": "MSX",
+    "language": "Z80 assembly",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "list01-a-1": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0001",
+    "id": "list02-a-1",
+    "label": "리스트 2",
+    "kind": "program",
+    "machine": "MSX",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "list02-a-1": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0001",
+    "id": "matrix-example-1",
+    "label": "CALL LCOPY",
+    "kind": "code example",
+    "machine": "MSX",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "matrix-example-1": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0001",
+    "id": "list03-1",
+    "label": "리스트 3",
+    "kind": "program",
+    "machine": "MSX",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "list03-1": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0001",
+    "id": "list04-1",
+    "label": "리스트 4",
+    "kind": "program",
+    "machine": "MSX",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "list04-1": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0001",
+    "id": "list05-a-1",
+    "label": "리스트 5",
+    "kind": "program",
+    "machine": "MSX",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "list05-a-1": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0001",
+    "id": "list06-1",
+    "label": "리스트 6",
+    "kind": "program",
+    "machine": "MSX",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "list06-1": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0001",
+    "id": "list07-1",
+    "label": "리스트 7",
+    "kind": "program",
+    "machine": "MSX",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "list07-1": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1985-09",
+    "article": "0001",
+    "id": "list08-1",
+    "label": "리스트 8",
+    "kind": "program",
+    "machine": "MSX",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "catalog": "1985-09",
+        "reading_items": true,
+        "forms": {
+          "list08-1": "source"
+        }
+      }
+    ]
+  }
+]

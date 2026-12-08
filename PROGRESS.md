@@ -12402,3 +12402,5 @@ November 1987 articles 0002, 0003, 0005, 0025, 0030, 0032, and 0035 account for 
 The archive index now resolves cataloged figure relationships by export filename or restored block. November 1987 article 0003 links its BASIC polynomial program to the annotated sample-run region exec, with the catalog's output role. The offline build verifies that the region resolves in the scan map. The figure remains supporting material for the existing entry.
 
 The November 1987 export review accounts for all 82 recipes. For article 0036 the corrected CONVERT.PRO export points to the original recipe and the December 1987 replacement item. The offline build verifies the cross-volume reference and zero pending November exports. Figure-only discovery remains open.
+
+September 1985 article 0001, 특집 : MSX의 모든 것, adds eight numbered listings and the CALL LCOPY example. The catalog associates each of Listings 4–8 with its own printed results. The offline build checks all five output figure IDs against the numbered entries. The remaining article recipes include figure-based code and dumps.

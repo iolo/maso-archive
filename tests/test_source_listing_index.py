@@ -35,6 +35,9 @@ class SourceListingPilotTests(unittest.TestCase):
             for article in ('0002', '0003', '0004', '0005', '0019', '0023', '0024', '0025', '0027', '0029', '0030', '0031', '0032', '0035', '0036'):
                 for filename in ('map', 'reading'):
                     inputs.append(f'archive/scans/1987-11/restoration/whole-issue/articles/{article}/{filename}.json')
+            inputs.extend(['metadata/catalog/source-listings/1985-09.json', 'metadata/catalog/logical-lines/1985-09.json'])
+            for filename in ('map', 'reading'):
+                inputs.append(f'archive/scans/1985-09/restoration/whole-issue/articles/0001/{filename}.json')
             december = json.loads((index.ROOT / 'metadata/catalog/source-listings/1983-12.json').read_text())
             inputs.extend(['metadata/catalog/source-listings/1983-12.json', 'metadata/catalog/logical-lines/1983-12.json'])
             for article in sorted({entry['article'] for entry in december}):
@@ -116,6 +119,9 @@ class SourceListingPilotTests(unittest.TestCase):
             corrected = convert['witnesses'][0]['forms'][1]
             self.assertEqual(corrected['corrected_from'], 'c1')
             self.assertTrue(corrected['reading'].endswith('1987-12/restoration/whole-issue/articles/0017/reading.json'))
+            msx = [e for e in entries if e['volume'] == '1985-09' and e['article'] == '0001']
+            outputs = [(e['label'], f['figure']) for e in msx for f in e['witnesses'][0]['figure_references']]
+            self.assertEqual(outputs, [(f'리스트 {i}', f'list{i:02}-output') for i in range(4, 9)])
             phone = [e for e in entries if e['volume'] == '1987-11' and e['article'] == '0002' and 'printed_filename' in e]
             self.assertEqual([e['printed_filename'] for e in phone], ['PHONE.H', 'PHONE.C'])
             scripts, = [e for e in entries if e['key'] == '1987-12/0007/OLD']
