@@ -12446,3 +12446,5 @@ June 1984 export reconciliation covers all 152 candidates. There are 151 exports
 July 1984 reconciliation links 43 exports to 41 listings. The data structures article preserves the ten PL/I procedure names and their printed order. The 윷 놀이 dump includes its monitor range command. The Q&A article keeps the paper captions even where a BASIC REM names a different test number. The offline test and collection build passed, with 73 July exports pending.
 
 July 1984 export reconciliation covers all 116 candidates. The Apple sound programs retain their table captions. The Fortran tutorial links its source, editor input display, and unsuccessful and successful compilation listings. Nine separately captioned prompt screens have supporting dispositions. The offline test and collection build passed with 107 exports associated with 99 listings.
+
+August 1984 reconciliation accounts for 46 paper exports across 38 listings. The SPC-1000 graphics routine links its assembly printout, source-only export and F000 dump. The 청소 shape data retains its monitor entry and save command. The offline index test and collection build passed with 253 August exports pending.

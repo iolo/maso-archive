@@ -1,0 +1,660 @@
+[
+  {
+    "volume": "1984-08",
+    "article": "0003",
+    "id": "sweeping-shape-hex",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "sweeping-shape-hex": "addressed dump",
+          "monitor-entry": "example byte entry",
+          "monitor-prompt": "trailing prompt",
+          "shape-save": "save command"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0003",
+    "id": "sweeping-basic",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "sweeping-basic": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0004",
+    "id": "main-listing",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "main-listing": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0005",
+    "id": "fc100-heat",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "fc100-heat": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0006",
+    "id": "fc100-iq-main",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "fc100-iq-main": "source",
+          "level1-examples": "level-one examples"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "FC-100"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0007",
+    "id": "msx-lander",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "msx-lander": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0008",
+    "id": "z80-main",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "z80-main": "source",
+          "z80-main-source": "assembly source",
+          "hex-dump": "machine-code dump"
+        },
+        "caption_block": "graphics-p48-listing1-caption"
+      }
+    ],
+    "language": "Z80 assembly",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0008",
+    "id": "basic-test2",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "basic-test2": "source"
+        },
+        "caption_block": "graphics-p50-listing2-caption"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0008",
+    "id": "basic-test3",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "basic-test3": "source"
+        },
+        "caption_block": "graphics-p50-listing3-caption"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0008",
+    "id": "basic-test4",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "basic-test4": "source"
+        },
+        "caption_block": "graphics-p50-listing4-caption"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0010",
+    "id": "list1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "list1": "source"
+        },
+        "caption_block": "math-p57-list1-caption-p57r06"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "FC-100 / MSX"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0010",
+    "id": "list2",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "list2": "source"
+        },
+        "caption_block": "math-p58-list2-caption-p58r05"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "FC-100 / MSX"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0010",
+    "id": "swap-example",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "swap-example": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "FC-100 / MSX"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0010",
+    "id": "list3",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "list3": "source"
+        },
+        "caption_block": "math-p59-list3-caption-p59r13"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "FC-100 / MSX"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0010",
+    "id": "list4",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "list4": "source"
+        },
+        "caption_block": "math-p59-list4-caption-p59r18"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "FC-100 / MSX"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0017",
+    "id": "freefall-main-program",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "freefall-main-program": "source"
+        }
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0023",
+    "id": "medical-list1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "medical-list1": "source"
+        },
+        "caption_block": "opening-medical-insurance-174-listing1-label-p174r07"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0023",
+    "id": "medical-list2",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "medical-list2": "source"
+        },
+        "caption_block": "ending-medical-insurance-178-listing2-label-p178r05"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0023",
+    "id": "medical-list3",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "medical-list3": "source"
+        },
+        "caption_block": "ending-medical-insurance-179-listing3-label-p179r06"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0023",
+    "id": "medical-list4",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "medical-list4": "source"
+        },
+        "caption_block": "ending-medical-insurance-180-listing4-label-p180r06"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0026",
+    "id": "program-figure-ten",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "program-figure-ten": "source"
+        },
+        "caption_block": "program-ten-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0026",
+    "id": "program-figure-eleven",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "program-figure-eleven": "source"
+        },
+        "caption_block": "program-eleven-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0026",
+    "id": "program-figure-twelve",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "program-figure-twelve": "source"
+        },
+        "caption_block": "program-twelve-caption"
+      }
+    ],
+    "language": "BASIC"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0027",
+    "id": "spc-port-input",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "spc-port-input": "source"
+        },
+        "caption_block": "ending-spc-206-list1-caption-p206r09"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0027",
+    "id": "spc-LED-blink",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "spc-LED-blink": "source"
+        },
+        "caption_block": "ending-spc-206-list2-caption-p206r21"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0028",
+    "id": "ASMGEN-input-data-template",
+    "kind": "input template",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "ASMGEN-input-data-template": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0029",
+    "id": "token-demo",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "token-demo": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "애플 컴패티블"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0029",
+    "id": "main-editor",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "main-editor": "source",
+          "editor-list-command": "listing command"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "애플 컴패티블"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0029",
+    "id": "assembly-listing",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "assembly-listing": "disassembly"
+        },
+        "caption_block": "list-two-caption"
+      }
+    ],
+    "language": "6502 assembly",
+    "machine": "애플 컴패티블"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0029",
+    "id": "loader-listing",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "loader-listing": "source"
+        },
+        "caption_block": "list-three-caption"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "애플 컴패티블"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0030",
+    "id": "character-pattern-dump-list1",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "character-pattern-dump-list1": "addressed dump"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-08",
+    "article": "0030",
+    "id": "CRTC-initialization-list2",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "CRTC-initialization-list2": "source",
+          "CRTC-initialization-list2-source": "assembly source"
+        }
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0030",
+    "id": "cursor-readback-example",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "cursor-readback-example": "source"
+        }
+      }
+    ],
+    "language": "Z80 assembly"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0032",
+    "id": "recalc-password-list1",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "recalc-password-list1": "source"
+        },
+        "caption_block": "opening-recalc-241-listing1-caption-p241r02"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "애플 컴패티블"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0032",
+    "id": "recalc-main-list2",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "recalc-main-list2": "source"
+        },
+        "caption_block": "opening-recalc-241-listing2-caption-p241r14"
+      }
+    ],
+    "language": "BASIC",
+    "machine": "애플 컴패티블"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0033",
+    "id": "ufo-space-protector",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "ufo-space-protector": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0034",
+    "id": "flyboat",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "flyboat": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "SPC-1000"
+  },
+  {
+    "volume": "1984-08",
+    "article": "0035",
+    "id": "apple-ghost-frontier-soft",
+    "kind": "program",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-08",
+        "forms": {
+          "apple-ghost-frontier-soft": "source"
+        }
+      }
+    ],
+    "language": "BASIC",
+    "machine": "MSX"
+  }
+]
