@@ -24,6 +24,7 @@ def witness(spec, volume, article):
     ids = []
     forms = []
     ranges = {}
+    numbered_rows = {}
     if 'april_unit' in spec:
         recipe = CATALOG / 'scan-restoration' / volume / 'logical-lines.json'
         units = read(recipe)['articles'][article]
@@ -37,6 +38,22 @@ def witness(spec, volume, article):
             if 'prose_item' in unit:
                 form['prose_item'] = unit['prose_item']
             forms.append(form)
+    elif 'numbered_panels' in spec:
+        catalog = read(CATALOG / 'logical-lines' / (volume + '.json'))
+        recipe = CATALOG / 'logical-lines' / catalog['figure_boundary_evidence'][article]
+        evidence = read(recipe)
+        if (evidence['volume'], evidence['article'], evidence['listing'], evidence['source']) != (
+                volume, article, spec['numbered_panels'], str(folder / 'corrections.json')):
+            raise ValueError(f'Numbered panel evidence owner differs in {recipe}')
+        sequence = read(folder / 'corrections.json')['figure_sequence']
+        caption_regions = [region for f in sequence if f.get('caption_block_id') == spec['caption_block']
+                           for region in f['region_ids']]
+        for panel in evidence['panels']:
+            region = panel['region']
+            ids.append(region)
+            numbered_rows[region] = [panel['first_label'], panel['last_label']]
+        if ids != caption_regions:
+            raise ValueError(f'Panel sequence differs from the caption record in {recipe}')
     elif 'panel_prefix' in spec:
         catalog = read(CATALOG / 'logical-lines' / (volume + '.json'))
         recipe = CATALOG / 'logical-lines' / catalog['figure_boundary_evidence'][article]
@@ -72,6 +89,8 @@ def witness(spec, volume, article):
     for region in dict.fromkeys(ids):
         index = regions[region][page_key]
         anchors.append(dict(region=region, page_index=index, printed_page=pages[index].get('printed_page')))
+        if region in numbered_rows:
+            anchors[-1]['printed_row_range'] = numbered_rows[region]
         if region in ranges:
             anchors[-1]['address_range'] = ranges[region]
     figures = spec.get('related_figures', [])

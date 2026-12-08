@@ -15,8 +15,11 @@ class SourceListingPilotTests(unittest.TestCase):
             inputs = ['archive/scans/1984-11/restoration/whole-issue/articles/0001/corrections.json',
                       'metadata/catalog/scan-restoration/1984-04/logical-lines.json',
                       'metadata/catalog/logical-lines/evidence/1984-09-sam-reciter-boundaries.json']
-            inputs.extend(f'metadata/catalog/source-listings/{v}.json' for v in ('1984-03', '1984-04', '1984-09', '1984-11', '1991-09'))
-            for catalog in ('1984-03', '1984-03-scans', '1984-09', '1984-11', '1991-09'):
+            inputs.append('metadata/catalog/logical-lines/evidence/1984-10-memory-test-boundaries.json')
+            for filename in ('article', 'corrections'):
+                inputs.append(f'archive/pdf/1984-10/restoration/whole-issue/articles/0027/{filename}.json')
+            inputs.extend(f'metadata/catalog/source-listings/{v}.json' for v in ('1984-03', '1984-04', '1984-09', '1984-10', '1984-11', '1991-09'))
+            for catalog in ('1984-03', '1984-03-scans', '1984-09', '1984-10', '1984-11', '1991-09'):
                 inputs.append(f'metadata/catalog/logical-lines/{catalog}.json')
             for medium, volume, article, file in [
                 ('pdf', '1984-03', '0020', 'article'), ('scans', '1984-03', '0020', 'article'),
@@ -125,6 +128,10 @@ class SourceListingPilotTests(unittest.TestCase):
             self.assertEqual(series[2]['kind'], 'project file')
             self.assertEqual(series[17]['printed_filename'], 'JAMING.C')
             self.assertEqual(series[17]['witnesses'][0]['forms'][0]['filename'], 'e-listing18.c')
-            dumps = [w for e in entries for w in e['witnesses'] if w['availability'] == 'image only']
+            memory, = [e for e in entries if e['key'] == '1984-10/0027/memory-test-1']
+            panels = memory['witnesses'][0]
+            self.assertEqual(panels['availability'], 'image only')
+            self.assertEqual([r['printed_row_range'] for r in panels['regions']], [[4, 9], [10, 64], [65, 119]])
+            dumps = [w for e in entries for w in e['witnesses'] if e['kind'] == 'addressed dump' and w['availability'] == 'image only']
             self.assertEqual([len(w['regions']) for w in dumps], [24, 15])
             self.assertTrue(all(r['address_range'] for w in dumps for r in w['regions']))
