@@ -1854,12 +1854,20 @@
         },
         "facsimile_panels": [
           "opening-fortran-107-program-start-original-p107r28",
+          "opening-fortran-108-triangle-assignment-original-p108r01",
           "opening-fortran-109-complete-program-screen-original-p109r14",
           "opening-fortran-110-compiler-listing-original-p110r09"
+        ],
+        "related_figures": [
+          "opening-fortran-108-write-format-diagram-original-p108r14",
+          "opening-fortran-110-linked-screen-original-p110r31",
+          "opening-fortran-110-execution-result-original-p110r38"
         ]
       }
     ],
-    "label": "works"
+    "label": "works",
+    "printed_filename": "TEST1.TEXT",
+    "witness_note": "The program declaration names works. The transfer instructions on printed page 111 identify the saved source as FORT1:TEST1.TEXT."
   },
   {
     "volume": "1984-08",

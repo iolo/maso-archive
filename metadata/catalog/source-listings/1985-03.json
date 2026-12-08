@@ -429,7 +429,11 @@
         "forms": {
           "matrices-dump": "addressed dump"
         },
-        "caption_block": "listing1-caption"
+        "caption_block": "listing1-caption",
+        "facsimile_panels": [
+          "dump1-original",
+          "dump2-original"
+        ]
       }
     ]
   },
