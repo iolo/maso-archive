@@ -253,7 +253,12 @@
           "a-printer-basic-revisions": "source",
           "a-load-printer-basic": "load command",
           "a-save-printer-basic": "save command"
-        }
+        },
+        "facsimile_panels": [
+          "a-load-printer-basic-original",
+          "a-printer-basic-revisions-original",
+          "a-save-printer-basic-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1223,7 +1228,10 @@
         "catalog": "1988-01",
         "forms": {
           "a-p125-basic-example": "source"
-        }
+        },
+        "facsimile_panels": [
+          "a-basic-example-original"
+        ]
       }
     ],
     "language": "BASIC"

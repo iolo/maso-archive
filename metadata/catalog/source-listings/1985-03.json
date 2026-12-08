@@ -10,7 +10,10 @@
         "catalog": "1985-03",
         "forms": {
           "addition-basic": "source"
-        }
+        },
+        "facsimile_panels": [
+          "addition-basic-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -70,7 +73,10 @@
         "forms": {
           "example-01": "source"
         },
-        "caption_block": "ex12-caption"
+        "caption_block": "ex12-caption",
+        "facsimile_panels": [
+          "ex12-code-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -88,7 +94,10 @@
         "forms": {
           "example-02": "source"
         },
-        "caption_block": "ex12-caption"
+        "caption_block": "ex12-caption",
+        "facsimile_panels": [
+          "ex12-code-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -106,7 +115,10 @@
         "forms": {
           "example-03": "source"
         },
-        "caption_block": "ex3to7-caption"
+        "caption_block": "ex3to7-caption",
+        "facsimile_panels": [
+          "ex3to7-code-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -124,7 +136,10 @@
         "forms": {
           "example-04": "source"
         },
-        "caption_block": "ex3to7-caption"
+        "caption_block": "ex3to7-caption",
+        "facsimile_panels": [
+          "ex3to7-code-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -142,7 +157,10 @@
         "forms": {
           "example-05": "source"
         },
-        "caption_block": "ex3to7-caption"
+        "caption_block": "ex3to7-caption",
+        "facsimile_panels": [
+          "ex3to7-code-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -160,7 +178,10 @@
         "forms": {
           "example-06": "source"
         },
-        "caption_block": "ex3to7-caption"
+        "caption_block": "ex3to7-caption",
+        "facsimile_panels": [
+          "ex3to7-code-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -178,7 +199,10 @@
         "forms": {
           "example-07": "source"
         },
-        "caption_block": "ex3to7-caption"
+        "caption_block": "ex3to7-caption",
+        "facsimile_panels": [
+          "ex3to7-code-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -196,7 +220,10 @@
         "forms": {
           "example-08": "source"
         },
-        "caption_block": "ex8-caption"
+        "caption_block": "ex8-caption",
+        "facsimile_panels": [
+          "ex8-code-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -214,7 +241,10 @@
         "forms": {
           "example-09": "source"
         },
-        "caption_block": "ex9-caption"
+        "caption_block": "ex9-caption",
+        "facsimile_panels": [
+          "ex9-code-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -232,7 +262,10 @@
         "forms": {
           "example-10": "source"
         },
-        "caption_block": "ex10-caption"
+        "caption_block": "ex10-caption",
+        "facsimile_panels": [
+          "ex10-code-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -250,7 +283,10 @@
         "forms": {
           "example-11": "source"
         },
-        "caption_block": "ex11-caption"
+        "caption_block": "ex11-caption",
+        "facsimile_panels": [
+          "ex11-code-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -268,7 +304,10 @@
         "forms": {
           "example-12": "source"
         },
-        "caption_block": "ex12b-caption"
+        "caption_block": "ex12b-caption",
+        "facsimile_panels": [
+          "ex12b-code-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -286,7 +325,10 @@
         "forms": {
           "example-13": "source"
         },
-        "caption_block": "ex13-caption"
+        "caption_block": "ex13-caption",
+        "facsimile_panels": [
+          "ex13-code-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -304,7 +346,10 @@
         "forms": {
           "example-14": "source"
         },
-        "caption_block": "ex14to15-caption"
+        "caption_block": "ex14to15-caption",
+        "facsimile_panels": [
+          "ex14to15-code-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -322,7 +367,10 @@
         "forms": {
           "example-15": "source"
         },
-        "caption_block": "ex14to15-caption"
+        "caption_block": "ex14to15-caption",
+        "facsimile_panels": [
+          "ex14to15-code-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -340,7 +388,10 @@
         "forms": {
           "example-16": "source"
         },
-        "caption_block": "ex16to17-caption"
+        "caption_block": "ex16to17-caption",
+        "facsimile_panels": [
+          "ex16-code-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -358,7 +409,10 @@
         "forms": {
           "example-17": "source"
         },
-        "caption_block": "ex16to17-caption"
+        "caption_block": "ex16to17-caption",
+        "facsimile_panels": [
+          "ex17-code-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -391,7 +445,10 @@
         "forms": {
           "application": "source"
         },
-        "caption_block": "listing2-caption"
+        "caption_block": "listing2-caption",
+        "facsimile_panels": [
+          "application-code-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -720,7 +777,10 @@
         "catalog": "1985-03",
         "forms": {
           "program": "source"
-        }
+        },
+        "facsimile_panels": [
+          "program-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -736,7 +796,10 @@
         "catalog": "1985-03",
         "forms": {
           "program": "source"
-        }
+        },
+        "facsimile_panels": [
+          "program-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2788,7 +2851,10 @@
         "forms": {
           "assembly-code": "source",
           "casm-session": "assembler session"
-        }
+        },
+        "facsimile_panels": [
+          "assembly-original"
+        ]
       }
     ]
   },
@@ -3166,7 +3232,10 @@
           "equivalent-output-b": "comparison output",
           "equivalent-output-c": "comparison output"
         },
-        "caption_block": "fig1-caption"
+        "caption_block": "fig1-caption",
+        "facsimile_panels": [
+          "equivalent-code-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -3821,7 +3890,10 @@
         "catalog": "1985-03",
         "forms": {
           "print-assembly": "source"
-        }
+        },
+        "facsimile_panels": [
+          "print-assembly-original"
+        ]
       }
     ]
   },
@@ -3997,7 +4069,23 @@
           "list1": "source",
           "save-prose-2": "save command"
         },
-        "caption_block": "list1-caption"
+        "caption_block": "list1-caption",
+        "facsimile_panels": [
+          "basic-a-original",
+          "basic-b-original",
+          "basic-c-original",
+          "basic-d-original",
+          "basic-e-original",
+          "basic-f-original",
+          "basic-g-original",
+          "basic-h-original",
+          "basic-i-original",
+          "basic-j-original",
+          "basic-k-original",
+          "basic-l-original",
+          "basic-m-original",
+          "basic-n-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -4015,7 +4103,10 @@
           "list2": "addressed dump",
           "save-prose-4": "save command"
         },
-        "caption_block": "list2-caption"
+        "caption_block": "list2-caption",
+        "facsimile_panels": [
+          "hex-p202-original"
+        ]
       }
     ]
   },
@@ -4229,7 +4320,15 @@
         "catalog": "1985-03",
         "forms": {
           "low-score-basic": "source"
-        }
+        },
+        "facsimile_panels": [
+          "basic-a-original",
+          "basic-b-original",
+          "basic-c-original",
+          "basic-d-original",
+          "basic-e-original",
+          "basic-f-original"
+        ]
       }
     ],
     "language": "BASIC",
@@ -4248,7 +4347,10 @@
         "forms": {
           "figure1": "addressed dump"
         },
-        "caption_block": "figure1-caption"
+        "caption_block": "figure1-caption",
+        "facsimile_panels": [
+          "machine-code-original"
+        ]
       }
     ]
   },
@@ -4280,7 +4382,17 @@
           "list1-basic": "source",
           "save-basic-command": "save command"
         },
-        "caption_block": "list1-caption"
+        "caption_block": "list1-caption",
+        "facsimile_panels": [
+          "basic-a-original",
+          "basic-b-original",
+          "basic-c-original",
+          "basic-d-original",
+          "basic-e-original",
+          "basic-f-original",
+          "basic-g-original",
+          "basic-h-original"
+        ]
       }
     ],
     "language": "BASIC"
@@ -4298,7 +4410,12 @@
           "list2-hex": "addressed dump",
           "save-data-command": "save command"
         },
-        "caption_block": "list2-caption"
+        "caption_block": "list2-caption",
+        "facsimile_panels": [
+          "hex-opening-original",
+          "hex-middle-original",
+          "hex-final-original"
+        ]
       }
     ]
   },
@@ -4313,7 +4430,18 @@
         "catalog": "1985-03",
         "forms": {
           "coin-basic": "source"
-        }
+        },
+        "facsimile_panels": [
+          "basic-a-original",
+          "basic-b-original",
+          "basic-c-original",
+          "basic-d-original",
+          "basic-e-original",
+          "basic-f-original",
+          "basic-g-original",
+          "basic-h-original",
+          "basic-i-original"
+        ]
       }
     ],
     "language": "BASIC"

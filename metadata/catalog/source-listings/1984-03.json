@@ -1103,7 +1103,10 @@
         "forms": {
           "ending-source-program": "assembly source"
         },
-        "caption_block": "ending-fig-14-caption"
+        "caption_block": "ending-fig-14-caption",
+        "facsimile_panels": [
+          "ending-fig-14-source-image"
+        ]
       },
       {
         "medium": "scans",
@@ -1111,7 +1114,10 @@
         "forms": {
           "ending-source-program": "assembly source"
         },
-        "caption_block": "b-fig-14-caption"
+        "caption_block": "b-fig-14-caption",
+        "facsimile_panels": [
+          "b-fig-14-source-image"
+        ]
       }
     ],
     "kind": "assembly source",
@@ -1236,7 +1242,10 @@
         "forms": {
           "opening-additional-dump": "keyboard code",
           "opening-screen-code-image-text": "screen code"
-        }
+        },
+        "facsimile_panels": [
+          "opening-screen-code-image"
+        ]
       }
     ]
   },
@@ -1500,7 +1509,10 @@
         "forms": {
           "syntax-instruction": "instruction",
           "syntax-comment": "comment"
-        }
+        },
+        "facsimile_panels": [
+          "assembly-syntax"
+        ]
       }
     ]
   },
@@ -2029,7 +2041,10 @@
         "catalog": "1984-03-scans",
         "forms": {
           "ending-adc-equates": "instruction listing"
-        }
+        },
+        "facsimile_panels": [
+          "b-figure-p238-flow-program-frame"
+        ]
       }
     ],
     "witness_note": "The PDF listing includes Korean instruction comments and clock counts. The scan export preserves the equates and instructions with blank separators."

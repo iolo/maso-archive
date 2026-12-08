@@ -1110,7 +1110,10 @@
         "catalog": "1985-11",
         "forms": {
           "assembly1": "disassembly"
-        }
+        },
+        "facsimile_panels": [
+          "assembly-original"
+        ]
       }
     ]
   },

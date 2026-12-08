@@ -407,7 +407,12 @@
         "forms": {
           "race-basic": "source"
         },
-        "caption_block": "list1-title"
+        "caption_block": "list1-title",
+        "facsimile_panels": [
+          "basic-panel81",
+          "basic-panel82-left",
+          "basic-panel82-right"
+        ]
       }
     ],
     "language": "BASIC"

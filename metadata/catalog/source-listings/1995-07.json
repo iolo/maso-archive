@@ -36,7 +36,10 @@
         "catalog": "1995-07",
         "forms": {
           "c-step1-code": "source"
-        }
+        },
+        "facsimile_panels": [
+          "c-step1-code-original"
+        ]
       }
     ],
     "language": "C"

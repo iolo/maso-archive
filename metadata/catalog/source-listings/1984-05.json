@@ -1667,7 +1667,10 @@
         "catalog": "1984-05",
         "forms": {
           "function-basic-example": "source"
-        }
+        },
+        "facsimile_panels": [
+          "basic-example-panel"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1684,7 +1687,11 @@
         "forms": {
           "function-spacebar-assembly": "source",
           "function-spacebar-monitor": "monitor byte display"
-        }
+        },
+        "facsimile_panels": [
+          "spacebar-hex-panel",
+          "spacebar-assembly-panel"
+        ]
       }
     ],
     "language": "6502 assembly"
@@ -1716,7 +1723,14 @@
         "forms": {
           "raccoon-basic": "source"
         },
-        "caption_block": "listing1-heading"
+        "caption_block": "listing1-heading",
+        "facsimile_panels": [
+          "basic-left-panel205",
+          "basic-right-panel205",
+          "basic-left-panel206",
+          "basic-right-panel206",
+          "basic-ending-panel207"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1733,7 +1747,11 @@
         "forms": {
           "raccoon-hex": "addressed dump"
         },
-        "caption_block": "listing2-heading"
+        "caption_block": "listing2-heading",
+        "facsimile_panels": [
+          "hex-left-panel207",
+          "hex-right-panel207"
+        ]
       }
     ]
   },
@@ -1749,7 +1767,15 @@
         "forms": {
           "happy-basic": "source"
         },
-        "caption_block": "opening-listing1-heading"
+        "caption_block": "opening-listing1-heading",
+        "facsimile_panels": [
+          "opening-basic-left-panel211",
+          "opening-basic-right-panel211",
+          "opening-basic-left-panel212",
+          "opening-basic-right-panel212",
+          "opening-basic-left-panel213",
+          "opening-basic-right-panel213"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1797,7 +1823,10 @@
         "catalog": "1984-05",
         "forms": {
           "elementary-q9-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "opening-elementary-q9-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1813,7 +1842,10 @@
         "catalog": "1984-05",
         "forms": {
           "elementary-q12-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "opening-elementary-q12-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1829,7 +1861,10 @@
         "catalog": "1984-05",
         "forms": {
           "elementary-q15-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "opening-elementary-q15-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1845,7 +1880,10 @@
         "catalog": "1984-05",
         "forms": {
           "elementary-q18-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "opening-elementary-q18-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1861,7 +1899,10 @@
         "catalog": "1984-05",
         "forms": {
           "elementary-q21-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "opening-elementary-q21-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1877,7 +1918,10 @@
         "catalog": "1984-05",
         "forms": {
           "elementary-q24-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "opening-elementary-q24-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1893,7 +1937,10 @@
         "catalog": "1984-05",
         "forms": {
           "elementary-q27-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "opening-elementary-q27-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1909,7 +1956,11 @@
         "catalog": "1984-05",
         "forms": {
           "elementary-q30-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "opening-elementary-q30-program-left-scan",
+          "opening-elementary-q30-program-right-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -1989,7 +2040,10 @@
         "catalog": "1984-05",
         "forms": {
           "elementary-q36-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "opening-elementary-q36-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2005,7 +2059,10 @@
         "catalog": "1984-05",
         "forms": {
           "elementary-q37-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "opening-elementary-q37-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2021,7 +2078,10 @@
         "catalog": "1984-05",
         "forms": {
           "elementary-q39-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "opening-elementary-q39-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2037,7 +2097,10 @@
         "catalog": "1984-05",
         "forms": {
           "middle-q3-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "opening-middle-q3-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2053,7 +2116,10 @@
         "catalog": "1984-05",
         "forms": {
           "middle-q6-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "opening-middle-q6-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2069,7 +2135,10 @@
         "catalog": "1984-05",
         "forms": {
           "middle-q9-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "opening-middle-q9-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2085,7 +2154,11 @@
         "catalog": "1984-05",
         "forms": {
           "middle-q12-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "opening-middle-q12-program-opening-scan",
+          "middle-middle-q12-program-tail-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2101,7 +2174,10 @@
         "catalog": "1984-05",
         "forms": {
           "middle-q16-first-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "middle-middle-q16-first-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2117,7 +2193,10 @@
         "catalog": "1984-05",
         "forms": {
           "middle-q18-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "middle-middle-q18-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2133,7 +2212,10 @@
         "catalog": "1984-05",
         "forms": {
           "middle-q20-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "middle-middle-q20-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2149,7 +2231,10 @@
         "catalog": "1984-05",
         "forms": {
           "middle-q21-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "middle-middle-q21-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2165,7 +2250,10 @@
         "catalog": "1984-05",
         "forms": {
           "middle-q26-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "middle-middle-q26-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2181,7 +2269,11 @@
         "catalog": "1984-05",
         "forms": {
           "middle-q27-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "middle-middle-q27-program-left-scan",
+          "middle-middle-q27-program-right-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2197,7 +2289,10 @@
         "catalog": "1984-05",
         "forms": {
           "middle-q29-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "middle-middle-q29-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2247,7 +2342,10 @@
         "catalog": "1984-05",
         "forms": {
           "middle-q33-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "middle-middle-q33-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2263,7 +2361,10 @@
         "catalog": "1984-05",
         "forms": {
           "middle-q34-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "middle-middle-q34-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2279,7 +2380,11 @@
         "catalog": "1984-05",
         "forms": {
           "middle-q36-q37-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "middle-middle-q36-q37-program-left-scan",
+          "middle-middle-q36-q37-program-right-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2295,7 +2400,10 @@
         "catalog": "1984-05",
         "forms": {
           "middle-q39-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "middle-middle-q39-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2311,7 +2419,11 @@
         "catalog": "1984-05",
         "forms": {
           "middle-q40-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "middle-middle-q40-program-opening-scan",
+          "middle-middle-q40-program-ending-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2391,7 +2503,10 @@
         "catalog": "1984-05",
         "forms": {
           "high-q6-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "middle-high-q6-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2407,7 +2522,10 @@
         "catalog": "1984-05",
         "forms": {
           "high-q9-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "middle-high-q9-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2423,7 +2541,11 @@
         "catalog": "1984-05",
         "forms": {
           "high-q12-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "middle-high-q12-program-left-scan",
+          "middle-high-q12-program-right-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2439,7 +2561,10 @@
         "catalog": "1984-05",
         "forms": {
           "high-q15-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "middle-high-q15-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2455,7 +2580,10 @@
         "catalog": "1984-05",
         "forms": {
           "high-q16-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "middle-high-q16-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2471,7 +2599,10 @@
         "catalog": "1984-05",
         "forms": {
           "high-q19-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "middle-high-q19-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2487,7 +2618,10 @@
         "catalog": "1984-05",
         "forms": {
           "high-q22-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "middle-high-q22-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2503,7 +2637,10 @@
         "catalog": "1984-05",
         "forms": {
           "high-q25-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "middle-high-q25-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2519,7 +2656,10 @@
         "catalog": "1984-05",
         "forms": {
           "high-q28-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "later-high-q28-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2535,7 +2675,10 @@
         "catalog": "1984-05",
         "forms": {
           "high-q29-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "later-high-q29-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2615,7 +2758,10 @@
         "catalog": "1984-05",
         "forms": {
           "high-q32-permutation-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "later-high-q32-permutation-program-scan"
+        ]
       }
     ]
   },
@@ -2630,7 +2776,11 @@
         "catalog": "1984-05",
         "forms": {
           "high-q36-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "later-high-q36-program-opening-scan",
+          "later-high-q36-program-ending-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2646,7 +2796,11 @@
         "catalog": "1984-05",
         "forms": {
           "high-q39-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "later-high-q39-program-left-scan",
+          "later-high-q39-program-right-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2662,7 +2816,10 @@
         "catalog": "1984-05",
         "forms": {
           "high-q40-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "later-high-q40-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2678,7 +2835,10 @@
         "catalog": "1984-05",
         "forms": {
           "adult-q5-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "later-adult-q5-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2694,7 +2854,10 @@
         "catalog": "1984-05",
         "forms": {
           "adult-q8-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "later-adult-q8-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2710,7 +2873,10 @@
         "catalog": "1984-05",
         "forms": {
           "adult-q10-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "later-adult-q10-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2726,7 +2892,10 @@
         "catalog": "1984-05",
         "forms": {
           "adult-q12-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "later-adult-q12-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2742,7 +2911,10 @@
         "catalog": "1984-05",
         "forms": {
           "adult-q13-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "later-adult-q13-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2758,7 +2930,11 @@
         "catalog": "1984-05",
         "forms": {
           "adult-q15-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "later-adult-q15-program-opening-scan",
+          "later-adult-q15-program-ending-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2774,7 +2950,10 @@
         "catalog": "1984-05",
         "forms": {
           "adult-q19-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "later-adult-q19-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2790,7 +2969,11 @@
         "catalog": "1984-05",
         "forms": {
           "adult-q20-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "later-adult-q20-program-left-scan",
+          "later-adult-q20-program-right-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2885,7 +3068,10 @@
         "catalog": "1984-05",
         "forms": {
           "adult-q31-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "ending-adult-q31-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2901,7 +3087,10 @@
         "catalog": "1984-05",
         "forms": {
           "adult-q32-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "ending-adult-q32-program-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2917,7 +3106,11 @@
         "catalog": "1984-05",
         "forms": {
           "adult-q33-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "ending-adult-q33-program-opening-scan",
+          "ending-adult-q33-program-ending-scan"
+        ]
       }
     ],
     "language": "BASIC"
@@ -2933,7 +3126,10 @@
         "catalog": "1984-05",
         "forms": {
           "adult-q35-recursion-program": "question example"
-        }
+        },
+        "facsimile_panels": [
+          "ending-adult-q35-recursion-program-scan"
+        ]
       }
     ],
     "language": "BASIC"

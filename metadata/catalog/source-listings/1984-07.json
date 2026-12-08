@@ -1298,7 +1298,13 @@
           "screen-9": "editor display of program input",
           "compiler-error": "compiler error listing",
           "compiler-success": "successful compiler listing"
-        }
+        },
+        "facsimile_panels": [
+          "fortran-p139-screen-9-source",
+          "fortran-p140-handwritten-source",
+          "fortran-p141-error-compiler-source",
+          "fortran-p142-success-compiler-source"
+        ]
       }
     ],
     "language": "Fortran"
@@ -1553,7 +1559,20 @@
         "forms": {
           "yut-hex-dump": "addressed dump",
           "monitor-range-command": "monitor range command"
-        }
+        },
+        "facsimile_panels": [
+          "yut-opening-yut-p211-hex-left-original",
+          "yut-opening-yut-p211-hex-right-original",
+          "yut-hex-ending-yut-p212-hex-column-1-original",
+          "yut-hex-ending-yut-p212-hex-column-2-original",
+          "yut-hex-ending-yut-p212-hex-column-3-original",
+          "yut-hex-ending-yut-p213-hex-column-1-original",
+          "yut-hex-ending-yut-p213-hex-column-2-original",
+          "yut-hex-ending-yut-p213-hex-column-3-original",
+          "yut-hex-ending-yut-p214-hex-column-1-original",
+          "yut-hex-ending-yut-p214-hex-column-2-original",
+          "yut-hex-ending-yut-p214-hex-column-3-original"
+        ]
       }
     ],
     "machine": "애플 컴패티블"

@@ -247,7 +247,10 @@
         "forms": {
           "write-basic": "source"
         },
-        "caption_block": "write-caption"
+        "caption_block": "write-caption",
+        "facsimile_panels": [
+          "write-basic-annotated"
+        ]
       }
     ],
     "language": "BASIC",
@@ -623,7 +626,11 @@
           "basic-output-m2": "quadratic fit output",
           "basic-output-m3": "cubic fit output"
         },
-        "caption_block": "listing1-caption"
+        "caption_block": "listing1-caption",
+        "related_figures": [
+          "basic-output-m2-original",
+          "basic-output-m3-original"
+        ]
       }
     ],
     "language": "BASIC"

@@ -47,7 +47,13 @@
         "catalog": "1984-12",
         "forms": {
           "robot-monitor": "assembler printout"
-        }
+        },
+        "facsimile_panels": [
+          "middle-p43-code-panel",
+          "middle-p44-code-panel",
+          "middle-p45-code-panel",
+          "ending-p46-code-panel"
+        ]
       }
     ]
   },
@@ -62,7 +68,10 @@
         "catalog": "1984-12",
         "forms": {
           "opening-p48-load-code": "source"
-        }
+        },
+        "facsimile_panels": [
+          "opening-p48-load-code-image"
+        ]
       }
     ],
     "language": "6502 assembly"
@@ -272,7 +281,11 @@
         "catalog": "1984-12",
         "forms": {
           "ending-p59-draw": "source"
-        }
+        },
+        "facsimile_panels": [
+          "ending-p59-code-left-image",
+          "ending-p59-code-right-image"
+        ]
       }
     ],
     "language": "6502 assembly"
@@ -314,7 +327,10 @@
         "catalog": "1984-12",
         "forms": {
           "christmas-card-basic": "source"
-        }
+        },
+        "facsimile_panels": [
+          "p66-basic-image"
+        ]
       }
     ],
     "language": "BASIC"
@@ -331,7 +347,10 @@
         "forms": {
           "diamond-field-basic": "source",
           "round-direct-mode": "round selection command"
-        }
+        },
+        "facsimile_panels": [
+          "opening-p71-basic-panel"
+        ]
       }
     ],
     "language": "BASIC",
@@ -1827,7 +1846,10 @@
           "p169-example-4": "group 4 replacement lines",
           "p169-example-5": "group 5 replacement lines",
           "p169-example-6": "group 6 replacement lines"
-        }
+        },
+        "facsimile_panels": [
+          "p168-code-image"
+        ]
       }
     ]
   },
@@ -1843,7 +1865,10 @@
         "catalog": "1984-12",
         "forms": {
           "p170-code": "source"
-        }
+        },
+        "facsimile_panels": [
+          "p170-code-image"
+        ]
       }
     ]
   },
@@ -1859,7 +1884,10 @@
         "catalog": "1984-12",
         "forms": {
           "p171-code": "source"
-        }
+        },
+        "facsimile_panels": [
+          "p171-code-image"
+        ]
       }
     ]
   },
@@ -1907,7 +1935,10 @@
         "forms": {
           "crtc-initialization": "source"
         },
-        "caption_block": "p188-fig8-code-heading"
+        "caption_block": "p188-fig8-code-heading",
+        "facsimile_panels": [
+          "p188-fig8-code-image"
+        ]
       }
     ],
     "language": "assembly"
@@ -1938,7 +1969,10 @@
         "catalog": "1984-12",
         "forms": {
           "tiny-basic": "source"
-        }
+        },
+        "facsimile_panels": [
+          "p189-tiny-code-image"
+        ]
       }
     ],
     "language": "assembly"

@@ -793,7 +793,10 @@
         "catalog": "1984-02",
         "forms": {
           "basic-format-example": "source"
-        }
+        },
+        "facsimile_panels": [
+          "basic-format-panel"
+        ]
       }
     ]
   },
@@ -904,7 +907,10 @@
         "forms": {
           "basic-listing": "source"
         },
-        "caption_block": "basic-caption"
+        "caption_block": "basic-caption",
+        "facsimile_panels": [
+          "basic-panel"
+        ]
       }
     ]
   },
