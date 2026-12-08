@@ -1,6 +1,178 @@
 [
   {
     "volume": "1984-03",
+    "article": "0006",
+    "id": "listing-a",
+    "label": "맛있는 사과가 들어 있어요",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "listing-a": "source"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "listing-a": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0007",
+    "id": "program",
+    "label": "올 인원",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "program": "source"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "program": "source"
+        }
+      }
+    ],
+    "witness_note": "Line 1150 begins with F in the PDF transcription and P in the scan transcription."
+  },
+  {
+    "volume": "1984-03",
+    "article": "0008",
+    "id": "listing-a",
+    "label": "팽이 놀이",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "listing-a": "source"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "listing-a": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
+    "article": "0010",
+    "id": "program",
+    "label": "영어 단어 퍼즐 게임",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "program": "source"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "program": "source"
+        }
+      }
+    ],
+    "witness_note": "The witnesses differ at lines 1010 and 6000, including the PRINT position and NEXT variable."
+  },
+  {
+    "volume": "1984-03",
+    "article": "0011",
+    "id": "listing-a",
+    "label": "매직 스퀘어",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "listing-a": "source"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "listing-a": "source"
+        }
+      }
+    ],
+    "witness_note": "The transcribed message differs by one letter (RAMLED / RAMBLED)."
+  },
+  {
+    "volume": "1984-03",
+    "article": "0012",
+    "id": "listing-a",
+    "label": "당신도 암산왕",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "listing-a": "source"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "listing-a": "source"
+        }
+      }
+    ],
+    "witness_note": "Line 180 prints different arithmetic operators in the two transcriptions."
+  },
+  {
+    "volume": "1984-03",
+    "article": "0013",
+    "id": "listing",
+    "label": "불꽃 놀이",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "listing": "source"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "listing": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1984-03",
     "article": "0020",
     "id": "test-a",
     "kind": "program",
@@ -150,5 +322,105 @@
       }
     ],
     "label": "POLINOMIAL ADDITION"
+  },
+  {
+    "volume": "1984-03",
+    "article": "0025",
+    "id": "program",
+    "label": "서북 편란법",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "program": "source"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "program": "source"
+        }
+      }
+    ],
+    "witness_note": "The delimiters between E and F in line 11460 differ."
+  },
+  {
+    "volume": "1984-03",
+    "article": "0028",
+    "id": "ending-listing",
+    "label": "UP DATE 프로그램의 작성",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "ending-listing": "source"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "ending-listing": "source"
+        }
+      }
+    ],
+    "witness_note": "The scan transcription includes spaces in the filenames at lines 80 and 90."
+  },
+  {
+    "volume": "1984-03",
+    "article": "0035",
+    "id": "program",
+    "label": "한글 워드 프로세서 프로그램",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "program": "partial source"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "program": "source"
+        }
+      }
+    ],
+    "witness_note": "The PDF export ends within the listing. The scan export continues to line 4150."
+  },
+  {
+    "volume": "1984-03",
+    "article": "0036",
+    "id": "program",
+    "label": "터널 통과 게임",
+    "kind": "program",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1984-03",
+        "forms": {
+          "program": "source"
+        }
+      },
+      {
+        "medium": "scans",
+        "catalog": "1984-03-scans",
+        "forms": {
+          "tunnel-main": "source"
+        }
+      }
+    ],
+    "witness_note": "The witnesses differ in spacing and punctuation, including a comma after VTAB on line 1."
   }
 ]
