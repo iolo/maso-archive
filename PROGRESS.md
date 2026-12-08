@@ -12364,3 +12364,5 @@ The December 1983 export review accounts for all 91 recipes. The final 50 export
 November 1983 has eleven single-recipe articles with BASIC listings in restored PDF article blocks. The 잠수함 게임 entry retains all seventeen blocks in recipe order. The offline build verifies its printed heading and block count. November has 11 associated exports and 96 pending.
 
 November 1983 articles 0013, 0016, 0021, 0024, 0026, 0028, and 0037 account for 37 further exports. The library-management article has seven numbered listings. The seventh contains ten sequence programs, each with its own recipe. The three sorting programs in article 0037 each retain their sample output. The offline test verifies the library captions and the ten forms under Listing 7.
+
+November 1983 article 0029, 파스칼 프로그램 1(연재), adds twenty separately printed programs and examples. The loop comparison preserves Pascal, Fortran, and BASIC syntax in reading order. The offline build verifies the language sequence. November has 68 associated exports and 39 pending.

@@ -441,6 +441,346 @@
   },
   {
     "volume": "1983-11",
+    "article": "0029",
+    "id": "demo",
+    "label": "program DEMO;",
+    "kind": "program",
+    "language": "Pascal",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "demo": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0029",
+    "id": "if-simple",
+    "label": "IF condition",
+    "kind": "statement syntax",
+    "language": "Pascal",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "if-simple": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0029",
+    "id": "if-compound",
+    "label": "IF condition",
+    "kind": "statement syntax",
+    "language": "Pascal",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "if-compound": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0029",
+    "id": "if-nested",
+    "label": "IF charkind=digit",
+    "kind": "code example",
+    "language": "Pascal",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "if-nested": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0029",
+    "id": "quadratic-program",
+    "label": "PROGRAM quadratic (input, output);",
+    "kind": "program",
+    "language": "Pascal",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "quadratic-program": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0029",
+    "id": "degenerate-pascal",
+    "label": "writeln ('The equation is degenerate.')",
+    "kind": "code example",
+    "language": "Pascal",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "degenerate-pascal": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0029",
+    "id": "degenerate-basic",
+    "label": "PRINT \"The equation is degenerate.\"",
+    "kind": "code example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "degenerate-basic": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0029",
+    "id": "linear-basic",
+    "label": "PRINT \"Single root is\", -c/b",
+    "kind": "code example",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "linear-basic": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0029",
+    "id": "repeat-template",
+    "label": "REPEAT",
+    "kind": "statement syntax",
+    "language": "Pascal",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "repeat-template": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0029",
+    "id": "repeat-example",
+    "label": "REPEAT",
+    "kind": "code example",
+    "language": "Pascal",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "repeat-example": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0029",
+    "id": "while-template",
+    "label": "WHILE condition DO",
+    "kind": "statement syntax",
+    "language": "Pascal",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "while-template": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0029",
+    "id": "convert-start",
+    "label": "PROGRAM convert (input, output);",
+    "kind": "program",
+    "language": "Pascal",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "convert-start": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0029",
+    "id": "for-template",
+    "label": "FOR U:=expression 1 TO expression 2 DO statement;",
+    "kind": "statement syntax",
+    "language": "Pascal",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "for-template": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0029",
+    "id": "fortran-increasing",
+    "label": "DO 100, U=expression 1, expression 2",
+    "kind": "statement syntax",
+    "language": "Fortran",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "fortran-increasing": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0029",
+    "id": "basic-increasing",
+    "label": "FOR U=expression 1 TO expression 2",
+    "kind": "statement syntax",
+    "language": "BASIC",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "basic-increasing": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0029",
+    "id": "pascal-decreasing",
+    "label": "FOR U:=expression 1 DOWNTO expression 2 DO",
+    "kind": "statement syntax",
+    "language": "Pascal",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "pascal-decreasing": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0029",
+    "id": "fortran-decreasing",
+    "label": "DO 100, U=expression 1, expression 2, −1",
+    "kind": "statement syntax",
+    "language": "Fortran",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "fortran-decreasing": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0029",
+    "id": "case-template",
+    "label": "CASE expression OF",
+    "kind": "statement syntax",
+    "language": "Pascal",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "case-template": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0029",
+    "id": "case-toll-example",
+    "label": "CASE Vehicle OF",
+    "kind": "code example",
+    "language": "Pascal",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "case-toll-example": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
+    "article": "0029",
+    "id": "if-toll-example",
+    "label": "IF (vehicle=cycle) OR (vehicle=motorcycle)",
+    "kind": "code example",
+    "language": "Pascal",
+    "witnesses": [
+      {
+        "medium": "pdf",
+        "catalog": "1983-11",
+        "forms": {
+          "if-toll-example": "source"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1983-11",
     "article": "0030",
     "id": "gil-editor",
     "kind": "program",
