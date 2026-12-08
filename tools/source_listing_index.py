@@ -47,13 +47,14 @@ def witness(spec, volume, article, read=read):
         excerpt = spec['reading_excerpt']
         item = items[excerpt['item']]
         caption_text = item['caption']
-        if not excerpt['text'] or caption_text.count(excerpt['text']) != 1:
+        text = excerpt.get('text', caption_text)
+        if not text or caption_text.count(text) != 1:
             raise ValueError(f'Ambiguous figure caption excerpt in {reading_path}: {excerpt}')
-        start = caption_text.index(excerpt['text'])
+        start = caption_text.index(text)
         ids.extend(item['region_ids'])
         recipe = reading_path
         archived_text = dict(reading=str(reading_path), item=item['id'], field='caption',
-                             character_range=[start, start + len(excerpt['text'])])
+                             character_range=[start, start + len(text)])
     elif 'april_unit' in spec:
         recipe = CATALOG / 'scan-restoration' / volume / 'logical-lines.json'
         units = read(recipe)['articles'][article]

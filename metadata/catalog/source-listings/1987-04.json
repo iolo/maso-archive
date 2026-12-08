@@ -2919,6 +2919,86 @@
   {
     "volume": "1987-04",
     "article": "0023",
+    "id": "p212x1",
+    "label": "예제 1",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "reading_excerpt": {
+          "item": "p212x1"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-04",
+    "article": "0023",
+    "id": "p212x2",
+    "label": "예제 2",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "reading_excerpt": {
+          "item": "p212x2"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-04",
+    "article": "0023",
+    "id": "p212x3",
+    "label": "예제 3",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "reading_excerpt": {
+          "item": "p212x3"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-04",
+    "article": "0023",
+    "id": "p213x8",
+    "label": "예제 4",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "reading_excerpt": {
+          "item": "p213x8"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-04",
+    "article": "0023",
+    "id": "p213x9",
+    "label": "예제 5",
+    "kind": "addressed dump",
+    "witnesses": [
+      {
+        "medium": "scans",
+        "reading_items": true,
+        "reading_excerpt": {
+          "item": "p213x9"
+        }
+      }
+    ]
+  },
+  {
+    "volume": "1987-04",
+    "article": "0023",
     "id": "exbin",
     "kind": "code example",
     "witnesses": [

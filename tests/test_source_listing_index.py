@@ -27,7 +27,7 @@ class SourceListingPilotTests(unittest.TestCase):
                 covered[Path(support['package']).parent].update(r['region'] for r in support['regions'])
 
         unassigned = set()
-        numbered = re.compile(r'^\s*[<〈(\[]?\s*(?:리스트|listing|list)\s*\d', re.I)
+        numbered = re.compile(r'^\s*[<〈(\[]?\s*(?:리스트|listing|list|예제|예시|example)\s*\d', re.I)
         for folder in root.glob('archive/*/*/restoration/whole-issue/articles/[0-9][0-9][0-9][0-9]'):
             package = folder / 'article.json'
             if not package.exists():
@@ -51,8 +51,14 @@ class SourceListingPilotTests(unittest.TestCase):
 
         # The numbered CompuServe menu and forum directory are service references.
         compuserve = 'archive/pdf/1991-08/restoration/whole-issue/articles/0007'
-        self.assertEqual(unassigned, {(compuserve, figure) for figure in
-                                     ('a-p159-list1-image', 'b-p161-list2-image', 'b-p162-list2-image')})
+        expected = {(compuserve, figure) for figure in
+                    ('a-p159-list1-image', 'b-p161-list2-image', 'b-p162-list2-image')}
+        # These examples illustrate generations of Conway's Game of Life.
+        life = 'archive/scans/1985-06/restoration/whole-issue/articles/0006'
+        expected.update((life, figure) for figure in ('blinker', 'block', 'sequence'))
+        # Example of illustrating a manuscript in the contributor instructions.
+        expected.add(('archive/pdf/1988-01/restoration/whole-issue/articles/0037', 'example-panel-original'))
+        self.assertEqual(unassigned, expected)
 
     def test_clean_offline_builds_and_reference_lookups(self):
         with tempfile.TemporaryDirectory() as folder:
